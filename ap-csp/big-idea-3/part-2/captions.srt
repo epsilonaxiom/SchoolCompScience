@@ -1,512 +1,981 @@
 1
-00:00:00,000 --> 00:00:05,430
+00:00:00,000 --> 00:00:04,375
 Welcome to School Computer Science,
 Explained. This is AP Computer Science
 
 2
-00:00:05,430 --> 00:00:10,932
+00:00:04,375 --> 00:00:08,809
 Principles, Big Idea 3, part two. Your
 programs will make decisions, repeat
 
 3
-00:00:10,932 --> 00:00:12,693
-steps, and change lists.
+00:00:08,809 --> 00:00:13,421
+steps, and change lists. After every
+lesson, we'll work through a full example
 
 4
-00:00:13,867 --> 00:00:17,707
+00:00:13,421 --> 00:00:17,323
+step by step, and we'll finish by putting
+the whole unit together.
+
+5
+00:00:18,496 --> 00:00:22,080
 A program that always does the same thing
 isn't very smart.
 
-5
-00:00:18,157 --> 00:00:19,736
+6
+00:00:22,530 --> 00:00:23,981
 Conditionals let it choose.
 
-6
-00:00:20,886 --> 00:00:26,865
+7
+00:00:25,131 --> 00:00:30,671
 In AP pseudocode, IF is followed by a
 condition in parentheses, and a block in
 
-7
-00:00:26,865 --> 00:00:27,862
+8
+00:00:30,671 --> 00:00:31,595
 curly braces.
 
-8
-00:00:28,312 --> 00:00:33,932
+9
+00:00:32,045 --> 00:00:37,291
 IF, open paren, score greater than or
 equal to sixty, close paren. Then in the
 
-9
-00:00:33,932 --> 00:00:35,373
+10
+00:00:37,291 --> 00:00:38,637
 block, DISPLAY pass.
 
-10
-00:00:36,523 --> 00:00:41,709
+11
+00:00:39,787 --> 00:00:44,617
 If the condition is true, the block runs.
 If it's false, the block is skipped, and
 
-11
-00:00:41,709 --> 00:00:43,670
+12
+00:00:44,617 --> 00:00:46,443
 the program continues after it.
 
-12
-00:00:44,820 --> 00:00:46,398
+13
+00:00:47,593 --> 00:00:49,022
 Add ELSE for a second path.
 
-13
-00:00:46,848 --> 00:00:52,888
+14
+00:00:49,472 --> 00:00:55,186
 IF score is at least sixty, DISPLAY pass.
 ELSE, DISPLAY try again. Exactly one of
 
-14
-00:00:52,888 --> 00:00:54,379
+15
+00:00:55,186 --> 00:00:56,597
 the two blocks runs.
 
-15
-00:00:55,529 --> 00:00:59,241
+16
+00:00:57,747 --> 00:01:01,203
 On the exam, you'll often trace code with
 a specific value.
 
-16
-00:00:59,691 --> 00:01:04,904
+17
+00:01:01,653 --> 00:01:06,538
 With a score of fifty five, the condition
 is false, so the ELSE block runs, and it
 
-17
-00:01:04,904 --> 00:01:06,112
+18
+00:01:06,538 --> 00:01:07,669
 displays try again.
 
-18
-00:01:07,262 --> 00:01:12,899
+19
+00:01:08,819 --> 00:01:14,099
 In block-based code, the same idea appears
 as an if block shaped like a C, with the
 
-19
-00:01:12,899 --> 00:01:14,665
+20
+00:01:14,099 --> 00:01:15,753
 condition in the top slot.
 
-20
-00:01:15,115 --> 00:01:16,992
+21
+00:01:16,203 --> 00:01:17,931
 The meaning is exactly the same.
 
-21
-00:01:18,142 --> 00:01:24,795
+22
+00:01:19,081 --> 00:01:25,290
 Your turn. x gets four. IF x MOD two
 equals zero, DISPLAY even. ELSE, DISPLAY
 
-22
-00:01:24,795 --> 00:01:26,782
+23
+00:01:25,290 --> 00:01:27,145
 odd. What is displayed?
 
-23
-00:01:27,232 --> 00:01:28,512
+24
+00:01:27,595 --> 00:01:28,789
 Pause the video now.
 
-24
-00:01:28,962 --> 00:01:33,869
+25
+00:01:29,239 --> 00:01:33,890
 Four MOD two is zero, so the condition is
 true. It displays even.
 
-25
-00:01:34,319 --> 00:01:37,220
-Next, we'll put conditionals inside
-conditionals.
-
 26
-00:01:38,370 --> 00:01:40,759
+00:01:34,340 --> 00:01:37,327
+Next, let's work through a full example,
+step by step.
+
+27
+00:01:38,477 --> 00:01:42,957
+Let's use an IF statement to cap a late
+fee, and test it on three books.
+
+28
+00:01:44,107 --> 00:01:49,318
+The problem: a library charges twenty five
+cents per day late, but never more than
+
+29
+00:01:49,318 --> 00:01:50,144
+five dollars.
+
+30
+00:01:50,594 --> 00:01:53,709
+Find the fee for books three, twelve and
+thirty days late.
+
+31
+00:01:54,859 --> 00:01:59,040
+First compute the fee. Then an IF checks
+if it's over five, and caps it.
+
+32
+00:01:59,490 --> 00:02:01,816
+If the condition is false, the block is
+skipped.
+
+33
+00:02:02,966 --> 00:02:07,190
+Three days: seventy five cents. Not over
+five, so the IF is skipped.
+
+34
+00:02:07,640 --> 00:02:09,965
+Twelve days: three dollars. Skipped again.
+
+35
+00:02:10,415 --> 00:02:14,127
+Thirty days: seven fifty. Over five, so
+fee becomes five.
+
+36
+00:02:15,277 --> 00:02:19,160
+The fees are seventy five cents, three
+dollars, and five dollars.
+
+37
+00:02:19,610 --> 00:02:25,059
+Test the boundary too: twenty days is
+exactly five dollars. Five is not greater
+
+38
+00:02:25,059 --> 00:02:26,991
+than five, so it stays five.
+
+39
+00:02:28,141 --> 00:02:30,594
+Your turn. What's the fee for twenty four
+days?
+
+40
+00:02:31,044 --> 00:02:32,239
+Pause the video now.
+
+41
+00:02:32,689 --> 00:02:35,569
+Six dollars, capped at five. So five
+dollars.
+
+42
+00:02:36,019 --> 00:02:37,512
+Next, nested conditionals.
+
+43
+00:02:38,662 --> 00:02:40,945
 Some decisions have more than two
 outcomes.
 
-27
-00:01:41,209 --> 00:01:46,116
+44
+00:02:41,395 --> 00:02:46,088
 For those, we put a conditional inside
 another one. That's a nested conditional.
 
-28
-00:01:47,266 --> 00:01:52,916
+45
+00:02:47,238 --> 00:02:52,550
 Here's a movie ticket price. IF age is
 less than thirteen, price gets eight.
 
-29
-00:01:52,916 --> 00:01:58,863
+46
+00:02:52,550 --> 00:02:58,141
 ELSE, inside it, IF age is sixty five or
 more, price gets nine. ELSE, price gets
 
-30
-00:01:58,863 --> 00:01:59,383
+47
+00:02:58,141 --> 00:02:58,630
 twelve.
 
-31
-00:02:00,533 --> 00:02:05,781
+48
+00:02:59,780 --> 00:03:04,729
 Trace it with age seventy. Is seventy less
 than thirteen? No, so go to the ELSE.
 
-32
-00:02:06,231 --> 00:02:09,581
+49
+00:03:05,179 --> 00:03:08,337
 Is it at least sixty five? Yes. So the
 price is nine.
 
-33
-00:02:10,731 --> 00:02:14,528
+50
+00:03:09,487 --> 00:03:13,135
 The inner IF is only checked when the
 outer condition is false.
 
-34
-00:02:14,978 --> 00:02:20,499
+51
+00:03:13,585 --> 00:03:18,823
 With age ten, the first condition is true,
 the price is eight, and the inner IF never
 
-35
-00:02:20,499 --> 00:02:20,823
+52
+00:03:18,823 --> 00:03:19,131
 runs.
 
-36
-00:02:21,973 --> 00:02:27,082
+53
+00:03:20,281 --> 00:03:24,993
 Nested conditionals can often be rewritten
 with AND or OR, and they'll do the same
 
-37
-00:02:27,082 --> 00:02:27,456
+54
+00:03:24,993 --> 00:03:25,337
 thing.
 
-38
-00:02:27,906 --> 00:02:33,359
+55
+00:03:25,787 --> 00:03:30,966
 On the exam, a common question asks which
 two code segments always give the same
 
-39
-00:02:33,359 --> 00:02:33,837
+56
+00:03:30,966 --> 00:03:31,419
 result.
 
-40
-00:02:34,987 --> 00:02:40,136
+57
+00:03:32,569 --> 00:03:37,358
 To check, try values from every case,
 including the boundaries, like exactly
 
-41
-00:02:40,136 --> 00:02:42,304
+58
+00:03:37,358 --> 00:03:39,375
 thirteen and exactly sixty five.
 
-42
-00:02:43,454 --> 00:02:48,728
+59
+00:03:40,525 --> 00:03:45,375
 Your turn. Using the ticket code, what is
 the price for age sixty five, and for age
 
-43
-00:02:48,728 --> 00:02:49,299
+60
+00:03:45,375 --> 00:03:45,901
 thirteen?
 
-44
-00:02:49,749 --> 00:02:51,029
+61
+00:03:46,351 --> 00:03:47,545
 Pause the video now.
 
-45
-00:02:51,479 --> 00:02:57,467
+62
+00:03:47,995 --> 00:03:53,543
 Sixty five is not under thirteen, but it
 is sixty five or more, so nine. Thirteen
 
-46
-00:02:57,467 --> 00:02:59,906
+63
+00:03:53,543 --> 00:03:55,803
 fails both conditions, so twelve.
 
-47
-00:03:00,356 --> 00:03:02,596
-Next, we'll repeat code with iteration.
+64
+00:03:56,253 --> 00:03:59,240
+Next, let's work through a full example,
+step by step.
 
-48
-00:03:03,746 --> 00:03:08,610
+65
+00:04:00,390 --> 00:04:04,849
+Let's trace nested conditionals in a smart
+thermostat, and check every path.
+
+66
+00:04:05,999 --> 00:04:11,229
+The problem: below sixty five degrees,
+heat the house if someone is home, or use
+
+67
+00:04:11,229 --> 00:04:15,087
+eco mode if not. Above seventy eight,
+cool. Otherwise, off.
+
+68
+00:04:15,537 --> 00:04:17,585
+Find the mode for four situations.
+
+69
+00:04:18,735 --> 00:04:22,105
+The inner IF only runs when the outer
+condition is true.
+
+70
+00:04:22,555 --> 00:04:25,649
+The ELSE branch holds a second IF for the
+cooling check.
+
+71
+00:04:26,799 --> 00:04:29,103
+Sixty, home: outer true, inner true. Heat.
+
+72
+00:04:29,553 --> 00:04:32,177
+Sixty, away: outer true, inner false. Eco.
+
+73
+00:04:32,627 --> 00:04:36,040
+Eighty five: outer false, then greater
+than seventy eight. Cool.
+
+74
+00:04:36,490 --> 00:04:38,837
+Seventy: outer false, inner false. Off.
+
+75
+00:04:39,987 --> 00:04:43,635
+Four situations, four different modes.
+Every path was tested.
+
+76
+00:04:44,085 --> 00:04:48,821
+Notice isHome doesn't matter when it's
+warm. The inner IF for it never runs.
+
+77
+00:04:49,971 --> 00:04:54,259
+Your turn. What is the mode at exactly
+sixty five degrees, someone home?
+
+78
+00:04:54,709 --> 00:04:55,903
+Pause the video now.
+
+79
+00:04:56,353 --> 00:05:01,345
+Off. Sixty five is not less than sixty
+five, and not greater than seventy eight.
+
+80
+00:05:01,795 --> 00:05:02,990
+Next, iteration.
+
+81
+00:05:04,140 --> 00:05:08,705
 Iteration means repeating steps. The AP
 exam has two kinds of loops.
 
-49
-00:03:09,060 --> 00:03:11,215
+82
+00:05:09,155 --> 00:05:11,139
 REPEAT n TIMES, and REPEAT UNTIL.
 
-50
-00:03:12,365 --> 00:03:15,842
+83
+00:05:12,289 --> 00:05:15,532
 REPEAT n TIMES runs its block exactly n
 times.
 
-51
-00:03:16,292 --> 00:03:22,514
+84
+00:05:15,982 --> 00:05:21,767
 x gets one. REPEAT three TIMES, x gets x
 times two. x becomes two, then four, then
 
-52
-00:03:22,514 --> 00:03:22,969
+85
+00:05:21,767 --> 00:05:22,190
 eight.
 
-53
-00:03:24,119 --> 00:03:29,680
+86
+00:05:23,340 --> 00:05:28,422
 REPEAT UNTIL runs while its condition is
 false, and stops as soon as the condition
 
-54
-00:03:29,680 --> 00:03:30,562
+87
+00:05:28,422 --> 00:05:29,228
 becomes true.
 
-55
-00:03:31,012 --> 00:03:33,743
+88
+00:05:29,678 --> 00:05:32,259
 The condition is checked before each
 repetition.
 
-56
-00:03:34,893 --> 00:03:39,885
+89
+00:05:33,409 --> 00:05:38,145
 n gets one. REPEAT UNTIL n is greater than
 ten, n gets n times three.
 
-57
-00:03:40,335 --> 00:03:45,905
+90
+00:05:38,595 --> 00:05:43,790
 n becomes three, then nine, then twenty
 seven. Now n is greater than ten, so the
 
-58
-00:03:45,905 --> 00:03:46,671
+91
+00:05:43,790 --> 00:05:44,505
 loop stops.
 
-59
-00:03:47,821 --> 00:03:52,514
+92
+00:05:45,655 --> 00:05:49,985
 If the condition is already true at the
 start, the block runs zero times.
 
-60
-00:03:52,964 --> 00:03:56,825
+93
+00:05:50,435 --> 00:05:54,041
 And if the condition never becomes true,
 you get an infinite loop.
 
-61
-00:03:57,975 --> 00:04:03,018
+94
+00:05:55,191 --> 00:05:59,876
 Use REPEAT n TIMES when you know the
 count. Use REPEAT UNTIL when you repeat
 
-62
-00:04:03,018 --> 00:04:04,610
+95
+00:05:59,876 --> 00:06:01,356
 until something happens.
 
-63
-00:04:05,760 --> 00:04:11,450
+96
+00:06:02,506 --> 00:06:07,812
 Your turn. count gets zero. REPEAT UNTIL
 count equals five, count gets count plus
 
-64
-00:04:11,450 --> 00:04:12,715
+97
+00:06:07,812 --> 00:06:08,991
 two. What happens?
 
-65
-00:04:13,165 --> 00:04:14,445
+98
+00:06:09,441 --> 00:06:10,636
 Pause the video now.
 
-66
-00:04:14,895 --> 00:04:20,312
+99
+00:06:11,086 --> 00:06:16,162
 count goes zero, two, four, six, eight,
 and never equals five. It's an infinite
 
-67
-00:04:20,312 --> 00:04:20,655
+100
+00:06:16,162 --> 00:06:16,483
 loop.
 
-68
-00:04:21,105 --> 00:04:23,003
-Next, we'll develop algorithms.
+101
+00:06:16,933 --> 00:06:19,920
+Next, let's work through a full example,
+step by step.
 
-69
-00:04:24,153 --> 00:04:27,481
+102
+00:06:21,070 --> 00:06:26,147
+Let's use REPEAT UNTIL to answer a classic
+question: how fast does doubling grow?
+
+103
+00:06:27,297 --> 00:06:32,168
+The problem: you start with one penny, and
+it doubles every day. How many days until
+
+104
+00:06:32,168 --> 00:06:34,487
+you have more than one thousand pennies?
+
+105
+00:06:35,637 --> 00:06:40,586
+REPEAT UNTIL checks the condition before
+each pass, and stops as soon as it's true.
+
+106
+00:06:41,036 --> 00:06:45,196
+We don't know how many passes we need, so
+REPEAT n TIMES won't work.
+
+107
+00:06:46,346 --> 00:06:50,847
+Day one: two. Day two: four. Then eight,
+sixteen, thirty two, sixty four.
+
+108
+00:06:51,297 --> 00:06:56,225
+Day seven: one twenty eight. Day eight:
+two fifty six. Day nine: five twelve.
+
+109
+00:06:56,675 --> 00:07:01,390
+Day ten: one thousand twenty four. That's
+more than a thousand, so the loop stops.
+
+110
+00:07:02,540 --> 00:07:03,948
+It takes just ten days.
+
+111
+00:07:04,398 --> 00:07:09,454
+Watch out for infinite loops: if the body
+never moves toward the stop condition,
+
+112
+00:07:09,454 --> 00:07:11,097
+REPEAT UNTIL runs forever.
+
+113
+00:07:12,247 --> 00:07:17,260
+Your turn. x starts at zero, and the loop
+runs four times. What does this display?
+
+114
+00:07:17,710 --> 00:07:18,905
+Pause the video now.
+
+115
+00:07:19,355 --> 00:07:20,805
+Twelve. Three, four times.
+
+116
+00:07:21,255 --> 00:07:23,026
+Next, developing algorithms.
+
+117
+00:07:24,176 --> 00:07:27,205
 An algorithm is a set of steps to solve a
 problem.
 
-70
-00:04:27,931 --> 00:04:32,624
+118
+00:07:27,655 --> 00:07:32,007
 Programmers build new algorithms by
 combining a few familiar patterns.
 
-71
-00:04:33,774 --> 00:04:38,671
+119
+00:07:33,157 --> 00:07:37,698
 Every algorithm can be built from three
 parts: sequencing, selection, and
 
-72
-00:04:38,671 --> 00:04:39,342
+120
+00:07:37,698 --> 00:07:38,320
 iteration.
 
-73
-00:04:39,792 --> 00:04:43,803
+121
+00:07:38,770 --> 00:07:42,482
 Steps in order, decisions with IF, and
 repetition with loops.
 
-74
-00:04:44,953 --> 00:04:50,717
+122
+00:07:43,632 --> 00:07:48,963
 Some patterns come up again and again.
 Finding the largest or smallest value.
 
-75
-00:04:50,717 --> 00:04:56,032
+123
+00:07:48,963 --> 00:07:53,879
 Computing a sum or an average. And
 checking if a number is divisible by
 
-76
-00:04:56,032 --> 00:04:57,454
+124
+00:07:53,879 --> 00:07:55,195
 another, using MOD.
 
-77
-00:04:58,604 --> 00:05:04,373
+125
+00:07:56,345 --> 00:08:01,798
 Here's finding the maximum. max gets the
 first item. Then for each item, IF the
 
-78
-00:05:04,373 --> 00:05:07,586
+126
+00:08:01,798 --> 00:08:04,835
 item is greater than max, max gets the
 item.
 
-79
-00:05:08,036 --> 00:05:10,638
+127
+00:08:05,285 --> 00:08:07,717
 At the end, max holds the largest value.
 
-80
-00:05:11,788 --> 00:05:14,647
+128
+00:08:08,867 --> 00:08:11,619
 Different algorithms can solve the same
 problem.
 
-81
-00:05:15,097 --> 00:05:20,345
+129
+00:08:12,069 --> 00:08:16,993
 And the same algorithm can be written in
 different ways, in pseudocode, in blocks,
 
-82
-00:05:20,345 --> 00:05:22,009
+130
+00:08:16,993 --> 00:08:18,555
 or in different languages.
 
-83
-00:05:23,159 --> 00:05:28,553
+131
+00:08:19,705 --> 00:08:24,811
 When you build an algorithm, test it with
 normal values and with edge cases, like a
 
-84
-00:05:28,553 --> 00:05:31,543
+132
+00:08:24,811 --> 00:08:27,641
 list where the largest value is first or
 last.
 
-85
-00:05:32,693 --> 00:05:37,728
+133
+00:08:28,791 --> 00:08:33,463
 Your turn. To check if n is divisible by
 three, what condition should you use?
 
-86
-00:05:38,178 --> 00:05:39,458
+134
+00:08:33,913 --> 00:08:35,107
 Pause the video now.
 
-87
-00:05:39,908 --> 00:05:46,116
+135
+00:08:35,557 --> 00:08:41,360
 n MOD three equals zero. If the remainder
 is zero, three divides n evenly.
 
-88
-00:05:46,566 --> 00:05:49,382
-Next, we'll change lists with list
-operations.
+136
+00:08:41,810 --> 00:08:44,797
+Next, let's work through a full example,
+step by step.
 
-89
-00:05:50,532 --> 00:05:53,220
+137
+00:08:45,947 --> 00:08:51,152
+Let's build a new algorithm by combining
+two we already know: average and counting.
+
+138
+00:08:52,302 --> 00:08:57,445
+The problem: how many scores are above the
+class average? The scores are seventy,
+
+139
+00:08:57,445 --> 00:09:00,174
+eighty five, ninety, sixty and ninety
+five.
+
+140
+00:09:01,324 --> 00:09:04,908
+We can't count until we know the average,
+so this takes two passes.
+
+141
+00:09:05,358 --> 00:09:08,921
+Pass one: the average. Pass two: count the
+scores greater than it.
+
+142
+00:09:10,071 --> 00:09:14,786
+Pass one: the sum is four hundred. Divided
+by five, the average is eighty.
+
+143
+00:09:15,236 --> 00:09:20,484
+Pass two: seventy, no. Eighty five, yes.
+Ninety, yes. Sixty, no. Ninety five, yes.
+
+144
+00:09:20,934 --> 00:09:22,576
+Three scores are above average.
+
+145
+00:09:23,726 --> 00:09:25,433
+The algorithm displays three.
+
+146
+00:09:25,883 --> 00:09:30,979
+Most new algorithms are built from pieces
+you know: sum, average, max, count,
+
+147
+00:09:30,979 --> 00:09:33,627
+filter. Combine them in the right order.
+
+148
+00:09:34,777 --> 00:09:38,574
+Your turn. With the same scores, how many
+are at or below average?
+
+149
+00:09:39,024 --> 00:09:40,219
+Pause the video now.
+
+150
+00:09:40,669 --> 00:09:42,077
+Two: seventy and sixty.
+
+151
+00:09:42,527 --> 00:09:44,020
+Next, list operations.
+
+152
+00:09:45,170 --> 00:09:47,709
 Lists can grow and shrink while a program
 runs.
 
-90
-00:05:53,670 --> 00:05:58,001
+153
+00:09:48,159 --> 00:09:52,169
 The AP exam reference sheet gives four
 list operations to know.
 
-91
-00:05:59,151 --> 00:06:03,055
+154
+00:09:53,319 --> 00:09:56,967
 APPEND, list comma value, adds the value
 to the end of the list.
 
-92
-00:06:03,505 --> 00:06:08,433
+155
+00:09:57,417 --> 00:10:02,047
 If nums is five, eight, then APPEND nums
 comma two makes it five, eight, two.
 
-93
-00:06:09,583 --> 00:06:15,389
+156
+00:10:03,197 --> 00:10:08,657
 INSERT, list comma i comma value, puts the
 value at index i, and shifts the later
 
-94
-00:06:15,389 --> 00:06:16,751
+157
+00:10:08,657 --> 00:10:09,938
 items to the right.
 
-95
-00:06:17,201 --> 00:06:21,467
+158
+00:10:10,388 --> 00:10:14,463
 INSERT nums comma one comma nine makes it
 nine, five, eight, two.
 
-96
-00:06:22,617 --> 00:06:28,633
+159
+00:10:15,613 --> 00:10:21,266
 REMOVE, list comma i, removes the item at
 index i, and shifts the later items left.
 
-97
-00:06:29,083 --> 00:06:33,265
+160
+00:10:21,716 --> 00:10:25,663
 REMOVE nums comma two removes the five,
 leaving nine, eight, two.
 
-98
-00:06:34,415 --> 00:06:39,880
+161
+00:10:26,813 --> 00:10:31,912
 LENGTH of list gives the number of items.
 After every change, the length changes
 
-99
-00:06:39,880 --> 00:06:40,153
+162
+00:10:31,912 --> 00:10:32,167
 too.
 
-100
-00:06:40,603 --> 00:06:44,379
+163
+00:10:32,617 --> 00:10:36,159
 Remember, indexes start at one, and the
 last index is LENGTH.
 
-101
-00:06:45,529 --> 00:06:50,918
+164
+00:10:37,309 --> 00:10:42,381
 You can also assign directly, list bracket
 i gets value, which replaces one item
 
-102
-00:06:50,918 --> 00:06:52,804
+165
+00:10:42,381 --> 00:10:44,157
 without changing the length.
 
-103
-00:06:53,954 --> 00:06:59,527
+166
+00:10:45,307 --> 00:10:50,491
 Your turn. a gets three, six. APPEND a
 comma nine. INSERT a comma two comma four.
 
-104
-00:06:59,527 --> 00:07:01,591
+167
+00:10:50,491 --> 00:10:52,411
 REMOVE a comma one. What is a?
 
-105
-00:07:02,041 --> 00:07:03,321
+168
+00:10:52,861 --> 00:10:54,055
 Pause the video now.
 
-106
-00:07:03,771 --> 00:07:09,697
+169
+00:10:54,505 --> 00:10:59,943
 After APPEND: three, six, nine. After
 INSERT at two: three, four, six, nine.
 
-107
-00:07:09,697 --> 00:07:12,582
+170
+00:10:59,943 --> 00:11:02,591
 After REMOVE at one: four, six, nine.
 
-108
-00:07:13,032 --> 00:07:16,168
-Next, we'll loop through lists with FOR
-EACH, and search them.
+171
+00:11:03,041 --> 00:11:06,027
+Next, let's work through a full example,
+step by step.
 
-109
-00:07:17,318 --> 00:07:21,995
-If this helped, subscribe to School
-Computer Science, Explained, so you don't
+172
+00:11:07,177 --> 00:11:12,160
+Let's filter a list into a new list, and
+also find where an item is with an index
 
-110
-00:07:21,995 --> 00:07:23,270
-miss the next lesson.
+173
+00:11:12,160 --> 00:11:12,468
+loop.
 
-111
-00:07:23,720 --> 00:07:24,616
+174
+00:11:13,618 --> 00:11:18,581
+The problem: from four, seven, ten, three,
+eight, make a list of only the even
+
+175
+00:11:18,581 --> 00:11:21,063
+numbers. Then find the position of ten.
+
+176
+00:11:22,213 --> 00:11:26,800
+Filtering: start with an empty list, and
+APPEND each element that passes the test.
+
+177
+00:11:27,250 --> 00:11:30,727
+To know positions, loop with an index i
+from one to LENGTH.
+
+178
+00:11:31,877 --> 00:11:36,748
+Four: even, appended. Seven: odd, skipped.
+Ten: appended. Three: skipped. Eight:
+
+179
+00:11:36,748 --> 00:11:37,296
+appended.
+
+180
+00:11:37,746 --> 00:11:42,162
+Finding ten: i one is four, i two is
+seven, i three is ten. Stop.
+
+181
+00:11:43,312 --> 00:11:46,618
+evens is four, ten, eight, and ten is at
+position three.
+
+182
+00:11:47,068 --> 00:11:51,860
+Careful: this search loop assumes ten is
+in the list. If it weren't, i would go
+
+183
+00:11:51,860 --> 00:11:53,255
+past the end, an error.
+
+184
+00:11:54,405 --> 00:11:58,458
+Your turn. Change the test to n greater
+than five. What is the new list?
+
+185
+00:11:58,908 --> 00:12:00,103
+Pause the video now.
+
+186
+00:12:00,553 --> 00:12:01,684
+Seven, ten, eight.
+
+187
+00:12:02,134 --> 00:12:03,819
+Next, let's put Part 2 together.
+
+188
+00:12:04,969 --> 00:12:09,394
+You've learned conditionals, nested
+conditionals, iteration, developing
+
+189
+00:12:09,394 --> 00:12:11,326
+algorithms and list operations.
+
+190
+00:12:11,776 --> 00:12:17,192
+Now let's write one complete program in AP
+pseudocode that grades a whole class, and
+
+191
+00:12:17,192 --> 00:12:17,643
+run it.
+
+192
+00:12:18,793 --> 00:12:20,521
+Here's the plan: a quiz grader.
+
+193
+00:12:20,971 --> 00:12:25,511
+For each student it shows the score and
+grade, then counts passes, finds the
+
+194
+00:12:25,511 --> 00:12:27,542
+average, and lists the honor roll.
+
+195
+00:12:28,692 --> 00:12:32,468
+Part one: the setup, and a loop with an
+index from one to the length.
+
+196
+00:12:32,918 --> 00:12:37,632
+We use an index, not FOR EACH, because the
+honor roll needs each student's number.
+
+197
+00:12:38,782 --> 00:12:43,541
+Part two, inside the loop: nested IFs
+choose the grade, highest first. A
+
+198
+00:12:43,541 --> 00:12:45,524
+students go on the honor roll.
+
+199
+00:12:45,974 --> 00:12:48,342
+Anyone who didn't get an F counts as
+passed.
+
+200
+00:12:49,492 --> 00:12:53,886
+Part three, after the loop: display how
+many passed, the average, and the honor
+
+201
+00:12:53,886 --> 00:12:54,164
+roll.
+
+202
+00:12:55,314 --> 00:12:57,788
+Let's run it. Six students, each with a
+grade.
+
+203
+00:12:58,238 --> 00:13:02,924
+Four of six passed, the average is about
+seventy nine point two, and students one
+
+204
+00:13:02,924 --> 00:13:04,660
+and six are on the honor roll.
+
+205
+00:13:05,810 --> 00:13:10,428
+Your turn. If student two scored eighty,
+how many passed, and who's on the honor
+
+206
+00:13:10,428 --> 00:13:10,716
+roll?
+
+207
+00:13:11,166 --> 00:13:12,361
+Pause the video now.
+
+208
+00:13:12,811 --> 00:13:16,992
+Five of six passed. The honor roll doesn't
+change, because eighty is a B.
+
+209
+00:13:17,442 --> 00:13:22,178
+That's Part 2. Next, Part 3: traversals,
+binary search, and procedures.
+
+210
+00:13:23,328 --> 00:13:27,757
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+211
+00:13:27,757 --> 00:13:28,150
+lesson.
+
+212
+00:13:28,600 --> 00:13:29,432
 See you there.
 

@@ -7,31 +7,54 @@ Previous: AP CSP Big Idea 3 Part 1: Variables, Lists, MOD, Strings and Booleans
 Next: AP CSP Big Idea 3 Part 3: Traversals, Binary Search and Procedures
 
 0:00 Introduction
-0:13 Conditionals
-0:36 True or false
-0:55 Tracing score = 55
-1:07 Block-based code
-1:18 Your turn
-1:38 Nested conditionals
-2:00 Tracing age 70
-2:10 Tracing age 10
-2:21 Equivalent code segments
-2:34 Testing every case
-3:03 Iteration
-3:24 How REPEAT UNTIL works
-3:34 Tracing REPEAT UNTIL
-3:47 Zero times and infinite loops
-3:57 Which loop to use
-4:24 Developing algorithms
-4:44 Common patterns
-4:58 Finding the maximum
-5:11 Many ways to write it
-5:23 Edge cases
-5:50 List operations
-6:09 INSERT
-6:22 REMOVE
-6:34 LENGTH
-6:45 Replacing an item
+0:18 Conditionals
+0:39 True or false
+0:57 Tracing score = 55
+1:08 Block-based code
+1:19 Your turn
+1:38 Worked example: a library late fee
+1:54 The work
+2:15 Result and tips
+2:28 Your turn
+2:38 Nested conditionals
+2:59 Tracing age 70
+3:20 Equivalent code segments
+3:32 Testing every case
+4:00 Worked example: a smart thermostat
+4:18 The work
+4:39 Result and tips
+5:04 Iteration
+5:23 How REPEAT UNTIL works
+5:33 Tracing REPEAT UNTIL
+5:45 Zero times and infinite loops
+6:02 Your turn
+6:21 Worked example: the doubling penny
+6:35 The work
+6:46 Step by step
+7:02 Result and tips
+7:24 Developing algorithms
+7:43 Common patterns
+7:56 Finding the maximum
+8:08 Many ways to write it
+8:19 Edge cases
+8:45 Worked example: counting above average
+9:01 The work
+9:23 Result and tips
+9:34 Your turn
+9:45 List operations
+10:03 INSERT
+10:15 REMOVE
+10:26 LENGTH
+10:37 Replacing an item
+11:07 Worked example: filtering a list
+11:22 The work
+11:43 Result and tips
+11:54 Your turn
+12:04 Putting Part 2 together: a complete program
+12:18 The plan
+12:38 Grade with nested IF
+12:49 The summary
+13:05 Your turn
 
 AP Computer Science Principles, the complete course (6 units, full syllabus):
 • Big Idea 1: Creative Development
