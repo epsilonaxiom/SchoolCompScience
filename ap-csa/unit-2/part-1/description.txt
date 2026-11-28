@@ -7,42 +7,71 @@ Previous: Java Objects, the Math Class & String Methods (Unit 1, Part 3)
 Next: Java Loops: while, for, String Algorithms & Nested Loops (Unit 2, Part 2)
 
 0:00 Introduction
-0:16 2.1 Algorithms with selection and repetition
-0:27 Sequencing, selection, repetition
-0:42 Selection: choosing a path
-0:52 Repetition: iterations
+0:18 2.1 Algorithms with selection and repetition
+0:29 Sequencing, selection, repetition
+0:43 Selection: choosing a path
 1:02 Finding the max
-1:19 Flowcharts
-1:30 Your turn
-1:48 2.2 Boolean expressions
-1:59 What a Boolean expression is
-2:09 Relational operators
-2:26 Evaluating comparisons
-2:41 Even numbers and multiples
-2:56 Boolean variables
-3:07 Your turn
-3:25 2.3 if statements
-3:45 if else
-3:56 else if chains
-4:09 Tracing a grade program
-4:21 Common mistakes
-4:41 Your turn
-5:02 2.4 Nested if statements
-5:27 Tracing three users
-5:40 The dangling else
-5:54 Nesting vs else if
-6:06 Tracing tips
-6:39 2.5 Compound Boolean expressions
-6:51 &&, || and !
-7:09 Truth tables
-7:38 Short-circuit evaluation
-8:02 Operator order
-8:26 2.6 Equivalent expressions and De Morgan's laws
-8:38 Truth tables
-8:49 De Morgan's laws
-9:05 A worked example
-9:23 Flipping comparisons
-9:36 Cleaner conditions
+1:18 Flowcharts
+1:28 Your turn
+1:44 Worked example: a PIN check algorithm
+2:05 The work
+2:32 Result and tips
+2:42 Your turn
+2:58 2.2 Boolean expressions
+3:18 Relational operators
+3:34 Evaluating comparisons
+3:49 Even numbers and multiples
+4:02 Boolean variables
+4:12 Your turn
+4:29 Worked example: evaluating relational operators
+4:41 The work
+5:08 Result and tips
+5:21 Your turn
+5:32 2.3 if statements
+5:51 If else
+6:14 Tracing a grade program
+6:25 Common mistakes
+6:44 Your turn
+7:03 Worked example: free shipping
+7:24 The work
+7:35 Step by step
+7:51 Result and tips
+8:05 Your turn
+8:18 2.4 Nested if statements
+8:41 Tracing three users
+8:53 The dangling else
+9:06 Nesting vs else if
+9:17 Tracing tips
+9:49 Worked example: who can watch the movie
+10:06 The work
+10:31 Result and tips
+10:42 Your turn
+10:55 2.5 Compound Boolean expressions
+11:06 &&, || and !
+11:23 Truth tables
+11:50 Short-circuit evaluation
+12:13 Operator order
+12:35 Worked example: is it a leap year
+12:56 The work
+13:32 Result and tips
+13:47 Your turn
+14:00 2.6 Equivalent expressions and De Morgan's laws
+14:11 Truth tables
+14:21 De Morgan's laws
+14:36 A worked example
+14:54 Flipping comparisons
+15:06 Cleaner conditions
+15:32 Worked example: simplifying with De Morgan
+15:51 The work
+16:03 Step by step
+16:24 Result and tips
+16:36 Your turn
+16:52 Putting Part 1 together: a complete Java program
+17:05 The plan
+17:15 Read the input
+17:35 Discount and message
+17:47 De Morgan check
+18:12 Your turn
 
 AP Computer Science A, the complete course (5 units, full syllabus):
 • Unit 1: Using Objects and Methods
