@@ -1,670 +1,1216 @@
 1
-00:00:00,000 --> 00:00:05,660
+00:00:00,000 --> 00:00:04,166
 Welcome to School Computer Science,
 Explained. This is AP Computer Science A,
 
 2
-00:00:05,660 --> 00:00:11,614
+00:00:04,166 --> 00:00:08,549
 Unit 1, part two: topics one point six to
 one point ten. We'll look at shortcuts,
 
 3
-00:00:11,614 --> 00:00:15,509
+00:00:08,549 --> 00:00:13,094
 libraries, documentation, and how methods
-are called.
+are called. After every lesson, we'll work
 
 4
-00:00:16,683 --> 00:00:22,249
+00:00:13,094 --> 00:00:17,369
+through a full example step by step, and
+we'll finish by putting the whole unit
+
+5
+00:00:17,369 --> 00:00:17,856
+together.
+
+6
+00:00:19,029 --> 00:00:24,265
 Programmers update variables all the time.
 Add points to a score. Count one more
 
-5
-00:00:22,249 --> 00:00:22,806
+7
+00:00:24,265 --> 00:00:24,789
 visitor.
 
-6
-00:00:23,256 --> 00:00:27,629
+8
+00:00:25,239 --> 00:00:29,399
 Java has shortcuts for this, called
 compound assignment operators.
 
-7
-00:00:28,779 --> 00:00:34,240
+9
+00:00:30,549 --> 00:00:35,733
 Instead of writing x equals x plus five,
 you can write x plus equals five.
 
-8
-00:00:34,690 --> 00:00:36,525
+10
+00:00:36,183 --> 00:00:37,804
 They do exactly the same thing.
 
-9
-00:00:36,975 --> 00:00:42,317
+11
+00:00:38,254 --> 00:00:43,258
 The same shortcut works for every
 arithmetic operator: minus equals, times
 
-10
-00:00:42,317 --> 00:00:45,060
+12
+00:00:43,258 --> 00:00:45,828
 equals, divide equals, and mod equals.
 
-11
-00:00:46,210 --> 00:00:50,818
+13
+00:00:46,978 --> 00:00:51,202
 Adding or subtracting one is so common
 that it has its own operators.
 
-12
-00:00:51,268 --> 00:00:56,047
+14
+00:00:51,652 --> 00:00:56,046
 Count plus plus adds one to count. Count
 minus minus subtracts one.
 
-13
-00:00:56,497 --> 00:01:02,014
+15
+00:00:56,496 --> 00:01:01,696
 On the AP exam, you'll see these used as
 their own statements, most often inside
 
-14
-00:01:02,014 --> 00:01:02,428
+16
+00:01:01,696 --> 00:01:02,086
 loops.
 
-15
-00:01:03,578 --> 00:01:05,135
+17
+00:01:03,236 --> 00:01:04,601
 Let's trace a few lines.
 
-16
-00:01:05,585 --> 00:01:09,297
+18
+00:01:05,051 --> 00:01:08,550
 n starts at ten. n plus equals three makes
 it thirteen.
 
-17
-00:01:09,747 --> 00:01:15,614
+19
+00:01:09,000 --> 00:01:14,397
 n times equals two makes it twenty six. n
 minus minus makes it twenty five.
 
-18
-00:01:16,064 --> 00:01:22,044
+20
+00:01:14,847 --> 00:01:20,404
 And n mod equals seven gives the remainder
 of twenty five divided by seven, which is
 
-19
-00:01:22,044 --> 00:01:22,400
+21
+00:01:20,404 --> 00:01:20,735
 four.
 
-20
-00:01:23,550 --> 00:01:28,350
+22
+00:01:21,885 --> 00:01:26,301
 Careful with divide equals on an int. It
 still uses integer division.
 
-21
-00:01:28,800 --> 00:01:34,474
+23
+00:01:26,751 --> 00:01:32,148
 If k is seven, then k divide equals two
 makes k three, not three point five.
 
-22
-00:01:35,624 --> 00:01:41,219
+24
+00:01:33,298 --> 00:01:38,576
 Your turn. a starts at five. a times
 equals three. a minus equals four. a plus
 
-23
-00:01:41,219 --> 00:01:43,155
+25
+00:01:38,576 --> 00:01:40,402
 plus. What is a at the end?
 
-24
-00:01:43,605 --> 00:01:44,885
+26
+00:01:40,852 --> 00:01:42,047
 Pause the video now.
 
-25
-00:01:45,335 --> 00:01:49,943
+27
+00:01:42,497 --> 00:01:46,849
 Five times three is fifteen. Minus four is
 eleven. Plus one is twelve.
 
-26
-00:01:50,393 --> 00:01:53,358
-Next, we'll start using APIs and
-libraries.
+28
+00:01:47,299 --> 00:01:50,286
+Next, let's work through a full example,
+step by step.
 
-27
-00:01:54,508 --> 00:01:57,367
+29
+00:01:51,436 --> 00:01:56,147
+Let's trace a game's points through every
+compound operator, just like an AP
+
+30
+00:01:56,147 --> 00:01:56,705
+question.
+
+31
+00:01:57,855 --> 00:02:02,836
+The problem: a player's points go through
+six updates. What is the final value of
+
+32
+00:02:02,836 --> 00:02:04,127
+points, and of level?
+
+33
+00:02:05,277 --> 00:02:09,395
+Each operator uses the current value, then
+stores the result back.
+
+34
+00:02:09,845 --> 00:02:14,346
+Watch the divide: points is an int, so
+divide equals drops the decimal.
+
+35
+00:02:15,496 --> 00:02:20,616
+Ten plus fifteen is twenty five. Times two
+is fifty. Minus eight is forty two.
+
+36
+00:02:21,066 --> 00:02:25,738
+Forty two divided by four, with ints, is
+ten. The point five is dropped.
+
+37
+00:02:26,188 --> 00:02:29,857
+Ten mod three is one. And level plus plus
+makes level two.
+
+38
+00:02:31,007 --> 00:02:32,991
+Points ends at one, and level is two.
+
+39
+00:02:33,441 --> 00:02:38,495
+Common mistake: writing ten point five
+after the divide. With an int variable,
+
+40
+00:02:38,495 --> 00:02:40,439
+the decimal is always dropped.
+
+41
+00:02:41,589 --> 00:02:43,317
+Your turn. What is c at the end?
+
+42
+00:02:43,767 --> 00:02:44,961
+Pause the video now.
+
+43
+00:02:45,411 --> 00:02:48,910
+Seventeen. Five becomes six, then
+eighteen, then seventeen.
+
+44
+00:02:49,360 --> 00:02:51,067
+Next, APIs and libraries.
+
+45
+00:02:52,217 --> 00:02:54,905
 Good programmers don't write everything
 from scratch.
 
-28
-00:01:57,817 --> 00:02:03,080
+46
+00:02:55,355 --> 00:03:00,325
 Java comes with thousands of ready made
 classes you can use. In this lesson,
 
-29
-00:02:03,080 --> 00:02:07,374
+47
+00:03:00,325 --> 00:03:04,379
 you'll learn what libraries and APIs are,
 and how to use them.
 
-30
-00:02:08,524 --> 00:02:13,153
+48
+00:03:05,529 --> 00:03:09,860
 A library is a collection of classes that
 someone already wrote and tested.
 
-31
-00:02:13,603 --> 00:02:18,756
+49
+00:03:10,310 --> 00:03:15,066
 An API, or application programming
 interface, describes how to use them:
 
-32
-00:02:18,756 --> 00:02:24,196
+50
+00:03:15,066 --> 00:03:20,087
 which classes exist, what methods they
 have, and what those methods need and
 
-33
-00:02:24,196 --> 00:02:24,697
+51
+00:03:20,087 --> 00:03:20,550
 return.
 
-34
-00:02:25,147 --> 00:02:29,861
+52
+00:03:20,000 --> 00:03:25,352
 You don't need to know how a method works
 inside. You just need its API.
 
-35
-00:02:31,011 --> 00:02:35,001
+53
+00:03:26,502 --> 00:03:30,192
 Java's standard library includes classes
 you'll use all year.
 
-36
-00:02:35,451 --> 00:02:40,653
+54
+00:03:30,642 --> 00:03:35,492
 String for text. Math for calculations.
 Scanner for input. And ArrayList for
 
-37
-00:02:40,653 --> 00:02:43,323
+55
+00:03:35,492 --> 00:03:37,981
 lists, which comes later in the course.
 
-38
-00:02:44,473 --> 00:02:48,355
+56
+00:03:39,131 --> 00:03:42,779
 A class is like a blueprint. Objects are
 the things built from it.
 
-39
-00:02:48,805 --> 00:02:54,100
+57
+00:03:43,229 --> 00:03:48,174
 A class defines attributes, which are the
 data each object holds, and behaviors,
 
-40
-00:02:54,100 --> 00:02:56,549
+58
+00:03:48,174 --> 00:03:50,461
 which are the methods it can perform.
 
-41
-00:02:56,999 --> 00:03:01,757
+59
+00:03:50,911 --> 00:03:55,327
 For example, a String object holds
 characters, and has methods like length.
 
-42
-00:03:02,907 --> 00:03:05,680
+60
+00:03:56,477 --> 00:03:59,122
 Java organizes classes into packages.
 
-43
-00:03:06,130 --> 00:03:11,921
+61
+00:03:59,572 --> 00:04:04,922
 To use a class from another package,
 import it at the top of your file. Scanner
 
-44
-00:03:11,921 --> 00:03:17,053
+62
+00:04:04,922 --> 00:04:09,663
 lives in java dot util, so you write
 import java dot util dot Scanner.
 
-45
-00:03:17,503 --> 00:03:22,601
+63
+00:04:10,113 --> 00:04:14,828
 Classes in java dot lang, like String and
 Math, are imported automatically.
 
-46
-00:03:23,751 --> 00:03:29,286
+64
+00:04:15,978 --> 00:04:21,247
 Here's a line from the Math class's API:
 public static double square root, which
 
-47
-00:03:29,286 --> 00:03:30,877
+65
+00:04:21,247 --> 00:04:22,762
 takes a double named a.
 
-48
-00:03:31,327 --> 00:03:36,082
+66
+00:04:23,212 --> 00:04:27,680
 It tells you the method's name, square
 root. It takes one double. And it returns
 
-49
-00:03:36,082 --> 00:03:36,617
+67
+00:04:27,680 --> 00:04:28,182
 a double.
 
-50
-00:03:37,067 --> 00:03:42,170
+68
+00:04:28,632 --> 00:04:33,450
 That's everything you need to call it:
 Math dot square root of twenty five gives
 
-51
-00:03:42,170 --> 00:03:43,190
+69
+00:04:33,450 --> 00:04:34,414
 five point zero.
 
-52
-00:03:44,340 --> 00:03:49,345
+70
+00:04:35,564 --> 00:04:40,163
 Your turn. Which of these classes needs an
 import statement: String, Math, or
 
-53
-00:03:49,345 --> 00:03:49,865
+71
+00:04:40,163 --> 00:04:40,641
 Scanner?
 
-54
-00:03:50,315 --> 00:03:51,595
+72
+00:04:41,091 --> 00:04:42,286
 Pause the video now.
 
-55
-00:03:52,045 --> 00:03:57,377
+73
+00:04:42,736 --> 00:04:47,770
 Only Scanner. It's in java dot util.
 String and Math are in java dot lang,
 
-56
-00:03:57,377 --> 00:03:59,683
+74
+00:04:47,770 --> 00:04:49,946
 which is imported automatically.
 
-57
-00:04:00,133 --> 00:04:02,949
-Next, we'll document our own code with
-comments.
+75
+00:04:50,396 --> 00:04:53,383
+Next, let's work through a full example,
+step by step.
 
-58
-00:04:04,099 --> 00:04:06,659
+76
+00:04:54,533 --> 00:04:59,141
+Let's read the API of a class we've never
+seen, and figure out how to use it.
+
+77
+00:05:00,291 --> 00:05:04,345
+The problem: here's the API for a
+BankAccount class. Which parts are
+
+78
+00:05:04,345 --> 00:05:08,995
+attributes, which are behaviors, and what
+does each method need and give back?
+
+79
+00:05:10,145 --> 00:05:15,308
+Attributes are the data each object holds.
+Behaviors are the methods it can do.
+
+80
+00:05:15,758 --> 00:05:20,446
+For each method, the parameters are what
+it needs. The return type is what it gives
+
+81
+00:05:20,446 --> 00:05:20,728
+back.
+
+82
+00:05:21,878 --> 00:05:24,652
+owner and balance are data, so they're
+attributes.
+
+83
+00:05:25,102 --> 00:05:28,259
+deposit needs an amount, and returns
+nothing: void.
+
+84
+00:05:28,709 --> 00:05:33,266
+withdraw needs an amount, and returns a
+boolean: did it work? getBalance needs
+
+85
+00:05:33,266 --> 00:05:34,960
+nothing and returns a double.
+
+86
+00:05:36,110 --> 00:05:41,201
+You can now use BankAccount without ever
+seeing how it works inside. That's the
+
+87
+00:05:41,201 --> 00:05:42,232
+point of an API.
+
+88
+00:05:42,682 --> 00:05:47,376
+The class is the blueprint. Each account
+object has its own owner and balance.
+
+89
+00:05:48,526 --> 00:05:53,636
+Your turn. Which of these makes sense:
+double b equals account dot deposit of
+
+90
+00:05:53,636 --> 00:05:56,888
+fifty, or double b equals account dot
+getBalance?
+
+91
+00:05:57,338 --> 00:05:58,533
+Pause the video now.
+
+92
+00:05:58,983 --> 00:06:02,759
+The second. deposit is void, so it gives
+back nothing to store.
+
+93
+00:06:03,209 --> 00:06:05,150
+Next, comments and documentation.
+
+94
+00:06:06,300 --> 00:06:08,689
 Code is read far more often than it's
 written.
 
-59
-00:04:07,109 --> 00:04:11,568
+95
+00:06:09,139 --> 00:06:13,235
 Comments explain your code to other
 people, and to you, a month from now.
 
-60
-00:04:12,018 --> 00:04:17,213
+96
+00:06:13,685 --> 00:06:18,613
 In this lesson, you'll learn Java's three
 kinds of comments, and what preconditions
 
-61
-00:04:17,213 --> 00:04:18,652
+97
+00:06:18,613 --> 00:06:19,979
 and postconditions are.
 
-62
-00:04:19,802 --> 00:04:24,048
+98
+00:06:21,129 --> 00:06:25,118
 Comments are notes in your code that the
 compiler completely ignores.
 
-63
-00:04:24,498 --> 00:04:29,799
+99
+00:06:25,568 --> 00:06:30,444
 Two slashes start a single line comment.
 Everything after them on that line is
 
-64
-00:04:29,799 --> 00:04:30,343
+100
+00:06:30,444 --> 00:06:30,944
 ignored.
 
-65
-00:04:30,793 --> 00:04:36,596
+101
+00:06:31,394 --> 00:06:36,791
 Slash star starts a block comment that can
 span many lines. It ends with star slash.
 
-66
-00:04:37,746 --> 00:04:42,567
+102
+00:06:37,941 --> 00:06:42,421
 The third kind is a Javadoc comment. It
 starts with slash star star.
 
-67
-00:04:43,017 --> 00:04:48,030
+103
+00:06:42,871 --> 00:06:47,671
 Javadoc comments go right above a class or
 method, and describe what it does.
 
-68
-00:04:48,480 --> 00:04:54,057
+104
+00:06:48,121 --> 00:06:53,276
 Tags like at param describe each
 parameter, and at return describes what
 
-69
-00:04:54,057 --> 00:05:00,022
+105
+00:06:53,276 --> 00:06:58,788
 the method returns. Tools can turn these
 into web pages of API documentation.
 
-70
-00:05:01,172 --> 00:05:03,454
+106
+00:06:59,938 --> 00:07:02,029
 Methods often come with a precondition.
 
-71
-00:05:03,904 --> 00:05:09,426
+107
+00:07:02,479 --> 00:07:07,633
 A precondition is something that must be
 true before the method is called. For
 
-72
-00:05:09,426 --> 00:05:11,904
+108
+00:07:07,633 --> 00:07:09,945
 example, the divisor b is not zero.
 
-73
-00:05:12,354 --> 00:05:16,344
+109
+00:07:10,395 --> 00:07:14,022
 The method doesn't check it. It's up to
 the caller to make sure it's true.
 
-74
-00:05:17,494 --> 00:05:22,902
+110
+00:07:15,172 --> 00:07:20,193
 A postcondition is something that will be
 true after the method finishes, as long as
 
-75
-00:05:22,902 --> 00:05:24,640
+111
+00:07:20,193 --> 00:07:21,807
 the preconditions were met.
 
-76
-00:05:25,090 --> 00:05:28,397
+112
+00:07:22,257 --> 00:07:25,265
 For example, the method returns a divided
 by b.
 
-77
-00:05:28,847 --> 00:05:34,500
+113
+00:07:25,715 --> 00:07:31,027
 Together, preconditions and postconditions
 describe exactly what a method promises.
 
-78
-00:05:35,650 --> 00:05:41,304
+114
+00:07:32,177 --> 00:07:37,531
 Your turn. Which comment style is used to
 write Javadoc documentation for a method?
 
-79
-00:05:41,754 --> 00:05:43,034
+115
+00:07:37,981 --> 00:07:39,176
 Pause the video now.
 
-80
-00:05:43,484 --> 00:05:46,961
+116
+00:07:39,626 --> 00:07:42,890
 Slash star star. That's what marks a
 Javadoc comment.
 
-81
-00:05:47,411 --> 00:05:49,459
-Next, we'll look at method signatures.
+117
+00:07:43,340 --> 00:07:46,327
+Next, let's work through a full example,
+step by step.
 
-82
-00:05:50,609 --> 00:05:53,617
+118
+00:07:47,477 --> 00:07:52,034
+Let's write a full Javadoc comment for a
+method, with a precondition and a
+
+119
+00:07:52,034 --> 00:07:52,896
+postcondition.
+
+120
+00:07:54,046 --> 00:07:59,335
+The problem: a method shares pizza slices
+evenly among friends. Document it, and
+
+121
+00:07:59,335 --> 00:08:01,384
+decide which calls are allowed.
+
+122
+00:08:02,534 --> 00:08:08,069
+The Javadoc starts with slash star star.
+at param describes each parameter, and at
+
+123
+00:08:08,069 --> 00:08:09,958
+return describes the result.
+
+124
+00:08:10,408 --> 00:08:14,835
+The precondition must be true before the
+call: friends can't be zero. The
+
+125
+00:08:14,835 --> 00:08:16,958
+postcondition is what's true after.
+
+126
+00:08:18,108 --> 00:08:22,801
+slicesEach of sixteen and four: the
+precondition holds. Returns four.
+
+127
+00:08:23,251 --> 00:08:26,643
+slicesEach of ten and three: still fine.
+Returns three.
+
+128
+00:08:27,093 --> 00:08:32,541
+slicesEach of eight and zero breaks the
+precondition. Dividing by zero crashes.
+
+129
+00:08:32,541 --> 00:08:35,093
+It's the caller's job not to do this.
+
+130
+00:08:36,243 --> 00:08:40,000
+Good documentation tells the caller
+exactly what's allowed and what to expect.
+
+131
+00:08:41,450 --> 00:08:45,896
+The method doesn't have to check the
+precondition. Calling it wrongly is the
+
+132
+00:08:45,896 --> 00:08:46,890
+caller's mistake.
+
+133
+00:08:48,040 --> 00:08:52,200
+Your turn. Does slicesEach of zero and
+five break the precondition?
+
+134
+00:08:52,650 --> 00:08:53,845
+Pause the video now.
+
+135
+00:08:54,295 --> 00:08:57,687
+No, it's allowed. Slices can be zero. It
+returns zero.
+
+136
+00:08:58,137 --> 00:08:59,588
+Next, method signatures.
+
+137
+00:09:00,737 --> 00:09:03,489
 Methods are the building blocks of Java
 programs.
 
-83
-00:05:54,067 --> 00:05:59,155
+138
+00:09:03,939 --> 00:09:08,620
 Before you can call a method, you need to
 read its signature. This lesson shows you
 
-84
-00:05:59,155 --> 00:05:59,400
+139
+00:09:08,620 --> 00:09:08,846
 how.
 
-85
-00:06:00,550 --> 00:06:03,857
+140
+00:09:09,996 --> 00:09:13,089
 A method is a named block of code that
 does one task.
 
-86
-00:06:04,307 --> 00:06:09,320
+141
+00:09:13,539 --> 00:09:18,168
 Here's a method header: public static int
 max, with two int parameters, a and b.
 
-87
-00:06:09,770 --> 00:06:14,784
+142
+00:09:18,618 --> 00:09:23,269
 The method's signature is its name plus
 its parameter list: max, int, int.
 
-88
-00:06:15,234 --> 00:06:20,141
+143
+00:09:23,719 --> 00:09:28,282
 The int before the name is the return
 type. It says this method gives back an
 
-89
-00:06:20,141 --> 00:06:20,396
+144
+00:09:28,282 --> 00:09:28,519
 int.
 
-90
-00:06:21,546 --> 00:06:24,405
+145
+00:09:29,669 --> 00:09:32,314
 Parameters and arguments are easy to mix
 up.
 
-91
-00:06:24,855 --> 00:06:29,164
+146
+00:09:32,764 --> 00:09:36,775
 Parameters are the variables listed in the
 method header, like a and b.
 
-92
-00:06:29,614 --> 00:06:35,026
+147
+00:09:37,225 --> 00:09:42,359
 Arguments are the actual values you pass
 when you call it, like three and seven.
 
-93
-00:06:35,026 --> 00:06:37,934
+148
+00:09:42,359 --> 00:09:45,118
 Each argument is copied into its
 parameter.
 
-94
-00:06:39,084 --> 00:06:43,116
+149
+00:09:46,268 --> 00:09:50,108
 Some methods don't give anything back.
 Their return type is void.
 
-95
-00:06:43,566 --> 00:06:48,017
+150
+00:09:50,558 --> 00:09:54,803
 A void method does an action, like
 printing, and you call it as its own
 
-96
-00:06:48,017 --> 00:06:48,644
+151
+00:09:54,803 --> 00:09:55,401
 statement.
 
-97
-00:06:49,094 --> 00:06:54,691
+152
+00:09:55,851 --> 00:10:01,073
 A non void method returns a value, which
 you can store in a variable or use in an
 
-98
-00:06:54,691 --> 00:06:55,451
+153
+00:10:01,073 --> 00:10:01,782
 expression.
 
-99
-00:06:56,601 --> 00:07:01,231
+154
+00:10:02,932 --> 00:10:07,255
 Two methods can share a name if their
 parameter lists are different. That's
 
-100
-00:07:01,231 --> 00:07:02,404
+155
+00:10:07,255 --> 00:10:08,350
 called overloading.
 
-101
-00:07:02,854 --> 00:07:07,355
+156
+00:10:08,800 --> 00:10:12,982
 For example, Math has an abs method for an
 int, and another for a double.
 
-102
-00:07:07,805 --> 00:07:11,496
+157
+00:10:13,432 --> 00:10:16,952
 Java picks the right one by looking at the
 arguments you pass.
 
-103
-00:07:12,646 --> 00:07:17,703
+158
+00:10:18,102 --> 00:10:22,978
 When you call a method, the arguments must
 match the parameters in number, order, and
 
-104
-00:07:17,703 --> 00:07:17,000
+159
+00:10:22,978 --> 00:10:23,264
 type.
 
-105
-00:07:18,450 --> 00:07:20,349
+160
+00:10:23,714 --> 00:10:25,528
 max of three and seven is fine.
 
-106
-00:07:20,799 --> 00:07:26,532
+161
+00:10:25,978 --> 00:10:31,190
 But max of three is an error, because it
 needs two arguments. And max of three and
 
-107
-00:07:26,532 --> 00:07:31,146
+162
+00:10:31,190 --> 00:10:35,386
 four point five is an error, because four
 point five isn't an int.
 
-108
-00:07:32,296 --> 00:07:37,570
+163
+00:10:36,536 --> 00:10:41,521
 Your turn. Here's a header: public static
 double area, with a double named radius.
 
-109
-00:07:37,570 --> 00:07:40,850
+164
+00:10:41,521 --> 00:10:44,621
 What's the signature, and what type does
 it return?
 
-110
-00:07:41,300 --> 00:07:42,580
+165
+00:10:45,071 --> 00:10:46,266
 Pause the video now.
 
-111
-00:07:43,030 --> 00:07:46,166
+166
+00:10:46,716 --> 00:10:49,681
 The signature is area, double. It returns
 a double.
 
-112
-00:07:46,616 --> 00:07:49,688
-Next, we'll call class methods and trace
-what happens.
+167
+00:10:50,131 --> 00:10:53,118
+Next, let's work through a full example,
+step by step.
 
-113
-00:07:50,838 --> 00:07:56,428
+168
+00:10:54,268 --> 00:10:59,088
+Let's read three method headers, including
+two overloaded ones, and decide which
+
+169
+00:10:59,088 --> 00:10:59,751
+calls work.
+
+170
+00:11:00,901 --> 00:11:05,402
+The problem: here are three method
+headers. For each call, which method runs,
+
+171
+00:11:05,402 --> 00:11:06,981
+or does it fail to compile?
+
+172
+00:11:08,131 --> 00:11:12,535
+Two methods named area is fine. It's
+called overloading. They have different
+
+173
+00:11:12,535 --> 00:11:15,491
+parameter lists, so their signatures are
+different.
+
+174
+00:11:15,941 --> 00:11:20,378
+Java picks the one whose parameters match
+the number and types of the arguments.
+
+175
+00:11:21,528 --> 00:11:26,819
+area of five: one int argument, so the
+first area runs. It returns twenty five.
+
+176
+00:11:27,269 --> 00:11:30,767
+area of three, four: two ints, so the
+second one. Twelve.
+
+177
+00:11:31,217 --> 00:11:36,322
+show of hi works, but int x equals show of
+hi doesn't compile. show is void, so
+
+178
+00:11:36,322 --> 00:11:37,937
+there's nothing to store.
+
+179
+00:11:38,387 --> 00:11:43,362
+area of two point five doesn't compile
+either. A double can't be passed to an int
+
+180
+00:11:43,362 --> 00:11:43,977
+parameter.
+
+181
+00:11:45,127 --> 00:11:47,260
+Three calls work, and two don't compile.
+
+182
+00:11:47,710 --> 00:11:52,489
+Remember: the signature is the name plus
+the parameter types. The return type is
+
+183
+00:11:52,489 --> 00:11:53,385
+not part of it.
+
+184
+00:11:54,535 --> 00:11:59,719
+Your turn. Can a class have both int area
+of int side, and double area of int side?
+
+185
+00:12:00,169 --> 00:12:01,363
+Pause the video now.
+
+186
+00:12:01,813 --> 00:12:06,331
+No. They have the same signature, area
+with one int. A different return type
+
+187
+00:12:06,331 --> 00:12:07,104
+isn't enough.
+
+188
+00:12:07,554 --> 00:12:09,133
+Next, calling class methods.
+
+189
+00:12:10,283 --> 00:12:15,374
 You know how to read a method's signature.
 Now let's call methods, and follow exactly
 
-114
-00:07:56,428 --> 00:07:58,006
+190
+00:12:15,374 --> 00:12:16,811
 what happens when we do.
 
-115
-00:07:58,456 --> 00:08:02,104
+191
+00:12:17,261 --> 00:12:20,632
 We'll start with class methods, also
 called static methods.
 
-116
-00:08:03,254 --> 00:08:08,041
+192
+00:12:21,782 --> 00:12:26,252
 A class method belongs to the class
 itself, not to any one object. In its
 
-117
-00:08:08,041 --> 00:08:10,337
+193
+00:12:26,252 --> 00:12:28,395
 header, you'll see the word static.
 
-118
-00:08:10,787 --> 00:08:16,321
+194
+00:12:28,845 --> 00:12:33,880
 To call it from another class, write the
 class name, a dot, then the method name
 
-119
-00:08:16,321 --> 00:08:20,472
+195
+00:12:33,880 --> 00:12:37,656
 and arguments. For example, Math dot
 square root of sixteen.
 
-120
-00:08:20,922 --> 00:08:24,357
+196
+00:12:38,106 --> 00:12:41,263
 Inside the same class, you can just use
 the method's name.
 
-121
-00:08:25,507 --> 00:08:30,989
+197
+00:12:42,413 --> 00:12:47,490
 Here's a class method called square. It
 takes an int x and returns x times x.
 
-122
-00:08:31,439 --> 00:08:37,071
+198
+00:12:47,940 --> 00:12:53,274
 When main calls square of four, execution
 jumps into the method. x is set to four.
 
-123
-00:08:37,521 --> 00:08:42,942
+199
+00:12:53,724 --> 00:12:58,849
 The method computes sixteen and returns
 it. Execution jumps back to main, right
 
-124
-00:08:42,942 --> 00:08:44,177
+200
+00:12:58,849 --> 00:13:00,017
 where it left off.
 
-125
-00:08:45,327 --> 00:08:48,506
+201
+00:13:01,167 --> 00:13:04,196
 A returned value can be used anywhere a
 value fits.
 
-126
-00:08:48,956 --> 00:08:54,350
+202
+00:13:04,646 --> 00:13:09,739
 Here, y equals square of four, plus one.
 The call becomes sixteen, so y is
 
-127
-00:08:54,350 --> 00:08:55,079
+203
+00:13:09,739 --> 00:13:10,428
 seventeen.
 
-128
-00:08:55,529 --> 00:09:00,886
+204
+00:13:10,878 --> 00:13:15,853
 If you call a non void method but ignore
 its result, the value is simply thrown
 
-129
-00:09:00,886 --> 00:09:01,225
+205
+00:13:15,853 --> 00:13:16,168
 away.
 
-130
-00:09:02,375 --> 00:09:07,695
+206
+00:13:17,318 --> 00:13:22,388
 A void method is called as its own
 statement. It does its job, then control
 
-131
-00:09:07,695 --> 00:09:08,263
+207
+00:13:22,388 --> 00:13:22,929
 returns.
 
-132
-00:09:08,713 --> 00:09:13,590
+208
+00:13:23,379 --> 00:13:27,855
 Here, print line calls happen in order:
 first Start, then the method's output,
 
-133
-00:09:13,590 --> 00:09:14,153
+209
+00:13:27,855 --> 00:13:28,371
 then End.
 
-134
-00:09:15,303 --> 00:09:20,337
+210
+00:13:29,521 --> 00:13:34,193
 Method calls can even be nested. Java
 evaluates the inner call first.
 
-135
-00:09:20,787 --> 00:09:25,737
+211
+00:13:34,643 --> 00:13:39,230
 In square of square of two, the inside
 gives four, and the outside gives sixteen.
 
-136
-00:09:26,887 --> 00:09:33,048
+212
+00:13:40,380 --> 00:13:46,252
 Your turn. Twice takes n and returns two
 times n. What is r after r equals twice of
 
-137
-00:09:33,048 --> 00:09:34,161
+213
+00:13:46,252 --> 00:13:47,313
 twice of three?
 
-138
-00:09:34,611 --> 00:09:35,891
+214
+00:13:47,763 --> 00:13:48,958
 Pause the video now.
 
-139
-00:09:36,341 --> 00:09:40,928
+215
+00:13:49,408 --> 00:13:53,781
 The inner call gives six. The outer call
 gives twelve. So r is twelve.
 
-140
-00:09:41,378 --> 00:09:43,469
-Next time, we'll use the Math class.
+216
+00:13:54,231 --> 00:13:57,218
+Next, let's work through a full example,
+step by step.
 
-141
-00:09:44,619 --> 00:09:49,295
-If this helped, subscribe to School
-Computer Science, Explained, so you don't
+217
+00:13:58,367 --> 00:14:02,740
+Let's trace method calls inside other
+method calls, from the inside out.
 
-142
-00:09:49,295 --> 00:09:50,571
-miss the next lesson.
+218
+00:14:03,890 --> 00:14:08,814
+The problem: what does this program print?
+It uses two class methods, addTen and
 
-143
-00:09:51,021 --> 00:09:51,917
+219
+00:14:08,814 --> 00:14:10,845
+square, nested inside each other.
+
+220
+00:14:11,995 --> 00:14:13,766
+Here are the two methods and the call.
+
+221
+00:14:14,216 --> 00:14:19,536
+Rule: evaluate the innermost call first.
+Its return value becomes the argument for
+
+222
+00:14:19,536 --> 00:14:20,509
+the outer call.
+
+223
+00:14:21,659 --> 00:14:27,020
+Left side: addTen of two returns twelve.
+Then square of twelve returns one hundred
+
+224
+00:14:27,020 --> 00:14:27,739
+forty four.
+
+225
+00:14:28,189 --> 00:14:33,245
+Right side: square of three returns nine.
+Then addTen of nine returns nineteen.
+
+226
+00:14:33,695 --> 00:14:37,215
+One forty four plus nineteen is one
+hundred sixty three.
+
+227
+00:14:38,365 --> 00:14:40,690
+The program prints one hundred sixty
+three.
+
+228
+00:14:41,140 --> 00:14:45,862
+Each call jumps into the method, copies
+the argument into the parameter, and jumps
+
+229
+00:14:45,862 --> 00:14:47,071
+back with the result.
+
+230
+00:14:48,221 --> 00:14:51,421
+Your turn. What does addTen of addTen of
+five return?
+
+231
+00:14:51,871 --> 00:14:53,066
+Pause the video now.
+
+232
+00:14:53,516 --> 00:14:58,102
+Twenty five. The inner call gives fifteen,
+and the outer call gives twenty five.
+
+233
+00:14:58,552 --> 00:15:01,624
+Next, let's put Part 2 together in a
+complete program.
+
+234
+00:15:02,775 --> 00:15:07,868
+You've learned compound assignment, APIs,
+comments, method signatures and calling
+
+235
+00:15:07,868 --> 00:15:08,748
+class methods.
+
+236
+00:15:09,198 --> 00:15:14,318
+Now let's build a complete Java program
+that compiles and runs, using every one.
+
+237
+00:15:15,468 --> 00:15:17,239
+Here's the plan: a step tracker.
+
+238
+00:15:17,689 --> 00:15:22,872
+It adds up the steps from three days, then
+reports total steps, miles, calories, and
+
+239
+00:15:22,872 --> 00:15:23,982
+the daily average.
+
+240
+00:15:25,132 --> 00:15:30,323
+Part one: toMiles. The Javadoc gives a
+precondition, and describes the parameter
+
+241
+00:15:30,323 --> 00:15:31,426
+and return value.
+
+242
+00:15:31,876 --> 00:15:36,587
+Dividing by two thousand point zero makes
+it double division, so we keep the
+
+243
+00:15:36,587 --> 00:15:37,145
+decimals.
+
+244
+00:15:38,295 --> 00:15:41,559
+Part two: calories casts to int, about a
+hundred per mile.
+
+245
+00:15:42,009 --> 00:15:46,951
+report is overloaded: one version takes an
+int, the other a double. Same name,
+
+246
+00:15:46,951 --> 00:15:50,372
+different signatures. Java picks the one
+that matches.
+
+247
+00:15:51,522 --> 00:15:54,231
+Part three: main adds each day with plus
+equals.
+
+248
+00:15:54,681 --> 00:15:59,689
+Then it calls our methods. Notice calories
+of miles nested inside report, and the
+
+249
+00:15:59,689 --> 00:16:01,977
+cast that makes the average a double.
+
+250
+00:16:03,127 --> 00:16:04,450
+Let's compile and run it.
+
+251
+00:16:04,900 --> 00:16:09,822
+Nineteen thousand six hundred steps is
+nine point eight miles, about nine hundred
+
+252
+00:16:09,822 --> 00:16:14,624
+eighty calories, and an average of about
+six thousand five hundred thirty three
+
+253
+00:16:14,624 --> 00:16:15,353
+steps a day.
+
+254
+00:16:16,503 --> 00:16:21,275
+Your turn. Change Wednesday to seven
+thousand four hundred. What do total steps
+
+255
+00:16:21,275 --> 00:16:22,242
+and miles print?
+
+256
+00:16:22,692 --> 00:16:23,886
+Pause the video now.
+
+257
+00:16:24,336 --> 00:16:27,792
+Twenty two thousand steps, and eleven
+point zero miles.
+
+258
+00:16:28,242 --> 00:16:32,808
+That's Part 2. Next, Part 3: the Math
+class, objects, and String methods.
+
+259
+00:16:33,958 --> 00:16:38,387
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+260
+00:16:38,387 --> 00:16:38,779
+lesson.
+
+261
+00:16:39,229 --> 00:16:40,061
 See you there.
 
