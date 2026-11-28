@@ -1,0 +1,69 @@
+Writing Java Classes: Design, Instance Variables, Constructors & Methods | AP CSA Unit 3 (3.1–3.5)
+
+AP CSA Unit 3, Class Creation, part 1 of 2 (Topics 3.1 to 3.5). Learn abstraction and program design, the impact of program design, the anatomy of a class with private instance variables, constructors and overloading, and writing accessor and mutator methods and toString. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. Unit 3 is split into 2 videos: Part 1 (designing and writing classes) and Part 2 (references, static, scope and this).
+
+Course: AP Computer Science A · Unit 3: Class Creation · Part 1 of 2
+Previous: Java Loops: while, for, String Algorithms & Nested Loops (Unit 2, Part 2)
+Next: AP CSA Unit 3, Part 2: References, static, Scope & this
+
+0:00 Introduction
+0:19 3.1 Abstraction and program design
+0:36 Data abstraction
+0:47 Procedural abstraction
+1:07 BankAccount design
+1:34 Worked example: designing a Song class
+1:54 The work
+2:27 Result and tips
+2:44 Your turn
+3:04 3.2 Impact of program design
+3:21 Copyright and licenses
+3:31 Unintended effects
+3:42 Thinking ahead
+4:09 Worked example: testing an average method
+4:24 The work
+4:48 Result and tips
+5:00 Your turn
+5:16 3.3 Anatomy of a class
+5:26 Private instance variables
+5:37 Constructors and methods
+5:54 Private vs public
+6:19 Worked example: fixing encapsulation
+6:36 The work
+6:47 Step by step
+7:03 Result and tips
+7:14 Your turn
+7:30 3.4 Constructors
+7:47 Constructor parameters
+8:06 Default constructor and values
+8:17 Your turn
+8:35 Worked example: three constructors
+8:50 The work
+9:01 Step by step
+9:14 Result and tips
+9:25 Your turn
+9:38 3.5 Writing methods
+9:53 Mutators
+10:12 ToString
+10:39 Worked example: a safe withdraw method
+10:56 The work
+11:08 Step by step
+11:24 Result and tips
+11:37 Your turn
+11:50 Putting Part 1 together: a complete Java program
+12:01 The plan
+12:13 Data and constructors
+12:26 Methods
+12:40 Main
+12:52 Run it
+13:04 Your turn
+
+AP Computer Science A, the complete course (5 units, full syllabus):
+• Unit 1: Using Objects and Methods
+• Unit 2: Selection and Iteration
+▶ Unit 3: Class Creation  (you are here)
+• Unit 4: Data Collections
+• Exam Prep: FRQs and Multiple Choice
+Follow the whole course in order in the "AP Computer Science A (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#APCSA #java #computerscience
