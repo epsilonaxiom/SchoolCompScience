@@ -1,0 +1,69 @@
+Branching, Loops, Invariants, Approximation & Bisection Search | College CS1 Unit 2
+
+Unit 2 of a first college course in computer science, in Python. It covers branching with if, elif and else, while loops and loop invariants, for loops with range and the accumulate, count and search patterns, guess-and-check and approximation with epsilon, and bisection search for square roots. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. 
+
+Course: Intro College CS (CS1) · Unit 2: Control Flow · Complete
+Previous: CS1 Unit 1: Computation, Python Types, Variables, Strings & I/O
+Next: CS1 Unit 3: Functions and Abstraction
+
+0:00 Introduction
+0:17 Branching
+0:34 Elif and else
+0:52 Order matters
+1:19 Worked example: fixing a letter grade bug
+1:36 The work
+1:48 Step by step
+2:06 Result and tips
+2:27 while loops and invariants
+2:41 Infinite loops
+2:56 Proving a sum loop
+3:08 Your turn
+3:25 Worked example: summing digits with a while loop
+3:39 The work
+3:50 Step by step
+4:08 Result and tips
+4:19 Your turn
+4:30 for loops and iteration patterns
+4:41 Range
+4:59 Break and continue
+5:22 Worked example: counting and searching in a string
+5:35 The work
+5:58 Result and tips
+6:09 Your turn
+6:20 Guess-and-check and approximation
+6:39 Correct but slow
+6:54 Approximation
+7:05 Your turn
+7:25 Worked example: how the step size changes everything
+7:45 The work
+8:23 Result and tips
+8:36 Your turn
+8:50 Bisection search
+9:04 Halving the range
+9:20 When it works
+9:31 Your turn
+9:52 Worked example: bisection for a cube root
+10:09 The work
+10:42 Result and tips
+10:55 Your turn
+11:12 Putting Unit 2 together: a loan payoff calculator
+11:26 The plan
+11:38 Inputs and bounds
+11:52 Bisection loop
+12:06 Results
+12:24 Your turn
+
+Intro College CS (CS1), the complete course (9 units, full syllabus):
+• Unit 1: Computation and Python
+▶ Unit 2: Control Flow  (you are here)
+• Unit 3: Functions and Abstraction
+• Unit 4: Data Structures in Python
+• Unit 5: Recursion
+• Unit 6: Testing, Debugging and Exceptions
+• Unit 7: Object-Oriented Programming
+• Unit 8: Algorithms and Complexity
+• Unit 9: Beyond CS1
+Follow the whole course in order in the "Intro College CS: CS1 in Python (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#python #computerscience #cs1
