@@ -27,6 +27,7 @@ Each video folder holds `video.mp4` (1080p60 with a caption track), `captions.sr
 | ap-csp/big-idea-4/full | AP CSP Big Idea 4: The Internet, TCP/IP, Fault Tolerance, Parallel & Distributed Computing |
 | ap-csp/big-idea-5/full | AP CSP Big Idea 5: Impact of Computing (Digital Divide, Bias, Crowdsourcing, Copyright, Safety) |
 | ap-csp/exam/full | AP CSP Exam Prep: Create Performance Task, Written Response & Multiple Choice Review |
+| cs1/unit-1/full | Computation, Python Types, Variables, Strings & I/O · College CS1 Unit 1 |
 | intro-cs/unit-1/full | What Is a Computer? CPU, Memory, Storage & the Operating System · Intro to CS Unit 1 |
 | intro-cs/unit-2/full | Data and Binary: Bits, Hex, Text, Images, Sound & Compression · Intro to CS Unit 2 |
 | intro-cs/unit-3/full | Algorithms: Flowcharts, Linear & Binary Search, Selection Sort · Intro to CS Unit 3 |

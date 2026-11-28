@@ -1,0 +1,73 @@
+Computation, Python Types, Variables, Strings & I/O | College CS1 Unit 1
+
+Unit 1 of a first college course in computer science, taught in Python. It covers what computation is (declarative vs imperative knowledge, algorithms, a square-root recipe), expressions and types in the Python interpreter, variables and program state, strings with indexing, slicing and methods, and input, output and f-string formatting. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. 
+
+Course: Intro College CS (CS1) · Unit 1: Computation and Python · Complete
+Previous: AP CSA Exam Prep: All 4 FRQ Types + Multiple Choice
+Next: CS1 Unit 2: Control Flow
+
+0:00 Introduction
+0:18 What is computation?
+0:39 Algorithms
+1:01 What computers do
+1:21 Your turn
+1:38 Worked example: running the square root recipe
+1:54 The work
+2:09 Step by step
+2:30 Result and tips
+2:43 Your turn
+2:59 Expressions, types and the interpreter
+3:17 Operators
+3:29 //, % and **
+3:51 Mixing types
+4:16 Worked example: predicting values and types
+4:30 The work
+4:42 Step by step
+5:02 Result and tips
+5:13 Your turn
+5:27 Variables and state
+5:40 Program state
+5:54 Swapping
+6:05 Naming
+6:33 Worked example: tracing state line by line
+6:52 Step by step
+7:05 Result and tips
+7:29 Strings and string methods
+7:41 Indexing
+8:01 Immutable strings
+8:17 Your turn
+8:33 Worked example: cleaning up an email address
+8:51 The work
+9:02 Step by step
+9:18 Result and tips
+9:31 Your turn
+9:46 Input, output and formatting
+9:58 Input
+10:10 F-strings
+10:21 Your turn
+10:38 Worked example: a receipt line with f-strings
+10:56 The work
+11:07 Step by step
+11:23 Result and tips
+11:34 Your turn
+11:46 Putting Unit 1 together: a username generator
+11:59 The plan
+12:11 Read the input
+12:33 Print the results
+12:45 Run it
+13:00 Your turn
+
+Intro College CS (CS1), the complete course (9 units, full syllabus):
+▶ Unit 1: Computation and Python  (you are here)
+• Unit 2: Control Flow
+• Unit 3: Functions and Abstraction
+• Unit 4: Data Structures in Python
+• Unit 5: Recursion
+• Unit 6: Testing, Debugging and Exceptions
+• Unit 7: Object-Oriented Programming
+• Unit 8: Algorithms and Complexity
+• Unit 9: Beyond CS1
+Follow the whole course in order in the "Intro College CS: CS1 in Python (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#python #computerscience #cs1
