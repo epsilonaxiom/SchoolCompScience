@@ -1,0 +1,79 @@
+AP CSP Big Idea 5: Impact of Computing (Digital Divide, Bias, Crowdsourcing, Copyright, Safety)
+
+AP CSP Big Idea 5, Impact of Computing, complete in one video. It covers beneficial and harmful effects of computing innovations, the digital divide, computing bias, crowdsourcing and citizen science, legal and ethical concerns (intellectual property, copyright, Creative Commons, open source), and safe computing (PII, authentication, encryption, malware and phishing). Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. 
+
+Course: AP Computer Science Principles · Big Idea 5: Impact of Computing · Complete
+Previous: AP CSP Big Idea 4: The Internet, TCP/IP, Fault Tolerance, Parallel & Distributed Computing
+Next: AP CSP Exam Prep: Create Task and Multiple Choice
+
+0:00 Introduction
+0:19 Beneficial and harmful effects
+0:40 Help and harm together
+1:02 Who is affected
+1:12 On the AP exam
+1:43 Worked example: benefits and harms of a smart doorbell
+2:02 The work
+2:26 Result and tips
+2:38 Your turn
+2:58 The digital divide
+3:12 Where the gap comes from
+3:31 Closing the gap
+3:42 Skills and cost
+4:11 Worked example: planning for the digital divide
+4:32 The work
+4:54 Result and tips
+5:04 Your turn
+5:19 Computing bias
+5:38 Biased hiring data
+5:49 Face recognition
+6:08 Look for it
+6:32 Worked example: spotting bias in training data
+6:56 The work
+7:20 Result and tips
+7:30 Your turn
+7:47 Crowdsourcing and citizen science
+8:05 Citizen science
+8:17 The internet makes it possible
+8:37 Your turn
+8:59 Worked example: checking volunteer data
+9:16 The work
+9:40 Result and tips
+9:52 Your turn
+10:03 Legal and ethical concerns
+10:18 Permission and credit
+10:29 Creative Commons
+10:48 Legal vs ethical
+10:58 Your turn
+11:17 Worked example: can I use it in my project?
+11:28 The work
+11:43 Step by step
+11:59 Result and tips
+12:09 Your turn
+12:25 Safe computing
+12:46 Authentication
+12:57 Encryption
+13:10 Malware and phishing
+13:23 Everyday habits
+13:47 Worked example: how strong is a password?
+14:04 The work
+14:14 Step by step
+14:32 Result and tips
+14:44 Your turn
+14:55 Putting Big Idea 5 together: launching a school app
+15:08 The plan
+15:20 Effects and access
+15:35 Crowdsourcing and bias
+15:53 Licenses and safety
+16:13 Your turn
+
+AP Computer Science Principles, the complete course (6 units, full syllabus):
+• Big Idea 1: Creative Development
+• Big Idea 2: Data
+• Big Idea 3: Algorithms and Programming
+• Big Idea 4: Computer Systems and Networks
+▶ Big Idea 5: Impact of Computing  (you are here)
+• Exam Prep: Create Task and Multiple Choice
+Follow the whole course in order in the "AP Computer Science Principles (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#apcsp #computerscience #apexam

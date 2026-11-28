@@ -19,6 +19,7 @@ Each video folder holds `video.mp4` (1080p60 with a caption track), `captions.sr
 | ap-csp/big-idea-3/part-4 | AP CSP Big Idea 3 Part 4: APIs, RANDOM, Simulations & Algorithmic Efficiency |
 | ap-csp/big-idea-3/part-5 | AP CSP Big Idea 3 Part 5: Heuristics, Undecidable Problems & the AP Reference Sheet |
 | ap-csp/big-idea-4/full | AP CSP Big Idea 4: The Internet, TCP/IP, Fault Tolerance, Parallel & Distributed Computing |
+| ap-csp/big-idea-5/full | AP CSP Big Idea 5: Impact of Computing (Digital Divide, Bias, Crowdsourcing, Copyright, Safety) |
 | intro-cs/unit-1/full | What Is a Computer? CPU, Memory, Storage & the Operating System · Intro to CS Unit 1 |
 | intro-cs/unit-2/full | Data and Binary: Bits, Hex, Text, Images, Sound & Compression · Intro to CS Unit 2 |
 | intro-cs/unit-3/full | Algorithms: Flowcharts, Linear & Binary Search, Selection Sort · Intro to CS Unit 3 |

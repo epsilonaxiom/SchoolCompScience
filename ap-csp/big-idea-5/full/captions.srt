@@ -1,0 +1,1197 @@
+1
+00:00:00,000 --> 00:00:03,951
+Welcome to School Computer Science,
+Explained. This is AP Computer Science
+
+2
+00:00:03,951 --> 00:00:08,063
+Principles, Big Idea 5: the impact of
+computing. We'll look at how technology
+
+3
+00:00:08,063 --> 00:00:12,121
+helps and harms, who gets left out, and
+how to stay safe online. After every
+
+4
+00:00:12,121 --> 00:00:16,553
+lesson, we'll work through a full example
+step by step, and we'll finish by putting
+
+5
+00:00:16,553 --> 00:00:17,835
+the whole unit together.
+
+6
+00:00:19,008 --> 00:00:23,509
+Big Idea 5 is about the impact of
+computing on people and society.
+
+7
+00:00:23,959 --> 00:00:27,437
+Almost every invention can help and harm
+at the same time.
+
+8
+00:00:28,587 --> 00:00:34,137
+Computing innovations have huge benefits.
+Maps that find the fastest route, video
+
+9
+00:00:34,137 --> 00:00:38,933
+calls with family far away, and medical
+scans that spot disease early.
+
+10
+00:00:40,083 --> 00:00:45,280
+But the same innovation can cause harm.
+Social media connects friends, but it can
+
+11
+00:00:45,280 --> 00:00:48,809
+also spread false information and hurt
+sleep and focus.
+
+12
+00:00:49,959 --> 00:00:54,654
+Some effects are unintended. Nobody
+designed a navigation app to send heavy
+
+13
+00:00:54,654 --> 00:00:57,596
+traffic through quiet streets, but it
+happened.
+
+14
+00:00:58,046 --> 00:01:01,011
+Creators can't predict every effect of
+what they build.
+
+15
+00:01:02,161 --> 00:01:07,640
+Who is affected matters too. An effect can
+help one group while harming another, like
+
+16
+00:01:07,640 --> 00:01:11,249
+automation that saves a company money but
+replaces jobs.
+
+17
+00:01:12,399 --> 00:01:16,954
+On the AP exam, you'll be asked to
+identify a benefit and a harm of a
+
+18
+00:01:16,954 --> 00:01:20,783
+computing innovation, and explain who is
+affected and how.
+
+19
+00:01:21,933 --> 00:01:26,847
+Your turn. A fitness app tracks your
+location on every run. Name one benefit
+
+20
+00:01:26,847 --> 00:01:28,269
+and one possible harm.
+
+21
+00:01:28,719 --> 00:01:29,914
+Pause the video now.
+
+22
+00:01:30,364 --> 00:01:35,228
+Benefit: it maps your routes and measures
+your progress. Harm: your location data
+
+23
+00:01:35,228 --> 00:01:38,471
+could reveal where you live, if it's
+shared or leaked.
+
+24
+00:01:38,921 --> 00:01:41,907
+Next, let's work through a full example,
+step by step.
+
+25
+00:01:43,057 --> 00:01:48,446
+Let's write a full exam-style answer: a
+benefit, a harm, and who is affected, for
+
+26
+00:01:48,446 --> 00:01:49,777
+one real innovation.
+
+27
+00:01:50,927 --> 00:01:55,511
+The problem: a smart doorbell records
+video of everyone who comes to the door,
+
+28
+00:01:55,511 --> 00:01:57,156
+and uploads it to the cloud.
+
+29
+00:01:57,606 --> 00:02:01,105
+Identify a benefit, a harm, and who is
+affected by each.
+
+30
+00:02:02,255 --> 00:02:07,159
+Ask three questions. Who uses it, and how
+does it help them? Who else does it touch?
+
+31
+00:02:07,159 --> 00:02:09,786
+What could go wrong, even if nobody meant
+it?
+
+32
+00:02:10,936 --> 00:02:15,715
+Benefit: the owner sees who's at the door
+from anywhere, and has video if a package
+
+33
+00:02:15,715 --> 00:02:16,290
+is stolen.
+
+34
+00:02:16,740 --> 00:02:20,964
+Harm: neighbors and people walking by are
+recorded without agreeing to it.
+
+35
+00:02:21,414 --> 00:02:25,361
+Unintended: if the account is hacked,
+strangers could watch the video.
+
+36
+00:02:26,511 --> 00:02:30,892
+A strong answer names the effect, the
+group, and the reason, in one or two
+
+37
+00:02:30,892 --> 00:02:31,780
+sentences each.
+
+38
+00:02:32,230 --> 00:02:37,073
+Notice the same feature, recording video,
+causes both the benefit and the harm.
+
+39
+00:02:38,223 --> 00:02:43,490
+Your turn. A ride sharing app matches
+riders with drivers. Name one benefit and
+
+40
+00:02:43,490 --> 00:02:44,090
+one harm.
+
+41
+00:02:44,540 --> 00:02:45,734
+Pause the video now.
+
+42
+00:02:46,184 --> 00:02:51,785
+Benefit: riders get a ride quickly, and
+drivers earn money. Harm: taxi drivers may
+
+43
+00:02:51,785 --> 00:02:55,336
+lose business, or the app may collect
+location data.
+
+44
+00:02:55,786 --> 00:02:57,237
+Next, the digital divide.
+
+45
+00:02:58,387 --> 00:03:02,035
+Not everyone has the same access to
+computers and the internet.
+
+46
+00:03:02,485 --> 00:03:03,680
+That gap has a name.
+
+47
+00:03:04,830 --> 00:03:09,092
+The digital divide is the difference in
+access to computing devices and the
+
+48
+00:03:09,092 --> 00:03:11,592
+internet between different groups of
+people.
+
+49
+00:03:12,742 --> 00:03:18,008
+The divide can be based on where people
+live, like cities versus rural areas, on
+
+50
+00:03:18,008 --> 00:03:20,444
+income, on age, or between countries.
+
+51
+00:03:21,594 --> 00:03:26,708
+It matters because so much now happens
+online: homework, job applications, health
+
+52
+00:03:26,708 --> 00:03:27,844
+care, and banking.
+
+53
+00:03:28,294 --> 00:03:30,684
+People without access fall further behind.
+
+54
+00:03:31,834 --> 00:03:37,074
+Governments, schools and companies try to
+reduce the divide: building internet in
+
+55
+00:03:37,074 --> 00:03:41,796
+rural areas, lending laptops to students,
+and offering free public Wi-Fi.
+
+56
+00:03:42,946 --> 00:03:47,956
+Access isn't only about devices. People
+also need the skills to use them, and
+
+57
+00:03:47,956 --> 00:03:49,453
+affordable connections.
+
+58
+00:03:50,603 --> 00:03:55,025
+Your turn. A school moves all homework
+online. Which students might be harmed,
+
+59
+00:03:55,025 --> 00:03:56,726
+and how could the school help?
+
+60
+00:03:57,176 --> 00:03:58,370
+Pause the video now.
+
+61
+00:03:58,820 --> 00:04:03,759
+Students without home internet or a
+computer. The school could lend devices,
+
+62
+00:04:03,759 --> 00:04:07,268
+offer hotspots, or keep the library open
+after school.
+
+63
+00:04:07,718 --> 00:04:10,705
+Next, let's work through a full example,
+step by step.
+
+64
+00:04:11,855 --> 00:04:16,631
+Let's use survey numbers to plan how a
+school can move homework online without
+
+65
+00:04:16,631 --> 00:04:17,978
+leaving anyone behind.
+
+66
+00:04:19,128 --> 00:04:23,992
+The problem: a school has six hundred
+students. A survey says twelve percent
+
+67
+00:04:23,992 --> 00:04:28,152
+have no home internet, and five percent
+have no computer at home.
+
+68
+00:04:28,602 --> 00:04:31,652
+How many students are affected, and what
+should the school do?
+
+69
+00:04:32,802 --> 00:04:35,341
+Turn each percentage into a number of
+students.
+
+70
+00:04:35,791 --> 00:04:37,626
+Then match each problem with a fix.
+
+71
+00:04:38,776 --> 00:04:42,829
+Twelve percent of six hundred is seventy
+two students without internet.
+
+72
+00:04:43,279 --> 00:04:47,140
+Five percent of six hundred is thirty
+students without a computer.
+
+73
+00:04:47,590 --> 00:04:52,558
+So the school lends seventy two hotspots
+and thirty laptops, and keeps the library
+
+74
+00:04:52,558 --> 00:04:53,649
+open after school.
+
+75
+00:04:54,799 --> 00:04:59,684
+About a hundred students could fall behind
+if homework moves online with no plan.
+
+76
+00:05:00,134 --> 00:05:03,804
+Access means devices, a connection, and
+the skills to use them.
+
+77
+00:05:04,954 --> 00:05:09,740
+Your turn. A school of eight hundred
+students finds nine percent have no home
+
+78
+00:05:09,740 --> 00:05:12,164
+internet. How many hotspots are needed?
+
+79
+00:05:12,614 --> 00:05:13,809
+Pause the video now.
+
+80
+00:05:14,259 --> 00:05:16,520
+Seventy two. Nine percent of eight
+hundred.
+
+81
+00:05:16,970 --> 00:05:18,336
+Next, computing bias.
+
+82
+00:05:19,486 --> 00:05:24,713
+Computers follow instructions exactly. So
+how can a computer program be unfair?
+
+83
+00:05:25,163 --> 00:05:26,400
+The answer is bias.
+
+84
+00:05:27,550 --> 00:05:32,746
+Computing innovations can reflect existing
+human biases. Bias can come from the
+
+85
+00:05:32,746 --> 00:05:37,022
+people who design the program, or from the
+data used to build it.
+
+86
+00:05:38,172 --> 00:05:43,766
+Here's an example. A hiring program learns
+from past hiring decisions. If those past
+
+87
+00:05:43,766 --> 00:05:48,561
+decisions favored one group, the program
+learns to favor that group too.
+
+88
+00:05:49,711 --> 00:05:55,072
+Another example. A face recognition system
+trained mostly on photos of some groups of
+
+89
+00:05:55,072 --> 00:05:56,965
+people works worse for others.
+
+90
+00:05:58,115 --> 00:06:03,151
+Programmers can reduce bias by using data
+that represents everyone, testing with
+
+91
+00:06:03,151 --> 00:06:07,117
+many different users, and checking results
+for unfair patterns.
+
+92
+00:06:08,267 --> 00:06:13,195
+Bias isn't always intended. That's why
+it's important to look for it on purpose.
+
+93
+00:06:14,345 --> 00:06:19,505
+Your turn. A loan program is trained on
+data from only one city. Why might it be
+
+94
+00:06:19,505 --> 00:06:19,956
+biased?
+
+95
+00:06:20,406 --> 00:06:21,601
+Pause the video now.
+
+96
+00:06:22,051 --> 00:06:26,454
+The data doesn't represent people from
+other places, so the program may make
+
+97
+00:06:26,454 --> 00:06:27,960
+unfair decisions for them.
+
+98
+00:06:28,410 --> 00:06:31,397
+Next, let's work through a full example,
+step by step.
+
+99
+00:06:32,547 --> 00:06:37,418
+Let's look at the data a hiring program
+learns from, and find the bias before the
+
+100
+00:06:37,418 --> 00:06:38,200
+program does.
+
+101
+00:06:39,350 --> 00:06:44,824
+The problem: a company trains a hiring
+program on its past decisions. Group A:
+
+102
+00:06:44,824 --> 00:06:50,087
+one hundred applicants, twenty hired.
+Group B: one hundred applicants, five
+
+103
+00:06:50,087 --> 00:06:50,508
+hired.
+
+104
+00:06:50,958 --> 00:06:54,904
+Both groups had similar qualifications.
+What will the program learn?
+
+105
+00:06:56,054 --> 00:06:57,846
+Compute each group's hiring rate.
+
+106
+00:06:58,296 --> 00:07:02,295
+If the rates differ, but the
+qualifications don't, the past decisions
+
+107
+00:07:02,295 --> 00:07:04,846
+were biased, and the program will copy
+them.
+
+108
+00:07:05,996 --> 00:07:10,966
+Group A was hired at twenty percent. Group
+B at five percent. Four times less.
+
+109
+00:07:11,416 --> 00:07:14,808
+The program learns that being in group A
+predicts being hired.
+
+110
+00:07:15,258 --> 00:07:19,376
+So it will keep favoring group A, even
+though nobody programmed it to.
+
+111
+00:07:20,526 --> 00:07:22,830
+The bias is in the data, not in the code.
+
+112
+00:07:23,280 --> 00:07:28,107
+Fixes: use balanced data, test the program
+on both groups, and check whether its
+
+113
+00:07:28,107 --> 00:07:29,616
+recommendations are fair.
+
+114
+00:07:30,766 --> 00:07:35,338
+Your turn. A face recognition app is
+tested on a thousand photos, and nine
+
+115
+00:07:35,338 --> 00:07:37,934
+hundred are of one group. What's the risk?
+
+116
+00:07:38,384 --> 00:07:39,578
+Pause the video now.
+
+117
+00:07:40,028 --> 00:07:44,013
+It may work well for that group, and badly
+for everyone else, and the testing
+
+118
+00:07:44,013 --> 00:07:44,892
+wouldn't show it.
+
+119
+00:07:45,342 --> 00:07:46,580
+Next, crowdsourcing.
+
+120
+00:07:47,729 --> 00:07:52,209
+Some problems are too big for one team,
+but not for a million volunteers.
+
+121
+00:07:53,359 --> 00:07:58,455
+Crowdsourcing is getting information,
+ideas, or work from many people, usually
+
+122
+00:07:58,455 --> 00:07:59,631
+over the internet.
+
+123
+00:08:00,081 --> 00:08:04,156
+Online reviews, map corrections, and
+crowdfunding are all examples.
+
+124
+00:08:05,306 --> 00:08:10,516
+Citizen science is scientific research
+where ordinary people help collect or
+
+125
+00:08:10,516 --> 00:08:11,407
+analyze data.
+
+126
+00:08:11,857 --> 00:08:16,678
+Volunteers count birds, classify galaxies
+in photos, or report weather.
+
+127
+00:08:17,828 --> 00:08:22,414
+The internet makes this possible. It lets
+people share data, collaborate, and
+
+128
+00:08:22,414 --> 00:08:24,676
+contribute from anywhere in the world.
+
+129
+00:08:25,826 --> 00:08:30,737
+Crowdsourcing has risks too. Data from
+volunteers can contain mistakes, so
+
+130
+00:08:30,737 --> 00:08:36,311
+projects check contributions, for example
+by having several people classify the same
+
+131
+00:08:36,311 --> 00:08:36,642
+item.
+
+132
+00:08:37,792 --> 00:08:42,981
+Your turn. A scientist wants thousands of
+photos of local butterflies. How could
+
+133
+00:08:42,981 --> 00:08:44,214
+crowdsourcing help?
+
+134
+00:08:44,664 --> 00:08:45,858
+Pause the video now.
+
+135
+00:08:46,308 --> 00:08:51,271
+People could upload butterfly photos from
+their phones to a shared website, giving
+
+136
+00:08:51,271 --> 00:08:54,479
+far more data than the scientist could
+collect alone.
+
+137
+00:08:54,929 --> 00:08:57,916
+Next, let's work through a full example,
+step by step.
+
+138
+00:08:59,066 --> 00:09:04,294
+Let's see how a citizen science project
+catches volunteer mistakes, using a simple
+
+139
+00:09:04,294 --> 00:09:04,613
+vote.
+
+140
+00:09:05,763 --> 00:09:11,078
+The problem: a bird project shows each
+photo to three volunteers. Each says which
+
+141
+00:09:11,078 --> 00:09:11,800
+bird it is.
+
+142
+00:09:12,250 --> 00:09:15,215
+How should the project decide the answer
+for each photo?
+
+143
+00:09:16,365 --> 00:09:19,971
+Take the answer that at least two of the
+three volunteers agree on.
+
+144
+00:09:20,421 --> 00:09:23,493
+If all three disagree, send the photo to
+an expert.
+
+145
+00:09:24,643 --> 00:09:27,267
+Photo one: robin, robin, robin. Robin.
+
+146
+00:09:27,717 --> 00:09:32,634
+Photo two: sparrow, finch, sparrow. Two
+say sparrow, so sparrow. One volunteer
+
+147
+00:09:32,634 --> 00:09:34,778
+made a mistake, and it was caught.
+
+148
+00:09:35,228 --> 00:09:39,196
+Photo three: owl, hawk, eagle. No
+majority: an expert checks it.
+
+149
+00:09:40,346 --> 00:09:44,798
+Three volunteers per photo means one
+person's mistake doesn't change the
+
+150
+00:09:44,798 --> 00:09:45,231
+answer.
+
+151
+00:09:45,681 --> 00:09:50,572
+Crowdsourcing gets far more data than one
+scientist could, and checks like this keep
+
+152
+00:09:50,572 --> 00:09:51,271
+it accurate.
+
+153
+00:09:52,421 --> 00:09:56,197
+Your turn. The votes are robin, robin,
+sparrow. What's the result?
+
+154
+00:09:56,647 --> 00:09:57,841
+Pause the video now.
+
+155
+00:09:58,291 --> 00:09:59,870
+Robin. Two of the three agree.
+
+156
+00:10:00,320 --> 00:10:02,304
+Next, legal and ethical concerns.
+
+157
+00:10:03,454 --> 00:10:08,361
+When you post a photo or write a program,
+who owns it? And who is allowed to use it?
+
+158
+00:10:09,511 --> 00:10:14,745
+Intellectual property is something a
+person creates, like a song, a photo, or a
+
+159
+00:10:14,745 --> 00:10:17,660
+program. The law protects it with
+copyright.
+
+160
+00:10:18,810 --> 00:10:23,662
+Using someone's work without permission
+can break the law. It's also unethical to
+
+161
+00:10:23,662 --> 00:10:25,039
+present it as your own.
+
+162
+00:10:25,489 --> 00:10:28,049
+Always give credit to the original
+creator.
+
+163
+00:10:29,199 --> 00:10:34,728
+Creators can choose to share their work.
+Creative Commons licenses let creators say
+
+164
+00:10:34,728 --> 00:10:37,925
+how others may use, share, or change their
+work.
+
+165
+00:10:39,075 --> 00:10:44,552
+Open source software shares its code for
+anyone to use and improve. Open access
+
+166
+00:10:44,552 --> 00:10:47,395
+makes research free for everyone to read.
+
+167
+00:10:48,545 --> 00:10:53,930
+Sometimes a use is legal but not ethical,
+like collecting people's data in a way
+
+168
+00:10:53,930 --> 00:10:57,633
+they didn't expect. Laws and ethics don't
+always match.
+
+169
+00:10:58,783 --> 00:11:04,201
+Your turn. You find a photo online with a
+Creative Commons license that allows reuse
+
+170
+00:11:04,201 --> 00:11:07,039
+with credit. Can you put it in your
+project?
+
+171
+00:11:07,489 --> 00:11:08,683
+Pause the video now.
+
+172
+00:11:09,133 --> 00:11:12,867
+Yes, as long as you follow the license and
+credit the photographer.
+
+173
+00:11:13,317 --> 00:11:16,303
+Next, let's work through a full example,
+step by step.
+
+174
+00:11:17,453 --> 00:11:21,829
+Let's decide, case by case, whether you
+can use someone else's work in your
+
+175
+00:11:21,829 --> 00:11:22,296
+project.
+
+176
+00:11:23,446 --> 00:11:27,415
+The problem: you're making an app you'll
+sell. Can you use each of these four
+
+177
+00:11:27,415 --> 00:11:27,776
+things?
+
+178
+00:11:28,926 --> 00:11:34,214
+Check the license. Copyright means you
+need permission. CC BY means use it with
+
+179
+00:11:34,214 --> 00:11:38,164
+credit. NC means non commercial: not in
+something you sell.
+
+180
+00:11:38,614 --> 00:11:42,731
+Open source licenses let you use the code,
+if you follow their terms.
+
+181
+00:11:43,881 --> 00:11:46,420
+The hit song: copyrighted, no permission.
+No.
+
+182
+00:11:46,870 --> 00:11:50,347
+The CC BY photo: yes, with credit to the
+photographer.
+
+183
+00:11:50,797 --> 00:11:56,684
+The CC BY NC drawing: you're selling the
+app, so no. The open source library: yes,
+
+184
+00:11:56,684 --> 00:11:58,264
+following its license.
+
+185
+00:11:59,414 --> 00:12:03,574
+Two of the four are fine, as long as you
+give credit and follow the terms.
+
+186
+00:12:04,024 --> 00:12:08,333
+Even when something is legal, giving
+credit is the ethical thing to do.
+
+187
+00:12:09,483 --> 00:12:15,766
+Your turn. A photo is licensed CC BY ND.
+ND means no derivatives. Can you crop and
+
+188
+00:12:15,766 --> 00:12:16,608
+recolor it?
+
+189
+00:12:17,058 --> 00:12:18,253
+Pause the video now.
+
+190
+00:12:18,703 --> 00:12:22,244
+No. No derivatives means you can share it,
+but not change it.
+
+191
+00:12:22,694 --> 00:12:23,996
+Next, safe computing.
+
+192
+00:12:25,146 --> 00:12:28,901
+Every time you go online, you share
+information about yourself.
+
+193
+00:12:29,351 --> 00:12:30,801
+Let's learn how to protect it.
+
+194
+00:12:31,951 --> 00:12:37,821
+Personally identifiable information, or P
+I I, is information that identifies a
+
+195
+00:12:37,821 --> 00:12:42,725
+specific person, like a name, address,
+phone number, or ID number.
+
+196
+00:12:43,175 --> 00:12:45,159
+Once it's online, it's hard to remove.
+
+197
+00:12:46,309 --> 00:12:51,039
+Authentication proves who you are. Strong
+passwords are long and unique.
+
+198
+00:12:51,039 --> 00:12:56,229
+Multi-factor authentication adds a second
+step, like a code sent to your phone.
+
+199
+00:12:57,379 --> 00:13:02,276
+Encryption scrambles data so only the
+right people can read it. Symmetric
+
+200
+00:13:02,276 --> 00:13:07,978
+encryption uses one shared key. Public key
+encryption uses a public key to lock and a
+
+201
+00:13:07,978 --> 00:13:09,453
+private key to unlock.
+
+202
+00:13:10,603 --> 00:13:15,278
+Malware is software made to harm a
+computer, like a virus. Phishing tricks
+
+203
+00:13:15,278 --> 00:13:18,753
+people into giving away information with
+fake messages.
+
+204
+00:13:19,203 --> 00:13:22,552
+Keeping software updated fixes known
+security holes.
+
+205
+00:13:23,702 --> 00:13:28,243
+Be careful on public Wi-Fi, check links
+before you click, and don't reuse
+
+206
+00:13:28,243 --> 00:13:28,865
+passwords.
+
+207
+00:13:30,015 --> 00:13:34,487
+Your turn. You get an email from your bank
+asking you to click a link and enter your
+
+208
+00:13:34,487 --> 00:13:36,031
+password. What should you do?
+
+209
+00:13:36,481 --> 00:13:37,675
+Pause the video now.
+
+210
+00:13:38,125 --> 00:13:42,445
+Don't click. It could be phishing. Go to
+the bank's website yourself, or call the
+
+211
+00:13:42,445 --> 00:13:42,712
+bank.
+
+212
+00:13:43,162 --> 00:13:46,149
+Next, let's work through a full example,
+step by step.
+
+213
+00:13:47,299 --> 00:13:51,732
+Let's count how many guesses it takes to
+crack a password, and see why length
+
+214
+00:13:51,732 --> 00:13:52,654
+matters so much.
+
+215
+00:13:53,804 --> 00:13:58,981
+The problem: compare a four digit PIN, an
+eight letter password, and a twelve letter
+
+216
+00:13:58,981 --> 00:14:00,460
+password, all lowercase.
+
+217
+00:14:00,910 --> 00:14:03,256
+How many possible passwords does each
+have?
+
+218
+00:14:04,406 --> 00:14:08,694
+Each position has a number of choices: ten
+digits, or twenty six letters.
+
+219
+00:14:09,144 --> 00:14:13,646
+Multiply the choices for every position:
+choices to the power of the length.
+
+220
+00:14:14,796 --> 00:14:18,934
+Ten to the fourth is ten thousand. A
+computer guesses that instantly.
+
+221
+00:14:19,384 --> 00:14:22,712
+Twenty six to the eighth is about two
+hundred nine billion.
+
+222
+00:14:23,162 --> 00:14:28,314
+Twenty six to the twelfth is about ninety
+five quadrillion. Four more letters made
+
+223
+00:14:28,314 --> 00:14:31,141
+it over four hundred thousand times
+stronger.
+
+224
+00:14:32,291 --> 00:14:37,347
+Each extra character multiplies the work
+for an attacker. Long and unique beats
+
+225
+00:14:37,347 --> 00:14:38,435
+short and clever.
+
+226
+00:14:38,885 --> 00:14:43,578
+Add multi factor authentication, and a
+stolen password alone isn't enough.
+
+227
+00:14:44,728 --> 00:14:48,270
+Your turn. How many possible six digit
+PINs are there?
+
+228
+00:14:48,720 --> 00:14:49,914
+Pause the video now.
+
+229
+00:14:50,364 --> 00:14:52,050
+Ten to the sixth: one million.
+
+230
+00:14:52,500 --> 00:14:54,718
+Next, let's put Big Idea 5 together.
+
+231
+00:14:55,868 --> 00:15:00,894
+You've learned about effects of computing,
+the digital divide, bias, crowdsourcing,
+
+232
+00:15:00,894 --> 00:15:03,740
+legal and ethical concerns, and safe
+computing.
+
+233
+00:15:04,190 --> 00:15:07,219
+Now let's launch one app, and think
+through every one of them.
+
+234
+00:15:08,369 --> 00:15:13,131
+Here's the plan. Your class builds a lost
+and found app for the school. Students
+
+235
+00:15:13,131 --> 00:15:15,751
+post items they find, and owners claim
+them.
+
+236
+00:15:16,201 --> 00:15:19,571
+Before launch, we check it against all of
+Big Idea 5.
+
+237
+00:15:20,721 --> 00:15:25,393
+Step one: the benefit is clear. Lost
+things get back to their owners faster.
+
+238
+00:15:25,843 --> 00:15:30,950
+A harm: someone could claim an item that
+isn't theirs. And students without phones
+
+239
+00:15:30,950 --> 00:15:34,313
+need another way in, so we add a kiosk in
+the library.
+
+240
+00:15:35,463 --> 00:15:40,373
+Step two: every student can post found
+items. That's crowdsourcing, so the app
+
+241
+00:15:40,373 --> 00:15:43,143
+gets far more reports than the office
+alone.
+
+242
+00:15:43,593 --> 00:15:48,236
+To catch false claims, an owner must
+describe the item, and the office confirms
+
+243
+00:15:48,236 --> 00:15:52,233
+it. And we test the app with many
+different users, to look for bias.
+
+244
+00:15:53,383 --> 00:15:59,029
+Step three: the icons are CC BY, so we
+credit the artist. The photo library is
+
+245
+00:15:59,029 --> 00:16:01,852
+open source, and we follow its license.
+
+246
+00:16:02,302 --> 00:16:07,632
+Posts never show names or phone numbers:
+that's PII. And the office staff who
+
+247
+00:16:07,632 --> 00:16:12,201
+approve claims use long passwords and
+multi factor authentication.
+
+248
+00:16:13,351 --> 00:16:18,158
+Your turn. A student gets an email saying,
+claim your item, log in here, with a
+
+249
+00:16:18,158 --> 00:16:21,201
+strange link. What is it, and what should
+they do?
+
+250
+00:16:21,651 --> 00:16:22,846
+Pause the video now.
+
+251
+00:16:23,296 --> 00:16:27,797
+It's probably phishing. Don't click. Open
+the app directly, or ask the office.
+
+252
+00:16:28,247 --> 00:16:32,685
+That's the end of Big Idea 5. Next,
+getting ready for the AP exam.
+
+253
+00:16:33,835 --> 00:16:38,264
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+254
+00:16:38,264 --> 00:16:38,656
+lesson.
+
+255
+00:16:39,106 --> 00:16:39,938
+See you there.
+
