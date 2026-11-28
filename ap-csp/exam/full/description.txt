@@ -1,0 +1,56 @@
+AP CSP Exam Prep: Create Performance Task, Written Response & Multiple Choice Review
+
+Get ready for the AP Computer Science Principles exam. This video walks through the Create performance task requirements step by step (input, output, a list, a procedure with a parameter, the video and the Personalized Project Reference), how to answer the written response questions about your program, and a multiple-choice strategy with a fast review of all five Big Ideas. Each section ends with a practice question. Every lesson is followed by a step-by-step worked example. 
+
+Course: AP Computer Science Principles · Exam Prep · Complete
+Previous: AP CSP Big Idea 5: Impact of Computing
+Next: AP Computer Science A, Unit 1: Using Objects and Methods
+
+0:00 Introduction
+0:17 The Create performance task
+0:27 30% of your score
+0:37 Input and output
+0:48 A list
+1:13 What you submit
+1:31 Example idea
+1:44 Tips
+1:54 Your turn
+2:11 Worked example: checking a Create program against the rules
+2:23 The work
+2:34 Step by step
+2:52 Result and tips
+3:04 Your turn
+3:19 Written response practice
+3:37 Design, function, purpose
+3:49 Algorithm development
+4:00 Errors and testing
+4:11 Data and procedural abstraction
+4:22 Answer strategy
+4:33 A strong answer
+4:45 Your turn
+5:11 Worked example: answering the two-calls question
+5:28 The work
+5:50 Result and tips
+6:09 Your turn
+6:20 Multiple choice strategy and review
+6:37 Timing and guessing
+6:47 Code questions
+6:57 Review: Big Ideas 1 and 2
+7:10 Review: Big Idea 3
+7:25 Review: Big Ideas 4 and 5
+7:38 Your turn
+7:52 Worked example: three questions in five minutes
+8:16 The work
+8:42 Result and tips
+
+AP Computer Science Principles, the complete course (6 units, full syllabus):
+• Big Idea 1: Creative Development
+• Big Idea 2: Data
+• Big Idea 3: Algorithms and Programming
+• Big Idea 4: Computer Systems and Networks
+• Big Idea 5: Impact of Computing
+▶ Exam Prep: Create Task and Multiple Choice  (you are here)
+Follow the whole course in order in the "AP Computer Science Principles (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#apcsp #computerscience #apexam
