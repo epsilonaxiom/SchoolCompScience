@@ -6,6 +6,7 @@ Each video folder holds `video.mp4` (1080p60 with a caption track), `captions.sr
 
 | Folder | Video |
 |---|---|
+| ap-csa/exam/full | AP CSA Exam Prep: All 4 FRQ Types + Multiple Choice Strategy & Full Review |
 | ap-csa/unit-1/part-1 | Java Basics: Algorithms, Variables, Expressions, Input & Casting · AP CSA Unit 1 (1.1–1.5) |
 | ap-csa/unit-1/part-2 | Java Methods: Compound Assignment, APIs, Comments & Method Calls · AP CSA Unit 1 (1.6–1.10) |
 | ap-csa/unit-1/part-3 | Java Objects, the Math Class & String Methods · AP CSA Unit 1 (1.11–1.15) |

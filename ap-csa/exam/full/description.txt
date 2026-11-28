@@ -1,0 +1,66 @@
+AP CSA Exam Prep: All 4 FRQ Types + Multiple Choice Strategy & Full Review
+
+Get ready for the AP Computer Science A exam. This video walks through all four free-response question types (methods and control structures, class design, ArrayList and data analysis, and 2D arrays) with a worked example for each, then a multiple-choice strategy, the classic traps, and a fast review of all four units. Each section ends with a practice question. Every lesson is followed by a step-by-step worked example. 
+
+Course: AP Computer Science A · Exam Prep · Complete
+Previous: Java Searching, Sorting & Recursion (Unit 4, Part 3)
+Next: Intro College CS (CS1), Unit 1: Computation and Python
+
+0:00 Introduction
+0:16 FRQ 1: Methods and control structures
+0:27 What you get
+0:43 Use the helpers
+1:01 Solution
+1:19 Your turn
+1:34 Worked example: FRQ 1 solved: scoreWord
+1:55 The work
+2:10 Step by step
+2:25 Result and tips
+2:39 Your turn
+2:52 FRQ 2: Class design
+3:08 Instance variables
+3:24 Methods
+3:41 Solution
+3:52 Your turn
+4:08 Worked example: FRQ 2 solved: TicketMachine
+4:28 The work
+4:39 Step by step
+4:53 Result and tips
+5:05 Your turn
+5:20 FRQ 3: ArrayList and data analysis
+5:33 Typical tasks
+5:52 Removing safely
+6:09 Your turn
+6:23 Worked example: FRQ 3 solved: removeShort
+6:46 The work
+7:07 Result and tips
+7:30 FRQ 4: 2D arrays
+7:41 Choose the order
+7:58 Neighbors and bounds
+8:13 Your turn
+8:27 Worked example: FRQ 4 solved: bestColumn
+8:43 The work
+8:54 Step by step
+9:09 Result and tips
+9:23 Your turn
+9:35 Multiple choice strategy and review
+9:51 Trace with a table
+10:09 Review: Units 1 and 2
+10:20 Review: Units 3 and 4
+10:31 Your turn
+10:49 Worked example: five classic traps
+11:02 The work
+11:13 Step by step
+11:38 Result and tips
+11:49 Your turn
+
+AP Computer Science A, the complete course (5 units, full syllabus):
+• Unit 1: Using Objects and Methods
+• Unit 2: Selection and Iteration
+• Unit 3: Class Creation
+• Unit 4: Data Collections
+▶ Exam Prep: FRQs and Multiple Choice  (you are here)
+Follow the whole course in order in the "AP Computer Science A (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#APCSA #java #apexam
