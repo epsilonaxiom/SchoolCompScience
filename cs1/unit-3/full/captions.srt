@@ -1,0 +1,1000 @@
+1
+00:00:00,000 --> 00:00:04,530
+Welcome to School Computer Science,
+Explained. This is CS1, Unit 3: functions
+
+2
+00:00:04,530 --> 00:00:09,413
+and abstraction. We'll break big problems
+into small functions, and see exactly how
+
+3
+00:00:09,413 --> 00:00:14,060
+Python runs them. After every lesson,
+we'll work through a full example step by
+
+4
+00:00:14,060 --> 00:00:17,472
+step, and we'll finish by putting the
+whole unit together.
+
+5
+00:00:18,645 --> 00:00:21,482
+Big programs are built from small, simple
+pieces.
+
+6
+00:00:21,932 --> 00:00:23,575
+Two ideas make that possible.
+
+7
+00:00:24,725 --> 00:00:29,929
+Decomposition means breaking a problem
+into smaller parts, each solved on its
+
+8
+00:00:29,929 --> 00:00:33,984
+own. A game breaks into drawing, input,
+scoring, and saving.
+
+9
+00:00:35,134 --> 00:00:39,695
+Abstraction means using a part without
+knowing how it works inside. You use a
+
+10
+00:00:39,695 --> 00:00:42,302
+phone's camera without knowing its
+circuits.
+
+11
+00:00:43,452 --> 00:00:48,413
+In Python, functions give us both. Each
+function solves one part, and you call it
+
+12
+00:00:48,413 --> 00:00:51,046
+by name without thinking about its
+details.
+
+13
+00:00:52,196 --> 00:00:56,826
+A good function does one job, has a clear
+name, and can be tested on its own.
+
+14
+00:00:57,976 --> 00:01:01,368
+Your turn. Break a grade calculator into
+three functions.
+
+15
+00:01:01,818 --> 00:01:03,012
+Pause the video now.
+
+16
+00:01:03,462 --> 00:01:07,859
+For example: read the scores, compute the
+average, and convert the average to a
+
+17
+00:01:07,859 --> 00:01:08,582
+letter grade.
+
+18
+00:01:09,032 --> 00:01:12,019
+Next, let's work through a full example,
+step by step.
+
+19
+00:01:13,169 --> 00:01:18,065
+Let's break a grade calculator into small
+functions, each with one job, then put
+
+20
+00:01:18,065 --> 00:01:19,228
+them back together.
+
+21
+00:01:20,378 --> 00:01:24,756
+The problem: given a student's scores,
+eighty eight, ninety two and seventy nine,
+
+22
+00:01:24,756 --> 00:01:26,756
+print their average and letter grade.
+
+23
+00:01:27,206 --> 00:01:28,870
+Split the work into functions.
+
+24
+00:01:30,020 --> 00:01:35,416
+Two jobs, two functions: average computes
+the mean, and letter turns a number into a
+
+25
+00:01:35,416 --> 00:01:35,802
+grade.
+
+26
+00:01:36,252 --> 00:01:40,412
+The main part just calls them. It doesn't
+need to know how either one works.
+
+27
+00:01:41,562 --> 00:01:46,604
+average adds eighty eight, ninety two and
+seventy nine: two hundred fifty nine.
+
+28
+00:01:46,604 --> 00:01:49,604
+Divided by three: eighty six point three
+three.
+
+29
+00:01:50,054 --> 00:01:54,065
+letter checks: not ninety or more. Eighty
+or more: yes. It returns B.
+
+30
+00:01:55,215 --> 00:01:57,455
+It prints eighty six point three three, B.
+
+31
+00:01:57,905 --> 00:02:03,232
+Each function can be tested on its own. If
+the grading scale changes, only letter
+
+32
+00:02:03,232 --> 00:02:04,284
+needs to change.
+
+33
+00:02:05,434 --> 00:02:09,807
+Your turn. What do average and letter give
+for the scores ninety and ninety five?
+
+34
+00:02:10,257 --> 00:02:11,452
+Pause the video now.
+
+35
+00:02:11,902 --> 00:02:15,208
+The average is ninety two point five, so
+the letter is A.
+
+36
+00:02:15,658 --> 00:02:17,322
+Next, scope and the call stack.
+
+37
+00:02:18,473 --> 00:02:21,332
+Let's see exactly what happens when you
+call a function.
+
+38
+00:02:22,482 --> 00:02:27,843
+def defines a function, with a name and
+parameters. return sends a value back. A
+
+39
+00:02:27,843 --> 00:02:30,524
+function without return gives back None.
+
+40
+00:02:31,674 --> 00:02:36,636
+When you call a function, Python creates a
+new frame, a fresh scope, and binds the
+
+41
+00:02:36,636 --> 00:02:38,693
+parameters to the argument values.
+
+42
+00:02:39,843 --> 00:02:44,906
+Names created inside a function are local.
+They disappear when the function returns,
+
+43
+00:02:44,906 --> 00:02:48,462
+and they don't affect variables with the
+same name outside.
+
+44
+00:02:49,612 --> 00:02:55,401
+Calls stack up. If f calls g, g's frame
+sits on top of f's. When g returns, its
+
+45
+00:02:55,401 --> 00:02:59,212
+frame is removed, and f continues where it
+left off.
+
+46
+00:03:00,362 --> 00:03:06,966
+Your turn. x equals five. def f of x: x
+equals x plus one, return x. Call f of x.
+
+47
+00:03:06,966 --> 00:03:08,596
+What is x afterward?
+
+48
+00:03:09,046 --> 00:03:10,241
+Pause the video now.
+
+49
+00:03:10,691 --> 00:03:14,958
+Still five. The x inside f is a local name
+in f's own frame.
+
+50
+00:03:15,408 --> 00:03:18,394
+Next, let's work through a full example,
+step by step.
+
+51
+00:03:19,544 --> 00:03:24,047
+Let's watch frames pile up and come off
+the call stack, as one function calls
+
+52
+00:03:24,047 --> 00:03:24,515
+another.
+
+53
+00:03:25,665 --> 00:03:30,529
+The problem: sum squares of three and four
+calls square twice. Trace the call stack.
+
+54
+00:03:31,679 --> 00:03:36,753
+Each call pushes a new frame with its own
+parameters. Each return pops it off, and
+
+55
+00:03:36,753 --> 00:03:37,929
+hands back a value.
+
+56
+00:03:39,079 --> 00:03:42,791
+Calling sum squares pushes a frame where a
+is three and b is four.
+
+57
+00:03:43,241 --> 00:03:48,419
+It calls square of three: a new frame on
+top, with n equal to three. It returns
+
+58
+00:03:48,419 --> 00:03:49,599
+nine and pops off.
+
+59
+00:03:50,049 --> 00:03:55,625
+Then square of four: n is four, returns
+sixteen, pops. sum squares returns twenty
+
+60
+00:03:55,625 --> 00:03:57,622
+five, and its frame pops too.
+
+61
+00:03:58,772 --> 00:04:00,073
+It prints twenty five.
+
+62
+00:04:00,523 --> 00:04:05,728
+The two n's in the two square calls never
+meet. Each frame has its own local names,
+
+63
+00:04:05,728 --> 00:04:07,734
+and they vanish when it returns.
+
+64
+00:04:08,884 --> 00:04:14,217
+Your turn. def f, y equals ten. Then call
+f, and print y outside. What happens?
+
+65
+00:04:14,667 --> 00:04:15,862
+Pause the video now.
+
+66
+00:04:16,312 --> 00:04:20,771
+A NameError. y was local to f's frame, and
+disappeared when f returned.
+
+67
+00:04:21,221 --> 00:04:22,650
+Next, specifications.
+
+68
+00:04:23,800 --> 00:04:28,259
+A function is a contract between the
+person who writes it and the person who
+
+69
+00:04:28,259 --> 00:04:28,728
+uses it.
+
+70
+00:04:29,878 --> 00:04:34,300
+A specification says what the function
+assumes, and what it guarantees.
+
+71
+00:04:34,300 --> 00:04:38,411
+Assumptions are about the inputs.
+Guarantees are about the result.
+
+72
+00:04:39,561 --> 00:04:44,587
+In Python, the spec goes in a docstring, a
+string right under the def line, in triple
+
+73
+00:04:44,587 --> 00:04:45,001
+quotes.
+
+74
+00:04:46,151 --> 00:04:50,668
+help of the function prints its docstring.
+That's how others learn to use your
+
+75
+00:04:50,668 --> 00:04:52,637
+function without reading its code.
+
+76
+00:04:53,787 --> 00:04:58,743
+If the caller breaks the assumptions, the
+function is allowed to do anything. If the
+
+77
+00:04:58,743 --> 00:05:01,339
+function breaks its guarantee, it has a
+bug.
+
+78
+00:05:02,489 --> 00:05:07,683
+Your turn. A function assumes n is a
+positive int. Someone calls it with minus
+
+79
+00:05:07,683 --> 00:05:10,147
+three. Whose fault is a wrong result?
+
+80
+00:05:10,597 --> 00:05:11,792
+Pause the video now.
+
+81
+00:05:12,242 --> 00:05:14,653
+The caller's. They broke the function's
+assumption.
+
+82
+00:05:15,103 --> 00:05:18,089
+Next, let's work through a full example,
+step by step.
+
+83
+00:05:19,239 --> 00:05:23,816
+Let's write a spec for a function first,
+then test the function against exactly
+
+84
+00:05:23,816 --> 00:05:25,148
+what the spec promises.
+
+85
+00:05:26,298 --> 00:05:31,653
+The problem: write count vowels. It should
+count a, e, i, o and u, in either case.
+
+86
+00:05:32,103 --> 00:05:34,514
+Write its docstring, then test three
+cases.
+
+87
+00:05:35,664 --> 00:05:40,482
+The docstring states the assumption, s is
+a string, and the guarantee, the number of
+
+88
+00:05:40,482 --> 00:05:41,744
+vowels in either case.
+
+89
+00:05:42,194 --> 00:05:44,071
+lower handles the either case part.
+
+90
+00:05:45,221 --> 00:05:46,736
+Hello: e and o. Two.
+
+91
+00:05:47,186 --> 00:05:49,980
+SKY: no vowels. Y isn't in the list. Zero.
+
+92
+00:05:50,430 --> 00:05:54,697
+Capital A E I O U: lower makes them all
+lowercase. Five.
+
+93
+00:05:55,847 --> 00:06:00,156
+All three match the spec, including the
+uppercase case we might have forgotten.
+
+94
+00:06:00,606 --> 00:06:05,613
+help of count vowels shows the docstring,
+so anyone can use it without reading the
+
+95
+00:06:05,613 --> 00:06:05,918
+code.
+
+96
+00:06:07,068 --> 00:06:11,878
+Your turn. Someone calls count vowels of
+forty two, and it crashes. Is that a bug
+
+97
+00:06:11,878 --> 00:06:12,828
+in the function?
+
+98
+00:06:13,278 --> 00:06:14,473
+Pause the video now.
+
+99
+00:06:14,923 --> 00:06:18,379
+No. The spec assumes a string, so the
+caller broke the assumption.
+
+100
+00:06:18,829 --> 00:06:20,408
+Next, functions as objects.
+
+101
+00:06:21,558 --> 00:06:25,185
+In Python, functions are values, just like
+numbers and strings.
+
+102
+00:06:26,335 --> 00:06:31,295
+You can assign a function to a variable,
+put it in a list, and pass it to another
+
+103
+00:06:31,295 --> 00:06:35,337
+function. Without parentheses, the name
+means the function itself.
+
+104
+00:06:36,487 --> 00:06:42,480
+Here, apply takes a function f and a value
+x, and returns f of x. apply of abs and
+
+105
+00:06:42,480 --> 00:06:43,869
+minus four is four.
+
+106
+00:06:45,019 --> 00:06:50,540
+lambda makes a small function without a
+name, in one expression. lambda x colon x
+
+107
+00:06:50,540 --> 00:06:53,744
+times two is a function that doubles its
+input.
+
+108
+00:06:54,894 --> 00:06:59,353
+lambda is handy for short functions you
+only need once, like a sort key.
+
+109
+00:07:00,503 --> 00:07:05,751
+Your turn. f equals lambda x colon x
+squared plus one. What is f of three?
+
+110
+00:07:06,201 --> 00:07:07,395
+Pause the video now.
+
+111
+00:07:07,845 --> 00:07:09,872
+Three squared plus one, which is ten.
+
+112
+00:07:10,322 --> 00:07:13,309
+Next, let's work through a full example,
+step by step.
+
+113
+00:07:14,459 --> 00:07:19,259
+Let's put functions in a list, loop over
+them, and pass one into another function.
+
+114
+00:07:20,409 --> 00:07:22,350
+The problem: what does each line print?
+
+115
+00:07:23,500 --> 00:07:27,980
+ops is a list of three functions. The loop
+calls each one on minus three.
+
+116
+00:07:28,430 --> 00:07:31,865
+apply twice calls f, then calls f again on
+the result.
+
+117
+00:07:33,015 --> 00:07:37,303
+abs of minus three is three. Squaring
+gives nine. Negating gives three.
+
+118
+00:07:37,753 --> 00:07:43,268
+apply twice: the inner call gives one plus
+five, six. The outer call gives six plus
+
+119
+00:07:43,268 --> 00:07:44,132
+five, eleven.
+
+120
+00:07:45,282 --> 00:07:47,372
+It prints three, nine, three, then eleven.
+
+121
+00:07:47,822 --> 00:07:52,816
+A function is a value, just like a number.
+You can store it, loop over it, and pass
+
+122
+00:07:52,816 --> 00:07:53,177
+it in.
+
+123
+00:07:54,327 --> 00:07:58,444
+Your turn. What is apply twice of lambda
+x, x times two, and three?
+
+124
+00:07:58,894 --> 00:08:00,089
+Pause the video now.
+
+125
+00:08:00,539 --> 00:08:03,760
+Twelve. Three doubled is six, and six
+doubled is twelve.
+
+126
+00:08:04,210 --> 00:08:05,320
+Next, modules.
+
+127
+00:08:06,469 --> 00:08:08,602
+You don't have to write everything
+yourself.
+
+128
+00:08:09,052 --> 00:08:12,999
+Python comes with thousands of ready-made
+functions, in modules.
+
+129
+00:08:14,149 --> 00:08:20,894
+A module is a file of Python code. import
+math loads the math module, and math dot
+
+130
+00:08:20,894 --> 00:08:23,280
+sqrt calls its sqrt function.
+
+131
+00:08:24,430 --> 00:08:30,382
+from math import sqrt brings in just that
+name, so you can call sqrt directly.
+
+132
+00:08:31,532 --> 00:08:36,936
+Your own files are modules too. Save
+functions in a file called tools dot py,
+
+133
+00:08:36,936 --> 00:08:40,726
+and import tools from another file in the
+same folder.
+
+134
+00:08:41,876 --> 00:08:46,824
+Some useful modules: math for math
+functions, random for random numbers, and
+
+135
+00:08:46,824 --> 00:08:48,191
+time for timing code.
+
+136
+00:08:49,341 --> 00:08:53,330
+Your turn. Write one line to get a random
+integer from one to six.
+
+137
+00:08:53,780 --> 00:08:54,975
+Pause the video now.
+
+138
+00:08:55,425 --> 00:09:00,545
+import random, then random dot randint of
+one, six. Both ends are included.
+
+139
+00:09:00,995 --> 00:09:03,982
+Next, let's work through a full example,
+step by step.
+
+140
+00:09:05,132 --> 00:09:09,377
+Let's write our own module, import it, and
+use it next to the math module.
+
+141
+00:09:10,527 --> 00:09:16,148
+The problem: put a Celsius to Fahrenheit
+function in tools dot py. Then, in another
+
+142
+00:09:16,148 --> 00:09:21,023
+file, use it, and use math to find the
+area of a circle of radius three.
+
+143
+00:09:22,173 --> 00:09:26,964
+tools dot py is just a file with a
+function in it. Any file in the same
+
+144
+00:09:26,964 --> 00:09:28,381
+folder can import it.
+
+145
+00:09:28,831 --> 00:09:34,906
+import tools means we write tools dot c to
+f. from math import pi lets us write pi
+
+146
+00:09:34,906 --> 00:09:35,573
+directly.
+
+147
+00:09:36,723 --> 00:09:42,009
+tools dot c to f of one hundred: one
+hundred times nine over five, plus thirty
+
+148
+00:09:42,009 --> 00:09:44,381
+two. Two hundred twelve point zero.
+
+149
+00:09:44,831 --> 00:09:48,650
+pi times three squared is twenty eight
+point two seven, rounded.
+
+150
+00:09:49,100 --> 00:09:54,945
+sqrt of forty nine is seven point zero.
+sqrt always returns a float.
+
+151
+00:09:56,095 --> 00:10:00,927
+It prints two twelve point zero, twenty
+eight point two seven, and seven point
+
+152
+00:10:00,927 --> 00:10:01,237
+zero.
+
+153
+00:10:01,687 --> 00:10:06,636
+Modules keep related functions together,
+and let you reuse them in every program
+
+154
+00:10:06,636 --> 00:10:07,255
+you write.
+
+155
+00:10:08,405 --> 00:10:13,098
+Your turn. From math import floor. What is
+floor of minus two point five?
+
+156
+00:10:13,548 --> 00:10:14,743
+Pause the video now.
+
+157
+00:10:15,193 --> 00:10:18,691
+Minus three. floor rounds down, toward
+minus infinity.
+
+158
+00:10:19,141 --> 00:10:20,443
+Next, map and filter.
+
+159
+00:10:21,593 --> 00:10:25,220
+A higher-order function takes another
+function as an argument.
+
+160
+00:10:25,670 --> 00:10:27,675
+Two classic ones are map and filter.
+
+161
+00:10:28,825 --> 00:10:34,307
+map applies a function to every item. map
+of a doubling lambda over one, two, three
+
+162
+00:10:34,307 --> 00:10:35,694
+gives two, four, six.
+
+163
+00:10:36,844 --> 00:10:41,500
+filter keeps only the items where a
+function returns True. filter of an
+
+164
+00:10:41,500 --> 00:10:43,991
+is-even lambda keeps the even numbers.
+
+165
+00:10:45,141 --> 00:10:49,216
+Both return lazy objects, so wrap them in
+list to see the results.
+
+166
+00:10:50,366 --> 00:10:54,931
+These replace common loop patterns with
+one clear line, and they work with any
+
+167
+00:10:54,931 --> 00:10:56,979
+function, including ones you write.
+
+168
+00:10:58,129 --> 00:11:03,413
+Your turn. What is list of filter, lambda
+x colon x greater than two, over one to
+
+169
+00:11:03,413 --> 00:11:03,740
+five?
+
+170
+00:11:04,190 --> 00:11:05,384
+Pause the video now.
+
+171
+00:11:05,834 --> 00:11:06,965
+Three, four, five.
+
+172
+00:11:07,415 --> 00:11:10,402
+Next, let's work through a full example,
+step by step.
+
+173
+00:11:11,551 --> 00:11:16,586
+Let's chain filter and map: keep only the
+hot days, then convert them to Fahrenheit.
+
+174
+00:11:17,736 --> 00:11:22,468
+The problem: the temperatures are twelve,
+twenty five, thirty one, eighteen and
+
+175
+00:11:22,468 --> 00:11:23,666
+thirty five Celsius.
+
+176
+00:11:24,116 --> 00:11:27,786
+Keep the days above twenty four, and
+convert them to Fahrenheit.
+
+177
+00:11:28,936 --> 00:11:31,901
+filter keeps the items where the lambda
+returns True.
+
+178
+00:11:32,351 --> 00:11:36,916
+map then applies c to f, from our tools
+module, to every item that's left.
+
+179
+00:11:38,066 --> 00:11:43,513
+filter checks each: twelve no, twenty five
+yes, thirty one yes, eighteen no, thirty
+
+180
+00:11:43,513 --> 00:11:44,104
+five yes.
+
+181
+00:11:44,554 --> 00:11:49,241
+map converts: twenty five is seventy
+seven, thirty one is eighty seven point
+
+182
+00:11:49,241 --> 00:11:51,338
+eight, thirty five is ninety five.
+
+183
+00:11:52,488 --> 00:11:57,704
+hot is twenty five, thirty one, thirty
+five. hot f is seventy seven, eighty seven
+
+184
+00:11:57,704 --> 00:11:59,314
+point eight, ninety five.
+
+185
+00:11:59,764 --> 00:12:05,008
+Two lines replace a loop with an if and an
+append. And any function works, even one
+
+186
+00:12:05,008 --> 00:12:06,335
+from your own module.
+
+187
+00:12:07,485 --> 00:12:11,154
+Your turn. What is list of map of len,
+over hi, hello, and a?
+
+188
+00:12:11,604 --> 00:12:12,799
+Pause the video now.
+
+189
+00:12:13,249 --> 00:12:15,788
+Two, five, one. len is applied to each
+string.
+
+190
+00:12:16,238 --> 00:12:18,072
+Next, let's put Unit 3 together.
+
+191
+00:12:19,223 --> 00:12:24,410
+You've learned decomposition, functions
+and scope, specifications, functions as
+
+192
+00:12:24,410 --> 00:12:26,839
+objects, modules, and map and filter.
+
+193
+00:12:27,289 --> 00:12:31,534
+Now let's build a gradebook that uses
+every one of them, and applies a curve.
+
+194
+00:12:32,684 --> 00:12:35,287
+Here's the plan. Three students, three
+scores each.
+
+195
+00:12:35,737 --> 00:12:40,683
+Small functions with specs, a curve rule
+written as a lambda, and map and filter to
+
+196
+00:12:40,683 --> 00:12:41,220
+apply it.
+
+197
+00:12:42,370 --> 00:12:46,984
+Part one: average and letter, each with a
+docstring that says what it assumes and
+
+198
+00:12:46,984 --> 00:12:47,895
+what it returns.
+
+199
+00:12:49,045 --> 00:12:53,418
+Part two: curve takes a rule, which is a
+function, and maps it over the scores.
+
+200
+00:12:53,868 --> 00:12:59,031
+The bonus rule adds five percent, rounds
+up with math dot ceil, and never goes over
+
+201
+00:12:59,031 --> 00:12:59,778
+one hundred.
+
+202
+00:13:00,928 --> 00:13:05,975
+Part three: the main part reads like a
+list of steps. Report everyone, curve and
+
+203
+00:13:05,975 --> 00:13:08,373
+report again, and count who's passing.
+
+204
+00:13:08,823 --> 00:13:14,592
+Notice the name avg is used inside two
+functions. Each one is local to its own
+
+205
+00:13:14,592 --> 00:13:16,588
+frame, so they never clash.
+
+206
+00:13:17,738 --> 00:13:21,664
+Let's run it. Before the curve: Ana has a
+B, Ben an F, Cy an A.
+
+207
+00:13:22,114 --> 00:13:27,362
+After the curve, Ana moves up to an A, Ben
+reaches sixty eight, still an F, and Cy is
+
+208
+00:13:27,362 --> 00:13:31,436
+capped at one hundred. Two students were
+passing before the curve.
+
+209
+00:13:32,586 --> 00:13:36,320
+Your turn. Change the bonus to ten
+percent. Does Ben pass now?
+
+210
+00:13:36,770 --> 00:13:37,964
+Pause the video now.
+
+211
+00:13:38,414 --> 00:13:43,579
+Yes. His scores become seventy two,
+seventy seven and sixty four. The average
+
+212
+00:13:43,579 --> 00:13:44,921
+is seventy one: a C.
+
+213
+00:13:45,371 --> 00:13:50,512
+That's the end of Unit 3. Next, Unit 4:
+tuples, lists, dictionaries and sets.
+
+214
+00:13:51,662 --> 00:13:56,091
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+215
+00:13:56,091 --> 00:13:56,484
+lesson.
+
+216
+00:13:56,934 --> 00:13:57,766
+See you there.
+

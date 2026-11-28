@@ -1,0 +1,74 @@
+Functions, Scope, Call Stack, Docstrings, lambda, map & filter | College CS1 Unit 3
+
+Unit 3 of a first college course in computer science, in Python. It covers decomposition and abstraction, defining and calling functions with scope and the call stack, specifications and docstrings, functions as objects and lambda, modules and imports, and the higher-order functions map and filter. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. 
+
+Course: Intro College CS (CS1) · Unit 3: Functions and Abstraction · Complete
+Previous: CS1 Unit 2: Branching, Loops, Invariants, Approximation & Bisection Search
+Next: CS1 Unit 4 Part 1: Tuples, Lists, Aliasing and Comprehensions
+
+0:00 Introduction
+0:18 Decomposition and abstraction
+0:35 Abstraction
+0:52 Good functions
+1:13 Worked example: decomposing a grade calculator
+1:30 The work
+1:41 Step by step
+1:55 Result and tips
+2:05 Your turn
+2:18 Functions, scope and the call stack
+2:31 A new frame
+2:49 The call stack
+3:00 Your turn
+3:19 Worked example: tracing the call stack
+3:31 The work
+3:58 Result and tips
+4:08 Your turn
+4:23 Specifications and docstrings
+4:39 Docstrings
+4:53 Who is responsible
+5:19 Worked example: writing and testing a spec
+5:35 The work
+5:55 Result and tips
+6:07 Your turn
+6:21 Functions as objects; lambda
+6:36 Passing functions
+6:54 Sort keys
+7:14 Worked example: passing functions around
+7:33 Step by step
+7:45 Result and tips
+8:06 Modules and imports
+8:24 From ... import
+8:41 Useful modules
+9:05 Worked example: writing and importing your own module
+9:22 The work
+9:36 Step by step
+9:56 Result and tips
+10:08 Your turn
+10:21 Higher-order functions: map and filter
+10:36 Filter
+10:50 Replacing loops
+11:11 Worked example: a filter then map pipeline
+11:28 The work
+11:52 Result and tips
+12:07 Your turn
+12:19 Putting Unit 3 together: a gradebook with a curve
+12:32 The plan
+12:49 Curve and report
+13:00 Main
+13:17 Run it
+13:32 Your turn
+
+Intro College CS (CS1), the complete course (9 units, full syllabus):
+• Unit 1: Computation and Python
+• Unit 2: Control Flow
+▶ Unit 3: Functions and Abstraction  (you are here)
+• Unit 4: Data Structures in Python
+• Unit 5: Recursion
+• Unit 6: Testing, Debugging and Exceptions
+• Unit 7: Object-Oriented Programming
+• Unit 8: Algorithms and Complexity
+• Unit 9: Beyond CS1
+Follow the whole course in order in the "Intro College CS: CS1 in Python (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#python #computerscience #cs1

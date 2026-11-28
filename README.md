@@ -29,6 +29,7 @@ Each video folder holds `video.mp4` (1080p60 with a caption track), `captions.sr
 | ap-csp/exam/full | AP CSP Exam Prep: Create Performance Task, Written Response & Multiple Choice Review |
 | cs1/unit-1/full | Computation, Python Types, Variables, Strings & I/O · College CS1 Unit 1 |
 | cs1/unit-2/full | Branching, Loops, Invariants, Approximation & Bisection Search · College CS1 Unit 2 |
+| cs1/unit-3/full | Functions, Scope, Call Stack, Docstrings, lambda, map & filter · College CS1 Unit 3 |
 | intro-cs/unit-1/full | What Is a Computer? CPU, Memory, Storage & the Operating System · Intro to CS Unit 1 |
 | intro-cs/unit-2/full | Data and Binary: Bits, Hex, Text, Images, Sound & Compression · Intro to CS Unit 2 |
 | intro-cs/unit-3/full | Algorithms: Flowcharts, Linear & Binary Search, Selection Sort · Intro to CS Unit 3 |
