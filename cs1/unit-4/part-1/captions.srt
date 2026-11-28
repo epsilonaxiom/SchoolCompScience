@@ -1,0 +1,687 @@
+1
+00:00:00,000 --> 00:00:04,430
+Welcome to School Computer Science,
+Explained. This is CS1, Unit 4, part one.
+
+2
+00:00:04,430 --> 00:00:09,148
+We'll store data in tuples and lists, see
+how aliasing can surprise you, and build
+
+3
+00:00:09,148 --> 00:00:13,751
+lists in one line. After every lesson,
+we'll work through a full example step by
+
+4
+00:00:13,751 --> 00:00:17,088
+step, and we'll finish by putting the
+whole unit together.
+
+5
+00:00:18,261 --> 00:00:23,232
+Python has several ways to group values.
+Let's start with the simplest: the tuple.
+
+6
+00:00:24,382 --> 00:00:29,574
+A tuple is an ordered sequence of values
+in parentheses, like three, four. You
+
+7
+00:00:29,574 --> 00:00:32,104
+index and slice it just like a string.
+
+8
+00:00:33,254 --> 00:00:38,182
+Tuples are immutable. Once created, you
+can't change, add, or remove items.
+
+9
+00:00:39,332 --> 00:00:44,466
+Tuples are great for returning several
+values from a function. return q, r
+
+10
+00:00:44,466 --> 00:00:48,698
+returns a tuple, and the caller can unpack
+it into two names.
+
+11
+00:00:49,848 --> 00:00:55,178
+A tuple with one item needs a trailing
+comma: five comma, in parentheses. Without
+
+12
+00:00:55,178 --> 00:00:57,613
+the comma, it's just the number five.
+
+13
+00:00:58,763 --> 00:01:02,944
+Your turn. t equals two, four, six. What
+is t from one to the end?
+
+14
+00:01:03,394 --> 00:01:04,589
+Pause the video now.
+
+15
+00:01:05,039 --> 00:01:06,362
+The tuple four, six.
+
+16
+00:01:06,812 --> 00:01:09,798
+Next, let's work through a full example,
+step by step.
+
+17
+00:01:10,949 --> 00:01:15,656
+Let's write a function that returns two
+answers at once, and unpack them into two
+
+18
+00:01:15,656 --> 00:01:16,005
+names.
+
+19
+00:01:17,155 --> 00:01:22,069
+The problem: split a ten dollar bill, a
+thousand cents, between three people. How
+
+20
+00:01:22,069 --> 00:01:25,710
+much does each person get, and how many
+cents are left over?
+
+21
+00:01:26,860 --> 00:01:30,828
+Return both answers, separated by a comma.
+That builds a tuple.
+
+22
+00:01:31,278 --> 00:01:34,691
+The caller unpacks it: two names on the
+left, matched in order.
+
+23
+00:01:35,841 --> 00:01:39,318
+One thousand double slash three is three
+hundred thirty three.
+
+24
+00:01:39,768 --> 00:01:41,710
+One thousand percent three is one.
+
+25
+00:01:42,160 --> 00:01:46,938
+The function returns the tuple three
+thirty three, one. Unpacking puts three
+
+26
+00:01:46,938 --> 00:01:49,328
+thirty three in each, and one in left.
+
+27
+00:01:50,478 --> 00:01:54,552
+Each person gets three dollars thirty
+three, with one cent left over.
+
+28
+00:01:55,002 --> 00:01:59,853
+A tuple is the natural way to return a
+fixed group of values. And since it's
+
+29
+00:01:59,853 --> 00:02:02,661
+immutable, nobody can change it by
+accident.
+
+30
+00:02:03,811 --> 00:02:07,899
+Your turn. What are the types of five
+comma in parentheses, and five in
+
+31
+00:02:07,899 --> 00:02:08,590
+parentheses?
+
+32
+00:02:09,040 --> 00:02:10,234
+Pause the video now.
+
+33
+00:02:10,684 --> 00:02:15,186
+The first is a tuple. The second is just
+an int. The comma makes the tuple.
+
+34
+00:02:15,636 --> 00:02:17,129
+Next, lists and mutation.
+
+35
+00:02:18,279 --> 00:02:22,268
+Lists look like tuples, but with one big
+difference: you can change them.
+
+36
+00:02:23,418 --> 00:02:28,393
+A list goes in square brackets. Like
+strings and tuples, it supports indexing,
+
+37
+00:02:28,393 --> 00:02:29,477
+slicing, and len.
+
+38
+00:02:30,627 --> 00:02:36,209
+Lists are mutable. L at zero equals ten
+changes the first item in place. append
+
+39
+00:02:36,209 --> 00:02:39,459
+adds to the end, and pop removes from the
+end.
+
+40
+00:02:40,609 --> 00:02:45,601
+Other useful methods: insert, remove,
+sort, and reverse. These change the list
+
+41
+00:02:45,601 --> 00:02:47,137
+itself, and return None.
+
+42
+00:02:48,287 --> 00:02:53,609
+Be careful: sorted of L returns a new
+sorted list, but L dot sort changes L and
+
+43
+00:02:53,609 --> 00:02:54,687
+returns nothing.
+
+44
+00:02:55,837 --> 00:03:01,106
+Your turn. L equals three, one, two. x
+equals L dot sort. What are L and x?
+
+45
+00:03:01,556 --> 00:03:02,751
+Pause the video now.
+
+46
+00:03:03,201 --> 00:03:05,313
+L is one, two, three, and x is None.
+
+47
+00:03:05,763 --> 00:03:08,750
+Next, let's work through a full example,
+step by step.
+
+48
+00:03:09,899 --> 00:03:14,379
+Let's trace one list through five method
+calls, and track what each one returns.
+
+49
+00:03:15,529 --> 00:03:20,636
+The problem: start with four, one, three.
+Apply append, sort, pop, insert and
+
+50
+00:03:20,636 --> 00:03:22,825
+remove. What is L after each one?
+
+51
+00:03:23,975 --> 00:03:26,194
+Every one of these changes L in place.
+
+52
+00:03:26,644 --> 00:03:30,078
+Only pop returns something useful: the
+item it removed.
+
+53
+00:03:31,228 --> 00:03:35,920
+append two puts it at the end. sort puts
+everything in order: one, two, three,
+
+54
+00:03:35,920 --> 00:03:36,220
+four.
+
+55
+00:03:36,670 --> 00:03:40,276
+pop removes the last item, four, and
+returns it into x.
+
+56
+00:03:40,726 --> 00:03:45,966
+insert at index zero puts nine at the
+front. remove three deletes the value
+
+57
+00:03:45,966 --> 00:03:47,574
+three, not index three.
+
+58
+00:03:48,724 --> 00:03:50,644
+It prints nine, one, two, and four.
+
+59
+00:03:51,094 --> 00:03:56,281
+remove takes a value. pop and insert take
+an index. Mixing them up is one of the
+
+60
+00:03:56,281 --> 00:03:57,707
+most common list bugs.
+
+61
+00:03:58,857 --> 00:04:03,828
+Your turn. M equals three, one, two. N
+equals sorted of M. What are M and N?
+
+62
+00:04:04,278 --> 00:04:05,472
+Pause the video now.
+
+63
+00:04:05,922 --> 00:04:09,656
+M is still three, one, two. N is a new
+list: one, two, three.
+
+64
+00:04:10,106 --> 00:04:11,172
+Next, aliasing.
+
+65
+00:04:12,323 --> 00:04:14,862
+Here's one of the most surprising things
+in Python.
+
+66
+00:04:16,012 --> 00:04:21,309
+Assigning a list to a new name doesn't
+copy it. a equals one, two, then b equals
+
+67
+00:04:21,309 --> 00:04:25,548
+a. Now a and b are two names for the same
+list. That's aliasing.
+
+68
+00:04:26,698 --> 00:04:31,425
+So changing the list through b also
+changes what you see through a. b dot
+
+69
+00:04:31,425 --> 00:04:33,951
+append three, and a is one, two, three.
+
+70
+00:04:35,101 --> 00:04:40,937
+To make a real copy, clone it: b equals a,
+colon, in square brackets, or list of a.
+
+71
+00:04:40,937 --> 00:04:43,186
+Now changes to b don't affect a.
+
+72
+00:04:44,336 --> 00:04:49,373
+Aliasing matters most when you pass a list
+to a function. The function can change the
+
+73
+00:04:49,373 --> 00:04:50,203
+caller's list.
+
+74
+00:04:51,353 --> 00:04:56,601
+Your turn. a equals one, two. b equals a.
+b at zero equals nine. What is a?
+
+75
+00:04:57,051 --> 00:04:58,246
+Pause the video now.
+
+76
+00:04:58,696 --> 00:05:00,701
+Nine, two. a and b are the same list.
+
+77
+00:05:01,151 --> 00:05:04,138
+Next, let's work through a full example,
+step by step.
+
+78
+00:05:05,287 --> 00:05:10,293
+Let's find a bug where a function quietly
+changes the caller's list, and fix it with
+
+79
+00:05:10,293 --> 00:05:10,770
+a clone.
+
+80
+00:05:11,920 --> 00:05:17,196
+The problem: add bonus should return a new
+list with a bonus score of one hundred
+
+81
+00:05:17,196 --> 00:05:21,626
+added. But after calling it, the original
+list has changed too. Why?
+
+82
+00:05:22,776 --> 00:05:26,744
+The parameter scores is an alias: another
+name for the caller's list.
+
+83
+00:05:27,194 --> 00:05:31,674
+The fix: clone it first, with scores colon
+in brackets, and change the clone.
+
+84
+00:05:32,824 --> 00:05:38,345
+In the buggy version, scores and mine are
+the same list. append changes it, so mine
+
+85
+00:05:38,345 --> 00:05:40,739
+becomes eighty, ninety, one hundred.
+
+86
+00:05:41,189 --> 00:05:46,266
+In the fixed version, result is a separate
+copy. append changes only result.
+
+87
+00:05:46,716 --> 00:05:50,514
+mine stays eighty, ninety. new is eighty,
+ninety, one hundred.
+
+88
+00:05:51,664 --> 00:05:54,117
+Cloning fixed it. The caller's list is
+safe.
+
+89
+00:05:54,567 --> 00:05:58,982
+Rule of thumb: if a function shouldn't
+change its argument, copy the list before
+
+90
+00:05:58,982 --> 00:05:59,644
+changing it.
+
+91
+00:06:00,794 --> 00:06:06,047
+Your turn. a equals one, two. b equals a
+colon, in brackets. b dot append three.
+
+92
+00:06:06,047 --> 00:06:06,704
+What is a?
+
+93
+00:06:07,154 --> 00:06:08,348
+Pause the video now.
+
+94
+00:06:08,798 --> 00:06:11,230
+One, two. b is a clone, so a doesn't
+change.
+
+95
+00:06:11,680 --> 00:06:13,259
+Next, list comprehensions.
+
+96
+00:06:14,409 --> 00:06:17,097
+Python has a short way to build a list
+from a loop.
+
+97
+00:06:18,247 --> 00:06:24,352
+A list comprehension puts an expression
+and a for clause inside square brackets. x
+
+98
+00:06:24,352 --> 00:06:29,191
+times x for x in range five gives zero,
+one, four, nine, sixteen.
+
+99
+00:06:30,341 --> 00:06:36,142
+Add an if clause to filter. x for x in
+nums if x greater than zero keeps only the
+
+100
+00:06:36,142 --> 00:06:37,360
+positive numbers.
+
+101
+00:06:38,510 --> 00:06:43,277
+A comprehension replaces three or four
+lines with one, and reads almost like
+
+102
+00:06:43,277 --> 00:06:43,779
+English.
+
+103
+00:06:44,929 --> 00:06:49,878
+Keep them simple. If a comprehension gets
+hard to read, use a normal loop instead.
+
+104
+00:06:51,028 --> 00:06:55,807
+Your turn. What does this build? w dot
+upper for w in the list hi, yo.
+
+105
+00:06:56,257 --> 00:06:57,452
+Pause the video now.
+
+106
+00:06:57,902 --> 00:06:59,971
+The list H I, Y O, in capitals.
+
+107
+00:07:00,421 --> 00:07:03,408
+Next, let's work through a full example,
+step by step.
+
+108
+00:07:04,558 --> 00:07:09,064
+Let's rewrite two loops as one-line
+comprehensions, and check they give the
+
+109
+00:07:09,064 --> 00:07:09,785
+same result.
+
+110
+00:07:10,935 --> 00:07:15,458
+The problem: from a list of words, keep
+those longer than three letters, in
+
+111
+00:07:15,458 --> 00:07:19,319
+lowercase. Then build the squares of the
+even numbers below ten.
+
+112
+00:07:20,469 --> 00:07:23,199
+The pattern is: expression, for clause, if
+clause.
+
+113
+00:07:23,649 --> 00:07:26,657
+The expression goes first, even though
+it's applied last.
+
+114
+00:07:27,807 --> 00:07:33,062
+apple has five letters: kept. Kiwi has
+four: kept, as kiwi. banana: kept. fig has
+
+115
+00:07:33,062 --> 00:07:35,722
+three: not longer than three, so dropped.
+
+116
+00:07:36,172 --> 00:07:41,710
+For the squares: zero, two, four, six and
+eight pass the if. Their squares are zero,
+
+117
+00:07:41,710 --> 00:07:44,215
+four, sixteen, thirty six, sixty four.
+
+118
+00:07:45,365 --> 00:07:50,975
+long is apple, kiwi, banana. sq is zero,
+four, sixteen, thirty six, sixty four.
+
+119
+00:07:51,425 --> 00:07:56,737
+Each comprehension replaces four lines: an
+empty list, a loop, an if, and an append.
+
+120
+00:07:57,887 --> 00:08:02,538
+Your turn. What is len of w, for w in a, b
+b, c c c?
+
+121
+00:08:02,988 --> 00:08:04,183
+Pause the video now.
+
+122
+00:08:04,633 --> 00:08:05,721
+One, two, three.
+
+123
+00:08:06,171 --> 00:08:07,877
+Next, let's put Part 1 together.
+
+124
+00:08:09,027 --> 00:08:13,464
+You've learned tuples, lists and their
+methods, aliasing and cloning, and list
+
+125
+00:08:13,464 --> 00:08:14,318
+comprehensions.
+
+126
+00:08:14,768 --> 00:08:17,626
+Now let's build a playlist tool that uses
+all four.
+
+127
+00:08:18,776 --> 00:08:22,936
+Here's the plan. Each song is a tuple: a
+title and a length in seconds.
+
+128
+00:08:23,386 --> 00:08:28,245
+We'll total the time, find the long songs,
+and make a party mix, without touching the
+
+129
+00:08:28,245 --> 00:08:29,274
+original playlist.
+
+130
+00:08:30,424 --> 00:08:34,264
+Part one: mm ss returns a tuple of minutes
+and seconds.
+
+131
+00:08:34,714 --> 00:08:39,386
+The comprehension unpacks each song tuple,
+and keeps just the seconds for sum.
+
+132
+00:08:40,536 --> 00:08:45,418
+Part two: a comprehension with an if keeps
+the titles of songs over two hundred
+
+133
+00:08:45,418 --> 00:08:45,912
+seconds.
+
+134
+00:08:47,062 --> 00:08:51,950
+Part three: clone the list first. Then
+sort the clone, longest first, using a
+
+135
+00:08:51,950 --> 00:08:54,806
+lambda as the key, and pop the shortest
+song.
+
+136
+00:08:55,256 --> 00:08:58,670
+Because party is a clone, songs keeps its
+original order.
+
+137
+00:08:59,820 --> 00:09:04,696
+Let's run it. Four songs, fifteen minutes
+thirty six seconds. Drift and Glow are
+
+138
+00:09:04,696 --> 00:09:05,793
+over three twenty.
+
+139
+00:09:06,243 --> 00:09:11,000
+The party mix is Glow, Drift, Echo. And
+the original playlist is untouched.
+
+140
+00:09:12,150 --> 00:09:17,188
+Your turn. If part three said party equals
+songs, with no clone, what would original
+
+141
+00:09:17,188 --> 00:09:17,548
+print?
+
+142
+00:09:17,998 --> 00:09:19,192
+Pause the video now.
+
+143
+00:09:19,642 --> 00:09:24,528
+Glow, Drift, Echo. party would be an
+alias, so sorting and popping would change
+
+144
+00:09:24,528 --> 00:09:25,146
+songs too.
+
+145
+00:09:25,596 --> 00:09:28,732
+That's Part 1. Next, Part 2: dictionaries
+and sets.
+
+146
+00:09:29,882 --> 00:09:34,311
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+147
+00:09:34,311 --> 00:09:34,704
+lesson.
+
+148
+00:09:35,154 --> 00:09:35,986
+See you there.
+

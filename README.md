@@ -30,6 +30,7 @@ Each video folder holds `video.mp4` (1080p60 with a caption track), `captions.sr
 | cs1/unit-1/full | Computation, Python Types, Variables, Strings & I/O · College CS1 Unit 1 |
 | cs1/unit-2/full | Branching, Loops, Invariants, Approximation & Bisection Search · College CS1 Unit 2 |
 | cs1/unit-3/full | Functions, Scope, Call Stack, Docstrings, lambda, map & filter · College CS1 Unit 3 |
+| cs1/unit-4/part-1 | Python Tuples, Lists & Mutation, Aliasing & Cloning, List Comprehensions · College CS1 Unit 4 Part 1 |
 | intro-cs/unit-1/full | What Is a Computer? CPU, Memory, Storage & the Operating System · Intro to CS Unit 1 |
 | intro-cs/unit-2/full | Data and Binary: Bits, Hex, Text, Images, Sound & Compression · Intro to CS Unit 2 |
 | intro-cs/unit-3/full | Algorithms: Flowcharts, Linear & Binary Search, Selection Sort · Intro to CS Unit 3 |

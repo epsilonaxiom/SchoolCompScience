@@ -1,0 +1,57 @@
+Python Tuples, Lists & Mutation, Aliasing & Cloning, List Comprehensions | College CS1 Unit 4 Part 1
+
+Unit 4, part 1 of 2, of a first college course in computer science, in Python. It covers tuples and unpacking, lists and mutation (append, pop, sort vs sorted), aliasing and cloning, and list comprehensions. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. This unit is split into 2 videos.
+
+Course: Intro College CS (CS1) · Unit 4: Data Structures in Python · Part 1 of 2
+Previous: CS1 Unit 3: Functions, Scope, Call Stack, Docstrings, lambda, map & filter
+Next: CS1 Unit 4 Part 2: Dictionaries, Sets and Choosing a Structure
+
+0:00 Introduction
+0:18 Tuples
+0:33 Immutable
+0:49 One-item tuples
+1:10 Worked example: returning two values with a tuple
+1:26 The work
+1:50 Result and tips
+2:03 Your turn
+2:18 Lists and mutation
+2:30 Changing a list
+2:48 Sorted vs sort
+3:09 Worked example: tracing list mutations
+3:23 The work
+3:48 Result and tips
+3:58 Your turn
+4:12 Aliasing and cloning
+4:26 Changes show everywhere
+4:44 Lists in functions
+5:05 Worked example: the aliasing bug in a function
+5:22 The work
+5:32 Step by step
+5:51 Result and tips
+6:14 List comprehensions
+6:30 Filtering
+6:44 Keep it readable
+7:04 Worked example: loops into comprehensions
+7:20 The work
+7:45 Result and tips
+7:57 Your turn
+8:09 Putting Part 1 together: a playlist tool
+8:30 Songs and total time
+8:40 Long songs
+8:59 Run it
+9:12 Your turn
+
+Intro College CS (CS1), the complete course (9 units, full syllabus):
+• Unit 1: Computation and Python
+• Unit 2: Control Flow
+• Unit 3: Functions and Abstraction
+▶ Unit 4: Data Structures in Python  (you are here)
+• Unit 5: Recursion
+• Unit 6: Testing, Debugging and Exceptions
+• Unit 7: Object-Oriented Programming
+• Unit 8: Algorithms and Complexity
+• Unit 9: Beyond CS1
+Follow the whole course in order in the "Intro College CS: CS1 in Python (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#python #computerscience #cs1
