@@ -1,0 +1,652 @@
+1
+00:00:00,000 --> 00:00:03,777
+Welcome to School Computer Science,
+Explained. This is AP Computer Science
+
+2
+00:00:03,777 --> 00:00:07,757
+Principles, Big Idea 3, part five. We'll
+see when a good-enough answer beats a
+
+3
+00:00:07,757 --> 00:00:12,044
+perfect one, discover problems no computer
+can solve, and tour the AP exam reference
+
+4
+00:00:12,044 --> 00:00:16,025
+sheet. After every lesson, we'll work
+through a full example step by step, and
+
+5
+00:00:16,025 --> 00:00:18,475
+we'll finish by putting the whole unit
+together.
+
+6
+00:00:19,648 --> 00:00:24,341
+Some problems would take an unreasonable
+amount of time to solve perfectly.
+
+7
+00:00:24,791 --> 00:00:27,223
+So we settle for a good answer, found
+quickly.
+
+8
+00:00:28,373 --> 00:00:33,269
+A heuristic is an approach that finds a
+solution that's good enough, when finding
+
+9
+00:00:33,269 --> 00:00:35,264
+the best solution is impractical.
+
+10
+00:00:35,714 --> 00:00:37,677
+It trades a perfect answer for speed.
+
+11
+00:00:38,827 --> 00:00:44,194
+Think of a delivery driver visiting twenty
+cities. Checking every possible route is
+
+12
+00:00:44,194 --> 00:00:45,035
+unreasonable.
+
+13
+00:00:45,485 --> 00:00:49,602
+A heuristic: always drive to the nearest
+city you haven't visited yet.
+
+14
+00:00:50,752 --> 00:00:54,699
+That nearest neighbor rule runs fast, and
+usually gives a short route.
+
+15
+00:00:55,149 --> 00:00:59,159
+It isn't guaranteed to be the shortest,
+but it's close enough to be useful.
+
+16
+00:01:00,309 --> 00:01:04,256
+Heuristics are everywhere: in map apps,
+game AI, and scheduling.
+
+17
+00:01:04,706 --> 00:01:09,558
+On the exam, choose a heuristic when an
+exact solution would take unreasonable
+
+18
+00:01:09,558 --> 00:01:09,869
+time.
+
+19
+00:01:11,019 --> 00:01:14,773
+Your turn. Is a heuristic guaranteed to
+find the best solution?
+
+20
+00:01:15,223 --> 00:01:16,418
+Pause the video now.
+
+21
+00:01:16,868 --> 00:01:21,701
+No. It finds a good enough solution in
+reasonable time, but not always the best
+
+22
+00:01:21,701 --> 00:01:21,945
+one.
+
+23
+00:01:22,395 --> 00:01:25,382
+Next, let's work through a full example,
+step by step.
+
+24
+00:01:26,532 --> 00:01:31,326
+Let's try a fast heuristic on a packing
+problem, and see how close it gets to the
+
+25
+00:01:31,326 --> 00:01:32,036
+best answer.
+
+26
+00:01:33,186 --> 00:01:38,236
+The problem: a backpack holds ten
+kilograms. Item A weighs six and is worth
+
+27
+00:01:38,236 --> 00:01:42,679
+thirty points. Items B and C each weigh
+five and are worth twenty.
+
+28
+00:01:43,129 --> 00:01:44,964
+Pick items to get the most points.
+
+29
+00:01:46,114 --> 00:01:51,074
+The heuristic: always take the most
+valuable item that still fits. It's fast:
+
+30
+00:01:51,074 --> 00:01:52,813
+one pass through the items.
+
+31
+00:01:53,263 --> 00:01:57,977
+The exact method checks every subset of
+items. That's two to the n subsets.
+
+32
+00:01:59,127 --> 00:02:03,650
+Greedy takes A first: six kilograms,
+thirty points. Four kilograms left.
+
+33
+00:02:04,100 --> 00:02:08,772
+B weighs five: doesn't fit. C weighs five:
+doesn't fit either. Total: thirty.
+
+34
+00:02:09,222 --> 00:02:13,766
+Checking every subset finds B plus C: ten
+kilograms, forty points.
+
+35
+00:02:14,916 --> 00:02:18,841
+The heuristic got thirty. The best is
+forty. Good, but not the best.
+
+36
+00:02:19,291 --> 00:02:24,067
+With three items, checking all eight
+subsets is easy. With a hundred items,
+
+37
+00:02:24,067 --> 00:02:27,761
+it's impossible in reasonable time, so the
+heuristic wins.
+
+38
+00:02:28,911 --> 00:02:33,327
+Your turn. With thirty items, how many
+subsets would the exact method check?
+
+39
+00:02:33,777 --> 00:02:34,971
+Pause the video now.
+
+40
+00:02:35,421 --> 00:02:39,112
+Two to the thirty: about a billion. That's
+why we use a heuristic.
+
+41
+00:02:39,562 --> 00:02:41,269
+Next, undecidable problems.
+
+42
+00:02:42,419 --> 00:02:46,280
+Can every problem be solved by a computer,
+if we're patient enough?
+
+43
+00:02:46,730 --> 00:02:47,925
+Surprisingly, no.
+
+44
+00:02:49,075 --> 00:02:53,448
+A decision problem has a yes or no answer,
+like: is this number even?
+
+45
+00:02:53,898 --> 00:02:58,709
+A decidable problem has an algorithm that
+gives the correct answer for every
+
+46
+00:02:58,709 --> 00:02:59,658
+possible input.
+
+47
+00:03:00,808 --> 00:03:06,092
+An undecidable problem has no algorithm
+that can always give a correct yes or no
+
+48
+00:03:06,092 --> 00:03:07,678
+answer, for every input.
+
+49
+00:03:08,128 --> 00:03:10,986
+Not a slow algorithm. No algorithm at all.
+
+50
+00:03:12,136 --> 00:03:17,570
+The famous example is the halting problem:
+given any program and its input, will the
+
+51
+00:03:17,570 --> 00:03:20,158
+program eventually stop, or run forever?
+
+52
+00:03:20,608 --> 00:03:26,546
+Alan Turing proved in 1936 that no
+algorithm can answer this correctly for
+
+53
+00:03:26,546 --> 00:03:27,669
+every program.
+
+54
+00:03:28,819 --> 00:03:32,680
+An undecidable problem may still be
+solvable for some inputs.
+
+55
+00:03:33,130 --> 00:03:37,098
+It's just impossible to write one
+algorithm that works for all of them.
+
+56
+00:03:38,248 --> 00:03:42,280
+Your turn. Is is this number even?
+decidable or undecidable?
+
+57
+00:03:42,730 --> 00:03:43,925
+Pause the video now.
+
+58
+00:03:44,375 --> 00:03:50,071
+Decidable. n MOD two equals zero answers
+it correctly for every whole number.
+
+59
+00:03:50,521 --> 00:03:53,508
+Next, let's work through a full example,
+step by step.
+
+60
+00:03:54,657 --> 00:04:00,019
+The halting problem says no algorithm can
+decide this for every program. But for one
+
+61
+00:04:00,019 --> 00:04:02,700
+small program, we can often reason it out.
+
+62
+00:04:03,850 --> 00:04:07,199
+The problem: does this loop ever stop?
+Trace it and decide.
+
+63
+00:04:08,349 --> 00:04:12,701
+Each pass adds two to x. The loop stops
+when x is greater than ten.
+
+64
+00:04:13,151 --> 00:04:15,988
+x keeps growing, so it must pass ten
+eventually.
+
+65
+00:04:17,138 --> 00:04:19,485
+x goes one, three, five, seven, nine.
+
+66
+00:04:19,935 --> 00:04:25,137
+Then eleven. Eleven is greater than ten,
+so the loop stops after five passes, and
+
+67
+00:04:25,137 --> 00:04:26,164
+displays eleven.
+
+68
+00:04:27,314 --> 00:04:29,085
+It stops, and displays eleven.
+
+69
+00:04:29,535 --> 00:04:34,808
+Undecidable doesn't mean we can't answer
+any case. It means no single algorithm
+
+70
+00:04:34,808 --> 00:04:37,812
+answers correctly for every possible
+program.
+
+71
+00:04:38,962 --> 00:04:43,762
+Your turn. Change the condition to REPEAT
+UNTIL x equals ten. Does it stop?
+
+72
+00:04:44,212 --> 00:04:45,407
+Pause the video now.
+
+73
+00:04:45,857 --> 00:04:51,190
+No. x is always odd: one, three, five and
+so on. It skips ten and runs forever.
+
+74
+00:04:51,640 --> 00:04:53,710
+Next, the AP exam reference sheet.
+
+75
+00:04:54,860 --> 00:04:59,127
+On the AP exam, you get a reference sheet
+with all the pseudocode you need.
+
+76
+00:04:59,577 --> 00:05:02,371
+Knowing it well saves time and prevents
+mistakes.
+
+77
+00:05:03,521 --> 00:05:07,665
+Assignment and display: a arrow
+expression, DISPLAY of expression, and
+
+78
+00:05:07,665 --> 00:05:10,092
+INPUT, which returns what the user types.
+
+79
+00:05:11,242 --> 00:05:16,241
+Math and logic: plus, minus, times,
+divide, MOD, and the comparisons, plus
+
+80
+00:05:16,241 --> 00:05:17,322
+NOT, AND and OR.
+
+81
+00:05:17,772 --> 00:05:22,444
+RANDOM a comma b returns a random whole
+number from a to b, inclusive.
+
+82
+00:05:23,594 --> 00:05:28,522
+Control: IF and ELSE, REPEAT n TIMES,
+REPEAT UNTIL, and FOR EACH item IN list.
+
+83
+00:05:28,972 --> 00:05:32,236
+Procedures: PROCEDURE name with
+parameters, and RETURN.
+
+84
+00:05:33,386 --> 00:05:38,423
+Lists: square brackets, list bracket i,
+INSERT, APPEND, REMOVE and LENGTH. And
+
+85
+00:05:38,423 --> 00:05:40,554
+remember: the first index is one.
+
+86
+00:05:41,004 --> 00:05:46,342
+The sheet also shows robot commands: MOVE
+FORWARD, ROTATE LEFT, ROTATE RIGHT, and
+
+87
+00:05:46,342 --> 00:05:46,935
+CAN MOVE.
+
+88
+00:05:48,085 --> 00:05:53,096
+The same commands appear in both text and
+block form. Practice reading both, so
+
+89
+00:05:53,096 --> 00:05:55,253
+nothing surprises you on test day.
+
+90
+00:05:56,403 --> 00:06:02,156
+Your turn. A robot faces right. It runs
+ROTATE LEFT twice. Which way does it face
+
+91
+00:06:02,156 --> 00:06:02,440
+now?
+
+92
+00:06:02,890 --> 00:06:04,085
+Pause the video now.
+
+93
+00:06:04,535 --> 00:06:09,686
+Each ROTATE LEFT turns ninety degrees
+counterclockwise. Right, then up, then
+
+94
+00:06:09,686 --> 00:06:11,041
+left. It faces left.
+
+95
+00:06:11,491 --> 00:06:14,478
+Next, let's work through a full example,
+step by step.
+
+96
+00:06:15,628 --> 00:06:19,925
+Let's trace the list commands from the
+reference sheet, the ones students mix up
+
+97
+00:06:19,925 --> 00:06:20,193
+most.
+
+98
+00:06:21,343 --> 00:06:26,256
+The problem: start with the list ten,
+twenty, thirty. Run APPEND, INSERT and
+
+99
+00:06:26,256 --> 00:06:30,005
+REMOVE, then display the length and the
+item at index two.
+
+100
+00:06:31,155 --> 00:06:36,002
+APPEND adds to the end. INSERT puts a
+value at an index and shifts the rest
+
+101
+00:06:36,002 --> 00:06:39,816
+right. REMOVE deletes at an index and
+shifts the rest left.
+
+102
+00:06:40,266 --> 00:06:41,567
+Indexes start at one.
+
+103
+00:06:42,717 --> 00:06:45,128
+APPEND forty: ten, twenty, thirty, forty.
+
+104
+00:06:45,578 --> 00:06:49,823
+INSERT at index two, fifteen: ten,
+fifteen, twenty, thirty, forty.
+
+105
+00:06:50,273 --> 00:06:54,412
+REMOVE index one: the ten goes. Fifteen,
+twenty, thirty, forty.
+
+106
+00:06:55,562 --> 00:06:58,677
+The length is four, and the item at index
+two is twenty.
+
+107
+00:06:59,127 --> 00:07:04,355
+Write the list out after every command.
+It's the surest way to avoid an off by one
+
+108
+00:07:04,355 --> 00:07:04,865
+mistake.
+
+109
+00:07:06,015 --> 00:07:11,330
+Your turn. A robot faces up. It runs
+ROTATE RIGHT three times. Which way does
+
+110
+00:07:11,330 --> 00:07:11,882
+it face?
+
+111
+00:07:12,332 --> 00:07:13,527
+Pause the video now.
+
+112
+00:07:13,977 --> 00:07:16,281
+Left. Up, then right, then down, then
+left.
+
+113
+00:07:16,731 --> 00:07:18,587
+Next, let's put Part 5 together.
+
+114
+00:07:19,737 --> 00:07:23,663
+You've learned about heuristics,
+undecidable problems, and the exam
+
+115
+00:07:23,663 --> 00:07:24,601
+reference sheet.
+
+116
+00:07:25,051 --> 00:07:29,877
+Now let's write a delivery route planner
+that uses a heuristic, and prove that it
+
+117
+00:07:29,877 --> 00:07:30,235
+stops.
+
+118
+00:07:31,385 --> 00:07:36,455
+Here's the plan. A driver starts at zero
+on a straight road, with stops at four,
+
+119
+00:07:36,455 --> 00:07:37,913
+minus five, and twelve.
+
+120
+00:07:38,363 --> 00:07:42,160
+The heuristic: always drive to the nearest
+stop not yet visited.
+
+121
+00:07:43,310 --> 00:07:47,962
+Part one: the stops, and a procedure for
+the distance between two spots on the
+
+122
+00:07:47,962 --> 00:07:48,260
+road.
+
+123
+00:07:48,710 --> 00:07:52,699
+It always returns a positive distance,
+whichever spot is bigger.
+
+124
+00:07:53,849 --> 00:07:58,500
+Part two: nearest checks every stop, and
+returns the index of the closest one.
+
+125
+00:07:58,950 --> 00:08:01,403
+It uses only commands from the reference
+sheet.
+
+126
+00:08:02,553 --> 00:08:06,862
+Part three: drive to the nearest stop, add
+the distance, and remove that stop.
+
+127
+00:08:07,312 --> 00:08:12,470
+Does this loop stop? Yes. Every pass
+removes one stop, so after three passes
+
+128
+00:08:12,470 --> 00:08:15,931
+the list is empty. For this program, we
+can decide.
+
+129
+00:08:17,081 --> 00:08:21,915
+Let's run it. The driver goes to four,
+then twelve, then all the way back to
+
+130
+00:08:21,915 --> 00:08:24,014
+minus five. Twenty nine in total.
+
+131
+00:08:24,464 --> 00:08:29,274
+But going to minus five first, then four,
+then twelve is only twenty two. The
+
+132
+00:08:29,274 --> 00:08:34,584
+heuristic was fast, but not the best. With
+three stops we can check every order. With
+
+133
+00:08:34,584 --> 00:08:35,771
+fifty, we couldn't.
+
+134
+00:08:36,921 --> 00:08:42,062
+Your turn. With stops two, minus three and
+nine, what total does the program display?
+
+135
+00:08:42,512 --> 00:08:43,707
+Pause the video now.
+
+136
+00:08:44,157 --> 00:08:48,381
+Nineteen. Two, then minus three, then
+nine: two plus five plus twelve.
+
+137
+00:08:48,831 --> 00:08:54,442
+That's the end of Big Idea 3. Next, Big
+Idea 4: computer systems and networks.
+
+138
+00:08:55,592 --> 00:09:00,021
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+139
+00:09:00,021 --> 00:09:00,413
+lesson.
+
+140
+00:09:00,863 --> 00:09:01,695
+See you there.
+

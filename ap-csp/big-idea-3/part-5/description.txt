@@ -1,0 +1,53 @@
+AP CSP Big Idea 3 Part 5: Heuristics, Undecidable Problems & the AP Reference Sheet
+
+AP CSP Big Idea 3, Algorithms and Programming, part 5 of 5. This video covers heuristics and when an approximate answer is good enough, undecidable problems and the halting problem, and a tour of the AP exam reference sheet. Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Big Idea 3 is the largest part of the AP exam, so it's split into 5 videos.
+
+Course: AP Computer Science Principles · Big Idea 3: Algorithms and Programming · Part 5 of 5
+Previous: AP CSP Big Idea 3 Part 4: APIs, RANDOM, Simulations and Efficiency
+Next: AP CSP Big Idea 4: Computer Systems and Networks
+
+0:00 Introduction
+0:19 Heuristics
+0:38 The traveling driver
+0:50 Nearest neighbor
+1:11 Your turn
+1:26 Worked example: a greedy backpack heuristic
+1:46 The work
+1:59 Step by step
+2:14 Result and tips
+2:28 Your turn
+2:42 Undecidable problems
+3:00 Undecidable problems
+3:12 The halting problem
+3:28 Some inputs vs all inputs
+3:54 Worked example: does this loop stop?
+4:08 The work
+4:27 Result and tips
+4:38 Your turn
+4:54 The AP exam reference sheet
+5:11 Operators and RANDOM
+5:23 Control and procedures
+5:48 Text and block forms
+6:15 Worked example: list commands from the reference sheet
+6:31 The work
+6:42 Step by step
+6:55 Result and tips
+7:06 Your turn
+7:19 Putting Part 5 together: a delivery route planner
+7:31 The plan
+7:43 Data and dist
+7:53 Nearest
+8:17 Run it
+8:36 Your turn
+
+AP Computer Science Principles, the complete course (6 units, full syllabus):
+• Big Idea 1: Creative Development
+• Big Idea 2: Data
+▶ Big Idea 3: Algorithms and Programming  (you are here)
+• Big Idea 4: Computer Systems and Networks
+• Big Idea 5: Impact of Computing
+• Exam Prep: Create Task and Multiple Choice
+Follow the whole course in order in the "AP Computer Science Principles (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#apcsp #computerscience #apexam
