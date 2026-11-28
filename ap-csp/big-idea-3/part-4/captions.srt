@@ -1,693 +1,899 @@
 1
-00:00:00,000 --> 00:00:05,312
+00:00:00,000 --> 00:00:04,161
 Welcome to School Computer Science,
 Explained. This is AP Computer Science
 
 2
-00:00:05,312 --> 00:00:11,271
+00:00:04,161 --> 00:00:08,602
 Principles, Big Idea 3, part four. We'll
-use libraries and randomness, and discover
+use libraries and random values, build
 
 3
-00:00:11,271 --> 00:00:13,568
-what computers can and can't do.
+00:00:08,602 --> 00:00:12,819
+simulations, and measure how fast
+algorithms are. After every lesson, we'll
 
 4
-00:00:14,741 --> 00:00:16,960
-Programmers rarely start from nothing.
+00:00:12,819 --> 00:00:17,542
+work through a full example step by step,
+and we'll finish by putting the whole unit
 
 5
-00:00:17,410 --> 00:00:20,994
+00:00:17,542 --> 00:00:18,048
+together.
+
+6
+00:00:19,221 --> 00:00:21,290
+Programmers rarely start from nothing.
+
+7
+00:00:21,740 --> 00:00:25,068
 They build on code that other people
 already wrote and tested.
 
-6
-00:00:22,144 --> 00:00:26,884
+8
+00:00:26,218 --> 00:00:30,694
 A software library is a collection of
 procedures you can use in your own
 
-7
-00:00:26,884 --> 00:00:27,477
+9
+00:00:30,694 --> 00:00:31,253
 programs.
 
-8
-00:00:27,927 --> 00:00:32,023
+10
+00:00:31,703 --> 00:00:35,458
 There are libraries for math, graphics,
 sound, maps, and much more.
 
-9
-00:00:33,173 --> 00:00:39,544
+11
+00:00:36,608 --> 00:00:42,504
 An API, an application program interface,
 is the documentation that explains how to
 
-10
-00:00:39,544 --> 00:00:40,618
+12
+00:00:42,504 --> 00:00:43,498
 use a library.
 
-11
-00:00:41,068 --> 00:00:45,567
+13
+00:00:43,948 --> 00:00:48,140
 It lists each procedure's name, its
 parameters, what it does, and what it
 
-12
-00:00:45,567 --> 00:00:46,060
+14
+00:00:48,140 --> 00:00:48,599
 returns.
 
-13
-00:00:47,210 --> 00:00:53,893
+15
+00:00:49,749 --> 00:00:56,026
 For example, an API might say: drawCircle,
 x comma y comma radius, draws a circle
 
-14
-00:00:53,893 --> 00:00:55,296
+16
+00:00:56,026 --> 00:00:57,344
 centered at x, y.
 
-15
-00:00:55,746 --> 00:00:58,626
+17
+00:00:57,794 --> 00:01:00,375
 You can use it correctly just from that
 description.
 
-16
-00:00:59,776 --> 00:01:05,102
+18
+00:01:01,525 --> 00:01:06,530
 Libraries save time, and because they're
 widely used and tested, they're often more
 
-17
-00:01:05,102 --> 00:01:07,925
+19
+00:01:06,530 --> 00:01:09,184
 reliable than code you'd write from
 scratch.
 
-18
-00:01:08,375 --> 00:01:11,319
+20
+00:01:09,634 --> 00:01:12,492
 This is procedural abstraction on a large
 scale.
 
-19
-00:01:12,469 --> 00:01:17,541
+21
+00:01:13,642 --> 00:01:18,285
 On the exam, read the description of a
 procedure carefully: what each parameter
 
-20
-00:01:17,541 --> 00:01:19,274
+22
+00:01:18,285 --> 00:01:19,872
 means, and what comes back.
 
-21
-00:01:20,424 --> 00:01:25,842
+23
+00:01:21,022 --> 00:01:26,089
 Your turn. A library has a procedure,
 round, x, that returns x rounded to the
 
-22
-00:01:25,842 --> 00:01:30,344
+24
+00:01:26,089 --> 00:01:30,302
 nearest whole number. What does round of
 seven point six return?
 
-23
-00:01:30,794 --> 00:01:32,074
+25
+00:01:30,752 --> 00:01:31,946
 Pause the video now.
 
-24
-00:01:32,524 --> 00:01:36,542
+26
+00:01:32,396 --> 00:01:36,196
 Eight. You know that from the
 documentation alone, without seeing the
 
-25
-00:01:36,542 --> 00:01:36,834
+27
+00:01:36,196 --> 00:01:36,471
 code.
 
-26
-00:01:37,284 --> 00:01:39,502
-Next, we'll generate random values.
+28
+00:01:36,921 --> 00:01:39,908
+Next, let's work through a full example,
+step by step.
 
-27
-00:01:40,653 --> 00:01:44,834
+29
+00:01:41,058 --> 00:01:46,114
+Let's use a math library we've never seen
+the code for, just by reading its API.
+
+30
+00:01:47,264 --> 00:01:52,320
+The problem: a right triangle has sides
+three and four. Find the long side, the
+
+31
+00:01:52,320 --> 00:01:53,024
+hypotenuse.
+
+32
+00:01:53,474 --> 00:02:00,527
+The math library's API says: square of x
+returns x times x. sqrt of x returns the
+
+33
+00:02:00,527 --> 00:02:02,007
+square root of x.
+
+34
+00:02:03,157 --> 00:02:06,549
+The formula is: the square root of a
+squared plus b squared.
+
+35
+00:02:06,999 --> 00:02:11,415
+We just call the library procedures, with
+the right arguments, in the right order.
+
+36
+00:02:12,565 --> 00:02:15,147
+Work inside out. square of three returns
+nine.
+
+37
+00:02:15,597 --> 00:02:19,927
+square of four returns sixteen. Nine plus
+sixteen is twenty five.
+
+38
+00:02:20,377 --> 00:02:22,831
+sqrt of twenty five returns five.
+
+39
+00:02:23,981 --> 00:02:25,559
+The program displays five.
+
+40
+00:02:26,009 --> 00:02:31,516
+We never saw how sqrt works inside. The
+API told us its name, its parameter and
+
+41
+00:02:31,516 --> 00:02:34,095
+what it returns, and that was enough.
+
+42
+00:02:35,245 --> 00:02:39,874
+Your turn. What does sqrt of square of six
+plus square of eight display?
+
+43
+00:02:40,324 --> 00:02:41,519
+Pause the video now.
+
+44
+00:02:41,969 --> 00:02:46,577
+Ten. Thirty six plus sixty four is one
+hundred, and its square root is ten.
+
+45
+00:02:47,027 --> 00:02:48,392
+Next, random values.
+
+46
+00:02:49,542 --> 00:02:53,617
 Games, simulations and security all need
 unpredictability.
 
-28
-00:01:45,284 --> 00:01:48,250
+47
+00:02:54,067 --> 00:02:56,904
 So programs need a way to make random
 choices.
 
-29
-00:01:49,400 --> 00:01:55,645
+48
+00:02:58,054 --> 00:03:03,870
 In AP pseudocode, RANDOM, a comma b,
 returns a random whole number from a to b,
 
-30
-00:01:55,645 --> 00:01:57,464
+49
+00:03:03,870 --> 00:03:05,563
 including both a and b.
 
-31
-00:01:57,914 --> 00:02:00,730
+50
+00:03:06,013 --> 00:03:08,680
 Every value in that range is equally
 likely.
 
-32
-00:02:01,880 --> 00:02:08,021
+51
+00:03:09,830 --> 00:03:15,562
 RANDOM one comma six acts like rolling a
 die. It can return one, two, three, four,
 
-33
-00:02:08,021 --> 00:02:08,920
+52
+00:03:15,562 --> 00:03:16,401
 five or six.
 
-34
-00:02:09,370 --> 00:02:12,591
+53
+00:03:16,851 --> 00:03:19,880
 Each time the program runs, the result may
 be different.
 
-35
-00:02:13,741 --> 00:02:16,408
+54
+00:03:21,030 --> 00:03:23,526
 You can use random values to make choices.
 
-36
-00:02:16,858 --> 00:02:22,689
+55
+00:03:23,976 --> 00:03:29,428
 IF RANDOM one comma four equals one, the
 event happens. That's a one in four, or
 
-37
-00:02:22,689 --> 00:02:24,730
+56
+00:03:29,428 --> 00:03:31,336
 twenty five percent, chance.
 
-38
-00:02:25,880 --> 00:02:31,634
+57
+00:03:32,486 --> 00:03:37,821
 Because results change from run to run,
 exam questions often ask which outputs are
 
-39
-00:02:31,634 --> 00:02:34,370
+58
+00:03:37,821 --> 00:03:40,358
 possible, not which output will happen.
 
-40
-00:02:35,520 --> 00:02:40,823
+59
+00:03:41,508 --> 00:03:46,472
 To test random code, run it many times,
 and check that every result is in the
 
-41
-00:02:40,823 --> 00:02:41,856
+60
+00:03:46,472 --> 00:03:47,439
 expected range.
 
-42
-00:02:43,006 --> 00:02:49,239
+61
+00:03:48,589 --> 00:03:54,340
 Your turn. x gets RANDOM one comma three,
 plus RANDOM one comma three. What are the
 
-43
-00:02:49,239 --> 00:02:52,393
+62
+00:03:54,340 --> 00:03:57,250
 smallest and largest possible values of x?
 
-44
-00:02:52,843 --> 00:02:54,123
+63
+00:03:57,700 --> 00:03:58,895
 Pause the video now.
 
-45
-00:02:54,573 --> 00:02:59,864
+64
+00:03:59,345 --> 00:04:04,315
 Smallest: one plus one, which is two.
 Largest: three plus three, which is six.
 
-46
-00:03:00,314 --> 00:03:03,258
-Next, we'll use randomness to build
-simulations.
+65
+00:04:04,765 --> 00:04:07,752
+Next, let's work through a full example,
+step by step.
 
-47
-00:03:04,407 --> 00:03:09,652
+66
+00:04:08,902 --> 00:04:13,759
+Let's answer the exam's favorite RANDOM
+question: which values could this code
+
+67
+00:04:13,759 --> 00:04:14,257
+produce?
+
+68
+00:04:15,407 --> 00:04:20,091
+The problem: for each line, list every
+value it could produce, and how likely the
+
+69
+00:04:20,091 --> 00:04:20,612
+event is.
+
+70
+00:04:21,762 --> 00:04:25,837
+First list what RANDOM itself can return.
+Both ends are included.
+
+71
+00:04:26,287 --> 00:04:28,825
+Then apply the math to every one of those
+values.
+
+72
+00:04:29,975 --> 00:04:35,091
+RANDOM one, four gives one, two, three or
+four. Doubled: two, four, six or eight.
+
+73
+00:04:35,091 --> 00:04:36,354
+Never an odd number.
+
+74
+00:04:36,804 --> 00:04:40,537
+RANDOM one, six gives one to six. Plus
+one: two to seven.
+
+75
+00:04:40,987 --> 00:04:46,035
+RANDOM one, ten is at most three for one,
+two or three. That's three out of ten:
+
+76
+00:04:46,035 --> 00:04:46,982
+thirty percent.
+
+77
+00:04:48,132 --> 00:04:53,591
+x is two, four, six or eight. y is two to
+seven. The bonus shows thirty percent of
+
+78
+00:04:53,591 --> 00:04:54,191
+the time.
+
+79
+00:04:54,641 --> 00:04:59,217
+A good check: could the smallest and
+largest values really happen? Plug in the
+
+80
+00:04:59,217 --> 00:05:00,273
+ends of the range.
+
+81
+00:05:01,423 --> 00:05:05,561
+Your turn. How many different values can
+RANDOM of five, nine return?
+
+82
+00:05:06,011 --> 00:05:07,206
+Pause the video now.
+
+83
+00:05:07,656 --> 00:05:09,875
+Five: five, six, seven, eight and nine.
+
+84
+00:05:10,325 --> 00:05:11,605
+Next, simulations.
+
+85
+00:05:12,755 --> 00:05:17,638
 How do scientists test a new traffic light
 pattern, or the spread of a disease,
 
-48
-00:03:09,652 --> 00:03:11,511
+86
+00:05:17,638 --> 00:05:19,368
 without risking real people?
 
-49
-00:03:11,961 --> 00:03:13,390
+87
+00:05:19,818 --> 00:05:21,141
 They use simulations.
 
-50
-00:03:14,540 --> 00:03:19,063
+88
+00:05:22,291 --> 00:05:26,387
 A simulation is a program that imitates
 something from the real world.
 
-51
-00:03:19,513 --> 00:03:23,289
+89
+00:05:26,837 --> 00:05:30,314
 It uses a model: a simplified version of
 the real thing.
 
-52
-00:03:24,439 --> 00:03:29,367
+90
+00:05:31,464 --> 00:05:36,158
 To keep things manageable, simulations
 leave out details that don't matter much.
 
-53
-00:03:29,817 --> 00:03:34,809
+91
+00:05:36,608 --> 00:05:41,359
 That makes them faster to build and run,
 but it can also introduce bias if
 
-54
-00:03:34,809 --> 00:03:36,900
+92
+00:05:41,359 --> 00:05:43,349
 important details are left out.
 
-55
-00:03:38,050 --> 00:03:43,544
+93
+00:05:44,499 --> 00:05:49,661
 Many simulations use random values to
 model uncertainty, like whether a car
 
-56
-00:03:43,544 --> 00:03:45,815
+94
+00:05:49,661 --> 00:05:51,795
 arrives, or a coin lands heads.
 
-57
-00:03:46,265 --> 00:03:50,169
+95
+00:05:52,245 --> 00:05:55,893
 Running the simulation many times shows
 what usually happens.
 
-58
-00:03:51,319 --> 00:03:56,659
+96
+00:05:57,043 --> 00:06:02,039
 Simulations are useful when real
 experiments would be too expensive, too
 
-59
-00:03:56,659 --> 00:03:59,255
+97
+00:06:02,039 --> 00:06:04,467
 dangerous, too slow, or impossible.
 
-60
-00:03:59,705 --> 00:04:03,822
+98
+00:06:04,917 --> 00:06:08,757
 You can test many ideas quickly, and
 change conditions easily.
 
-61
-00:04:04,972 --> 00:04:09,866
+99
+00:06:09,907 --> 00:06:14,546
 But a simulation is only as good as its
 model. Its results should be checked
 
-62
-00:04:09,866 --> 00:04:11,927
+100
+00:06:14,546 --> 00:06:16,499
 against real data when possible.
 
-63
-00:04:13,077 --> 00:04:18,445
+101
+00:06:17,649 --> 00:06:22,560
 Your turn. A simulation of a city's
 traffic ignores bicycles. What's one risk
 
-64
-00:04:18,445 --> 00:04:19,840
+102
+00:06:22,560 --> 00:06:23,836
 of leaving them out?
 
-65
-00:04:20,290 --> 00:04:21,570
+103
+00:06:24,286 --> 00:06:25,480
 Pause the video now.
 
-66
-00:04:22,020 --> 00:04:27,155
+104
+00:06:25,930 --> 00:06:30,683
 The results may be wrong or biased for
 areas with many bicycles, so decisions
 
-67
-00:04:27,155 --> 00:04:28,889
+105
+00:06:30,683 --> 00:06:32,288
 based on it could be poor.
 
-68
-00:04:29,339 --> 00:04:32,155
-Next, we'll measure how efficient an
-algorithm is.
-
-69
-00:04:33,305 --> 00:04:38,577
-Two algorithms can solve the same problem,
-but one might take seconds while the other
-
-70
-00:04:38,577 --> 00:04:39,321
-takes years.
-
-71
-00:04:39,771 --> 00:04:40,923
-That's efficiency.
-
-72
-00:04:42,073 --> 00:04:46,745
-Efficiency is about how the number of
-steps grows as the input gets bigger.
-
-73
-00:04:47,195 --> 00:04:51,099
-We don't time it on one computer. We count
-how the work grows.
-
-74
-00:04:52,249 --> 00:04:55,961
-Linear search grows like n: double the
-list, double the work.
-
-75
-00:04:56,411 --> 00:05:02,278
-Binary search grows like log n. Checking
-all pairs in a list grows like n squared.
-
-76
-00:05:03,428 --> 00:05:08,977
-Algorithms whose steps grow like a
-polynomial, such as n, n squared, or n
-
-77
-00:05:08,977 --> 00:05:11,257
-cubed, run in reasonable time.
-
-78
-00:05:11,707 --> 00:05:17,812
-Algorithms that grow exponentially, like
-two to the n, or like n factorial, run in
-
-79
-00:05:17,812 --> 00:05:19,152
-unreasonable time.
-
-80
-00:05:20,302 --> 00:05:25,645
-With two to the n, adding just one item
-doubles the work. At one hundred items, it
-
-81
-00:05:25,645 --> 00:05:28,708
-would take longer than the age of the
-universe.
-
-82
-00:05:29,158 --> 00:05:33,147
-Trying every possible route between many
-cities is an example.
-
-83
-00:05:34,297 --> 00:05:40,237
-On the exam, reasonable time means
-polynomial or slower growth. Unreasonable
-
-84
-00:05:40,237 --> 00:05:43,598
-time means exponential or factorial
-growth.
-
-85
-00:05:44,748 --> 00:05:50,542
-Your turn. An algorithm checks every
-possible subset of a list of n items. Is
-
-86
-00:05:50,542 --> 00:05:53,175
-it reasonable or unreasonable time?
-
-87
-00:05:53,625 --> 00:05:54,905
-Pause the video now.
-
-88
-00:05:55,355 --> 00:06:00,048
-There are two to the n subsets, so it's
-exponential: unreasonable time.
-
-89
-00:06:00,498 --> 00:06:05,042
-Next: heuristics, undecidable problems,
-and the exam reference sheet.
-
-90
-00:06:06,193 --> 00:06:11,270
-Some problems would take an unreasonable
-amount of time to solve perfectly.
-
-91
-00:06:11,720 --> 00:06:14,387
-So we settle for a good answer, found
-quickly.
-
-92
-00:06:15,537 --> 00:06:20,721
-A heuristic is an approach that finds a
-solution that's good enough, when finding
-
-93
-00:06:20,721 --> 00:06:22,833
-the best solution is impractical.
-
-94
-00:06:23,283 --> 00:06:25,352
-It trades a perfect answer for speed.
-
-95
-00:06:26,502 --> 00:06:32,220
-Think of a delivery driver visiting twenty
-cities. Checking every possible route is
-
-96
-00:06:32,220 --> 00:06:33,116
-unreasonable.
-
-97
-00:06:33,566 --> 00:06:37,960
-A heuristic: always drive to the nearest
-city you haven't visited yet.
-
-98
-00:06:39,110 --> 00:06:43,377
-That nearest neighbor rule runs fast, and
-usually gives a short route.
-
-99
-00:06:43,827 --> 00:06:48,136
-It isn't guaranteed to be the shortest,
-but it's close enough to be useful.
-
-100
-00:06:49,286 --> 00:06:53,468
-Heuristics are everywhere: in map apps,
-game AI, and scheduling.
-
-101
-00:06:53,918 --> 00:06:59,170
-On the exam, choose a heuristic when an
-exact solution would take unreasonable
-
-102
-00:06:59,170 --> 00:06:59,507
-time.
-
-103
-00:07:00,657 --> 00:07:04,604
-Your turn. Is a heuristic guaranteed to
-find the best solution?
-
-104
-00:07:05,054 --> 00:07:06,334
-Pause the video now.
-
-105
-00:07:06,784 --> 00:07:12,043
-No. It finds a good enough solution in
-reasonable time, but not always the best
-
 106
-00:07:12,043 --> 00:07:12,309
-one.
+00:06:32,738 --> 00:06:35,724
+Next, let's work through a full example,
+step by step.
 
 107
-00:07:12,759 --> 00:07:15,703
-Next, problems no algorithm can ever
-solve.
+00:06:36,874 --> 00:06:42,079
+Let's build a tiny simulation of riders
+arriving at a bus stop, and trace one run.
 
 108
-00:07:16,853 --> 00:07:20,928
-Can every problem be solved by a computer,
-if we're patient enough?
+00:06:43,229 --> 00:06:48,154
+The problem: each minute, there's a one in
+five chance a rider arrives. How many
 
 109
-00:07:21,378 --> 00:07:22,636
-Surprisingly, no.
+00:06:48,154 --> 00:06:49,693
+riders arrive in an hour?
 
 110
-00:07:23,786 --> 00:07:28,501
-A decision problem has a yes or no answer,
-like: is this number even?
+00:06:50,143 --> 00:06:52,021
+We model each minute with RANDOM.
 
 111
-00:07:28,951 --> 00:07:34,189
-A decidable problem has an algorithm that
-gives the correct answer for every
+00:06:53,171 --> 00:06:58,643
+RANDOM one, five equals one happens one
+time in five. That's our model of a rider
 
 112
-00:07:34,189 --> 00:07:35,223
-possible input.
+00:06:58,643 --> 00:06:59,251
+arriving.
 
 113
-00:07:36,373 --> 00:07:41,985
-An undecidable problem has no algorithm
-that can always give a correct yes or no
+00:06:59,701 --> 00:07:01,749
+Repeat it sixty times, once per minute.
 
 114
-00:07:41,985 --> 00:07:43,669
-answer, for every input.
+00:07:02,899 --> 00:07:07,187
+Here are the first six minutes of one run.
+RANDOM gives three: no rider.
 
 115
-00:07:44,119 --> 00:07:47,212
-Not a slow algorithm. No algorithm at all.
+00:07:07,637 --> 00:07:11,157
+Then one: a rider. Five: no. One again: a
+second rider.
 
 116
-00:07:48,362 --> 00:07:54,157
-The famous example is the halting problem:
-given any program and its input, will the
+00:07:11,607 --> 00:07:15,063
+Two, then four: nobody. After six minutes,
+two riders.
 
 117
-00:07:54,157 --> 00:07:56,917
-program eventually stop, or run forever?
+00:07:16,213 --> 00:07:21,811
+On average, one in five of sixty minutes
+is twelve riders. One run might give nine,
 
 118
-00:07:57,367 --> 00:08:03,646
-Alan Turing proved in 1936 that no
-algorithm can answer this correctly for
+00:07:21,811 --> 00:07:22,890
+another fifteen.
 
 119
-00:08:03,646 --> 00:08:04,834
-every program.
+00:07:23,340 --> 00:07:28,158
+Run it many times to see what usually
+happens. And remember what the model
 
 120
-00:08:05,984 --> 00:08:09,994
-An undecidable problem may still be
-solvable for some inputs.
+00:07:28,158 --> 00:07:32,129
+leaves out: rush hour, rain, and riders
+who arrive in groups.
 
 121
-00:08:10,444 --> 00:08:14,711
-It's just impossible to write one
-algorithm that works for all of them.
+00:07:33,279 --> 00:07:38,366
+Your turn. If the line changes to RANDOM
+of one, four equals one, about how many
 
 122
-00:08:15,861 --> 00:08:20,234
-Your turn. Is is this number even?
-decidable or undecidable?
+00:07:38,366 --> 00:07:39,829
+riders arrive per hour?
 
 123
-00:08:20,684 --> 00:08:21,964
+00:07:40,279 --> 00:07:41,473
 Pause the video now.
 
 124
-00:08:22,414 --> 00:08:28,409
-Decidable. n MOD two equals zero answers
-it correctly for every whole number.
+00:07:41,923 --> 00:07:44,099
+About fifteen. One quarter of sixty.
 
 125
-00:08:28,859 --> 00:08:31,504
-Next, let's tour the AP exam reference
-sheet.
+00:07:44,549 --> 00:07:46,256
+Next, algorithmic efficiency.
 
 126
-00:08:32,654 --> 00:08:37,262
-On the AP exam, you get a reference sheet
-with all the pseudocode you need.
+00:07:47,406 --> 00:07:52,491
+Two algorithms can solve the same problem,
+but one might take seconds while the other
 
 127
-00:08:37,712 --> 00:08:40,699
-Knowing it well saves time and prevents
-mistakes.
+00:07:52,491 --> 00:07:53,209
+takes years.
 
 128
-00:08:41,849 --> 00:08:46,382
-Assignment and display: a arrow
-expression, DISPLAY of expression, and
+00:07:53,659 --> 00:07:54,768
+That's efficiency.
 
 129
-00:08:46,382 --> 00:08:49,038
-INPUT, which returns what the user types.
+00:07:55,918 --> 00:08:00,249
+Efficiency is about how the number of
+steps grows as the input gets bigger.
 
 130
-00:08:50,188 --> 00:08:55,591
-Math and logic: plus, minus, times,
-divide, MOD, and the comparisons, plus
+00:08:00,699 --> 00:08:04,325
+We don't time it on one computer. We count
+how the work grows.
 
 131
-00:08:55,591 --> 00:08:56,759
-NOT, AND and OR.
+00:08:05,475 --> 00:08:08,889
+Linear search grows like n: double the
+list, double the work.
 
 132
-00:08:57,209 --> 00:09:02,243
-RANDOM a comma b returns a random whole
-number from a to b, inclusive.
+00:08:09,339 --> 00:08:14,821
+Binary search grows like log n. Checking
+all pairs in a list grows like n squared.
 
 133
-00:09:03,393 --> 00:09:08,727
-Control: IF and ELSE, REPEAT n TIMES,
-REPEAT UNTIL, and FOR EACH item IN list.
+00:08:15,971 --> 00:08:21,097
+Algorithms whose steps grow like a
+polynomial, such as n, n squared, or n
 
 134
-00:09:09,177 --> 00:09:12,739
-Procedures: PROCEDURE name with
-parameters, and RETURN.
+00:08:21,097 --> 00:08:23,203
+cubed, run in reasonable time.
 
 135
-00:09:13,889 --> 00:09:19,376
-Lists: square brackets, list bracket i,
-INSERT, APPEND, REMOVE and LENGTH. And
+00:08:23,653 --> 00:08:29,339
+Algorithms that grow exponentially, like
+two to the n, or like n factorial, run in
 
 136
-00:09:19,376 --> 00:09:21,697
-remember: the first index is one.
+00:08:29,339 --> 00:08:30,587
+unreasonable time.
 
 137
-00:09:22,147 --> 00:09:27,869
-The sheet also shows robot commands: MOVE
-FORWARD, ROTATE LEFT, ROTATE RIGHT, and
+00:08:31,737 --> 00:08:36,605
+With two to the n, adding just one item
+doubles the work. At one hundred items, it
 
 138
-00:09:27,869 --> 00:09:28,505
-CAN MOVE.
+00:08:36,605 --> 00:08:39,395
+would take longer than the age of the
+universe.
 
 139
-00:09:29,655 --> 00:09:35,113
-The same commands appear in both text and
-block form. Practice reading both, so
+00:08:39,845 --> 00:08:43,557
+Trying every possible route between many
+cities is an example.
 
 140
-00:09:35,113 --> 00:09:37,463
-nothing surprises you on test day.
+00:08:44,707 --> 00:08:50,239
+On the exam, reasonable time means
+polynomial or slower growth. Unreasonable
 
 141
-00:09:38,613 --> 00:09:44,793
-Your turn. A robot faces right. It runs
-ROTATE LEFT twice. Which way does it face
+00:08:50,239 --> 00:08:53,369
+time means exponential or factorial
+growth.
 
 142
-00:09:44,793 --> 00:09:45,098
-now?
+00:08:54,519 --> 00:08:59,916
+Your turn. An algorithm checks every
+possible subset of a list of n items. Is
 
 143
-00:09:45,548 --> 00:09:46,828
-Pause the video now.
+00:08:59,916 --> 00:09:02,369
+it reasonable or unreasonable time?
 
 144
-00:09:47,278 --> 00:09:52,767
-Each ROTATE LEFT turns ninety degrees
-counterclockwise. Right, then up, then
+00:09:02,819 --> 00:09:04,014
+Pause the video now.
 
 145
-00:09:52,767 --> 00:09:54,211
-left. It faces left.
+00:09:04,464 --> 00:09:08,795
+There are two to the n subsets, so it's
+exponential: unreasonable time.
 
 146
-00:09:54,661 --> 00:10:00,128
-That's the end of Big Idea three. Next,
-Big Idea four: computer systems and
+00:09:09,245 --> 00:09:12,231
+Next, let's work through a full example,
+step by step.
 
 147
-00:10:00,128 --> 00:10:00,784
-networks.
+00:09:13,381 --> 00:09:18,426
+Let's put numbers on efficiency: count the
+steps for three algorithms as the list
 
 148
-00:10:01,934 --> 00:10:06,611
-If this helped, subscribe to School
-Computer Science, Explained, so you don't
+00:09:18,426 --> 00:09:18,800
+grows.
 
 149
-00:10:06,611 --> 00:10:07,886
-miss the next lesson.
+00:09:19,950 --> 00:09:25,050
+The problem: one algorithm checks each
+item once. One checks every pair. One
 
 150
-00:10:08,336 --> 00:10:09,232
+00:09:25,050 --> 00:09:26,392
+checks every subset.
+
+151
+00:09:26,842 --> 00:09:31,880
+Count the steps for ten, twenty and forty
+items, and label each reasonable or
+
+152
+00:09:31,880 --> 00:09:32,730
+unreasonable.
+
+153
+00:09:33,880 --> 00:09:38,040
+n and n squared are polynomials. Two to
+the n is exponential.
+
+154
+00:09:38,490 --> 00:09:41,562
+Plug in each n and compare how fast the
+numbers grow.
+
+155
+00:09:42,712 --> 00:09:46,595
+Ten items: ten, one hundred, and one
+thousand twenty four steps.
+
+156
+00:09:47,045 --> 00:09:50,181
+Twenty items: twenty, four hundred, and
+over a million.
+
+157
+00:09:50,631 --> 00:09:54,087
+Forty items: forty, sixteen hundred, and
+over a trillion.
+
+158
+00:09:55,237 --> 00:09:59,589
+Doubling n doubles the first, quadruples
+the second, and squares the third.
+
+159
+00:10:00,039 --> 00:10:05,752
+n and n squared run in reasonable time.
+Two to the n runs in unreasonable time,
+
+160
+00:10:05,752 --> 00:10:07,271
+even for small lists.
+
+161
+00:10:08,421 --> 00:10:13,621
+Your turn. An algorithm takes two to the n
+steps. About how many steps for thirty
+
+162
+00:10:13,621 --> 00:10:15,418
+items, and is it reasonable?
+
+163
+00:10:15,868 --> 00:10:17,063
+Pause the video now.
+
+164
+00:10:17,513 --> 00:10:21,289
+About a billion steps, and it's
+exponential: unreasonable time.
+
+165
+00:10:21,739 --> 00:10:23,510
+Next, let's put Part 4 together.
+
+166
+00:10:24,660 --> 00:10:29,623
+You've learned to use libraries from their
+APIs, generate random values, build
+
+167
+00:10:29,623 --> 00:10:31,913
+simulations, and measure efficiency.
+
+168
+00:10:32,363 --> 00:10:38,116
+Now let's build one program that uses all
+four: a simulation of rolling two dice a
+
+169
+00:10:38,116 --> 00:10:39,169
+thousand times.
+
+170
+00:10:40,319 --> 00:10:45,302
+Here's the plan. A procedure rolls two
+dice. A loop tallies a thousand rolls in a
+
+171
+00:10:45,302 --> 00:10:45,609
+list.
+
+172
+00:10:46,059 --> 00:10:49,046
+Then a library procedure finds the most
+common sum.
+
+173
+00:10:50,196 --> 00:10:54,868
+Part one: rollTwo adds two dice. Each
+RANDOM one, six is one die.
+
+174
+00:10:55,318 --> 00:11:00,708
+The comment shows the API for a stats
+library procedure we'll use later. We only
+
+175
+00:11:00,708 --> 00:11:02,123
+need its description.
+
+176
+00:11:03,273 --> 00:11:07,113
+Part two: eleven counters, one for each
+sum from two to twelve.
+
+177
+00:11:07,563 --> 00:11:13,643
+A sum of s goes in counts at s minus one,
+so a two goes at index one. Remember, AP
+
+178
+00:11:13,643 --> 00:11:15,051
+lists start at one.
+
+179
+00:11:16,201 --> 00:11:18,633
+Part three: counts at six holds the
+sevens.
+
+180
+00:11:19,083 --> 00:11:23,457
+maxIndex returns an index, so we add one
+to turn it back into a sum.
+
+181
+00:11:23,907 --> 00:11:28,494
+And the loop does a thousand rolls: the
+work grows linearly with the number of
+
+182
+00:11:28,494 --> 00:11:30,669
+rolls, so it runs in reasonable time.
+
+183
+00:11:31,819 --> 00:11:36,333
+Let's run it. This run rolled a hundred
+seventy nine sevens, and seven was the
+
+184
+00:11:36,333 --> 00:11:37,259
+most common sum.
+
+185
+00:11:37,709 --> 00:11:42,915
+Only forty twos. That matches the math:
+six of the thirty six dice combinations
+
+186
+00:11:42,915 --> 00:11:48,319
+make seven, but only one makes two. Run it
+again and the numbers change, but seven
+
+187
+00:11:48,319 --> 00:11:49,571
+almost always wins.
+
+188
+00:11:50,721 --> 00:11:54,582
+Your turn. About how many twelves do you
+expect in a thousand rolls?
+
+189
+00:11:55,032 --> 00:11:56,227
+Pause the video now.
+
+190
+00:11:56,677 --> 00:12:01,242
+About twenty eight. Only six and six makes
+twelve: one way in thirty six.
+
+191
+00:12:01,692 --> 00:12:06,721
+That's Part 4. Next, Part 5: heuristics,
+undecidable problems, and the exam
+
+192
+00:12:06,721 --> 00:12:07,793
+reference sheet.
+
+193
+00:12:08,943 --> 00:12:13,372
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+194
+00:12:13,372 --> 00:12:13,765
+lesson.
+
+195
+00:12:14,215 --> 00:12:15,047
 See you there.
 

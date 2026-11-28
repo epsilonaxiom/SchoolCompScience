@@ -7,41 +7,47 @@ Previous: AP CSP Big Idea 3 Part 3: FOR EACH, Binary Search and Procedures
 Next: AP CSP Big Idea 3 Part 5: Heuristics, Undecidable Problems and the Reference Sheet
 
 0:00 Introduction
-0:14 Libraries and APIs
-0:33 APIs
-0:47 Reading documentation
-0:59 Why use libraries
-1:12 Reading procedures carefully
-1:40 Random values
-2:01 Rolling a die
-2:13 Random chances
-2:25 Possible outputs
-2:43 Your turn
-3:04 Simulations
-3:14 Models
-3:38 Randomness in simulations
-3:51 Why simulate
-4:04 Checking the model
-4:33 Algorithmic efficiency
-4:52 log n, n, n squared
-5:03 Reasonable vs unreasonable time
-5:20 Exponential growth
-5:34 On the AP exam
-5:44 Your turn
-6:06 Heuristics
-6:26 The traveling driver
-6:39 Nearest neighbor
-6:49 Where heuristics are used
-7:00 Your turn
-7:16 Undecidable problems
-7:36 Undecidable problems
-7:48 The halting problem
-8:05 Some inputs vs all inputs
-8:32 The AP exam reference sheet
-8:50 Operators and RANDOM
-9:03 Control and procedures
-9:13 Lists and the robot
-9:29 Text and block forms
+0:19 Libraries and APIs
+0:36 APIs
+0:49 Reading documentation
+1:01 Why use libraries
+1:13 Reading procedures carefully
+1:41 Worked example: using a library from its API
+2:03 The work
+2:23 Result and tips
+2:35 Your turn
+2:49 Random values
+3:09 Rolling a die
+3:21 Random chances
+3:32 Possible outputs
+3:48 Your turn
+4:08 Worked example: which outputs are possible?
+4:21 The work
+4:48 Result and tips
+5:01 Your turn
+5:12 Simulations
+5:31 Simplifying and bias
+5:44 Randomness in simulations
+5:57 Why simulate
+6:09 Checking the model
+6:36 Worked example: simulating a bus stop
+6:53 The work
+7:16 Result and tips
+7:33 Your turn
+7:55 Counting steps
+8:15 Reasonable vs unreasonable time
+8:31 Exponential growth
+8:44 On the AP exam
+9:13 Worked example: counting steps as n grows
+9:33 The work
+9:55 Result and tips
+10:08 Your turn
+10:24 Putting Part 4 together: a dice simulation
+10:40 The plan
+11:03 The simulation
+11:16 Results
+11:31 Run it
+11:50 Your turn
 
 AP Computer Science Principles, the complete course (6 units, full syllabus):
 • Big Idea 1: Creative Development
