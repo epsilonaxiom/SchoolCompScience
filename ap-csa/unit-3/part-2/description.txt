@@ -1,0 +1,61 @@
+Java References, static, Scope & the this Keyword | AP CSA Unit 3 Part 2 (3.6–3.9)
+
+AP CSA Unit 3, Class Creation, part 2 of 2 (Topics 3.6 to 3.9). Learn passing and returning object references, static variables and methods, scope and access, and the this keyword. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. Unit 3 is split into 2 videos: Part 1 (designing and writing classes) and Part 2 (references, static, scope and this).
+
+Course: AP Computer Science A · Unit 3: Class Creation · Part 2 of 2
+Previous: AP CSA Unit 3, Part 1: Designing and Writing Classes
+Next: AP Computer Science A, Unit 4: Data Collections
+
+0:00 Introduction
+0:18 3.6 Passing and returning references
+0:37 Changing the object
+0:47 Reassigning the parameter
+0:57 Primitives are copied
+1:14 Your turn
+1:33 Worked example: what changes the caller's object
+1:48 The work
+1:59 Step by step
+2:18 Result and tips
+2:31 Your turn
+2:48 3.7 Static variables and methods
+3:02 Counting objects
+3:19 What static can't use
+3:46 Worked example: ticket numbers with static
+4:02 The work
+4:14 Step by step
+4:28 Result and tips
+4:42 Your turn
+4:55 3.8 Scope and access
+5:10 Parameters and instance variables
+5:27 Private and public
+5:51 Worked example: finding scope bugs
+6:04 The work
+6:35 Result and tips
+6:46 Your turn
+7:01 3.9 The this keyword
+7:14 Fixing shadowing
+7:24 Passing this
+7:35 Your turn
+7:53 Worked example: fixing a constructor with this
+8:09 The work
+8:25 Step by step
+8:43 Result and tips
+8:55 Your turn
+9:13 Putting Unit 3 together: a complete Java program
+9:26 The plan
+9:38 The Pet class
+9:53 Methods in Shelter
+10:04 Main
+10:16 Run it
+10:32 Your turn
+
+AP Computer Science A, the complete course (5 units, full syllabus):
+• Unit 1: Using Objects and Methods
+• Unit 2: Selection and Iteration
+▶ Unit 3: Class Creation  (you are here)
+• Unit 4: Data Collections
+• Exam Prep: FRQs and Multiple Choice
+Follow the whole course in order in the "AP Computer Science A (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#APCSA #java #computerscience
