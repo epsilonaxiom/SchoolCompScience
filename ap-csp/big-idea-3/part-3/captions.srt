@@ -1,506 +1,1026 @@
 1
-00:00:00,000 --> 00:00:05,397
+00:00:00,000 --> 00:00:04,325
 Welcome to School Computer Science,
 Explained. This is AP Computer Science
 
 2
-00:00:05,397 --> 00:00:11,377
+00:00:04,325 --> 00:00:09,118
 Principles, Big Idea 3, part three. We'll
 search lists fast, and organize programs
 
 3
-00:00:11,377 --> 00:00:12,544
-with procedures.
+00:00:09,118 --> 00:00:14,027
+with procedures. After every lesson, we'll
+work through a full example step by step,
 
 4
-00:00:13,717 --> 00:00:16,960
+00:00:14,027 --> 00:00:17,067
+and we'll finish by putting the whole unit
+together.
+
+5
+00:00:18,240 --> 00:00:21,291
 Lots of list problems need you to look at
 every item.
 
-5
-00:00:17,410 --> 00:00:19,180
+6
+00:00:21,741 --> 00:00:23,362
 That's called traversing the list.
 
-6
-00:00:20,330 --> 00:00:26,051
+7
+00:00:24,512 --> 00:00:29,895
 In AP pseudocode, FOR EACH item IN list
 runs the block once for every element, in
 
-7
-00:00:26,051 --> 00:00:26,474
+8
+00:00:29,895 --> 00:00:30,293
 order.
 
-8
-00:00:26,924 --> 00:00:29,463
+9
+00:00:30,743 --> 00:00:33,111
 Each time, item holds the next element.
 
-9
-00:00:30,613 --> 00:00:36,202
+10
+00:00:34,261 --> 00:00:39,488
 Here's a sum. total gets zero. FOR EACH n
 IN nums, total gets total plus n.
 
-10
-00:00:36,652 --> 00:00:41,538
+11
+00:00:39,938 --> 00:00:44,418
 With nums four, seven, two, total becomes
 four, then eleven, then thirteen.
 
-11
-00:00:42,688 --> 00:00:48,654
+12
+00:00:45,568 --> 00:00:51,126
 You can also count matches. count gets
 zero. FOR EACH n IN nums, IF n is greater
 
-12
-00:00:48,654 --> 00:00:51,413
+13
+00:00:51,126 --> 00:00:53,696
 than five, count gets count plus one.
 
-13
-00:00:51,863 --> 00:00:55,788
+14
+00:00:54,146 --> 00:00:57,837
 For four, seven, two, only seven matches,
 so count is one.
 
-14
-00:00:56,938 --> 00:01:02,032
+15
+00:00:58,987 --> 00:01:03,668
 A linear search, or sequential search,
 checks each item in order until it finds
 
-15
-00:01:02,032 --> 00:01:02,741
+16
+00:01:03,668 --> 00:01:04,320
 the target.
 
-16
-00:01:03,191 --> 00:01:06,028
+17
+00:01:04,770 --> 00:01:07,458
 In the worst case, it checks every single
 item.
 
-17
-00:01:07,178 --> 00:01:12,785
+18
+00:01:08,608 --> 00:01:13,875
 A traversal can also be complete or
 partial. A partial traversal stops early,
 
-18
-00:01:12,785 --> 00:01:15,989
+19
+00:01:13,875 --> 00:01:16,885
 for example, as soon as the target is
 found.
 
-19
-00:01:17,139 --> 00:01:23,839
+20
+00:01:18,035 --> 00:01:24,366
 Your turn. nums gets three, eight, five,
 ten. total gets zero. FOR EACH n IN nums,
 
-20
-00:01:23,839 --> 00:01:29,150
+21
+00:01:24,366 --> 00:01:29,385
 IF n MOD two equals zero, total gets total
 plus n. What is total?
 
-21
-00:01:29,600 --> 00:01:30,880
+22
+00:01:29,835 --> 00:01:31,029
 Pause the video now.
 
-22
-00:01:31,330 --> 00:01:35,276
+23
+00:01:31,479 --> 00:01:35,063
 Only the even numbers are added: eight
 plus ten is eighteen.
 
-23
-00:01:35,726 --> 00:01:38,862
-Next, a much faster way to search: binary
-search.
-
 24
-00:01:40,013 --> 00:01:44,024
+00:01:35,513 --> 00:01:38,500
+Next, let's work through a full example,
+step by step.
+
+25
+00:01:39,650 --> 00:01:43,511
+Let's write a linear search with FOR EACH,
+and count how many checks it takes.
+
+26
+00:01:44,661 --> 00:01:50,392
+The problem: the team roster is Sam, Ana,
+Leo, Mia, Raj. Is Mia on the team? Is Kim?
+
+27
+00:01:50,392 --> 00:01:51,552
+Count the checks.
+
+28
+00:01:52,702 --> 00:01:57,182
+FOR EACH visits every name in order. If a
+name matches, set found to true.
+
+29
+00:01:57,632 --> 00:02:00,299
+A list doesn't need to be sorted for
+linear search.
+
+30
+00:02:01,449 --> 00:02:06,313
+Searching for Mia: Sam, Ana, Leo, then
+Mia. found becomes true at the fourth
+
+31
+00:02:06,313 --> 00:02:06,697
+check.
+
+32
+00:02:07,147 --> 00:02:11,051
+This FOR EACH keeps going through Raj, so
+it makes five checks in all.
+
+33
+00:02:11,501 --> 00:02:15,255
+Searching for Kim: five checks, never
+found. found stays false.
+
+34
+00:02:16,405 --> 00:02:19,947
+Mia: true. Kim: false. Both take five
+checks with this version.
+
+35
+00:02:20,397 --> 00:02:25,334
+A procedure could RETURN as soon as it
+finds the name, saving checks. Either way,
+
+36
+00:02:25,334 --> 00:02:27,650
+linear search can take up to n checks.
+
+37
+00:02:28,800 --> 00:02:33,619
+Your turn. If the procedure returns as
+soon as it finds a match, how many checks
+
+38
+00:02:33,619 --> 00:02:34,944
+does finding Sam take?
+
+39
+00:02:35,394 --> 00:02:36,589
+Pause the video now.
+
+40
+00:02:37,039 --> 00:02:38,255
+One. Sam is first.
+
+41
+00:02:38,705 --> 00:02:39,985
+Next, binary search.
+
+42
+00:02:41,135 --> 00:02:44,890
 Searching a million items one by one could
 take a million steps.
 
-25
-00:01:44,474 --> 00:01:46,948
+43
+00:02:45,340 --> 00:02:47,601
 Binary search can do it in about twenty.
 
-26
-00:01:48,098 --> 00:01:53,795
+44
+00:02:48,751 --> 00:02:54,082
 Binary search only works on sorted data.
 That's the key requirement to remember for
 
-27
-00:01:53,795 --> 00:01:54,413
+45
+00:02:54,082 --> 00:02:54,660
 the exam.
 
-28
-00:01:55,563 --> 00:01:58,486
+46
+00:02:55,810 --> 00:02:58,477
 Check the middle item. If it's the target,
 you're done.
 
-29
-00:01:58,936 --> 00:02:04,233
+47
+00:02:58,927 --> 00:03:03,844
 If the target is smaller, throw away the
 right half. If it's bigger, throw away the
 
-30
-00:02:04,233 --> 00:02:06,658
+48
+00:03:03,844 --> 00:03:06,095
 left half. Then repeat on what's left.
 
-31
-00:02:07,808 --> 00:02:11,670
+49
+00:03:07,245 --> 00:03:10,829
 Let's find thirty seven in a sorted list
 of fifteen numbers.
 
-32
-00:02:12,120 --> 00:02:17,549
+50
+00:03:11,279 --> 00:03:16,326
 The middle is twenty two. Thirty seven is
 bigger, so keep the right half. The middle
 
-33
-00:02:17,549 --> 00:02:23,042
+51
+00:03:16,326 --> 00:03:21,434
 of that is forty one. Smaller, so go left.
 Then thirty seven. Found, in three checks.
 
-34
-00:02:24,192 --> 00:02:30,256
+52
+00:03:22,584 --> 00:03:28,177
 Each check cuts the list in half. So for n
 items, binary search takes about log base
 
-35
-00:02:30,256 --> 00:02:31,339
+53
+00:03:28,177 --> 00:03:29,176
 two of n steps.
 
-36
-00:02:31,789 --> 00:02:36,456
+54
+00:03:29,626 --> 00:03:34,026
 For a thousand items, that's about ten
 checks. A linear search could take a
 
-37
-00:02:36,456 --> 00:02:37,016
+55
+00:03:34,026 --> 00:03:34,554
 thousand.
 
-38
-00:02:38,166 --> 00:02:42,957
+56
+00:03:35,704 --> 00:03:40,177
 Binary search is often much faster than
 linear search, but if the data isn't
 
-39
-00:02:42,957 --> 00:02:45,227
+57
+00:03:40,177 --> 00:03:42,296
 sorted, you'd have to sort it first.
 
-40
-00:02:46,377 --> 00:02:51,611
+58
+00:03:43,446 --> 00:03:48,356
 Your turn. About how many checks does
 binary search need, at most, for a sorted
 
-41
-00:02:51,611 --> 00:02:53,268
+59
+00:03:48,356 --> 00:03:49,910
 list of sixty four items?
 
-42
-00:02:53,718 --> 00:02:54,998
+60
+00:03:50,360 --> 00:03:51,554
 Pause the video now.
 
-43
-00:02:55,448 --> 00:03:01,466
+61
+00:03:52,004 --> 00:03:57,549
 Sixty four halves to one in six steps, so
 about six or seven checks. A linear search
 
-44
-00:03:01,466 --> 00:03:03,042
+62
+00:03:57,549 --> 00:03:59,002
 could need sixty four.
 
-45
-00:03:03,492 --> 00:03:05,199
-Next, we'll call procedures.
+63
+00:03:59,452 --> 00:04:02,438
+Next, let's work through a full example,
+step by step.
 
-46
-00:03:06,349 --> 00:03:08,717
+64
+00:04:03,588 --> 00:04:08,751
+Let's trace binary search on a sorted
+list, using AP indexes that start at one.
+
+65
+00:04:09,901 --> 00:04:15,025
+The problem: the sorted list is four,
+nine, fifteen, twenty two, thirty eight,
+
+66
+00:04:15,025 --> 00:04:18,967
+forty one, fifty, sixty six, seventy
+three. Find twenty two.
+
+67
+00:04:20,117 --> 00:04:25,128
+Keep low and high indexes. Check the
+middle, rounding down. Then throw away the
+
+68
+00:04:25,128 --> 00:04:27,157
+half that can't hold the target.
+
+69
+00:04:28,307 --> 00:04:33,035
+Low one, high nine, mid five: thirty
+eight. Twenty two is smaller, so high is
+
+70
+00:04:33,035 --> 00:04:33,342
+four.
+
+71
+00:04:33,792 --> 00:04:37,205
+Low one, high four, mid two: nine. Bigger,
+so low is three.
+
+72
+00:04:37,655 --> 00:04:41,389
+Low three, high four, mid three: fifteen.
+Bigger, so low is four.
+
+73
+00:04:41,839 --> 00:04:45,700
+Low four, high four, mid four: twenty two.
+Found in four checks.
+
+74
+00:04:46,850 --> 00:04:49,815
+Twenty two is at index four, found in four
+checks.
+
+75
+00:04:50,265 --> 00:04:55,266
+Each check halves what's left. For a list
+of a thousand items, binary search needs
+
+76
+00:04:55,266 --> 00:04:56,303
+about ten checks.
+
+77
+00:04:57,453 --> 00:05:02,810
+Your turn. In a sorted list of sixty four
+items, at most how many checks does binary
+
+78
+00:05:02,810 --> 00:05:03,575
+search need?
+
+79
+00:05:04,025 --> 00:05:05,220
+Pause the video now.
+
+80
+00:05:05,670 --> 00:05:10,214
+About seven. Sixty four halves to one in
+six steps, plus the last check.
+
+81
+00:05:10,664 --> 00:05:12,136
+Next, calling procedures.
+
+82
+00:05:13,286 --> 00:05:15,547
 You don't have to write every step
 yourself.
 
-47
-00:03:09,167 --> 00:03:12,367
+83
+00:05:15,997 --> 00:05:19,027
 Procedures let you reuse code that already
 exists.
 
-48
-00:03:13,517 --> 00:03:18,484
+84
+00:05:20,177 --> 00:05:24,832
 A procedure is a named group of
 instructions. It may take parameters, and
 
-49
-00:03:18,484 --> 00:03:19,981
+85
+00:05:24,832 --> 00:05:26,235
 it may return a value.
 
-50
-00:03:20,431 --> 00:03:23,375
+86
+00:05:26,685 --> 00:05:29,395
 Other languages call them functions or
 methods.
 
-51
-00:03:24,525 --> 00:03:28,770
+87
+00:05:30,545 --> 00:05:34,491
 To call a procedure, write its name with
 arguments in parentheses.
 
-52
-00:03:29,220 --> 00:03:34,684
+88
+00:05:34,941 --> 00:05:39,976
 DISPLAY, open paren, hello, close paren,
 calls the DISPLAY procedure with the
 
-53
-00:03:34,684 --> 00:03:35,748
+89
+00:05:39,976 --> 00:05:40,957
 argument hello.
 
-54
-00:03:36,898 --> 00:03:41,592
+90
+00:05:42,107 --> 00:05:46,549
 When a procedure is called, the program
 jumps to it, runs its steps, then comes
 
-55
-00:03:41,592 --> 00:03:43,256
+91
+00:05:46,549 --> 00:05:48,123
 back to where it was called.
 
-56
-00:03:44,406 --> 00:03:49,419
+92
+00:05:49,273 --> 00:05:54,095
 Some procedures return a value, so you can
 store it or use it in an expression.
 
-57
-00:03:49,869 --> 00:03:55,855
+93
+00:05:54,545 --> 00:06:00,041
 x gets RANDOM one comma six stores the
 value returned by RANDOM. y gets INPUT
 
-58
-00:03:55,855 --> 00:03:57,954
+94
+00:06:00,041 --> 00:06:01,969
 stores what the user types.
 
-59
-00:03:59,104 --> 00:04:04,269
+95
+00:06:03,119 --> 00:06:07,899
 On the exam, you can use a procedure just
 by knowing what it does, without seeing
 
-60
-00:04:04,269 --> 00:04:04,843
+96
+00:06:07,899 --> 00:06:08,431
 its code.
 
-61
-00:04:05,293 --> 00:04:07,917
+97
+00:06:08,881 --> 00:06:11,398
 Its name, parameters and description are
 enough.
 
-62
-00:04:09,067 --> 00:04:15,045
+98
+00:06:12,548 --> 00:06:18,123
 Your turn. The procedure max, a comma b,
 returns the larger of a and b. What is
 
-63
-00:04:15,045 --> 00:04:17,920
+99
+00:06:18,123 --> 00:06:20,804
 max, three comma max, nine comma five?
 
-64
-00:04:18,370 --> 00:04:19,650
+100
+00:06:21,254 --> 00:06:22,449
 Pause the video now.
 
-65
-00:04:20,100 --> 00:04:24,751
+101
+00:06:22,899 --> 00:06:27,272
 The inner call returns nine. Then max of
 three and nine returns nine.
 
-66
-00:04:25,201 --> 00:04:28,316
-Next, we'll write our own procedures, with
-parameters.
+102
+00:06:27,722 --> 00:06:30,709
+Next, let's work through a full example,
+step by step.
 
-67
-00:04:29,465 --> 00:04:33,668
+103
+00:06:31,859 --> 00:06:36,851
+Let's trace procedures that return values,
+including a call inside another call.
+
+104
+00:06:38,001 --> 00:06:42,776
+The problem: a procedure called area
+returns width times height. What do these
+
+105
+00:06:42,776 --> 00:06:43,633
+lines display?
+
+106
+00:06:44,783 --> 00:06:49,805
+Calling a procedure copies the arguments
+into the parameters, runs it, and replaces
+
+107
+00:06:49,805 --> 00:06:51,802
+the call with the returned value.
+
+108
+00:06:52,252 --> 00:06:54,748
+For nested calls, work from the inside
+out.
+
+109
+00:06:55,898 --> 00:07:01,532
+area of three, four returns twelve. area
+of two, five returns ten. total is twenty
+
+110
+00:07:01,532 --> 00:07:01,807
+two.
+
+111
+00:07:02,257 --> 00:07:07,401
+Nested: area of one, two returns two
+first. Then area of two, three returns
+
+112
+00:07:07,401 --> 00:07:07,676
+six.
+
+113
+00:07:08,826 --> 00:07:11,172
+The program displays twenty two, then six.
+
+114
+00:07:11,622 --> 00:07:15,249
+RETURN sends a value back and ends the
+procedure right away.
+
+115
+00:07:16,399 --> 00:07:20,815
+Your turn. What does area of area of two,
+two, area of one, three display?
+
+116
+00:07:21,265 --> 00:07:22,460
+Pause the video now.
+
+117
+00:07:22,910 --> 00:07:24,339
+Twelve. Four times three.
+
+118
+00:07:24,789 --> 00:07:26,517
+Next, developing procedures.
+
+119
+00:07:27,667 --> 00:07:31,528
 Calling procedures is useful. Writing your
 own is even better.
 
-68
-00:04:34,118 --> 00:04:37,104
+120
+00:07:31,978 --> 00:07:34,752
 Let's define procedures in AP pseudocode.
 
-69
-00:04:38,254 --> 00:04:43,545
+121
+00:07:35,902 --> 00:07:40,872
 PROCEDURE, name, then parameters in
 parentheses, then a block in curly braces.
 
-70
-00:04:43,995 --> 00:04:49,896
+122
+00:07:41,322 --> 00:07:46,800
 PROCEDURE greet, open paren, name, close
 paren. In the block, DISPLAY hello, then
 
-71
-00:04:49,896 --> 00:04:50,843
+123
+00:07:46,800 --> 00:07:47,680
 DISPLAY name.
 
-72
-00:04:51,993 --> 00:04:56,877
+124
+00:07:48,830 --> 00:07:53,453
 Parameters are input variables. Their
 values come from the arguments in each
 
-73
-00:04:56,877 --> 00:04:57,198
+125
+00:07:53,453 --> 00:07:53,758
 call.
 
-74
-00:04:57,648 --> 00:05:00,955
+126
+00:07:54,208 --> 00:07:57,216
 greet of Ana runs the block with name
 equal to Ana.
 
-75
-00:05:02,105 --> 00:05:06,009
+127
+00:07:58,366 --> 00:08:02,014
 RETURN sends a value back, and ends the
 procedure right away.
 
-76
-00:05:06,459 --> 00:05:12,788
+128
+00:08:02,464 --> 00:08:08,493
 PROCEDURE square, x. RETURN x times x.
 Then y gets square of four makes y equal
 
-77
-00:05:12,788 --> 00:05:13,670
+129
+00:08:08,493 --> 00:08:09,333
 to sixteen.
 
-78
-00:05:14,820 --> 00:05:20,099
+130
+00:08:10,483 --> 00:08:15,353
 Procedures with parameters are general.
 One procedure can handle many different
 
-79
-00:05:20,099 --> 00:05:23,908
+131
+00:08:15,353 --> 00:08:18,867
 values, instead of writing the same code
 again and again.
 
-80
-00:05:25,058 --> 00:05:29,538
+132
+00:08:20,017 --> 00:08:24,134
 A good procedure does one clear job, with
 a name that says what it does.
 
-81
-00:05:30,688 --> 00:05:36,807
+133
+00:08:25,284 --> 00:08:31,026
 Your turn. PROCEDURE f, a comma b. IF a is
 greater than b, RETURN a minus b.
 
-82
-00:05:36,807 --> 00:05:41,397
+134
+00:08:31,026 --> 00:08:35,332
 Otherwise RETURN b minus a. What is f of
 three comma ten?
 
-83
-00:05:41,847 --> 00:05:43,127
+135
+00:08:35,782 --> 00:08:36,977
 Pause the video now.
 
-84
-00:05:43,577 --> 00:05:48,569
+136
+00:08:37,427 --> 00:08:42,078
 Three is not greater than ten, so it
 returns ten minus three, which is seven.
 
-85
-00:05:49,019 --> 00:05:53,094
-Next, we'll see why procedures are a
-powerful kind of abstraction.
+137
+00:08:42,528 --> 00:08:45,514
+Next, let's work through a full example,
+step by step.
 
-86
-00:05:54,244 --> 00:05:57,636
+138
+00:08:46,664 --> 00:08:51,559
+Let's spot repeated code, turn it into one
+procedure with parameters, and use it
+
+139
+00:08:51,559 --> 00:08:52,232
+three ways.
+
+140
+00:08:53,382 --> 00:08:58,603
+The problem: a program counts temperatures
+above ninety, then step counts above ten
+
+141
+00:08:58,603 --> 00:09:03,195
+thousand, then scores above eighty. The
+three loops are almost identical.
+
+142
+00:09:03,645 --> 00:09:05,736
+Write one procedure that does all three.
+
+143
+00:09:06,886 --> 00:09:11,537
+What changes between the copies? The list,
+and the limit. Those become parameters.
+
+144
+00:09:11,987 --> 00:09:14,355
+Everything else stays inside the
+procedure.
+
+145
+00:09:15,505 --> 00:09:20,027
+countAbove of temps, ninety: temps are
+eighty eight, ninety two, ninety five.
+
+146
+00:09:20,027 --> 00:09:20,262
+Two.
+
+147
+00:09:20,712 --> 00:09:25,213
+countAbove of steps, ten thousand: eight
+thousand, twelve thousand. One.
+
+148
+00:09:25,663 --> 00:09:30,320
+countAbove of scores, eighty: seventy
+five, eighty five, ninety, eighty. Two.
+
+149
+00:09:30,320 --> 00:09:31,893
+Eighty isn't above eighty.
+
+150
+00:09:33,043 --> 00:09:37,978
+One procedure replaces three loops. It's
+shorter, and if there's a bug, you fix it
+
+151
+00:09:37,978 --> 00:09:38,760
+in one place.
+
+152
+00:09:39,210 --> 00:09:43,735
+Parameters make a procedure general.
+That's what the Create task means by a
+
+153
+00:09:43,735 --> 00:09:46,933
+procedure with a parameter that affects
+its behavior.
+
+154
+00:09:48,083 --> 00:09:52,678
+Your turn. What does countAbove of the
+list one, five, nine, with limit zero,
+
+155
+00:09:52,678 --> 00:09:53,096
+return?
+
+156
+00:09:53,546 --> 00:09:54,741
+Pause the video now.
+
+157
+00:09:55,191 --> 00:09:57,175
+Three. Every value is above zero.
+
+158
+00:09:57,625 --> 00:09:59,331
+Next, procedural abstraction.
+
+159
+00:10:00,481 --> 00:10:03,596
 You can drive a car without knowing how
 the engine works.
 
-87
-00:05:58,086 --> 00:06:00,881
+160
+00:10:04,046 --> 00:10:06,648
 Procedures let programmers work the same
 way.
 
-88
-00:06:02,031 --> 00:06:07,274
+161
+00:10:07,798 --> 00:10:12,611
 Procedural abstraction means using a
 procedure by knowing what it does, not how
 
-89
-00:06:07,274 --> 00:06:08,004
+162
+00:10:12,611 --> 00:10:13,281
 it does it.
 
-90
-00:06:08,454 --> 00:06:11,761
+163
+00:10:13,731 --> 00:10:16,824
 The details are hidden behind its name and
 parameters.
 
-91
-00:06:12,911 --> 00:06:18,192
+164
+00:10:17,974 --> 00:10:22,914
 This helps manage complexity. A big
 program is broken into procedures, each
 
-92
-00:06:18,192 --> 00:06:20,164
+165
+00:10:22,914 --> 00:10:24,758
 solving one smaller problem.
 
-93
-00:06:20,614 --> 00:06:21,915
+166
+00:10:25,208 --> 00:10:26,403
 That's modularity.
 
-94
-00:06:23,065 --> 00:06:28,728
+167
+00:10:27,553 --> 00:10:32,847
 Procedures also reduce repeated code. If
 the same steps appear in many places, put
 
-95
-00:06:28,728 --> 00:06:30,937
+168
+00:10:32,847 --> 00:10:34,913
 them in a procedure and call it.
 
-96
-00:06:32,087 --> 00:06:36,963
+169
+00:10:36,063 --> 00:10:40,677
 And if you improve the inside of a
 procedure, every part of the program that
 
-97
-00:06:36,963 --> 00:06:40,813
+170
+00:10:40,677 --> 00:10:44,319
 calls it gets the improvement, without
 changing those calls.
 
-98
-00:06:41,263 --> 00:06:45,508
+171
+00:10:44,769 --> 00:10:48,673
 As long as it still does the same job,
 nothing else needs to change.
 
-99
-00:06:46,658 --> 00:06:52,688
+172
+00:10:49,823 --> 00:10:55,511
 On the exam, look for answers that mention
 reusing code, hiding details, or making a
 
-100
-00:06:52,688 --> 00:06:54,914
+173
+00:10:55,511 --> 00:10:57,610
 program easier to read and fix.
 
-101
-00:06:56,064 --> 00:07:01,738
+174
+00:10:58,760 --> 00:11:04,074
 Your turn. A game draws a star in ten
 places using the same twelve lines of code
 
-102
-00:07:01,738 --> 00:07:04,149
+175
+00:11:04,074 --> 00:11:06,333
 each time. What's a better design?
 
-103
-00:07:04,599 --> 00:07:05,879
+176
+00:11:06,783 --> 00:11:07,978
 Pause the video now.
 
-104
-00:07:06,329 --> 00:07:11,197
+177
+00:11:08,428 --> 00:11:12,788
 Write a procedure, drawStar, with
 parameters for the position, and call it
 
-105
-00:07:11,197 --> 00:07:11,855
+178
+00:11:12,788 --> 00:11:13,377
 ten times.
 
-106
-00:07:12,305 --> 00:07:16,123
-Next, we'll use libraries, random values,
-and simulations.
+179
+00:11:13,827 --> 00:11:16,814
+Next, let's work through a full example,
+step by step.
 
-107
-00:07:17,273 --> 00:07:21,950
-If this helped, subscribe to School
-Computer Science, Explained, so you don't
+180
+00:11:17,964 --> 00:11:22,822
+Let's see procedural abstraction pay off:
+we change how a procedure works, and none
 
-108
-00:07:21,950 --> 00:07:23,225
-miss the next lesson.
+181
+00:11:22,822 --> 00:11:24,577
+of its callers have to change.
 
-109
-00:07:23,675 --> 00:07:24,571
+182
+00:11:25,727 --> 00:11:30,440
+The problem: a game calls isWinner of
+score in five places. The rule changes
+
+183
+00:11:30,440 --> 00:11:35,338
+from score at least one hundred, to score
+at least one hundred and at most five
+
+184
+00:11:35,338 --> 00:11:37,013
+hundred, to catch cheaters.
+
+185
+00:11:37,463 --> 00:11:38,977
+How much code must change?
+
+186
+00:11:40,127 --> 00:11:45,008
+Callers only know the procedure's name,
+parameters and what it returns. They don't
+
+187
+00:11:45,008 --> 00:11:46,079
+know how it works.
+
+188
+00:11:46,529 --> 00:11:49,047
+So we only edit the inside of the
+procedure.
+
+189
+00:11:50,197 --> 00:11:52,479
+Score one twenty: old true, new true.
+
+190
+00:11:52,929 --> 00:11:54,785
+Score ninety: false both times.
+
+191
+00:11:55,235 --> 00:11:58,222
+Score nine thousand, a cheater: old true,
+new false.
+
+192
+00:11:59,372 --> 00:12:04,236
+One line changed. All five callers now use
+the new rule, without being touched.
+
+193
+00:12:04,686 --> 00:12:09,742
+That's procedural abstraction: callers use
+what a procedure does, without depending
+
+194
+00:12:09,742 --> 00:12:10,169
+on how.
+
+195
+00:12:11,319 --> 00:12:16,348
+Your turn. Without the procedure, the rule
+was copied in all five places. How many
+
+196
+00:12:16,348 --> 00:12:17,697
+places would you edit?
+
+197
+00:12:18,147 --> 00:12:19,342
+Pause the video now.
+
+198
+00:12:19,792 --> 00:12:21,755
+Five, and missing one would cause a bug.
+
+199
+00:12:22,205 --> 00:12:23,933
+Next, let's put Part 3 together.
+
+200
+00:12:25,083 --> 00:12:29,353
+You've learned list traversals, binary
+search, and calling, writing and
+
+201
+00:12:29,353 --> 00:12:30,736
+abstracting procedures.
+
+202
+00:12:31,186 --> 00:12:35,624
+Now let's build a set of playlist tools in
+AP pseudocode, and run them.
+
+203
+00:12:36,774 --> 00:12:41,233
+Here's the plan. The song titles are
+sorted A to Z, with a matching list of
+
+204
+00:12:41,233 --> 00:12:42,363
+lengths in minutes.
+
+205
+00:12:42,813 --> 00:12:45,565
+Three procedures, then a main part that
+calls them.
+
+206
+00:12:46,715 --> 00:12:51,408
+Part one: two lists that line up. titles
+at six goes with minutes at six.
+
+207
+00:12:51,858 --> 00:12:54,312
+totalTime adds up any list with FOR EACH.
+
+208
+00:12:55,462 --> 00:13:00,411
+Part two: binary search as a procedure. It
+works because titles are sorted.
+
+209
+00:13:00,861 --> 00:13:04,530
+It returns the index, or negative one if
+the song isn't there.
+
+210
+00:13:05,680 --> 00:13:08,752
+Part three: countLonger takes the limit as
+a parameter.
+
+211
+00:13:09,202 --> 00:13:13,740
+The main part just calls the procedures.
+It doesn't need to know how any of them
+
+212
+00:13:13,740 --> 00:13:14,024
+work.
+
+213
+00:13:15,174 --> 00:13:18,246
+Let's run it. The playlist is twenty seven
+minutes long.
+
+214
+00:13:18,696 --> 00:13:23,580
+Fable is song six, found in just two
+checks, and it's six minutes long. Zebra
+
+215
+00:13:23,580 --> 00:13:28,146
+isn't there: negative one. And four songs
+are longer than three minutes.
+
+216
+00:13:29,296 --> 00:13:32,411
+Your turn. What does countLonger of
+minutes, four, display?
+
+217
+00:13:32,861 --> 00:13:34,056
+Pause the video now.
+
+218
+00:13:34,506 --> 00:13:36,682
+Two: the five minute and six minute songs.
+
+219
+00:13:37,132 --> 00:13:43,020
+That's Part 3. Next, Part 4: APIs, random
+values, simulations, and efficiency.
+
+220
+00:13:44,170 --> 00:13:48,599
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+221
+00:13:48,599 --> 00:13:48,991
+lesson.
+
+222
+00:13:49,441 --> 00:13:50,273
 See you there.
 

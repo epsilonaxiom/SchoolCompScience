@@ -7,29 +7,53 @@ Previous: AP CSP Big Idea 3 Part 2: Conditionals, Iteration and List Operations
 Next: AP CSP Big Idea 3 Part 4: APIs, RANDOM, Simulations and Efficiency
 
 0:00 Introduction
-0:13 Traversing lists with FOR EACH
-0:30 Summing a list
-0:42 Counting matches
-0:56 Linear search
-1:07 Complete vs partial traversal
-1:40 Binary search
-1:55 How it works
-2:07 Finding 37
-2:24 log2 n steps
-2:38 When to use it
-3:06 Calling procedures
-3:24 Calling with arguments
-3:36 Jumping and returning
-3:59 Using without seeing the code
-4:29 Developing procedures
-4:51 Arguments fill parameters
-5:02 RETURN
-5:14 Generalizing
-5:25 Good procedures
-5:54 Procedural abstraction
-6:12 Modularity
-6:23 Removing repeated code
-6:46 On the AP exam
+0:18 Traversing lists with FOR EACH
+0:34 Summing a list
+0:45 Counting matches
+0:58 Linear search
+1:18 Your turn
+1:39 Worked example: searching a roster
+1:52 The work
+2:16 Result and tips
+2:28 Your turn
+2:41 Binary search
+2:55 How it works
+3:07 Finding 37
+3:22 Log2 n steps
+3:35 When to use it
+4:03 Worked example: binary search with AP indexes
+4:20 The work
+4:46 Result and tips
+4:57 Your turn
+5:13 Calling procedures
+5:30 Calling with arguments
+5:42 Jumping and returning
+6:03 Using without seeing the code
+6:31 Worked example: tracing procedure calls
+6:44 The work
+6:55 Step by step
+7:08 Result and tips
+7:27 Developing procedures
+7:48 Arguments fill parameters
+8:10 Generalizing
+8:25 Your turn
+8:46 Worked example: turning repeated code into a procedure
+9:06 The work
+9:33 Result and tips
+9:48 Your turn
+10:00 Procedural abstraction
+10:17 Modularity
+10:36 Improving without breaking callers
+10:49 On the AP exam
+11:17 Worked example: changing code without breaking callers
+11:40 The work
+11:50 Step by step
+12:11 Your turn
+12:25 Putting Part 3 together: a complete program
+12:36 The plan
+12:55 BinaryFind
+13:05 CountLonger and main
+13:29 Your turn
 
 AP Computer Science Principles, the complete course (6 units, full syllabus):
 • Big Idea 1: Creative Development
