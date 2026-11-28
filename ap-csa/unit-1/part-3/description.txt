@@ -7,38 +7,68 @@ Previous: Java Methods: Compound Assignment, APIs, Comments & Method Calls (Unit
 Next: Java if Statements, Boolean Expressions & De Morgan's Laws (Unit 2, Part 1)
 
 0:00 Introduction
-0:15 1.11 The Math class
-0:30 abs, pow and sqrt
+0:18 1.11 The Math class
+0:32 Abs, pow and sqrt
 0:56 Math.random
 1:11 Random int in a range
-1:32 The general pattern
-1:50 Your turn
-2:06 1.12 Objects: instances of classes
-2:19 Classes are blueprints
-2:37 A Lamp class
-2:50 Three Lamp objects
-3:05 References
-3:23 Your turn
-3:40 1.13 Creating objects
-3:52 The new keyword
-4:08 Constructors
-4:28 null
-4:43 Two references, one object
-5:00 Your turn
-5:22 1.14 Calling instance methods
-5:33 Calling on an object
-5:50 Class vs instance methods
-6:06 Trying String methods
-6:20 void instance methods
-6:39 Your turn
-6:57 1.15 String methods
-7:10 Indexes
-7:32 substring(a, b)
-7:49 substring(a)
-8:04 indexOf
-8:17 equals vs ==
-8:39 Strings are immutable
-8:56 Your turn
+1:31 The general pattern
+1:47 Your turn
+2:04 Worked example: rolling a die with Math.random
+2:20 The work
+2:32 Step by step
+2:57 Result and tips
+3:10 Your turn
+3:25 1.12 Objects: instances of classes
+3:36 Classes are blueprints
+3:53 A Lamp class
+4:05 Three Lamp objects
+4:20 References
+4:37 Your turn
+4:53 Worked example: tracking object state
+5:10 The work
+5:21 Step by step
+5:39 Your turn
+5:50 1.13 Creating objects
+6:01 The new keyword
+6:16 Constructors
+6:35 Null
+6:50 Two references, one object
+7:06 Your turn
+7:26 Worked example: constructors and null
+7:44 The work
+7:55 Step by step
+8:13 Result and tips
+8:25 Your turn
+8:39 1.14 Calling instance methods
+9:05 Class vs instance methods
+9:20 Trying String methods
+9:34 Void instance methods
+9:52 Your turn
+10:09 Worked example: Strings don't change
+10:22 The work
+10:32 Step by step
+10:47 Result and tips
+10:58 Your turn
+11:10 1.15 String methods
+11:22 Indexes
+11:43 Substring(a, b)
+11:59 Substring(a)
+12:13 IndexOf
+12:25 Equals vs ==
+12:46 Strings are immutable
+13:02 Your turn
+13:23 Worked example: splitting an email address
+13:38 The work
+13:49 Step by step
+14:03 Result and tips
+14:15 Your turn
+14:30 Putting Unit 1 together: a complete Java program
+14:42 The plan
+14:53 Read and split
+15:08 Capitals and ID
+15:23 Print the results
+15:34 Run it
+15:47 Your turn
 
 AP Computer Science A, the complete course (5 units, full syllabus):
 ▶ Unit 1: Using Objects and Methods  (you are here)
