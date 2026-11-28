@@ -1,823 +1,1380 @@
 1
-00:00:00,000 --> 00:00:05,524
+00:00:00,000 --> 00:00:04,117
 Welcome to School Computer Science,
 Explained. This is AP Computer Science A,
 
 2
-00:00:05,524 --> 00:00:11,550
+00:00:04,117 --> 00:00:08,607
 Unit 1, part one: topics one point one to
 one point five. We'll write our first Java
 
 3
-00:00:11,550 --> 00:00:15,424
+00:00:08,607 --> 00:00:12,563
 programs and learn how variables and
-expressions work.
+expressions work. After every lesson,
 
 4
-00:00:16,597 --> 00:00:20,672
+00:00:12,563 --> 00:00:16,787
+we'll work through a full example step by
+step, and we'll finish by putting the
+
+5
+00:00:16,787 --> 00:00:17,856
+whole unit together.
+
+6
+00:00:19,029 --> 00:00:22,933
 Every app, game, and website started as
 text that a person typed.
 
-5
-00:00:21,122 --> 00:00:25,858
+7
+00:00:23,383 --> 00:00:27,735
 In AP Computer Science A, you'll learn to
 write that text in Java.
 
-6
-00:00:26,308 --> 00:00:31,214
+8
+00:00:28,185 --> 00:00:32,644
 Let's start with three big ideas:
 algorithms, programs, and compilers.
 
-7
-00:00:32,364 --> 00:00:36,610
+9
+00:00:33,794 --> 00:00:37,783
 An algorithm is a step by step process for
 solving a problem.
 
-8
-00:00:37,060 --> 00:00:41,902
+10
+00:00:38,233 --> 00:00:42,777
 For example, to find the largest number in
 a list: remember the first number.
 
-9
-00:00:42,352 --> 00:00:46,832
+11
+00:00:43,227 --> 00:00:47,344
 Then check each number after it. If it's
 bigger, remember that one instead.
 
-10
-00:00:47,282 --> 00:00:51,037
+12
+00:00:47,794 --> 00:00:51,229
 When you reach the end, the number you
 remember is the largest.
 
-11
-00:00:52,187 --> 00:00:57,587
+13
+00:00:52,379 --> 00:00:57,347
 An algorithm is just an idea. To make a
 computer follow it, we write a program in
 
-12
-00:00:57,587 --> 00:00:59,120
+14
+00:00:57,347 --> 00:00:58,758
 a programming language.
 
-13
-00:00:59,570 --> 00:01:04,200
+15
+00:00:59,208 --> 00:01:03,538
 Here is a complete Java program. When it
 runs, it prints Hello, world.
 
-14
-00:01:05,350 --> 00:01:09,979
+16
+00:01:04,688 --> 00:01:09,104
 Every Java program lives inside a class.
 This one is called Main.
 
-15
-00:01:10,429 --> 00:01:15,016
+17
+00:01:09,554 --> 00:01:13,906
 Execution starts at the main method. Every
 Java program needs one.
 
-16
-00:01:15,466 --> 00:01:21,695
+18
+00:01:14,356 --> 00:01:20,095
 Inside is one statement. System dot out
 dot print l n displays a line of text.
 
-17
-00:01:22,145 --> 00:01:26,561
+19
+00:01:20,545 --> 00:01:24,684
 Notice the semicolon. In Java, every
 statement ends with one.
 
-18
-00:01:27,711 --> 00:01:33,187
+20
+00:01:25,834 --> 00:01:30,908
 But a computer can't run Java directly. It
 only understands low level machine
 
-19
-00:01:33,187 --> 00:01:34,111
+21
+00:01:30,908 --> 00:01:31,764
 instructions.
 
-20
-00:01:34,561 --> 00:01:39,638
+22
+00:01:32,214 --> 00:01:37,036
 So a program called a compiler checks your
 code and translates it into bytecode.
 
-21
-00:01:40,088 --> 00:01:44,398
+23
+00:01:37,486 --> 00:01:41,475
 Then the Java Virtual Machine runs that
 bytecode on your computer.
 
-22
-00:01:45,548 --> 00:01:48,300
+24
+00:01:42,625 --> 00:01:45,185
 When code goes wrong, there are three
 kinds of errors.
 
-23
-00:01:48,750 --> 00:01:54,466
+25
+00:01:45,635 --> 00:01:50,992
 A syntax error breaks Java's rules, like a
 missing semicolon. The compiler catches
 
-24
-00:01:54,466 --> 00:01:56,558
+26
+00:01:50,992 --> 00:01:52,952
 it, and the program won't run.
 
-25
-00:01:57,008 --> 00:02:00,250
+27
+00:01:53,402 --> 00:01:56,496
 A logic error runs fine, but gives the
 wrong answer.
 
-26
-00:02:00,700 --> 00:02:06,526
+28
+00:01:56,946 --> 00:02:02,474
 A run time error happens while the program
 is running, like dividing by zero. Java
 
-27
-00:02:06,526 --> 00:02:08,231
+29
+00:02:02,474 --> 00:02:04,092
 calls this an exception.
 
-28
-00:02:09,381 --> 00:02:11,962
+30
+00:02:05,242 --> 00:02:07,632
 Your turn. What kind of error is in this
 line?
 
-29
-00:02:12,412 --> 00:02:13,692
+31
+00:02:08,082 --> 00:02:09,276
 Pause the video now.
 
-30
-00:02:14,142 --> 00:02:19,471
+32
+00:02:09,726 --> 00:02:14,674
 There's no semicolon at the end, so it's a
 syntax error. The compiler will catch it
 
-31
-00:02:19,471 --> 00:02:21,012
+33
+00:02:14,674 --> 00:02:16,105
 before the program runs.
 
-32
-00:02:21,462 --> 00:02:23,659
-Next, we'll store data in variables.
+34
+00:02:16,555 --> 00:02:19,542
+Next, let's work through a full example,
+step by step.
 
-33
-00:02:24,809 --> 00:02:29,097
+35
+00:02:20,692 --> 00:02:25,599
+Let's read real compiler errors, fix them
+one at a time, and get a program running.
+
+36
+00:02:26,749 --> 00:02:31,931
+The problem: this program won't compile.
+Find every error and fix it, so it prints
+
+37
+00:02:31,931 --> 00:02:33,511
+Go team, on its own line.
+
+38
+00:02:34,661 --> 00:02:39,284
+Here's the broken code. Look carefully at
+the class name, the semicolon, and the
+
+39
+00:02:39,284 --> 00:02:40,208
+capital letters.
+
+40
+00:02:40,658 --> 00:02:45,245
+The compiler reads the file first, and
+reports errors before anything runs.
+
+41
+00:02:46,395 --> 00:02:51,679
+Error one: the file is Cheer dot java, but
+the class is lowercase cheer. They must
+
+42
+00:02:51,679 --> 00:02:52,581
+match exactly.
+
+43
+00:02:53,031 --> 00:02:58,776
+Error two: system with a lowercase s. Java
+is case sensitive. It must be capital S,
+
+44
+00:02:58,776 --> 00:02:59,261
+System.
+
+45
+00:02:59,711 --> 00:03:04,620
+Error three: the line is missing its
+semicolon. Fix all three, compile again,
+
+46
+00:03:04,620 --> 00:03:05,385
+and it runs.
+
+47
+00:03:06,535 --> 00:03:09,970
+After the fixes, the program compiles and
+prints Go team.
+
+48
+00:03:10,420 --> 00:03:15,343
+These are syntax errors, caught by the
+compiler. Logic errors are different: the
+
+49
+00:03:15,343 --> 00:03:17,865
+program runs, but gives the wrong answer.
+
+50
+00:03:19,015 --> 00:03:23,516
+Your turn. This line compiles, but the
+program should print Hello. What kind of
+
+51
+00:03:23,516 --> 00:03:24,199
+error is it?
+
+52
+00:03:24,649 --> 00:03:25,844
+Pause the video now.
+
+53
+00:03:26,294 --> 00:03:30,006
+A logic error. It compiles and runs, but
+the output is wrong.
+
+54
+00:03:30,456 --> 00:03:32,312
+Next, variables and data types.
+
+55
+00:03:33,462 --> 00:03:37,494
 A game has to remember your score. A store
 has to remember prices.
 
-34
-00:02:29,547 --> 00:02:32,214
+56
+00:03:37,944 --> 00:03:40,397
 Programs remember things using variables.
 
-35
-00:02:32,664 --> 00:02:37,743
+57
+00:03:40,847 --> 00:03:45,658
 In this lesson, you'll learn how Java
 variables work, and the three primitive
 
-36
-00:02:37,743 --> 00:02:39,128
+58
+00:03:45,658 --> 00:03:46,970
 types on the AP exam.
 
-37
-00:02:40,278 --> 00:02:44,032
+59
+00:03:48,120 --> 00:03:51,683
 A variable is a named place in memory that
 holds a value.
 
-38
-00:02:44,482 --> 00:02:50,436
+60
+00:03:52,133 --> 00:03:57,568
 Think of it as a labeled box. The label is
 the variable's name. What's inside is its
 
-39
-00:02:50,436 --> 00:02:50,861
+61
+00:03:57,568 --> 00:03:57,957
 value.
 
-40
-00:02:51,311 --> 00:02:56,921
+62
+00:03:58,407 --> 00:04:03,655
 In Java, every variable also has a type,
 which says what kind of value the box can
 
-41
-00:02:56,921 --> 00:02:57,263
+63
+00:04:03,655 --> 00:04:03,975
 hold.
 
-42
-00:02:58,413 --> 00:03:01,848
+64
+00:04:05,125 --> 00:04:08,389
 AP Computer Science A uses three primitive
 types.
 
-43
-00:03:02,298 --> 00:03:06,052
+65
+00:04:08,839 --> 00:04:12,359
 int holds whole numbers, like forty two or
 negative seven.
 
-44
-00:03:06,502 --> 00:03:10,428
+66
+00:04:12,809 --> 00:04:16,457
 double holds numbers with decimals, like
 three point one four.
 
-45
-00:03:10,878 --> 00:03:14,526
+67
+00:04:16,907 --> 00:04:20,320
 boolean holds just two possible values:
 true or false.
 
-46
-00:03:15,676 --> 00:03:20,540
+68
+00:04:21,470 --> 00:04:25,950
 To create a variable, write the type, then
 the name. That's called a declaration.
 
-47
-00:03:20,990 --> 00:03:25,534
+69
+00:04:26,400 --> 00:04:30,624
 Give it a starting value with an equals
 sign. That's called initializing.
 
-48
-00:03:25,984 --> 00:03:31,584
+70
+00:04:31,074 --> 00:04:36,351
 Here, score is an int set to zero, price
 is a double set to four ninety nine, and
 
-49
-00:03:31,584 --> 00:03:33,728
+71
+00:04:36,351 --> 00:04:38,370
 done is a boolean set to false.
 
-50
-00:03:34,878 --> 00:03:37,032
+72
+00:04:39,520 --> 00:04:41,568
 Variable names follow a few rules.
 
-51
-00:03:37,482 --> 00:03:42,090
+73
+00:04:42,018 --> 00:04:46,386
 A name can use letters, digits,
 underscores, and dollar signs, but it
 
-52
-00:03:42,090 --> 00:03:45,696
+74
+00:04:46,386 --> 00:04:49,805
 can't start with a digit, and it can't
 contain spaces.
 
-53
-00:03:46,146 --> 00:03:50,412
+75
+00:04:50,255 --> 00:04:54,180
 Names are case sensitive, so score and
 Score are different variables.
 
-54
-00:03:50,862 --> 00:03:56,919
+76
+00:04:54,630 --> 00:05:00,223
 And you can't use Java keywords, like int
 or class. By convention, Java programmers
 
-55
-00:03:56,919 --> 00:04:00,057
+77
+00:05:00,223 --> 00:05:03,121
 write names in camel case, like high
 score.
 
-56
-00:04:01,207 --> 00:04:04,556
+78
+00:05:04,271 --> 00:05:07,385
 Sometimes a value should never change,
 like a tax rate.
 
-57
-00:04:05,006 --> 00:04:09,124
+79
+00:05:07,835 --> 00:05:11,697
 Add the keyword final, and Java won't let
 anyone change it later.
 
-58
-00:04:09,574 --> 00:04:13,819
+80
+00:05:12,147 --> 00:05:16,136
 By convention, final constants are written
 in all capital letters.
 
-59
-00:04:14,969 --> 00:04:18,041
+81
+00:05:17,286 --> 00:05:20,102
 Primitive types store the value directly
 in the box.
 
-60
-00:04:18,491 --> 00:04:23,577
+82
+00:05:20,552 --> 00:05:25,244
 Other types, like String, are reference
 types. Their box holds a reference, which
 
-61
-00:04:23,577 --> 00:04:26,214
+83
+00:05:25,244 --> 00:05:27,677
 points to an object stored somewhere else.
 
-62
-00:04:26,664 --> 00:04:29,778
+84
+00:05:28,127 --> 00:05:31,093
 We'll explore objects in detail later in
 this unit.
 
-63
-00:04:30,928 --> 00:04:35,985
+85
+00:05:32,243 --> 00:05:37,009
 Your turn. Pick the best type for each
 value. The number of students in a class.
 
-64
-00:04:35,985 --> 00:04:39,462
+86
+00:05:37,009 --> 00:05:40,285
 A student's average grade. Whether a user
 is logged in.
 
-65
-00:04:39,912 --> 00:04:41,192
+87
+00:05:40,735 --> 00:05:41,930
 Pause the video now.
 
-66
-00:04:41,642 --> 00:04:46,399
+88
+00:05:42,380 --> 00:05:46,817
 Students is an int. Average grade is a
 double. Logged in is a boolean.
 
-67
-00:04:46,849 --> 00:04:49,494
-Next, we'll build expressions and print
-output.
+89
+00:05:47,267 --> 00:05:50,254
+Next, let's work through a full example,
+step by step.
 
-68
-00:04:50,645 --> 00:04:53,546
+90
+00:05:51,404 --> 00:05:56,012
+Let's design the variables for a real game
+character, and pick the right type for
+
+91
+00:05:56,012 --> 00:05:56,524
+each one.
+
+92
+00:05:57,674 --> 00:06:02,891
+The problem: a game character has a number
+of lives, a speed like two point five, a
+
+93
+00:06:02,891 --> 00:06:05,845
+yes or no flag for having the key, and a
+score.
+
+94
+00:06:06,295 --> 00:06:08,897
+Declare and set each variable with the
+best type.
+
+95
+00:06:10,047 --> 00:06:15,039
+Whole numbers that you count are int.
+Numbers with decimals are double. Yes or
+
+96
+00:06:15,039 --> 00:06:16,447
+no values are boolean.
+
+97
+00:06:17,597 --> 00:06:20,328
+Lives: you can't have two and a half
+lives, so int.
+
+98
+00:06:20,778 --> 00:06:23,509
+Speed: two point five has a decimal, so
+double.
+
+99
+00:06:23,959 --> 00:06:27,948
+hasKey: true or false, so boolean. Score:
+whole points, so int.
+
+100
+00:06:29,098 --> 00:06:31,935
+Each variable gets a type that matches its
+values.
+
+101
+00:06:32,385 --> 00:06:37,129
+Common mistakes: int speed equals two
+point five won't compile, because you
+
+102
+00:06:37,129 --> 00:06:41,810
+can't store a decimal in an int. And
+boolean values are lowercase true and
+
+103
+00:06:41,810 --> 00:06:43,201
+false, without quotes.
+
+104
+00:06:44,351 --> 00:06:47,871
+Your turn. Which type should hold the
+average of three test scores?
+
+105
+00:06:48,321 --> 00:06:49,516
+Pause the video now.
+
+106
+00:06:49,966 --> 00:06:53,721
+double. An average can have a decimal,
+like eighty nine point three.
+
+107
+00:06:54,171 --> 00:06:55,835
+Next, expressions and output.
+
+108
+00:06:56,985 --> 00:06:59,780
 A program that can't show results isn't
 much use.
 
-69
-00:04:53,996 --> 00:04:59,004
+109
+00:07:00,230 --> 00:07:04,916
 In this lesson, you'll print output in
 Java, and do math with expressions,
 
-70
-00:04:59,004 --> 00:05:02,658
+110
+00:07:04,916 --> 00:07:08,336
 including a few surprises that show up on
 the AP exam.
 
-71
-00:05:03,808 --> 00:05:06,069
+111
+00:07:09,486 --> 00:07:11,598
 Java has two common ways to print.
 
-72
-00:05:06,519 --> 00:05:11,639
+112
+00:07:12,048 --> 00:07:16,912
 System dot out dot print l n prints its
 value, then moves to a new line.
 
-73
-00:05:12,089 --> 00:05:18,320
+113
+00:07:17,362 --> 00:07:23,181
 System dot out dot print, without the l n,
 stays on the same line. So the next output
 
-74
-00:05:18,320 --> 00:05:20,153
+114
+00:07:23,181 --> 00:07:24,893
 continues right after it.
 
-75
-00:05:21,303 --> 00:05:24,567
+115
+00:07:26,043 --> 00:07:29,030
 Text inside double quotes is called a
 string literal.
 
-76
-00:05:25,017 --> 00:05:30,020
+116
+00:07:29,480 --> 00:07:34,202
 To put special characters inside a string,
 use an escape sequence, which starts with
 
-77
-00:05:30,020 --> 00:05:30,734
+117
+00:07:34,202 --> 00:07:34,877
 a backslash.
 
-78
-00:05:31,184 --> 00:05:36,496
+118
+00:07:35,327 --> 00:07:40,341
 Backslash n starts a new line. Backslash
 quote prints a double quote. And backslash
 
-79
-00:05:36,496 --> 00:05:38,800
+119
+00:07:40,341 --> 00:07:42,516
 backslash prints a single backslash.
 
-80
-00:05:39,950 --> 00:05:45,547
+120
+00:07:43,666 --> 00:07:48,827
 Java's arithmetic operators are plus,
 minus, times, divide, and the remainder
 
-81
-00:05:45,547 --> 00:05:48,164
+121
+00:07:48,827 --> 00:07:51,240
 operator, written as a percent sign.
 
-82
-00:05:48,614 --> 00:05:53,770
+122
+00:07:51,690 --> 00:07:56,605
 Here's the big surprise. When you divide
 two ints, Java throws away the decimal
 
-83
-00:05:53,770 --> 00:05:54,096
+123
+00:07:56,605 --> 00:07:56,916
 part.
 
-84
-00:05:54,546 --> 00:05:58,152
+124
+00:07:57,366 --> 00:08:00,716
 Seven divided by two is three, not three
 point five.
 
-85
-00:05:58,602 --> 00:06:04,684
+125
+00:08:01,166 --> 00:08:06,783
 If either number is a double, you get the
 decimal answer. Seven point zero divided
 
-86
-00:06:04,684 --> 00:06:06,687
+126
+00:08:06,783 --> 00:08:08,632
 by two is three point five.
 
-87
-00:06:07,837 --> 00:06:13,042
+127
+00:08:09,782 --> 00:08:14,646
 The percent sign gives the remainder after
 division. It's called the mod operator.
 
-88
-00:06:13,492 --> 00:06:19,284
+128
+00:08:15,096 --> 00:08:20,413
 Seventeen mod five is two, because five
 goes into seventeen three times, with two
 
-89
-00:06:19,284 --> 00:06:19,999
+129
+00:08:20,413 --> 00:08:21,070
 left over.
 
-90
-00:06:20,449 --> 00:06:25,718
+130
+00:08:21,520 --> 00:08:26,384
 A common use: a number is even exactly
 when the number mod two equals zero.
 
-91
-00:06:26,868 --> 00:06:30,004
+131
+00:08:27,534 --> 00:08:30,478
 Java follows the usual order of
 operations.
 
-92
-00:06:30,454 --> 00:06:36,409
+132
+00:08:30,928 --> 00:08:36,622
 Times, divide, and mod happen before plus
 and minus. Operators at the same level go
 
-93
-00:06:36,409 --> 00:06:37,772
+133
+00:08:36,622 --> 00:08:37,925
 from left to right.
 
-94
-00:06:38,222 --> 00:06:44,170
+134
+00:08:38,375 --> 00:08:43,946
 So two plus three times four is fourteen,
 not twenty. Use parentheses to change the
 
-95
-00:06:44,170 --> 00:06:44,600
+135
+00:08:43,946 --> 00:08:44,348
 order.
 
-96
-00:06:45,750 --> 00:06:50,273
+136
+00:08:45,498 --> 00:08:49,786
 One more thing to watch for. Dividing an
 int by zero isn't allowed.
 
-97
-00:06:50,723 --> 00:06:55,736
+137
+00:08:50,236 --> 00:08:54,908
 The program compiles, but when it runs, it
 crashes with an arithmetic exception.
 
-98
-00:06:56,886 --> 00:07:02,345
+138
+00:08:56,058 --> 00:09:01,153
 Your turn. What does this line print?
 Seventeen divided by five, plus seventeen
 
-99
-00:07:02,345 --> 00:07:02,966
+139
+00:09:01,153 --> 00:09:01,733
 mod five.
 
-100
-00:07:03,416 --> 00:07:04,696
+140
+00:09:02,183 --> 00:09:03,378
 Pause the video now.
 
-101
-00:07:05,146 --> 00:07:11,789
+141
+00:09:03,828 --> 00:09:09,899
 Seventeen divided by five is three, using
 integer division. Seventeen mod five is
 
-102
-00:07:11,789 --> 00:07:14,085
+142
+00:09:09,899 --> 00:09:11,998
 two. Three plus two is five.
 
-103
-00:07:14,535 --> 00:07:18,866
-Next, we'll update variables with
-assignment statements and read input.
+143
+00:09:12,448 --> 00:09:15,435
+Next, let's work through a full example,
+step by step.
 
-104
-00:07:20,015 --> 00:07:23,492
+144
+00:09:16,585 --> 00:09:22,046
+Let's evaluate the kinds of expressions
+the AP exam loves to test, one at a time.
+
+145
+00:09:23,196 --> 00:09:27,463
+The problem: predict the exact output of
+each of these six print lines.
+
+146
+00:09:28,613 --> 00:09:33,242
+Two ints divide to an int. If either side
+is a double, the answer is a double.
+
+147
+00:09:33,692 --> 00:09:37,724
+Star, slash and percent go before plus and
+minus, from left to right.
+
+148
+00:09:38,174 --> 00:09:41,225
+Once a String is on the left of plus, plus
+means join.
+
+149
+00:09:42,375 --> 00:09:48,159
+Seventeen divided by five, both ints:
+three. Seventeen mod five: two. Seventeen
+
+150
+00:09:48,159 --> 00:09:51,015
+point zero over five: three point four.
+
+151
+00:09:51,465 --> 00:09:56,849
+Two plus three times four mod five: three
+times four is twelve, mod five is two,
+
+152
+00:09:56,849 --> 00:09:57,993
+plus two is four.
+
+153
+00:09:58,443 --> 00:10:02,957
+Sum plus two makes Sum two, then plus
+three makes Sum twenty three. With
+
+154
+00:10:02,957 --> 00:10:05,590
+parentheses, two plus three is five first.
+
+155
+00:10:06,740 --> 00:10:11,487
+The outputs are three, two, three point
+four, four, Sum twenty three, and Sum
+
+156
+00:10:11,487 --> 00:10:11,796
+five.
+
+157
+00:10:12,246 --> 00:10:17,318
+Common mistake: thinking seventeen over
+five is three point four. With two ints,
+
+158
+00:10:17,318 --> 00:10:19,094
+the decimal part is dropped.
+
+159
+00:10:20,244 --> 00:10:25,046
+Your turn. What does System dot out dot
+println of one plus two plus quote three
+
+160
+00:10:25,046 --> 00:10:25,406
+print?
+
+161
+00:10:25,856 --> 00:10:27,051
+Pause the video now.
+
+162
+00:10:27,501 --> 00:10:31,960
+Thirty three. One plus two is three first,
+then it joins with the string three.
+
+163
+00:10:32,410 --> 00:10:33,924
+Next, assignment and input.
+
+164
+00:10:35,074 --> 00:10:38,274
 Variables are only useful if their values
 can change.
 
-105
-00:07:23,942 --> 00:07:28,614
+165
+00:10:38,724 --> 00:10:43,026
 In this lesson, you'll learn how
 assignment really works in Java, and how
 
-106
-00:07:28,614 --> 00:07:30,406
+166
+00:10:43,026 --> 00:10:44,676
 to read input from the user.
 
-107
-00:07:31,556 --> 00:07:35,716
+167
+00:10:45,826 --> 00:10:49,751
 In Java, the equals sign doesn't mean
 equal. It means assign.
 
-108
-00:07:36,166 --> 00:07:41,061
+168
+00:10:50,201 --> 00:10:54,886
 Java first works out the value on the
 right side. Then it stores that value in
 
-109
-00:07:41,061 --> 00:07:42,630
+169
+00:10:54,886 --> 00:10:56,388
 the variable on the left.
 
-110
-00:07:43,080 --> 00:07:45,235
+170
+00:10:56,838 --> 00:10:58,758
 The old value is replaced and gone.
 
-111
-00:07:46,385 --> 00:07:50,886
+171
+00:10:59,908 --> 00:11:04,068
 That's why this line makes sense in Java,
 even though it's false in math.
 
-112
-00:07:51,336 --> 00:07:53,299
+172
+00:11:04,518 --> 00:11:06,267
 Score equals score plus ten.
 
-113
-00:07:53,749 --> 00:07:59,225
+173
+00:11:06,717 --> 00:11:11,766
 Java reads the current score, five, adds
 ten to get fifteen, then stores fifteen
 
-114
-00:07:59,225 --> 00:08:00,320
+174
+00:11:11,766 --> 00:11:12,776
 back into score.
 
-115
-00:08:01,470 --> 00:08:05,118
+175
+00:11:13,926 --> 00:11:17,254
 Let's trace a few lines, like the AP exam
 asks you to.
 
-116
-00:08:05,568 --> 00:08:08,128
+176
+00:11:17,704 --> 00:11:20,093
 a is three. b is a plus two, which is
 five.
 
-117
-00:08:08,578 --> 00:08:11,031
+177
+00:11:20,543 --> 00:11:22,890
 Then a becomes b times two, which is ten.
 
-118
-00:08:11,481 --> 00:08:17,268
+178
+00:11:23,340 --> 00:11:28,801
 Notice that changing a later does not
 change b. b is still five. Each assignment
 
-119
-00:08:17,268 --> 00:08:19,438
+179
+00:11:28,801 --> 00:11:30,849
 copies a value at that moment.
 
-120
-00:08:20,588 --> 00:08:24,343
+180
+00:11:31,999 --> 00:11:35,477
 You can only assign a value that matches
 the variable's type.
 
-121
-00:08:24,793 --> 00:08:30,981
+181
+00:11:35,927 --> 00:11:41,757
 Putting an int into a double is fine. Java
 widens it automatically, so five becomes
 
-122
-00:08:30,981 --> 00:08:32,174
+182
+00:11:41,757 --> 00:11:42,881
 five point zero.
 
-123
-00:08:32,624 --> 00:08:37,720
+183
+00:11:43,331 --> 00:11:48,111
 But putting a double into an int is a
 compile error. You'd lose the decimal
 
-124
-00:08:37,720 --> 00:08:42,815
+184
+00:11:48,111 --> 00:11:52,891
 part, so Java makes you ask for it
 explicitly. We'll cover that in the next
 
-125
-00:08:42,815 --> 00:08:43,291
+185
+00:11:52,891 --> 00:11:53,337
 lesson.
 
-126
-00:08:44,441 --> 00:08:49,177
+186
+00:11:54,487 --> 00:11:58,796
 Programs often need input from the user.
 One way is the Scanner class.
 
-127
-00:08:49,627 --> 00:08:55,263
+187
+00:11:59,246 --> 00:12:04,536
 First, import java dot util dot Scanner.
 Then create a Scanner that reads from
 
-128
-00:08:55,263 --> 00:08:57,286
+188
+00:12:04,536 --> 00:12:06,435
 System dot in, the keyboard.
 
-129
-00:08:57,736 --> 00:09:03,251
+189
+00:12:06,885 --> 00:12:12,052
 next Int reads a whole number. next Double
 reads a decimal. And next Line reads a
 
-130
-00:09:03,251 --> 00:09:04,477
+190
+00:12:12,052 --> 00:12:13,200
 full line of text.
 
-131
-00:09:05,627 --> 00:09:10,647
+191
+00:12:14,350 --> 00:12:18,948
 Here's a small program. It asks for your
 age, reads it, and prints your age next
 
-132
-00:09:10,647 --> 00:09:10,960
+192
+00:12:18,948 --> 00:12:19,235
 year.
 
-133
-00:09:11,410 --> 00:09:14,973
+193
+00:12:19,685 --> 00:12:23,056
 If the user types sixteen, the program
 prints seventeen.
 
-134
-00:09:16,123 --> 00:09:22,911
+194
+00:12:24,206 --> 00:12:30,594
 Your turn. Trace this code. x is four. y
 is x times three. x is y minus x. What are
 
-135
-00:09:22,911 --> 00:09:24,464
+195
+00:12:30,594 --> 00:12:32,057
 x and y at the end?
 
-136
-00:09:24,914 --> 00:09:26,194
+196
+00:12:32,507 --> 00:12:33,701
 Pause the video now.
 
-137
-00:09:26,644 --> 00:09:32,604
+197
+00:12:34,151 --> 00:12:39,578
 y is twelve. Then x becomes twelve minus
 four, which is eight. So x is eight, and y
 
-138
-00:09:32,604 --> 00:09:33,322
+198
+00:12:39,578 --> 00:12:40,231
 is twelve.
 
-139
-00:09:33,772 --> 00:09:36,460
-Next, we'll convert between types with
-casting.
+199
+00:12:40,681 --> 00:12:43,668
+Next, let's work through a full example,
+step by step.
 
-140
-00:09:37,610 --> 00:09:42,623
+200
+00:12:44,818 --> 00:12:49,021
+Let's swap two variables correctly, and
+see why the obvious way fails.
+
+201
+00:12:50,171 --> 00:12:55,227
+The problem: a is four and b is nine. Swap
+them, so a is nine and b is four.
+
+202
+00:12:56,377 --> 00:13:02,383
+The obvious way, a equals b, then b equals
+a, loses the four. So save it first in a
+
+203
+00:13:02,383 --> 00:13:03,758
+temporary variable.
+
+204
+00:13:04,208 --> 00:13:08,475
+Each assignment works out the right side,
+then replaces the old value.
+
+205
+00:13:09,625 --> 00:13:11,353
+temp equals a: temp is four.
+
+206
+00:13:11,803 --> 00:13:16,368
+a equals b: a is nine. The old four is
+gone from a, but temp still has it.
+
+207
+00:13:16,818 --> 00:13:18,973
+b equals temp: b is four. Swapped!
+
+208
+00:13:20,123 --> 00:13:21,616
+The output is nine, four.
+
+209
+00:13:22,066 --> 00:13:27,457
+Without temp, a equals b makes both nine,
+and b equals a keeps them both nine.
+
+210
+00:13:27,457 --> 00:13:30,429
+Tracing in a table catches that right
+away.
+
+211
+00:13:31,579 --> 00:13:33,819
+Your turn. What are x and y at the end?
+
+212
+00:13:34,269 --> 00:13:35,463
+Pause the video now.
+
+213
+00:13:35,913 --> 00:13:41,796
+x is fourteen and y is seven. y starts at
+seven, x becomes fourteen, then y is
+
+214
+00:13:41,796 --> 00:13:43,380
+fourteen minus seven.
+
+215
+00:13:43,830 --> 00:13:45,494
+Next, casting and ranges.
+
+216
+00:13:46,644 --> 00:13:51,231
 Sometimes you need a double to act like an
 int, or an int to act like a double.
 
-141
-00:09:43,073 --> 00:09:47,919
+217
+00:13:51,681 --> 00:13:56,088
 That's called casting. In this lesson,
 you'll also learn the limits of what an
 
-142
-00:09:47,919 --> 00:09:48,727
+218
+00:13:56,088 --> 00:13:56,822
 int can hold.
 
-143
-00:09:49,877 --> 00:09:53,866
+219
+00:13:57,972 --> 00:14:01,620
 To cast, write the type you want in
 parentheses before the value.
 
-144
-00:09:54,316 --> 00:10:00,245
+220
+00:14:02,070 --> 00:14:07,447
 Int cast of seven point nine gives seven.
 Java doesn't round. It just cuts off the
 
-145
-00:10:00,245 --> 00:10:01,185
+221
+00:14:07,447 --> 00:14:08,299
 decimal part.
 
-146
-00:10:01,635 --> 00:10:04,537
+222
+00:14:08,749 --> 00:14:11,480
 Double cast of seven gives seven point
 zero.
 
-147
-00:10:05,687 --> 00:10:08,417
+223
+00:14:12,630 --> 00:14:15,169
 Casting is a great fix for integer
 division.
 
-148
-00:10:08,867 --> 00:10:14,567
+224
+00:14:15,619 --> 00:14:20,885
 Seven divided by two is three. But cast
 seven to a double first, and you get three
 
-149
-00:10:14,567 --> 00:10:15,331
+225
+00:14:20,885 --> 00:14:21,592
 point five.
 
-150
-00:10:15,781 --> 00:10:20,974
+226
+00:14:22,042 --> 00:14:26,967
 Watch out, though. If you put parentheses
 around seven divided by two, the int
 
-151
-00:10:20,974 --> 00:10:25,701
+227
+00:14:26,967 --> 00:14:31,450
 division happens first. You get three,
 then three point zero. Too late.
 
-152
-00:10:26,851 --> 00:10:29,859
+228
+00:14:32,600 --> 00:14:35,523
 Since casting cuts off decimals, how do
 you round?
 
-153
-00:10:30,309 --> 00:10:33,552
+229
+00:14:35,973 --> 00:14:39,023
 For a positive number, add one half, then
 cast to int.
 
-154
-00:10:34,002 --> 00:10:39,505
+230
+00:14:39,473 --> 00:14:44,680
 Two point seven plus one half is three
 point two, which becomes three. Two point
 
-155
-00:10:39,505 --> 00:10:43,495
+231
+00:14:44,680 --> 00:14:48,455
 three plus one half is two point eight,
 which becomes two.
 
-156
-00:10:43,945 --> 00:10:47,039
+232
+00:14:48,905 --> 00:14:51,763
 For a negative number, subtract one half
 instead.
 
-157
-00:10:48,189 --> 00:10:51,047
-An int uses thirty two bits, so it has
-limits.
-
-158
-00:10:51,497 --> 00:10:57,524
+233
+00:14:56,094 --> 00:15:01,721
 The largest int is about two point one
 billion. Java names it Integer dot MAX
 
-159
-00:10:57,524 --> 00:11:03,081
+234
+00:15:01,721 --> 00:15:06,910
 underscore VALUE. The smallest is about
 negative two point one billion.
 
-160
-00:11:03,531 --> 00:11:09,332
+235
+00:15:07,360 --> 00:15:12,865
 Go past the limit, and the value wraps
 around. MAX VALUE plus one becomes the
 
-161
-00:11:09,332 --> 00:11:13,174
+236
+00:15:12,865 --> 00:15:16,512
 most negative int. This is called integer
 overflow.
 
-162
-00:11:14,324 --> 00:11:18,783
+237
+00:15:17,662 --> 00:15:21,907
 Doubles have a different problem. They
 can't store every decimal exactly.
 
-163
-00:11:19,233 --> 00:11:25,552
+238
+00:15:22,357 --> 00:15:28,287
 Zero point one plus zero point two prints
 zero point three zero zero zero, with a
 
-164
-00:11:25,552 --> 00:11:27,190
+239
+00:15:28,287 --> 00:15:29,824
 four at the very end.
 
-165
-00:11:27,640 --> 00:11:33,198
+240
+00:15:30,274 --> 00:15:35,493
 That tiny difference is called a round off
 error. It's why programmers avoid checking
 
-166
-00:11:33,198 --> 00:11:35,683
+241
+00:15:35,493 --> 00:15:37,826
 whether two doubles are exactly equal.
 
-167
-00:11:36,833 --> 00:11:42,277
+242
+00:15:38,976 --> 00:15:44,156
 Your turn. What does this expression
 evaluate to? Int cast of nine point nine
 
-168
-00:11:42,277 --> 00:11:45,601
+243
+00:15:44,156 --> 00:15:47,317
 nine, plus double cast of five, divided by
 two.
 
-169
-00:11:46,051 --> 00:11:47,331
+244
+00:15:47,767 --> 00:15:48,962
 Pause the video now.
 
-170
-00:11:47,781 --> 00:11:54,296
+245
+00:15:49,412 --> 00:15:55,573
 Int cast of nine point nine nine is nine.
 Double five divided by two is two point
 
-171
-00:11:54,296 --> 00:11:57,594
+246
+00:15:55,573 --> 00:15:58,692
 five. So the answer is eleven point five.
 
-172
-00:11:58,044 --> 00:12:01,841
-Next time, we'll use shortcuts like plus
-equals and plus plus.
+247
+00:15:59,142 --> 00:16:02,129
+Next, let's work through a full example,
+step by step.
 
-173
-00:12:02,991 --> 00:12:07,668
-If this helped, subscribe to School
-Computer Science, Explained, so you don't
+248
+00:16:03,279 --> 00:16:07,704
+Let's compute an average correctly with
+casting, round it, and see where it goes
 
-174
-00:12:07,668 --> 00:12:08,943
-miss the next lesson.
+249
+00:16:07,704 --> 00:16:08,036
+wrong.
 
-175
-00:12:09,393 --> 00:12:10,289
+250
+00:16:09,186 --> 00:16:14,137
+The problem: three test scores are eighty
+five, ninety and ninety three. Find the
+
+251
+00:16:14,137 --> 00:16:18,232
+exact average, and the average rounded to
+the nearest whole number.
+
+252
+00:16:19,382 --> 00:16:24,310
+The sum is an int. Cast it to double
+before dividing, or the decimal is lost.
+
+253
+00:16:24,760 --> 00:16:28,920
+To round a positive double, add zero point
+five, then cast to int.
+
+254
+00:16:30,070 --> 00:16:34,699
+The sum is two hundred sixty eight.
+Divided by three with ints: eighty nine.
+
+255
+00:16:35,149 --> 00:16:38,200
+Cast first: eighty nine point three three
+three, repeating.
+
+256
+00:16:38,650 --> 00:16:43,901
+Cast after dividing: the division already
+dropped the decimal, so eighty nine point
+
+257
+00:16:43,901 --> 00:16:44,218
+zero.
+
+258
+00:16:44,668 --> 00:16:49,714
+Rounded: eighty nine point three three
+plus point five is eighty nine point eight
+
+259
+00:16:49,714 --> 00:16:51,708
+three. Cast to int: eighty nine.
+
+260
+00:16:52,858 --> 00:16:57,594
+The exact average is eighty nine point
+three three, and rounded it's eighty nine.
+
+261
+00:16:58,044 --> 00:17:02,924
+Remember: casting to int cuts off the
+decimal, it doesn't round. That's why we
+
+262
+00:17:02,924 --> 00:17:04,550
+add zero point five first.
+
+263
+00:17:05,700 --> 00:17:09,604
+Your turn. What does Integer dot MAX VALUE
+plus one print?
+
+264
+00:17:10,054 --> 00:17:11,249
+Pause the video now.
+
+265
+00:17:11,699 --> 00:17:16,519
+Negative two billion one hundred forty
+seven million, four hundred eighty three
+
+266
+00:17:16,519 --> 00:17:21,704
+thousand, six hundred forty eight. The int
+overflows and wraps around to the minimum.
+
+267
+00:17:22,154 --> 00:17:25,312
+Next, let's put Part 1 together in a
+complete program.
+
+268
+00:17:26,461 --> 00:17:31,346
+You've learned programs and compilers,
+variables, expressions, input and casting.
+
+269
+00:17:31,796 --> 00:17:37,322
+Now let's write one complete Java program
+that compiles, runs, and uses all of them.
+
+270
+00:17:38,472 --> 00:17:40,712
+Here's the plan: a pizza party planner.
+
+271
+00:17:41,162 --> 00:17:46,095
+It asks how many students are coming and
+the price of a pizza, then works out how
+
+272
+00:17:46,095 --> 00:17:49,140
+many pizzas to order, the leftovers, and
+the cost.
+
+273
+00:17:50,290 --> 00:17:55,192
+Part one: import Scanner, then the class
+and main method. The class name matches
+
+274
+00:17:55,192 --> 00:17:56,050
+the file name.
+
+275
+00:17:56,500 --> 00:18:01,184
+nextInt reads the number of students.
+nextDouble reads the price, which can have
+
+276
+00:18:01,184 --> 00:18:01,535
+cents.
+
+277
+00:18:02,685 --> 00:18:08,380
+Part two: each student gets three slices,
+and a pizza has eight. final means SLICES
+
+278
+00:18:08,380 --> 00:18:09,341
+never changes.
+
+279
+00:18:09,791 --> 00:18:14,609
+Here's a classic trick. Adding seven
+before the int division rounds up, so we
+
+280
+00:18:14,609 --> 00:18:18,239
+never order too few pizzas. Then leftover
+is what's extra.
+
+281
+00:18:19,389 --> 00:18:22,717
+Part three: cost is an int times a double,
+so it's a double.
+
+282
+00:18:23,167 --> 00:18:28,165
+Casting cost per student to int cuts off
+the cents. Then we print every result,
+
+283
+00:18:28,165 --> 00:18:30,570
+joining strings and numbers with plus.
+
+284
+00:18:31,720 --> 00:18:36,093
+Let's compile and run it. Twenty five
+students, at twelve fifty a pizza.
+
+285
+00:18:36,543 --> 00:18:41,811
+Seventy five slices means seventy five
+plus seven, over eight: ten pizzas, with
+
+286
+00:18:41,811 --> 00:18:47,146
+five slices left over. One hundred twenty
+five dollars, about five dollars each.
+
+287
+00:18:48,296 --> 00:18:53,277
+Your turn. Ten students, ten dollar
+pizzas. How many pizzas, leftovers, and
+
+288
+00:18:53,277 --> 00:18:54,141
+dollars each?
+
+289
+00:18:54,591 --> 00:18:55,786
+Pause the video now.
+
+290
+00:18:56,236 --> 00:19:01,630
+Thirty slices: thirty seven over eight is
+four pizzas, two left over. Forty dollars,
+
+291
+00:19:01,630 --> 00:19:02,657
+about four each.
+
+292
+00:19:03,107 --> 00:19:08,440
+That's Part 1. Next, Part 2: compound
+assignment, APIs, and calling methods.
+
+293
+00:19:09,590 --> 00:19:14,019
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+294
+00:19:14,019 --> 00:19:14,412
+lesson.
+
+295
+00:19:14,862 --> 00:19:15,694
 See you there.
 

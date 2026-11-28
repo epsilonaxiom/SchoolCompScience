@@ -7,44 +7,74 @@ Previous: Start of the course
 Next: Java Methods: Compound Assignment, APIs, Comments & Method Calls (Unit 1, Part 2)
 
 0:00 Introduction
-0:16 1.1 Algorithms, programs and compilers
-0:32 Algorithms
+0:19 1.1 Algorithms, programs and compilers
+0:33 Algorithms
 0:52 From algorithm to program
-1:05 Your first Java program
-1:27 Compilers and bytecode
-1:45 Three kinds of errors
-2:09 Your turn
-2:24 1.2 Variables and data types
-2:40 Variables
-2:58 int, double, boolean
-3:15 Declaring and initializing
-3:34 Naming rules
-4:01 Constants with final
-4:14 Primitive vs reference
-4:30 Your turn
-4:50 1.3 Expressions and output
-5:03 print vs println
-5:21 String literals and escapes
-5:39 Arithmetic operators
-6:07 Remainder with %
-6:26 Order of operations
-6:45 Dividing by zero
-6:56 Your turn
-7:20 1.4 Assignment and input
-7:31 = means assign
-7:46 x = x + 1
-8:01 Tracing code
-8:20 Type must match
-8:44 Input with Scanner
-9:05 A small program
-9:16 Your turn
-9:37 1.5 Casting and ranges
-9:49 Casting
-10:05 Fixing integer division
-10:26 Rounding with a cast
-10:48 int range and overflow
-11:14 double precision
-11:36 Your turn
+1:04 Your first Java program
+1:25 Compilers and bytecode
+1:42 Three kinds of errors
+2:05 Your turn
+2:20 Worked example: fixing compile errors
+2:34 The work
+2:46 Step by step
+3:06 Result and tips
+3:19 Your turn
+3:33 1.2 Variables and data types
+3:48 Variables
+4:05 Int, double, boolean
+4:21 Declaring and initializing
+4:39 Naming rules
+5:04 Constants with final
+5:17 Primitive vs reference
+5:32 Your turn
+5:51 Worked example: choosing the right type
+6:10 The work
+6:29 Result and tips
+6:44 Your turn
+6:56 1.3 Expressions and output
+7:09 Print vs println
+7:26 String literals and escapes
+7:43 Arithmetic operators
+8:09 Remainder with %
+8:27 Order of operations
+8:45 Dividing by zero
+8:56 Your turn
+9:16 Worked example: evaluating tricky expressions
+9:28 The work
+9:42 Step by step
+10:06 Result and tips
+10:20 Your turn
+10:35 1.4 Assignment and input
+10:45 = means assign
+10:59 X = x + 1
+11:13 Tracing code
+11:31 Type must match
+11:54 Input with Scanner
+12:14 A small program
+12:44 Worked example: swapping two variables
+12:56 The work
+13:09 Step by step
+13:20 Result and tips
+13:31 Your turn
+13:46 1.5 Casting and ranges
+13:57 Casting
+14:12 Fixing integer division
+14:32 Rounding with a cast
+14:52 Int range and overflow
+15:17 Double precision
+15:38 Your turn
+16:03 Worked example: averaging test scores
+16:19 The work
+16:30 Step by step
+16:52 Result and tips
+17:05 Your turn
+17:26 Putting Part 1 together: a complete Java program
+17:38 The plan
+17:50 Set up and read input
+18:02 Count the pizzas
+18:19 Cost and output
+18:31 Run it
+18:48 Your turn
 
 AP Computer Science A, the complete course (5 units, full syllabus):
 ▶ Unit 1: Using Objects and Methods  (you are here)
