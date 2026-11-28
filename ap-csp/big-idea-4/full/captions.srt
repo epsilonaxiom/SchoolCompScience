@@ -1,513 +1,1093 @@
 1
-00:00:00,000 --> 00:00:04,987
+00:00:00,000 --> 00:00:03,646
 Welcome to School Computer Science,
 Explained. This is AP Computer Science
 
 2
-00:00:04,987 --> 00:00:10,446
+00:00:03,646 --> 00:00:07,637
 Principles, Big Idea 4: computer systems
 and networks. We'll see how the internet
 
 3
-00:00:10,446 --> 00:00:15,568
+00:00:07,637 --> 00:00:11,382
 moves data, why it keeps working when
 parts fail, and how many computers can
 
 4
-00:00:15,568 --> 00:00:16,512
-share one job.
+00:00:11,382 --> 00:00:15,422
+share one job. After every lesson, we'll
+work through a full example step by step,
 
 5
-00:00:17,685 --> 00:00:21,141
+00:00:15,422 --> 00:00:17,984
+and we'll finish by putting the whole unit
+together.
+
+6
+00:00:19,157 --> 00:00:22,485
 Big Idea 4 is about computer systems and
 networks.
 
-6
-00:00:21,591 --> 00:00:24,066
+7
+00:00:22,935 --> 00:00:25,303
 Let's start with how the internet moves
 data.
 
-7
-00:00:25,216 --> 00:00:31,170
+8
+00:00:26,453 --> 00:00:31,848
 A computing device is any machine that can
 run a program, like a phone, a laptop, or
 
-8
-00:00:31,170 --> 00:00:31,808
+9
+00:00:31,848 --> 00:00:32,426
 a server.
 
-9
-00:00:32,258 --> 00:00:37,762
+10
+00:00:32,876 --> 00:00:38,060
 A computer network is a group of connected
 devices that can send and receive data.
 
-10
-00:00:38,912 --> 00:00:43,157
+11
+00:00:39,210 --> 00:00:43,029
 The internet is a network of networks,
 built on open protocols.
 
-11
-00:00:43,607 --> 00:00:49,799
+12
+00:00:43,479 --> 00:00:49,255
 A protocol is an agreed set of rules for
 how data is sent and received. Open means
 
-12
-00:00:49,799 --> 00:00:53,122
+13
+00:00:49,255 --> 00:00:52,354
 anyone can use them, so any device can
 join.
 
-13
-00:00:54,272 --> 00:00:58,984
+14
+00:00:53,504 --> 00:00:57,898
 Data is sent in packets. Each packet
 carries a piece of the data, plus
 
-14
-00:00:58,984 --> 00:01:02,485
+15
+00:00:57,898 --> 00:01:01,162
 metadata, like where it's from and where
 it's going.
 
-15
-00:01:02,935 --> 00:01:07,052
+16
+00:01:01,612 --> 00:01:05,474
 Packets can arrive out of order, and the
 receiver puts them back together.
 
-16
-00:01:08,202 --> 00:01:13,987
+17
+00:01:06,624 --> 00:01:12,048
 Routing is finding a path from sender to
 receiver. The path is chosen as the data
 
-17
-00:01:13,987 --> 00:01:16,416
+18
+00:01:12,048 --> 00:01:14,325
 travels, by routers along the way.
 
-18
-00:01:16,866 --> 00:01:21,939
+19
+00:01:14,775 --> 00:01:19,556
 Bandwidth is the most data that can be
 sent in a fixed amount of time, measured
 
-19
-00:01:21,939 --> 00:01:23,159
+20
+00:01:19,556 --> 00:01:20,706
 in bits per second.
 
-20
-00:01:24,309 --> 00:01:29,384
+21
+00:01:21,856 --> 00:01:26,556
 The internet was designed to be scalable:
 it can grow to handle more users and
 
-21
-00:01:29,384 --> 00:01:32,117
+22
+00:01:26,556 --> 00:01:29,088
 devices, and it keeps working as it grows.
 
-22
-00:01:33,267 --> 00:01:37,470
+23
+00:01:30,238 --> 00:01:34,120
 Your turn. Why is it important that
 internet protocols are open?
 
-23
-00:01:37,920 --> 00:01:39,200
+24
+00:01:34,570 --> 00:01:35,765
 Pause the video now.
 
-24
-00:01:39,650 --> 00:01:44,367
+25
+00:01:36,215 --> 00:01:40,750
 Because anyone can use them, so devices
 from any company can connect and
 
-25
-00:01:44,367 --> 00:01:45,154
+26
+00:01:40,750 --> 00:01:41,506
 communicate.
 
-26
-00:01:45,604 --> 00:01:49,188
-Next, we'll look at TCP, IP, and HTTP.
-
 27
-00:01:50,338 --> 00:01:55,263
+00:01:41,956 --> 00:01:44,942
+Next, let's work through a full example,
+step by step.
+
+28
+00:01:46,093 --> 00:01:50,536
+Let's send a file across the internet:
+work out how long it takes, and put its
+
+29
+00:01:50,536 --> 00:01:51,789
+packets back in order.
+
+30
+00:01:52,939 --> 00:01:57,594
+The problem: a forty megabit file is sent
+over a connection with a bandwidth of
+
+31
+00:01:57,594 --> 00:01:59,126
+eight megabits per second.
+
+32
+00:01:59,576 --> 00:02:03,933
+How long does it take? And the four
+packets arrive in the order three, one,
+
+33
+00:02:03,933 --> 00:02:06,082
+four, two. What does the receiver do?
+
+34
+00:02:07,232 --> 00:02:12,190
+Time is the amount of data divided by the
+bandwidth. Keep the units the same:
+
+35
+00:02:12,190 --> 00:02:14,379
+megabits, and megabits per second.
+
+36
+00:02:14,829 --> 00:02:19,053
+Each packet's metadata holds its number,
+so the receiver can sort them.
+
+37
+00:02:20,203 --> 00:02:22,571
+Forty divided by eight is five seconds.
+
+38
+00:02:23,021 --> 00:02:26,584
+Packet three arrives first. The receiver
+holds it, and waits.
+
+39
+00:02:27,034 --> 00:02:31,813
+One, four and two arrive. Sorted by
+number: one, two, three, four. The file is
+
+40
+00:02:31,813 --> 00:02:32,303
+rebuilt.
+
+41
+00:02:33,453 --> 00:02:38,317
+The file takes five seconds, and arrives
+complete even though the packets came out
+
+42
+00:02:38,317 --> 00:02:38,850
+of order.
+
+43
+00:02:39,300 --> 00:02:44,122
+Packets can take different routes, so out
+of order is normal. The metadata fixes it.
+
+44
+00:02:45,272 --> 00:02:50,112
+Your turn. How long does a one hundred
+megabit file take at twenty megabits per
+
+45
+00:02:50,112 --> 00:02:50,541
+second?
+
+46
+00:02:50,991 --> 00:02:52,186
+Pause the video now.
+
+47
+00:02:52,636 --> 00:02:55,644
+Five seconds. One hundred divided by
+twenty.
+
+48
+00:02:56,094 --> 00:02:58,654
+Next, TCP, IP and HTTP.
+
+49
+00:02:59,803 --> 00:03:04,343
 When you load a web page, several
 protocols work together, each with its own
 
-28
-00:01:55,263 --> 00:01:55,522
+50
+00:03:04,343 --> 00:03:04,582
 job.
 
-29
-00:01:55,972 --> 00:01:57,124
+51
+00:03:05,032 --> 00:03:06,162
 They work in layers.
 
-30
-00:01:58,274 --> 00:02:03,178
+52
+00:03:07,312 --> 00:03:11,948
 IP, the internet protocol, gives each
 device an address, and moves packets
 
-31
-00:02:03,178 --> 00:02:04,503
+53
+00:03:11,948 --> 00:03:13,200
 toward that address.
 
-32
-00:02:04,953 --> 00:02:08,772
+54
+00:03:13,650 --> 00:03:17,192
 But IP alone doesn't guarantee that every
 packet arrives.
 
-33
-00:02:09,922 --> 00:02:14,701
+55
+00:03:18,342 --> 00:03:22,822
 TCP, the transmission control protocol,
 makes delivery reliable.
 
-34
-00:02:15,151 --> 00:02:20,076
+56
+00:03:23,272 --> 00:03:27,803
 It numbers the packets, puts them in
 order, and asks for any missing ones to be
 
-35
-00:02:20,076 --> 00:02:20,761
+57
+00:03:27,803 --> 00:03:28,434
 sent again.
 
-36
-00:02:21,911 --> 00:02:27,671
+58
+00:03:29,584 --> 00:03:34,982
 UDP is another option. It's faster, but it
 doesn't check that every packet arrives.
 
-37
-00:02:28,121 --> 00:02:33,253
+59
+00:03:35,432 --> 00:03:40,271
 It's used for video calls and live games,
 where speed matters more than a few lost
 
-38
-00:02:33,253 --> 00:02:33,753
+60
+00:03:40,271 --> 00:03:40,744
 packets.
 
-39
-00:02:34,903 --> 00:02:42,195
+61
+00:03:41,894 --> 00:03:48,635
 HTTP sits on top. It's the protocol for
 requesting and sending web pages. HTTPS
 
-40
-00:02:42,195 --> 00:02:43,671
+62
+00:03:48,635 --> 00:03:50,000
 adds encryption.
 
-41
-00:02:44,121 --> 00:02:48,847
+63
+00:03:50,450 --> 00:03:54,906
 Each layer relies on the one below,
 without needing to know its details.
 
-42
-00:02:48,847 --> 00:02:50,095
+64
+00:03:54,906 --> 00:03:56,082
 That's abstraction.
 
-43
-00:02:51,245 --> 00:02:57,430
+65
+00:03:57,232 --> 00:04:02,942
 The web and the internet aren't the same:
 the World Wide Web is a system of linked
 
-44
-00:02:57,430 --> 00:03:00,674
+66
+00:04:02,942 --> 00:04:05,936
 pages that uses the internet, through
 HTTP.
 
-45
-00:03:01,824 --> 00:03:08,504
+67
+00:04:07,086 --> 00:04:13,310
 Your turn. Which protocol makes sure
 packets arrive and are put in order: IP,
 
-46
-00:03:08,504 --> 00:03:09,632
+68
+00:04:13,310 --> 00:04:14,361
 TCP, or HTTP?
 
-47
-00:03:10,082 --> 00:03:11,362
+69
+00:04:14,811 --> 00:04:16,006
 Pause the video now.
 
-48
-00:03:11,812 --> 00:03:18,084
+70
+00:04:16,456 --> 00:04:22,280
 TCP. IP handles addresses and routing, and
 HTTP handles web pages.
 
-49
-00:03:18,534 --> 00:03:22,097
-Next, fault tolerance: how the internet
-survives failures.
+71
+00:04:22,730 --> 00:04:25,716
+Next, let's work through a full example,
+step by step.
 
-50
-00:03:23,247 --> 00:03:27,130
+72
+00:04:26,867 --> 00:04:31,987
+Let's load one secure web page, and name
+the job each protocol does along the way.
+
+73
+00:04:33,137 --> 00:04:39,205
+The problem: you open a page over HTTPS.
+Packet number three gets lost on the way
+
+74
+00:04:39,205 --> 00:04:39,580
+back.
+
+75
+00:04:40,030 --> 00:04:41,864
+Which protocol handles each step?
+
+76
+00:04:43,014 --> 00:04:49,680
+Think in layers. HTTP is the request and
+the page. TCP makes the delivery reliable.
+
+77
+00:04:49,680 --> 00:04:52,572
+IP addresses and routes each packet.
+
+78
+00:04:53,022 --> 00:04:56,584
+Each layer uses the one below, without
+knowing its details.
+
+79
+00:04:57,734 --> 00:05:03,046
+The browser sends an HTTPS request: that's
+HTTP, with encryption.
+
+80
+00:05:03,496 --> 00:05:06,547
+IP carries the packets to the server's
+address and back.
+
+81
+00:05:06,997 --> 00:05:13,025
+Packet three is missing, so TCP asks for
+it again. Then TCP puts all the packets in
+
+82
+00:05:13,025 --> 00:05:13,461
+order.
+
+83
+00:05:14,611 --> 00:05:20,712
+HTTP makes the request, IP moves the
+packets, and TCP makes sure none are lost.
+
+84
+00:05:21,162 --> 00:05:27,255
+A video call would use UDP instead of TCP:
+a lost packet is skipped, because waiting
+
+85
+00:05:27,255 --> 00:05:28,416
+would cause lag.
+
+86
+00:05:29,566 --> 00:05:36,065
+Your turn. A live online game cares more
+about speed than about every packet. TCP
+
+87
+00:05:36,065 --> 00:05:36,627
+or UDP?
+
+88
+00:05:37,077 --> 00:05:38,272
+Pause the video now.
+
+89
+00:05:38,722 --> 00:05:41,623
+UDP. It doesn't wait to resend lost
+packets.
+
+90
+00:05:42,073 --> 00:05:43,396
+Next, fault tolerance.
+
+91
+00:05:44,545 --> 00:05:48,236
 Cables get cut. Routers break. Yet the
 internet keeps working.
 
-51
-00:03:27,580 --> 00:03:28,902
+92
+00:05:48,686 --> 00:05:49,944
 That's fault tolerance.
 
-52
-00:03:30,052 --> 00:03:34,959
+93
+00:05:51,094 --> 00:05:55,660
 A system is fault tolerant if it can keep
 working even when some parts fail.
 
-53
-00:03:35,409 --> 00:03:40,764
+94
+00:05:56,110 --> 00:06:01,038
 The internet achieves this through
 redundancy: extra paths and extra devices.
 
-54
-00:03:41,914 --> 00:03:45,690
+95
+00:06:02,188 --> 00:06:05,665
 Redundancy means there's more than one
 path between devices.
 
-55
-00:03:46,140 --> 00:03:50,641
+96
+00:06:06,115 --> 00:06:10,360
 If one connection fails, data is routed
 around it, through another path.
 
-56
-00:03:51,791 --> 00:03:57,207
+97
+00:06:11,510 --> 00:06:16,604
 On the AP exam, you'll see network
 diagrams. A common question: which single
 
-57
-00:03:57,207 --> 00:04:01,839
+98
+00:06:16,604 --> 00:06:20,961
 connection, if broken, would stop two
 devices from communicating?
 
-58
-00:04:02,289 --> 00:04:05,574
+99
+00:06:21,411 --> 00:06:24,376
 Look for a connection that is the only
 path between them.
 
-59
-00:04:06,724 --> 00:04:11,695
+100
+00:06:25,526 --> 00:06:30,220
 Redundancy costs more, because extra
 connections and devices must be built.
 
-60
-00:04:12,145 --> 00:04:17,436
+101
+00:06:30,670 --> 00:06:35,598
 But it makes the system more reliable, and
 protects against single points of failure.
 
-61
-00:04:18,586 --> 00:04:23,981
+102
+00:06:36,748 --> 00:06:41,751
 Fault tolerance is used beyond networks
 too: backup power, copies of data in
 
-62
-00:04:23,981 --> 00:04:26,820
+103
+00:06:41,751 --> 00:06:44,385
 several data centers, and spare servers.
 
-63
-00:04:27,970 --> 00:04:33,396
+104
+00:06:45,535 --> 00:06:50,623
 Your turn. In a network, devices A and B
 connect only through router R. Is that
 
-64
-00:04:33,396 --> 00:04:35,181
+105
+00:06:50,623 --> 00:06:52,298
 connection fault tolerant?
 
-65
-00:04:35,631 --> 00:04:36,911
+106
+00:06:52,748 --> 00:06:53,942
 Pause the video now.
 
-66
-00:04:37,361 --> 00:04:43,173
+107
+00:06:54,392 --> 00:06:59,704
 No. If R fails, A and B can't communicate.
 Adding a second path would make it fault
 
-67
-00:04:43,173 --> 00:04:43,804
+108
+00:06:59,704 --> 00:07:00,280
 tolerant.
 
-68
-00:04:44,254 --> 00:04:47,475
-Next, we'll speed up computing with
-parallel computing.
+109
+00:07:00,730 --> 00:07:03,717
+Next, let's work through a full example,
+step by step.
 
-69
-00:04:48,625 --> 00:04:51,185
+110
+00:07:04,867 --> 00:07:09,934
+Let's answer the classic exam question:
+which single broken connection would cut
+
+111
+00:07:09,934 --> 00:07:10,947
+two devices off?
+
+112
+00:07:12,097 --> 00:07:17,729
+The problem: A connects to B and C. B and
+C both connect to D. D connects to E.
+
+113
+00:07:18,179 --> 00:07:21,080
+Which one broken connection stops A from
+reaching E?
+
+114
+00:07:22,230 --> 00:07:26,476
+Break each connection, one at a time, and
+look for another path from A to E.
+
+115
+00:07:26,926 --> 00:07:31,043
+A connection that is the only way through
+is a single point of failure.
+
+116
+00:07:32,193 --> 00:07:37,057
+Break A to B: A, C, D, E still works.
+Break A to C: A, B, D, E works.
+
+117
+00:07:37,507 --> 00:07:41,560
+Break B to D or C to D: there's still a
+path through the other side.
+
+118
+00:07:42,010 --> 00:07:45,680
+Break D to E: there's no other way into E.
+A can't reach E.
+
+119
+00:07:46,830 --> 00:07:50,286
+Only the D to E connection is a single
+point of failure.
+
+120
+00:07:50,736 --> 00:07:55,344
+The left side has redundancy: two paths
+from A to D. The right side doesn't.
+
+121
+00:07:56,494 --> 00:08:00,696
+Your turn. Name one new connection that
+would make A to E fault tolerant.
+
+122
+00:08:01,146 --> 00:08:02,341
+Pause the video now.
+
+123
+00:08:02,791 --> 00:08:06,226
+Connect C to E, or B to E. Then E has two
+ways in.
+
+124
+00:08:06,676 --> 00:08:08,212
+Next, parallel computing.
+
+125
+00:08:09,362 --> 00:08:11,773
 Some jobs take too long on one processor.
 
-70
-00:04:51,635 --> 00:04:54,024
+126
+00:08:12,223 --> 00:08:14,420
 Splitting them up can make them much
 faster.
 
-71
-00:04:55,174 --> 00:04:59,270
+127
+00:08:15,570 --> 00:08:19,431
 Sequential computing runs operations one
 at a time, in order.
 
-72
-00:04:59,720 --> 00:05:04,763
+128
+00:08:19,881 --> 00:08:24,657
 Parallel computing splits a program into
 parts, and runs some of them at the same
 
-73
-00:05:04,763 --> 00:05:06,568
+129
+00:08:24,657 --> 00:08:26,367
 time on different processors.
 
-74
-00:05:07,718 --> 00:05:11,153
+130
+00:08:27,517 --> 00:08:30,802
 A sequential solution's time is the sum of
 all its steps.
 
-75
-00:05:11,603 --> 00:05:16,464
+131
+00:08:31,252 --> 00:08:35,753
 A parallel solution's time is the
 sequential part, plus the longest of the
 
-76
-00:05:16,464 --> 00:05:19,091
+132
+00:08:35,753 --> 00:08:38,185
 parallel parts running at the same time.
 
-77
-00:05:20,241 --> 00:05:25,551
+133
+00:08:39,335 --> 00:08:44,344
 Example: three tasks take forty, thirty
 and fifty seconds. Sequentially, that's
 
-78
-00:05:25,551 --> 00:05:27,366
+134
+00:08:44,344 --> 00:08:46,055
 one hundred twenty seconds.
 
-79
-00:05:27,816 --> 00:05:33,494
+135
+00:08:46,505 --> 00:08:51,828
 On two processors, put fifty on one, and
 forty plus thirty on the other. The time
 
-80
-00:05:33,494 --> 00:05:35,667
+136
+00:08:51,828 --> 00:08:53,865
 is the larger: seventy seconds.
 
-81
-00:05:36,817 --> 00:05:40,870
+137
+00:08:55,015 --> 00:08:58,855
 Speedup is the sequential time divided by
 the parallel time.
 
-82
-00:05:41,320 --> 00:05:46,120
+138
+00:08:59,305 --> 00:09:03,849
 Here, one hundred twenty divided by
 seventy is about one point seven.
 
-83
-00:05:47,270 --> 00:05:52,023
+139
+00:09:04,999 --> 00:09:09,474
 Adding processors helps less and less,
 because some steps must still happen in
 
-84
-00:05:52,023 --> 00:05:55,313
+140
+00:09:09,474 --> 00:09:12,573
 order, and processors may have to wait for
 each other.
 
-85
-00:05:56,463 --> 00:06:02,020
+141
+00:09:13,723 --> 00:09:18,868
 Your turn. Tasks take twenty, twenty, and
 twenty seconds. What's the parallel time
 
-86
-00:06:02,020 --> 00:06:04,527
+142
+00:09:18,868 --> 00:09:21,189
 on three processors, and the speedup?
 
-87
-00:06:04,977 --> 00:06:06,257
+143
+00:09:21,639 --> 00:09:22,834
 Pause the video now.
 
-88
-00:06:06,707 --> 00:06:12,382
+144
+00:09:23,284 --> 00:09:28,489
 All three run at once, so twenty seconds.
 Sequential is sixty, so the speedup is
 
-89
-00:06:12,382 --> 00:06:15,219
+145
+00:09:28,489 --> 00:09:31,092
 sixty divided by twenty, which is three.
 
-90
-00:06:15,669 --> 00:06:17,461
+146
+00:09:31,542 --> 00:09:34,529
+Next, let's work through a full example,
+step by step.
+
+147
+00:09:35,679 --> 00:09:40,839
+Let's split four tasks across one, two and
+four processors, and compute the speedup
+
+148
+00:09:40,839 --> 00:09:41,460
+each time.
+
+149
+00:09:42,610 --> 00:09:47,688
+The problem: four independent tasks take
+thirty, fifty, twenty and forty seconds.
+
+150
+00:09:48,138 --> 00:09:51,722
+Find the time and the speedup with one,
+two and four processors.
+
+151
+00:09:52,872 --> 00:09:58,149
+Parallel time is the longest processor's
+total. Balance the loads so no processor
+
+152
+00:09:58,149 --> 00:10:00,104
+has much more than the others.
+
+153
+00:10:00,554 --> 00:10:04,010
+Speedup is sequential time divided by
+parallel time.
+
+154
+00:10:05,160 --> 00:10:08,445
+One processor: one hundred forty seconds.
+Speedup one.
+
+155
+00:10:08,895 --> 00:10:14,272
+Two processors: fifty plus twenty is
+seventy, and forty plus thirty is seventy.
+
+156
+00:10:14,272 --> 00:10:16,042
+Time seventy, speedup two.
+
+157
+00:10:16,492 --> 00:10:21,620
+Four processors: the longest task is
+fifty. Time fifty, speedup one forty over
+
+158
+00:10:21,620 --> 00:10:23,724
+fifty, which is two point eight.
+
+159
+00:10:24,874 --> 00:10:29,823
+Doubling from two to four processors only
+took us from seventy to fifty seconds.
+
+160
+00:10:30,273 --> 00:10:35,286
+The fifty second task can't be split, so
+it limits the speedup. Adding processors
+
+161
+00:10:35,286 --> 00:10:36,524
+helps less and less.
+
+162
+00:10:37,674 --> 00:10:42,690
+Your turn. Tasks take sixty, thirty and
+thirty seconds, on two processors. What's
+
+163
+00:10:42,690 --> 00:10:43,434
+the speedup?
+
+164
+00:10:43,884 --> 00:10:45,078
+Pause the video now.
+
+165
+00:10:45,528 --> 00:10:51,002
+Two. Sixty on one processor, thirty plus
+thirty on the other: sixty seconds. One
+
+166
+00:10:51,002 --> 00:10:53,123
+twenty divided by sixty is two.
+
+167
+00:10:53,573 --> 00:10:55,237
 Next, distributed computing.
 
-91
-00:06:18,611 --> 00:06:23,262
+168
+00:10:56,387 --> 00:11:00,718
 Some problems are too big for any single
 computer, no matter how fast.
 
-92
-00:06:23,712 --> 00:06:27,360
+169
+00:11:01,168 --> 00:11:04,453
 So we use many computers, working together
 over a network.
 
-93
-00:06:28,510 --> 00:06:33,139
+170
+00:11:05,603 --> 00:11:09,912
 Distributed computing uses multiple
 devices to run a program.
 
-94
-00:06:33,589 --> 00:06:37,557
+171
+00:11:10,362 --> 00:11:14,138
 The devices can be in the same building,
 or spread around the world.
 
-95
-00:06:48,454 --> 00:06:53,749
+172
+00:11:15,288 --> 00:11:19,851
+It lets us solve problems that one
+computer couldn't, either because it would
+
+173
+00:11:19,851 --> 00:11:23,288
+take too long, or because the data needs
+too much storage.
+
+174
+00:11:24,438 --> 00:11:29,317
 Search engines, weather forecasts and big
 science projects all use distributed
 
-96
-00:06:53,749 --> 00:06:54,428
+175
+00:11:29,317 --> 00:11:29,942
 computing.
 
-97
-00:06:54,878 --> 00:06:59,486
+176
+00:11:30,392 --> 00:11:34,659
 Some projects even let volunteers donate
 their computers' spare time.
 
-98
-00:07:00,636 --> 00:07:05,916
+177
+00:11:35,809 --> 00:11:40,732
 The challenge is coordination. Computers
 must communicate over the network, which
 
-99
-00:07:05,916 --> 00:07:08,849
+178
+00:11:40,732 --> 00:11:43,468
 takes time, and work must be split
 carefully.
 
-100
-00:07:09,999 --> 00:07:15,294
+179
+00:11:44,618 --> 00:11:49,584
 Parallel computing usually means many
 processors in one machine. Distributed
 
-101
-00:07:15,294 --> 00:07:19,962
+180
+00:11:49,584 --> 00:11:53,962
 computing means many machines on a
 network. Both split up the work.
 
-102
-00:07:21,112 --> 00:07:26,357
+181
+00:11:55,112 --> 00:12:00,005
 Your turn. A research project needs to
 analyze more data than any one computer
 
-103
-00:07:26,357 --> 00:07:29,048
+182
+00:12:00,005 --> 00:12:02,514
 can store. What kind of computing helps?
 
-104
-00:07:29,498 --> 00:07:30,778
+183
+00:12:02,964 --> 00:12:04,159
 Pause the video now.
 
-105
-00:07:31,228 --> 00:07:36,142
+184
+00:12:04,609 --> 00:12:09,137
 Distributed computing: the data and work
 are spread across many computers on a
 
-106
-00:07:36,142 --> 00:07:36,646
+185
+00:12:09,137 --> 00:12:09,601
 network.
 
-107
-00:07:37,096 --> 00:07:42,707
-That's the end of Big Idea four. Next, Big
-Idea five: the impact of computing.
+186
+00:12:10,051 --> 00:12:13,038
+Next, let's work through a full example,
+step by step.
 
-108
-00:07:43,857 --> 00:07:48,534
-If this helped, subscribe to School
-Computer Science, Explained, so you don't
+187
+00:12:14,187 --> 00:12:19,066
+Let's plan a distributed computing job:
+how many computers, and how long will it
 
-109
-00:07:48,534 --> 00:07:49,809
-miss the next lesson.
+188
+00:12:19,066 --> 00:12:19,371
+take?
 
-110
-00:07:50,259 --> 00:07:51,155
+189
+00:12:20,521 --> 00:12:25,677
+The problem: a science project has six
+hundred terabytes of data. Each computer
+
+190
+00:12:25,677 --> 00:12:27,113
+stores four terabytes.
+
+191
+00:12:27,563 --> 00:12:32,661
+On one computer, the analysis would take
+three hundred hours. Sending data and
+
+192
+00:12:32,661 --> 00:12:34,752
+combining results adds one hour.
+
+193
+00:12:35,902 --> 00:12:39,465
+First, storage: divide the data by what
+one computer holds.
+
+194
+00:12:39,915 --> 00:12:43,712
+Then time: split the work evenly, and add
+the coordination time.
+
+195
+00:12:44,862 --> 00:12:50,382
+Storage: six hundred divided by four is
+one hundred fifty computers, at least. One
+
+196
+00:12:50,382 --> 00:12:52,670
+computer can't even hold the data.
+
+197
+00:12:53,120 --> 00:12:57,643
+If we had one hundred computers: three
+hours each, plus one hour: four hours.
+
+198
+00:12:58,093 --> 00:13:01,293
+With one hundred fifty: two hours, plus
+one: three hours.
+
+199
+00:13:02,443 --> 00:13:06,808
+We need at least one hundred fifty
+computers, and the job takes about three
+
+200
+00:13:06,808 --> 00:13:07,158
+hours.
+
+201
+00:13:07,608 --> 00:13:12,957
+Distributed computing makes impossible
+jobs possible. But the coordination hour
+
+202
+00:13:12,957 --> 00:13:16,546
+never goes away, no matter how many
+computers we add.
+
+203
+00:13:17,696 --> 00:13:22,621
+Your turn. With fifty computers, each able
+to store twelve terabytes, how long does
+
+204
+00:13:22,621 --> 00:13:23,392
+the job take?
+
+205
+00:13:23,842 --> 00:13:25,037
+Pause the video now.
+
+206
+00:13:25,487 --> 00:13:29,476
+Seven hours. Six hours of work, plus one
+hour of coordination.
+
+207
+00:13:29,926 --> 00:13:32,081
+Next, let's put Big Idea 4 together.
+
+208
+00:13:33,231 --> 00:13:37,786
+You've learned packets, bandwidth, the
+protocols, fault tolerance, parallel
+
+209
+00:13:37,786 --> 00:13:39,972
+computing and distributed computing.
+
+210
+00:13:40,422 --> 00:13:45,252
+Now let's follow one video upload, from
+your laptop to viewers around the world,
+
+211
+00:13:45,252 --> 00:13:46,460
+and use all of them.
+
+212
+00:13:47,610 --> 00:13:52,196
+Here's the plan. You upload a four hundred
+megabit class video to a video site.
+
+213
+00:13:52,646 --> 00:13:54,566
+We'll follow every step, with numbers.
+
+214
+00:13:55,716 --> 00:14:00,879
+Step one: four hundred megabits at twenty
+megabits per second takes twenty seconds.
+
+215
+00:14:01,329 --> 00:14:06,538
+The video is split into packets. TCP
+numbers them, and IP routes each one to
+
+216
+00:14:06,538 --> 00:14:07,772
+the site's server.
+
+217
+00:14:08,922 --> 00:14:11,652
+Step two: halfway through, router R2
+fails.
+
+218
+00:14:12,102 --> 00:14:16,656
+There's a second path through R3, so the
+packets are rerouted. Thanks to
+
+219
+00:14:16,656 --> 00:14:19,249
+redundancy, the upload doesn't even stop.
+
+220
+00:14:20,399 --> 00:14:24,474
+Step three: the site makes four versions
+of the video, for different screens.
+
+221
+00:14:24,924 --> 00:14:29,873
+One after another takes one hundred
+seconds. On two processors, split forty
+
+222
+00:14:29,873 --> 00:14:34,097
+and ten, and thirty and twenty: fifty
+seconds. A speedup of two.
+
+223
+00:14:35,247 --> 00:14:39,920
+Step four: copies are stored in data
+centers on three continents. That's
+
+224
+00:14:39,920 --> 00:14:41,348
+distributed computing.
+
+225
+00:14:41,798 --> 00:14:46,719
+Each viewer gets the nearest copy, so it
+loads fast. And if one data center goes
+
+226
+00:14:46,719 --> 00:14:49,180
+down, the others keep serving the video.
+
+227
+00:14:50,330 --> 00:14:54,844
+Your turn. With four processors, how long
+do the four versions take, and what's the
+
+228
+00:14:54,844 --> 00:14:55,279
+speedup?
+
+229
+00:14:55,729 --> 00:14:56,924
+Pause the video now.
+
+230
+00:14:57,374 --> 00:15:02,677
+Forty seconds, the longest task. The
+speedup is one hundred divided by forty:
+
+231
+00:15:02,677 --> 00:15:03,710
+two point five.
+
+232
+00:15:04,160 --> 00:15:09,301
+That's the end of Big Idea 4. Next, Big
+Idea 5: the impact of computing.
+
+233
+00:15:10,451 --> 00:15:14,880
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+234
+00:15:14,880 --> 00:15:15,272
+lesson.
+
+235
+00:15:15,722 --> 00:15:16,554
 See you there.
 
