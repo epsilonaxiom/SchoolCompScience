@@ -22,7 +22,7 @@ Next: AP Computer Science A, Unit 3: Class Creation
 3:20 Your turn
 3:40 2.8 for loops
 4:02 Order of execution
-4:13 for vs while
+4:13 For vs while
 4:24 Counting iterations
 4:43 Loop variable scope
 5:09 Worked example: tracing a for loop

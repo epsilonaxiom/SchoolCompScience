@@ -1481,15 +1481,15 @@ Try it yourself. The full program is in
 the description.
 
 321
-00:21:07,373 --> 00:21:11,731
-If this helped, subscribe to School
-Computer Science, Explained, so you don't
+00:21:07,373 --> 00:21:11,802
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
 
 322
-00:21:11,731 --> 00:21:12,919
-miss the next lesson.
+00:21:11,802 --> 00:21:12,194
+lesson.
 
 323
-00:21:13,369 --> 00:21:14,201
+00:21:12,644 --> 00:21:13,476
 See you there.
 
