@@ -15,6 +15,7 @@ Each video folder holds `video.mp4` (1080p60 with a caption track), `captions.sr
 | ap-csa/unit-3/part-2 | Java References, static, Scope & the this Keyword · AP CSA Unit 3 Part 2 (3.6–3.9) |
 | ap-csa/unit-4/part-1 | Java Arrays: Creation, Traversals, Algorithms & Reading Files · AP CSA Unit 4 (4.1–4.6) |
 | ap-csa/unit-4/part-2 | Java ArrayList & 2D Arrays: Methods, Traversals, Algorithms · AP CSA Unit 4 (4.7–4.12) |
+| ap-csa/unit-4/part-3 | Java Searching, Sorting & Recursion: Binary Search to Merge Sort · AP CSA Unit 4 (4.13–4.17) |
 | ap-csp/big-idea-1/full | AP CSP Big Idea 1: Creative Development (Collaboration, Program Design, Errors) |
 | ap-csp/big-idea-2/full | AP CSP Big Idea 2: Data (Binary, Overflow, Compression, Metadata) · AP Computer Science Principles |
 | ap-csp/big-idea-3/part-1 | AP CSP Big Idea 3 Part 1: Variables, Lists, MOD, Strings & Boolean Expressions |

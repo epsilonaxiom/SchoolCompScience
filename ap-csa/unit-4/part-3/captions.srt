@@ -1,0 +1,906 @@
+1
+00:00:00,000 --> 00:00:04,611
+Welcome to School Computer Science,
+Explained. This is AP Computer Science A,
+
+2
+00:00:04,611 --> 00:00:09,343
+Unit 4, part three. We'll search and sort
+data, and learn to think recursively.
+
+3
+00:00:09,343 --> 00:00:13,954
+After every lesson, we'll work through a
+full example step by step, and we'll
+
+4
+00:00:13,954 --> 00:00:16,469
+finish by putting the whole unit together.
+
+5
+00:00:17,643 --> 00:00:22,144
+The array algorithms you know also work on
+grids. You just need two loops.
+
+6
+00:00:23,294 --> 00:00:27,966
+To sum every element, use nested loops and
+add grid at r, c to a total.
+
+7
+00:00:29,116 --> 00:00:34,294
+To process one row, fix the row index and
+loop over the columns. To process one
+
+8
+00:00:34,294 --> 00:00:37,308
+column, fix the column and loop over the
+rows.
+
+9
+00:00:38,458 --> 00:00:43,770
+To find the largest value, start with grid
+at zero, zero, and compare every element.
+
+10
+00:00:44,920 --> 00:00:49,781
+Many grid problems check neighbors, like
+the element to the right, at column plus
+
+11
+00:00:49,781 --> 00:00:53,262
+one. Check the bounds first, so you don't
+go off the edge.
+
+12
+00:00:54,412 --> 00:00:59,084
+Your turn. A loop adds grid at r, two for
+every row r. What does it compute?
+
+13
+00:00:59,534 --> 00:01:00,728
+Pause the video now.
+
+14
+00:01:01,178 --> 00:01:02,565
+The sum of column two.
+
+15
+00:01:03,015 --> 00:01:06,002
+Next, let's work through a full example,
+step by step.
+
+16
+00:01:07,151 --> 00:01:11,702
+Let's count the neighbors of a cell in a
+grid, like a mine counting game, without
+
+17
+00:01:11,702 --> 00:01:12,826
+going out of bounds.
+
+18
+00:01:13,976 --> 00:01:19,189
+The problem: in this three by three grid,
+one means a mine. How many mines touch the
+
+19
+00:01:19,189 --> 00:01:21,485
+center cell? And the top left corner?
+
+20
+00:01:22,635 --> 00:01:27,466
+Check all eight directions, by adding
+negative one, zero, or one to the row and
+
+21
+00:01:27,466 --> 00:01:28,139
+the column.
+
+22
+00:01:28,589 --> 00:01:33,621
+Before using a neighbor, make sure its row
+and column are inside the grid. Skip the
+
+23
+00:01:33,621 --> 00:01:34,349
+cell itself.
+
+24
+00:01:35,499 --> 00:01:41,067
+Center, one one: all eight neighbors
+exist. Mines at zero zero, one two, two
+
+25
+00:01:41,067 --> 00:01:42,752
+zero and two one. Four.
+
+26
+00:01:43,202 --> 00:01:47,776
+Corner, zero zero: five of the eight
+neighbors are outside the grid, so the
+
+27
+00:01:47,776 --> 00:01:49,240
+bounds check skips them.
+
+28
+00:01:49,690 --> 00:01:55,428
+The three that exist, zero one, one zero
+and one one, are all empty. Zero mines.
+
+29
+00:01:56,578 --> 00:02:00,312
+Four mines around the center, zero around
+the top left corner.
+
+30
+00:02:00,762 --> 00:02:06,458
+The bounds check must come before g at rr,
+cc. Thanks to short circuit and, the grid
+
+31
+00:02:06,458 --> 00:02:08,356
+is never read out of bounds.
+
+32
+00:02:09,506 --> 00:02:13,069
+Your turn. How many mines touch the bottom
+right cell, two two?
+
+33
+00:02:13,519 --> 00:02:14,714
+Pause the video now.
+
+34
+00:02:15,164 --> 00:02:16,593
+Two: one two, and two one.
+
+35
+00:02:17,043 --> 00:02:18,110
+Next, searching.
+
+36
+00:02:19,260 --> 00:02:22,588
+How do you find a value in a list? There
+are two classic ways.
+
+37
+00:02:23,738 --> 00:02:28,323
+Linear search checks each element in
+order, from the start. It returns the
+
+38
+00:02:28,323 --> 00:02:32,165
+index when it finds the target, or minus
+one if it never does.
+
+39
+00:02:33,315 --> 00:02:38,608
+Linear search works on any list, sorted or
+not. But on a list of n elements, it can
+
+40
+00:02:38,608 --> 00:02:39,501
+take n checks.
+
+41
+00:02:40,651 --> 00:02:45,491
+Binary search only works on sorted data.
+It checks the middle element. If the
+
+42
+00:02:45,491 --> 00:02:50,017
+target is smaller, it searches the left
+half. If larger, the right half.
+
+43
+00:02:51,167 --> 00:02:56,079
+Each step cuts the search in half. A
+sorted list of a thousand elements takes
+
+44
+00:02:56,079 --> 00:02:57,673
+at most about ten checks.
+
+45
+00:02:58,823 --> 00:03:03,045
+Your turn. Binary search for twelve in
+two, five, eight, twelve, sixteen,
+
+46
+00:03:03,045 --> 00:03:06,226
+twenty-three, thirty-eight. Which elements
+are checked?
+
+47
+00:03:06,676 --> 00:03:07,871
+Pause the video now.
+
+48
+00:03:08,321 --> 00:03:11,947
+The middle is twelve, at index three.
+Found it on the first check.
+
+49
+00:03:12,397 --> 00:03:15,384
+Next, let's work through a full example,
+step by step.
+
+50
+00:03:16,534 --> 00:03:21,547
+Let's trace binary search in Java, writing
+down low, high and mid every time.
+
+51
+00:03:22,697 --> 00:03:27,175
+The problem: search the sorted array
+three, eight, twelve, nineteen, twenty
+
+52
+00:03:27,175 --> 00:03:31,295
+five, thirty one, forty for thirty one.
+How many checks does it take?
+
+53
+00:03:32,445 --> 00:03:35,922
+mid is low plus high, divided by two, with
+int division.
+
+54
+00:03:36,372 --> 00:03:41,769
+If the target is bigger, low becomes mid
+plus one. If smaller, high becomes mid
+
+55
+00:03:41,769 --> 00:03:42,452
+minus one.
+
+56
+00:03:43,602 --> 00:03:49,080
+Low zero, high six, mid three. a at three
+is nineteen. Thirty one is bigger, so low
+
+57
+00:03:49,080 --> 00:03:49,938
+becomes four.
+
+58
+00:03:50,388 --> 00:03:55,852
+Low four, high six, mid five. a at five is
+thirty one. Found at index five, in two
+
+59
+00:03:55,852 --> 00:03:56,319
+checks.
+
+60
+00:03:57,469 --> 00:04:02,311
+Binary search returns five after two
+checks. Linear search would need six.
+
+61
+00:04:02,761 --> 00:04:07,789
+For a million sorted items, binary search
+needs about twenty checks. Linear search
+
+62
+00:04:07,789 --> 00:04:09,076
+could need a million.
+
+63
+00:04:10,226 --> 00:04:15,111
+Your turn. Search the same array for ten.
+What are low and high when the loop ends?
+
+64
+00:04:15,561 --> 00:04:16,756
+Pause the video now.
+
+65
+00:04:17,206 --> 00:04:22,317
+Low becomes two and high becomes one, so
+low is greater than high. It returns
+
+66
+00:04:22,317 --> 00:04:23,179
+negative one.
+
+67
+00:04:23,629 --> 00:04:24,675
+Next, sorting.
+
+68
+00:04:25,825 --> 00:04:29,174
+Binary search needs sorted data. So how do
+we sort?
+
+69
+00:04:29,624 --> 00:04:32,547
+The AP exam uses two simple algorithms.
+
+70
+00:04:33,697 --> 00:04:39,068
+Selection sort finds the smallest element
+and swaps it into position zero. Then it
+
+71
+00:04:39,068 --> 00:04:43,916
+finds the smallest of the rest, and swaps
+it into position one, and so on.
+
+72
+00:04:45,066 --> 00:04:49,928
+After each pass of selection sort, one
+more element is in its final place at the
+
+73
+00:04:49,928 --> 00:04:50,292
+front.
+
+74
+00:04:51,442 --> 00:04:56,349
+Insertion sort builds a sorted part at the
+front. It takes the next element and
+
+75
+00:04:56,349 --> 00:05:00,573
+slides it left, past larger elements,
+until it's in the right place.
+
+76
+00:05:01,723 --> 00:05:07,030
+Insertion sort is fast when the data is
+almost sorted. Selection sort always does
+
+77
+00:05:07,030 --> 00:05:09,062
+the same number of comparisons.
+
+78
+00:05:10,212 --> 00:05:15,396
+Your turn. Run one pass of selection sort
+on seven, three, nine, one. What is the
+
+79
+00:05:15,396 --> 00:05:17,124
+array after the first swap?
+
+80
+00:05:17,574 --> 00:05:18,768
+Pause the video now.
+
+81
+00:05:19,218 --> 00:05:23,421
+The smallest is one, so it swaps with
+seven: one, three, nine, seven.
+
+82
+00:05:23,871 --> 00:05:26,858
+Next, let's work through a full example,
+step by step.
+
+83
+00:05:28,007 --> 00:05:32,444
+Let's trace insertion sort pass by pass,
+the way AP questions ask.
+
+84
+00:05:33,594 --> 00:05:38,659
+The problem: sort seven, three, five, one
+with insertion sort. Show the array after
+
+85
+00:05:38,659 --> 00:05:39,269
+each pass.
+
+86
+00:05:40,419 --> 00:05:45,518
+Take the next element as the key. Slide
+larger elements one step right, then drop
+
+87
+00:05:45,518 --> 00:05:46,840
+the key into the gap.
+
+88
+00:05:47,290 --> 00:05:51,834
+After pass i, the first i plus one
+elements are sorted among themselves.
+
+89
+00:05:52,984 --> 00:05:58,190
+Pass one: key three. Seven slides right,
+three goes first: three, seven, five, one.
+
+90
+00:05:58,640 --> 00:06:03,949
+Pass two: key five. Seven slides right,
+five goes after three: three, five, seven,
+
+91
+00:06:03,949 --> 00:06:04,208
+one.
+
+92
+00:06:04,658 --> 00:06:09,297
+Pass three: key one. Seven, five and three
+all slide right, and one goes to the
+
+93
+00:06:09,297 --> 00:06:09,650
+front.
+
+94
+00:06:10,800 --> 00:06:13,040
+The array is sorted after three passes.
+
+95
+00:06:13,490 --> 00:06:18,755
+Compare: selection sort puts the final
+smallest values at the front each pass.
+
+96
+00:06:18,755 --> 00:06:23,346
+Insertion sort's front part is sorted, but
+not final, until the end.
+
+97
+00:06:24,496 --> 00:06:29,462
+Your turn. Using selection sort instead,
+what is seven, three, five, one after the
+
+98
+00:06:29,462 --> 00:06:30,128
+first pass?
+
+99
+00:06:30,578 --> 00:06:31,772
+Pause the video now.
+
+100
+00:06:32,222 --> 00:06:35,849
+One, three, five, seven. The smallest,
+one, swaps with seven.
+
+101
+00:06:36,299 --> 00:06:37,387
+Next, recursion.
+
+102
+00:06:38,537 --> 00:06:40,222
+What if a method could call itself?
+
+103
+00:06:40,672 --> 00:06:41,739
+That's recursion.
+
+104
+00:06:42,889 --> 00:06:47,834
+A recursive method solves a problem by
+calling itself on a smaller version of the
+
+105
+00:06:47,834 --> 00:06:48,628
+same problem.
+
+106
+00:06:49,778 --> 00:06:55,185
+Every recursive method needs a base case,
+a simple case it answers directly, without
+
+107
+00:06:55,185 --> 00:06:59,755
+calling itself. Without one, it calls
+itself forever, and Java throws a
+
+108
+00:06:59,755 --> 00:07:00,978
+StackOverflowError.
+
+109
+00:07:02,128 --> 00:07:07,666
+Here's factorial. If n is one or less,
+return one. Otherwise, return n times
+
+110
+00:07:07,666 --> 00:07:09,488
+factorial of n minus one.
+
+111
+00:07:10,638 --> 00:07:15,991
+To trace it, follow the calls down to the
+base case, then multiply on the way back
+
+112
+00:07:15,991 --> 00:07:21,475
+up. Factorial of four is four times three
+times two times one, which is twenty-four.
+
+113
+00:07:22,625 --> 00:07:28,618
+Your turn. sum of n returns zero if n is
+zero, otherwise n plus sum of n minus one.
+
+114
+00:07:28,618 --> 00:07:30,134
+What is sum of three?
+
+115
+00:07:30,584 --> 00:07:31,779
+Pause the video now.
+
+116
+00:07:32,229 --> 00:07:35,173
+Three plus two plus one plus zero, which
+is six.
+
+117
+00:07:35,623 --> 00:07:38,610
+Next, let's work through a full example,
+step by step.
+
+118
+00:07:39,760 --> 00:07:44,176
+Let's trace a recursive method all the way
+down to the base case, and back up.
+
+119
+00:07:45,326 --> 00:07:48,889
+The problem: what does sumDigits of four
+seven two return?
+
+120
+00:07:50,039 --> 00:07:53,004
+The base case: a one digit number is its
+own sum.
+
+121
+00:07:53,454 --> 00:07:58,361
+Otherwise, take the last digit with mod
+ten, and add the sum of the rest, n
+
+122
+00:07:58,361 --> 00:07:59,342
+divided by ten.
+
+123
+00:08:00,492 --> 00:08:05,708
+Going down: sumDigits of four seven two
+waits for sumDigits of forty seven, which
+
+124
+00:08:05,708 --> 00:08:07,511
+waits for sumDigits of four.
+
+125
+00:08:07,961 --> 00:08:11,054
+Four is less than ten: the base case
+returns four.
+
+126
+00:08:11,504 --> 00:08:16,240
+Coming back up: seven plus four is eleven.
+Then two plus eleven is thirteen.
+
+127
+00:08:17,390 --> 00:08:20,313
+sumDigits of four seven two returns
+thirteen.
+
+128
+00:08:20,763 --> 00:08:25,654
+Each call works on a smaller number, so it
+must reach the base case. Without one,
+
+129
+00:08:25,654 --> 00:08:27,525
+you'd get a StackOverflowError.
+
+130
+00:08:28,675 --> 00:08:32,323
+Your turn. What does sumDigits of nine
+zero five return?
+
+131
+00:08:32,773 --> 00:08:33,968
+Pause the video now.
+
+132
+00:08:34,418 --> 00:08:36,701
+Fourteen: five plus zero plus nine.
+
+133
+00:08:37,151 --> 00:08:39,092
+Next, recursive searching and sorting.
+
+134
+00:08:40,242 --> 00:08:43,762
+Recursion gives us elegant versions of
+searching and sorting.
+
+135
+00:08:44,912 --> 00:08:49,894
+Binary search can be written recursively.
+Check the middle. If it's not the target,
+
+136
+00:08:49,894 --> 00:08:52,955
+call binary search again on the left or
+right half.
+
+137
+00:08:54,105 --> 00:08:59,340
+The base case is when the range is empty:
+low is greater than high. Then the target
+
+138
+00:08:59,340 --> 00:09:01,422
+isn't there, so return minus one.
+
+139
+00:09:02,572 --> 00:09:07,877
+Merge sort is a recursive sort. Split the
+array in half, sort each half recursively,
+
+140
+00:09:07,877 --> 00:09:10,529
+then merge the two sorted halves into one.
+
+141
+00:09:11,679 --> 00:09:16,656
+Merging compares the front elements of the
+two halves, and copies the smaller one,
+
+142
+00:09:16,656 --> 00:09:19,509
+again and again, until both halves are
+used up.
+
+143
+00:09:20,659 --> 00:09:26,061
+Merge sort is much faster than selection
+or insertion sort on large data, but it
+
+144
+00:09:26,061 --> 00:09:28,424
+needs extra memory for the merging.
+
+145
+00:09:29,574 --> 00:09:34,033
+Your turn. Merge the sorted halves two,
+seven, and three, five. What's the result?
+
+146
+00:09:34,483 --> 00:09:35,677
+Pause the video now.
+
+147
+00:09:36,127 --> 00:09:37,557
+Two, three, five, seven.
+
+148
+00:09:38,007 --> 00:09:40,993
+Next, let's work through a full example,
+step by step.
+
+149
+00:09:42,143 --> 00:09:46,068
+Let's do the heart of merge sort by hand:
+merging two sorted halves.
+
+150
+00:09:47,218 --> 00:09:52,232
+The problem: merge sort has sorted the
+left half, three, nine, fourteen, and the
+
+151
+00:09:52,232 --> 00:09:56,242
+right half, five, six, twenty. Merge them
+into one sorted array.
+
+152
+00:09:57,392 --> 00:10:02,202
+Keep one finger at the front of each half.
+Copy the smaller of the two, and move that
+
+153
+00:10:02,202 --> 00:10:02,598
+finger.
+
+154
+00:10:03,048 --> 00:10:06,013
+When one half runs out, copy the rest of
+the other half.
+
+155
+00:10:07,163 --> 00:10:12,048
+Three versus five: three. Nine versus
+five: five. Nine versus six: six.
+
+156
+00:10:12,498 --> 00:10:16,189
+Nine versus twenty: nine. Fourteen versus
+twenty: fourteen.
+
+157
+00:10:16,639 --> 00:10:19,007
+The left half is empty, so copy twenty.
+
+158
+00:10:20,157 --> 00:10:23,720
+The merged array is three, five, six,
+nine, fourteen, twenty.
+
+159
+00:10:24,170 --> 00:10:29,572
+Merge sort splits until each piece has one
+element, then merges back up. It's much
+
+160
+00:10:29,572 --> 00:10:33,130
+faster than selection or insertion sort on
+big arrays.
+
+161
+00:10:34,280 --> 00:10:38,886
+Your turn. Merge two, seven and one,
+eight. What's the first number taken, and
+
+162
+00:10:38,886 --> 00:10:39,890
+the final result?
+
+163
+00:10:40,340 --> 00:10:41,535
+Pause the video now.
+
+164
+00:10:41,985 --> 00:10:45,420
+One is taken first. The result is one,
+two, seven, eight.
+
+165
+00:10:45,870 --> 00:10:49,283
+Next, let's put the whole unit together in
+a complete program.
+
+166
+00:10:50,433 --> 00:10:54,614
+You've learned 2D array algorithms,
+searching, sorting and recursion.
+
+167
+00:10:55,064 --> 00:10:59,449
+Now let's build a complete game
+leaderboard in Java that compiles and
+
+168
+00:10:59,449 --> 00:11:00,974
+runs, using all of them.
+
+169
+00:11:02,124 --> 00:11:04,406
+Here's the plan: a weekly game
+leaderboard.
+
+170
+00:11:04,856 --> 00:11:10,401
+A 2D array holds three days of scores for
+five players. We find each player's best,
+
+171
+00:11:10,401 --> 00:11:13,006
+sort them, search them, and total them.
+
+172
+00:11:14,156 --> 00:11:19,069
+Part one: one row per player. For each
+row, start the best at the first column,
+
+173
+00:11:19,069 --> 00:11:21,494
+and keep the largest value in that row.
+
+174
+00:11:21,944 --> 00:11:24,355
+It returns a 1D array of best scores.
+
+175
+00:11:25,505 --> 00:11:30,705
+Part two: insertion sort, smallest to
+largest. It sorts the array in place, so
+
+176
+00:11:30,705 --> 00:11:31,372
+it's void.
+
+177
+00:11:31,822 --> 00:11:36,323
+The caller's array changes, because arrays
+are objects passed by reference.
+
+178
+00:11:37,473 --> 00:11:42,775
+Part three: find is a recursive binary
+search, with two base cases: the range is
+
+179
+00:11:42,775 --> 00:11:46,817
+empty, or we found it. Otherwise it calls
+itself on one half.
+
+180
+00:11:47,267 --> 00:11:52,512
+total is a recursive sum: zero at the end
+of the array, otherwise this element plus
+
+181
+00:11:52,512 --> 00:11:53,902
+the total of the rest.
+
+182
+00:11:55,052 --> 00:11:58,742
+Part four: main builds the week, then
+calls each method in order.
+
+183
+00:11:59,192 --> 00:12:02,478
+Rank counts from the top, so it's the
+length minus the index.
+
+184
+00:12:03,628 --> 00:12:09,046
+Let's compile and run it. The best scores
+are fifty five, eighty, ninety, sixty one
+
+185
+00:12:09,046 --> 00:12:12,310
+and thirty. Sorted, they go from thirty to
+ninety.
+
+186
+00:12:12,760 --> 00:12:18,071
+Sixty one is at index two, which is rank
+three. Forty five isn't there. And the
+
+187
+00:12:18,071 --> 00:12:20,760
+best scores total three hundred sixteen.
+
+188
+00:12:21,910 --> 00:12:25,985
+Your turn. If we search for ninety
+instead, what are the index and the rank?
+
+189
+00:12:26,435 --> 00:12:27,630
+Pause the video now.
+
+190
+00:12:28,080 --> 00:12:31,898
+Index four, the last one, and rank one,
+the top of the leaderboard.
+
+191
+00:12:32,348 --> 00:12:37,635
+That's the end of Unit 4. Next, exam prep:
+the four free response questions and
+
+192
+00:12:37,635 --> 00:12:38,706
+multiple choice.
+
+193
+00:12:39,856 --> 00:12:44,285
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+194
+00:12:44,285 --> 00:12:44,677
+lesson.
+
+195
+00:12:45,127 --> 00:12:45,959
+See you there.
+
