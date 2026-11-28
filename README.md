@@ -13,6 +13,7 @@ Each video folder holds `video.mp4` (1080p60 with a caption track), `captions.sr
 | ap-csa/unit-2/part-2 | Java Loops: while, for, String Algorithms & Nested Loops · AP CSA Unit 2 (2.7–2.12) |
 | ap-csa/unit-3/part-1 | Writing Java Classes: Design, Instance Variables, Constructors & Methods · AP CSA Unit 3 (3.1–3.5) |
 | ap-csa/unit-3/part-2 | Java References, static, Scope & the this Keyword · AP CSA Unit 3 Part 2 (3.6–3.9) |
+| ap-csa/unit-4/part-1 | Java Arrays: Creation, Traversals, Algorithms & Reading Files · AP CSA Unit 4 (4.1–4.6) |
 | ap-csp/big-idea-1/full | AP CSP Big Idea 1: Creative Development (Collaboration, Program Design, Errors) |
 | ap-csp/big-idea-2/full | AP CSP Big Idea 2: Data (Binary, Overflow, Compression, Metadata) · AP Computer Science Principles |
 | ap-csp/big-idea-3/part-1 | AP CSP Big Idea 3 Part 1: Variables, Lists, MOD, Strings & Boolean Expressions |

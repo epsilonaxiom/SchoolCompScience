@@ -1,0 +1,74 @@
+Java Arrays: Creation, Traversals, Algorithms & Reading Files | AP CSA Unit 4 (4.1–4.6)
+
+AP CSA Unit 4, Data Collections, part 1 (Topics 4.1 to 4.6). It covers ethical and social issues around data collection, data sets, creating and accessing arrays, traversing arrays with indexed and enhanced for loops, the standard array algorithms (sum, average, min and max, counting, reversing, any and all), and reading data from text files with Scanner. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. Unit 4 is split into 3 videos: Part 1 (arrays and files), Part 2 (ArrayList and 2D arrays), Part 3 (searching, sorting and recursion).
+
+Course: AP Computer Science A · Unit 4: Data Collections · Part 1 of 3
+Previous: Java References, static, Scope & this (Unit 3, Part 2)
+Next: AP CSA Unit 4, Part 2: Wrapper Classes, ArrayList and 2D Arrays
+
+0:00 Introduction
+0:18 4.1 Ethics of data collection
+0:32 Help and harm
+0:51 Responsible collection
+1:18 Worked example: reviewing a data plan
+1:37 The work
+2:01 Result and tips
+2:12 Your turn
+2:26 4.2 Introduction to data sets
+2:40 Arrays and ArrayLists
+2:57 Your turn
+3:18 Worked example: questions a data set can answer
+3:38 The work
+4:06 Result and tips
+4:31 4.3 Array creation and access
+4:47 Default values
+5:03 Indexes 0 to length - 1
+5:18 Your turn
+5:37 Worked example: tracing array contents
+5:49 The work
+5:59 Step by step
+6:18 Result and tips
+6:31 Your turn
+6:45 4.4 Array traversals
+6:59 Enhanced for loop
+7:16 Off-by-one
+7:39 Worked example: doubling every element
+7:53 The work
+8:20 Result and tips
+8:31 Your turn
+8:48 4.5 Array algorithms
+9:02 Min and max
+9:18 Reversing
+9:28 Any and all
+9:39 Your turn
+9:57 Worked example: reversing an array in place
+10:08 The work
+10:21 Step by step
+10:36 Result and tips
+10:48 Your turn
+10:59 4.6 Reading text files
+11:15 HasNext loop
+11:29 IOException and close
+11:57 Worked example: the top score from a file
+12:13 The work
+12:24 Step by step
+12:37 Result and tips
+12:51 Your turn
+13:03 Putting Part 1 together: a complete Java program
+13:16 The plan
+13:29 Read the file
+13:43 Sum, max, min, count
+13:55 Reverse and print
+14:06 Run it
+14:18 Your turn
+
+AP Computer Science A, the complete course (5 units, full syllabus):
+• Unit 1: Using Objects and Methods
+• Unit 2: Selection and Iteration
+• Unit 3: Class Creation
+▶ Unit 4: Data Collections  (you are here)
+• Exam Prep: FRQs and Multiple Choice
+Follow the whole course in order in the "AP Computer Science A (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#APCSA #java #computerscience

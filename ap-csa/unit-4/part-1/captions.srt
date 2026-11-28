@@ -1,0 +1,1094 @@
+1
+00:00:00,000 --> 00:00:04,401
+Welcome to School Computer Science,
+Explained. This is AP Computer Science A,
+
+2
+00:00:04,401 --> 00:00:09,030
+Unit 4, part one. We'll store many values
+in arrays, process them with loops, and
+
+3
+00:00:09,030 --> 00:00:13,773
+read data from files. After every lesson,
+we'll work through a full example step by
+
+4
+00:00:13,773 --> 00:00:17,088
+step, and we'll finish by putting the
+whole unit together.
+
+5
+00:00:18,261 --> 00:00:23,534
+Unit 4 is about collections of data. But
+before we store data, let's ask whether we
+
+6
+00:00:23,534 --> 00:00:23,978
+should.
+
+7
+00:00:25,128 --> 00:00:30,008
+Programs collect huge amounts of data
+about people: locations, searches,
+
+8
+00:00:30,008 --> 00:00:31,635
+purchases, and messages.
+
+9
+00:00:32,785 --> 00:00:37,819
+That data can help, like apps that warn
+about traffic. But it can also harm
+
+10
+00:00:37,819 --> 00:00:40,572
+privacy, if it's shared, sold, or stolen.
+
+11
+00:00:41,722 --> 00:00:47,111
+Data sets can contain bias. If some groups
+are missing or under-counted, programs
+
+12
+00:00:47,111 --> 00:00:50,106
+built from that data can treat them
+unfairly.
+
+13
+00:00:51,256 --> 00:00:56,034
+Programmers should collect only the data
+they need, protect it, and be honest with
+
+14
+00:00:56,034 --> 00:00:57,549
+users about how it's used.
+
+15
+00:00:58,699 --> 00:01:03,713
+Your turn. A game collects players' exact
+locations, but only needs their country.
+
+16
+00:01:03,713 --> 00:01:05,547
+What should the programmer do?
+
+17
+00:01:05,997 --> 00:01:07,192
+Pause the video now.
+
+18
+00:01:07,642 --> 00:01:13,018
+Collect only the country. Collecting more
+data than needed adds privacy risk without
+
+19
+00:01:13,018 --> 00:01:13,786
+any benefit.
+
+20
+00:01:14,236 --> 00:01:17,222
+Next, let's work through a full example,
+step by step.
+
+21
+00:01:18,373 --> 00:01:22,635
+Let's review what a real app wants to
+collect, and decide what it actually
+
+22
+00:01:22,635 --> 00:01:22,981
+needs.
+
+23
+00:01:24,131 --> 00:01:28,934
+The problem: a school homework app wants
+to collect each student's name, grade
+
+24
+00:01:28,934 --> 00:01:32,814
+level, homework scores, exact home
+location, and contacts list.
+
+25
+00:01:33,264 --> 00:01:36,016
+Which data does it really need, and what
+are the risks?
+
+26
+00:01:37,166 --> 00:01:41,806
+Ask three questions for each item. Does
+the app need it to do its job? What could
+
+27
+00:01:41,806 --> 00:01:44,270
+go wrong if it leaked? Can we collect
+less?
+
+28
+00:01:45,420 --> 00:01:50,052
+Name and grade level: needed to show the
+right homework. Low risk. Keep, and
+
+29
+00:01:50,052 --> 00:01:50,540
+protect.
+
+30
+00:01:50,990 --> 00:01:53,656
+Scores: needed. Private, so store them
+securely.
+
+31
+00:01:54,106 --> 00:01:58,972
+Exact home location and contacts: not
+needed for homework at all, and risky if
+
+32
+00:01:58,972 --> 00:02:00,656
+leaked. Don't collect them.
+
+33
+00:02:01,806 --> 00:02:03,811
+The app needs three of the five items.
+
+34
+00:02:04,261 --> 00:02:09,584
+Collecting less is the simplest privacy
+protection. Data you never collect can't
+
+35
+00:02:09,584 --> 00:02:10,981
+be stolen or misused.
+
+36
+00:02:12,131 --> 00:02:16,120
+Your turn. A step counter app asks for
+your birthday. Is that needed?
+
+37
+00:02:16,570 --> 00:02:17,765
+Pause the video now.
+
+38
+00:02:18,215 --> 00:02:23,192
+Probably not. At most it might need your
+age range for calorie estimates, not your
+
+39
+00:02:23,192 --> 00:02:24,103
+exact birthday.
+
+40
+00:02:24,553 --> 00:02:25,662
+Next, data sets.
+
+41
+00:02:26,812 --> 00:02:31,847
+A data set is a collection of related
+values, like every test score in a class.
+
+42
+00:02:32,997 --> 00:02:37,520
+Programs use data sets to answer
+questions. What's the average score? Who
+
+43
+00:02:37,520 --> 00:02:39,503
+scored highest? How many passed?
+
+44
+00:02:40,653 --> 00:02:45,547
+To work with many values, we need one
+variable that holds them all. In Java,
+
+45
+00:02:45,547 --> 00:02:47,672
+that's an array, or an ArrayList.
+
+46
+00:02:48,822 --> 00:02:53,832
+Every value in a data set should have the
+same type, like all ints or all Strings.
+
+47
+00:02:53,832 --> 00:02:56,459
+That's what lets one loop process them
+all.
+
+48
+00:02:57,609 --> 00:03:02,907
+Your turn. A data set holds the daily high
+temperature for a year. Name one question
+
+49
+00:03:02,907 --> 00:03:04,863
+a program could answer with it.
+
+50
+00:03:05,313 --> 00:03:06,507
+Pause the video now.
+
+51
+00:03:06,957 --> 00:03:11,618
+For example: what was the hottest day,
+what was the average temperature, or how
+
+52
+00:03:11,618 --> 00:03:13,741
+many days were above thirty degrees.
+
+53
+00:03:14,191 --> 00:03:17,178
+Next, let's work through a full example,
+step by step.
+
+54
+00:03:18,328 --> 00:03:22,812
+Let's take one small data set and match
+each question to the algorithm that
+
+55
+00:03:22,812 --> 00:03:23,469
+answers it.
+
+56
+00:03:24,619 --> 00:03:29,448
+The problem: a week of step counts: six
+thousand four hundred, eight thousand two
+
+57
+00:03:29,448 --> 00:03:33,978
+hundred, five thousand, ninety one
+hundred, seven thousand, twelve thousand,
+
+58
+00:03:33,978 --> 00:03:35,051
+and four thousand.
+
+59
+00:03:35,501 --> 00:03:37,165
+Answer four questions about it.
+
+60
+00:03:38,315 --> 00:03:42,582
+All seven values are ints, so one array
+and one loop can process them.
+
+61
+00:03:43,032 --> 00:03:45,485
+Each question matches a standard
+algorithm.
+
+62
+00:03:46,635 --> 00:03:51,499
+Sum: fifty one thousand seven hundred.
+Divide by seven: about seven thousand
+
+63
+00:03:51,499 --> 00:03:53,099
+three hundred eighty six.
+
+64
+00:03:53,549 --> 00:03:56,045
+The maximum is twelve thousand, on day
+six.
+
+65
+00:03:56,495 --> 00:04:01,033
+Days with eight thousand or more: eight
+thousand two hundred, ninety one hundred,
+
+66
+00:04:01,033 --> 00:04:02,938
+and twelve thousand. That's three.
+
+67
+00:04:03,388 --> 00:04:05,201
+Any under three thousand? None.
+
+68
+00:04:06,351 --> 00:04:10,106
+Four questions, four standard algorithms,
+all on the same array.
+
+69
+00:04:10,556 --> 00:04:13,905
+You'll write each of these algorithms in
+Java in this unit.
+
+70
+00:04:15,055 --> 00:04:19,489
+Your turn. Which algorithm answers: did
+every day have at least four thousand
+
+71
+00:04:19,489 --> 00:04:19,834
+steps?
+
+72
+00:04:20,284 --> 00:04:21,479
+Pause the video now.
+
+73
+00:04:21,929 --> 00:04:26,807
+An all check. Look for any day under four
+thousand. If there is none, the answer is
+
+74
+00:04:26,807 --> 00:04:27,923
+yes. Here it's yes.
+
+75
+00:04:28,373 --> 00:04:30,315
+Next, creating and accessing arrays.
+
+76
+00:04:31,465 --> 00:04:35,902
+An array stores a fixed number of values
+of the same type, side by side.
+
+77
+00:04:37,052 --> 00:04:41,817
+To create one, write the type, square
+brackets, and the name. Then new int, with
+
+78
+00:04:41,817 --> 00:04:43,068
+the size in brackets.
+
+79
+00:04:43,518 --> 00:04:46,270
+The size can't change after the array is
+created.
+
+80
+00:04:47,420 --> 00:04:52,672
+New arrays are filled with default values:
+zero for numbers, false for booleans, and
+
+81
+00:04:52,672 --> 00:04:53,735
+null for objects.
+
+82
+00:04:54,885 --> 00:04:59,761
+You can also create an array with an
+initializer list, using braces. Java
+
+83
+00:04:59,761 --> 00:05:02,032
+counts the values to set the size.
+
+84
+00:05:03,182 --> 00:05:08,672
+Each element has an index, starting at
+zero. scores at zero is the first element.
+
+85
+00:05:08,672 --> 00:05:10,840
+The last is at length minus one.
+
+86
+00:05:11,990 --> 00:05:17,644
+Use an index outside that range, and Java
+throws an ArrayIndexOutOfBoundsException.
+
+87
+00:05:18,794 --> 00:05:24,135
+Your turn. int array nums equals ten,
+twenty, thirty, forty. What is nums at
+
+88
+00:05:24,135 --> 00:05:25,962
+nums dot length minus two?
+
+89
+00:05:26,412 --> 00:05:27,606
+Pause the video now.
+
+90
+00:05:28,056 --> 00:05:32,430
+nums dot length is four, so the index is
+two, and nums at two is thirty.
+
+91
+00:05:32,880 --> 00:05:35,866
+Next, let's work through a full example,
+step by step.
+
+92
+00:05:37,016 --> 00:05:41,197
+Let's create arrays, trace every element,
+and find the line that crashes.
+
+93
+00:05:42,347 --> 00:05:46,910
+The problem: predict the contents of each
+array after this code, and which line
+
+94
+00:05:46,910 --> 00:05:48,065
+throws an exception.
+
+95
+00:05:49,215 --> 00:05:54,427
+New arrays get default values: zero for
+int, null for objects like String, false
+
+96
+00:05:54,427 --> 00:05:55,209
+for boolean.
+
+97
+00:05:55,659 --> 00:05:58,731
+Valid indexes go from zero to length minus
+one.
+
+98
+00:05:59,881 --> 00:06:05,529
+a starts as zero, zero, zero, zero. a at
+one becomes seven. a at three becomes
+
+99
+00:06:05,529 --> 00:06:07,412
+seven times two, fourteen.
+
+100
+00:06:07,862 --> 00:06:10,806
+s holds null, null. f holds false, false,
+false.
+
+101
+00:06:11,256 --> 00:06:15,079
+a at four: the length is four, so the last
+index is three.
+
+102
+00:06:15,079 --> 00:06:17,123
+ArrayIndexOutOfBoundsException.
+
+103
+00:06:18,273 --> 00:06:22,582
+a ends as zero, seven, zero, fourteen, and
+the last line crashes.
+
+104
+00:06:23,032 --> 00:06:28,667
+s at zero is null. Calling a method on it,
+like s at zero dot length, would throw a
+
+105
+00:06:28,667 --> 00:06:30,093
+NullPointerException.
+
+106
+00:06:31,243 --> 00:06:37,193
+Your turn. int array b equals four, nine,
+two. What is b at b dot length minus one,
+
+107
+00:06:37,193 --> 00:06:39,201
+and b at zero plus b at two?
+
+108
+00:06:39,651 --> 00:06:40,845
+Pause the video now.
+
+109
+00:06:41,295 --> 00:06:42,170
+Two, and six.
+
+110
+00:06:42,620 --> 00:06:44,092
+Next, traversing arrays.
+
+111
+00:06:45,242 --> 00:06:48,805
+To process every element in an array, you
+traverse it with a loop.
+
+112
+00:06:49,955 --> 00:06:55,266
+The standard for loop runs i from zero
+while i is less than the array's length.
+
+113
+00:06:55,266 --> 00:06:57,955
+Inside, arr at i is the current element.
+
+114
+00:06:59,105 --> 00:07:04,062
+The enhanced for loop is shorter. For int
+x colon arr gives you each element in
+
+115
+00:07:04,062 --> 00:07:05,569
+order, without an index.
+
+116
+00:07:06,719 --> 00:07:11,721
+But the enhanced for loop gives you a copy
+of each value. Assigning to x doesn't
+
+117
+00:07:11,721 --> 00:07:14,911
+change the array. To change elements, use
+an index.
+
+118
+00:07:16,061 --> 00:07:21,299
+Watch the loop bounds. Using less than or
+equal to length goes one step too far, and
+
+119
+00:07:21,299 --> 00:07:22,546
+throws an exception.
+
+120
+00:07:23,696 --> 00:07:28,964
+Your turn. What does this code do to the
+array? For int x in arr, x equals x times
+
+121
+00:07:28,964 --> 00:07:29,221
+two.
+
+122
+00:07:29,671 --> 00:07:30,866
+Pause the video now.
+
+123
+00:07:31,316 --> 00:07:35,263
+Nothing. x is a copy of each element, so
+the array doesn't change.
+
+124
+00:07:35,713 --> 00:07:38,699
+Next, let's work through a full example,
+step by step.
+
+125
+00:07:39,849 --> 00:07:43,922
+Let's try to double every element with
+both kinds of loop, and see which one
+
+126
+00:07:43,922 --> 00:07:44,244
+works.
+
+127
+00:07:45,394 --> 00:07:49,765
+The problem: b holds two, five, eight.
+Double every element. We'll try an
+
+128
+00:07:49,765 --> 00:07:52,519
+enhanced for loop first, then an indexed
+loop.
+
+129
+00:07:53,669 --> 00:07:58,538
+The enhanced for gives v a copy of each
+element. Changing v doesn't touch the
+
+130
+00:07:58,538 --> 00:07:58,917
+array.
+
+131
+00:07:59,367 --> 00:08:01,714
+The indexed loop writes back into b at i.
+
+132
+00:08:02,864 --> 00:08:08,286
+Enhanced loop: v is two, becomes four, and
+is thrown away. Same for five and eight. b
+
+133
+00:08:08,286 --> 00:08:09,242
+doesn't change.
+
+134
+00:08:09,692 --> 00:08:15,706
+Indexed loop: i is zero, b at zero becomes
+four. i is one, ten. i is two, sixteen.
+
+135
+00:08:15,706 --> 00:08:19,079
+Then i is three, not less than three, so
+stop.
+
+136
+00:08:20,229 --> 00:08:23,984
+Only the indexed loop changes the array:
+four, ten, sixteen.
+
+137
+00:08:24,434 --> 00:08:29,598
+Use enhanced for to read elements. Use an
+index to change them, or when you need the
+
+138
+00:08:29,598 --> 00:08:30,151
+position.
+
+139
+00:08:31,301 --> 00:08:36,716
+Your turn. What goes wrong with for int i
+equals zero, i less than or equal to b dot
+
+140
+00:08:36,716 --> 00:08:37,168
+length?
+
+141
+00:08:37,618 --> 00:08:38,812
+Pause the video now.
+
+142
+00:08:39,262 --> 00:08:43,964
+It runs one step too far. b at three
+doesn't exist, so it throws an out of
+
+143
+00:08:43,964 --> 00:08:45,044
+bounds exception.
+
+144
+00:08:45,494 --> 00:08:46,923
+Next, array algorithms.
+
+145
+00:08:48,073 --> 00:08:52,297
+Most array questions use a few standard
+algorithms. Let's learn them.
+
+146
+00:08:53,447 --> 00:08:58,375
+Sum and average. Start a total at zero,
+add every element, then divide by the
+
+147
+00:08:58,375 --> 00:09:01,255
+length. Cast to double for a decimal
+average.
+
+148
+00:09:02,405 --> 00:09:07,540
+Minimum and maximum. Start with the first
+element, then compare each element and
+
+149
+00:09:07,540 --> 00:09:09,658
+keep the larger, or smaller, one.
+
+150
+00:09:10,808 --> 00:09:15,246
+Counting. Start a count at zero and add
+one each time an element meets a
+
+151
+00:09:15,246 --> 00:09:16,910
+condition, like being even.
+
+152
+00:09:18,060 --> 00:09:23,478
+Shifting and reversing use indexes. To
+reverse, swap the first and last elements,
+
+153
+00:09:23,478 --> 00:09:27,425
+then move inward, using a temporary
+variable for each swap.
+
+154
+00:09:28,575 --> 00:09:34,149
+Checking whether any or all elements meet
+a condition. For any, return true as soon
+
+155
+00:09:34,149 --> 00:09:38,111
+as one matches. For all, return false as
+soon as one fails.
+
+156
+00:09:39,261 --> 00:09:44,504
+Your turn. What does this return for the
+array three, eight, two? max starts at arr
+
+157
+00:09:44,504 --> 00:09:47,346
+at zero, and each larger element replaces
+it.
+
+158
+00:09:47,796 --> 00:09:48,991
+Pause the video now.
+
+159
+00:09:49,441 --> 00:09:53,004
+Eight. It starts at three, then eight
+replaces it, and two doesn't.
+
+160
+00:09:53,454 --> 00:09:56,440
+Next, let's work through a full example,
+step by step.
+
+161
+00:09:57,591 --> 00:10:01,303
+Let's reverse an array by swapping pairs,
+and trace every swap.
+
+162
+00:10:02,453 --> 00:10:06,884
+The problem: reverse three, eight, one,
+nine, four, in the same array, without
+
+163
+00:10:06,884 --> 00:10:07,850
+making a new one.
+
+164
+00:10:08,000 --> 00:10:13,374
+Swap the first and last, then the second
+and second to last, moving inward.
+
+165
+00:10:13,824 --> 00:10:19,780
+Only go halfway: length over two swaps.
+The partner of i is length minus one minus
+
+166
+00:10:19,780 --> 00:10:19,925
+i.
+
+167
+00:10:21,075 --> 00:10:23,742
+Length five, so five over two is two
+swaps.
+
+168
+00:10:24,192 --> 00:10:28,970
+i zero: swap index zero and index four.
+Three and four trade places.
+
+169
+00:10:29,420 --> 00:10:34,611
+i one: swap index one and index three.
+Eight and nine trade places. The middle
+
+170
+00:10:34,611 --> 00:10:35,543
+one stays put.
+
+171
+00:10:36,693 --> 00:10:39,552
+The array is reversed: four, nine, one,
+eight, three.
+
+172
+00:10:40,002 --> 00:10:44,888
+Common mistake: looping all the way to
+length. Then every pair swaps twice, and
+
+173
+00:10:44,888 --> 00:10:47,362
+the array ends up back where it started.
+
+174
+00:10:48,512 --> 00:10:52,608
+Your turn. How many swaps does it take to
+reverse an array of length six?
+
+175
+00:10:53,058 --> 00:10:54,252
+Pause the video now.
+
+176
+00:10:54,702 --> 00:10:56,046
+Three: six over two.
+
+177
+00:10:56,496 --> 00:10:58,011
+Next, reading text files.
+
+178
+00:10:59,161 --> 00:11:05,141
+Real data often lives in files. Java can
+read a text file line by line, into your
+
+179
+00:11:05,141 --> 00:11:05,732
+program.
+
+180
+00:11:06,882 --> 00:11:11,900
+Create a File object with the file's name,
+and give it to a Scanner. Then the Scanner
+
+181
+00:11:11,900 --> 00:11:14,498
+reads from the file instead of the
+keyboard.
+
+182
+00:11:15,648 --> 00:11:20,732
+hasNext returns true while there's more
+data. A while loop keeps reading until the
+
+183
+00:11:20,732 --> 00:11:21,600
+file runs out.
+
+184
+00:11:22,750 --> 00:11:28,078
+nextInt reads the next integer, next reads
+the next word, and nextLine reads the rest
+
+185
+00:11:28,078 --> 00:11:28,830
+of the line.
+
+186
+00:11:29,980 --> 00:11:34,795
+Opening a file can fail, so the method
+header says throws IOException. When
+
+187
+00:11:34,795 --> 00:11:36,785
+you're done, close the Scanner.
+
+188
+00:11:37,935 --> 00:11:43,465
+Your turn. A file holds the numbers four,
+seven, and nine. A loop adds nextInt to a
+
+189
+00:11:43,465 --> 00:11:46,596
+total while hasNext is true. What is the
+total?
+
+190
+00:11:47,046 --> 00:11:48,241
+Pause the video now.
+
+191
+00:11:48,691 --> 00:11:52,680
+Twenty. The loop reads four, seven, and
+nine, then hasNext is false.
+
+192
+00:11:53,130 --> 00:11:56,117
+Next, let's work through a full example,
+step by step.
+
+193
+00:11:57,267 --> 00:12:01,726
+Let's read names and scores from a text
+file, and find who scored highest.
+
+194
+00:12:02,876 --> 00:12:08,439
+The problem: scores dot t x t has three
+lines: Ana ninety, Ben seventy five, Cy
+
+195
+00:12:08,439 --> 00:12:12,241
+eighty eight. Read the file and print the
+top student.
+
+196
+00:12:13,391 --> 00:12:18,514
+Give the Scanner a File instead of System
+dot in. hasNext is true while there's more
+
+197
+00:12:18,514 --> 00:12:19,002
+to read.
+
+198
+00:12:19,452 --> 00:12:23,142
+Each line is a word, then an int, so call
+next, then nextInt.
+
+199
+00:12:24,292 --> 00:12:28,772
+First pass: Ana, ninety. Ninety beats
+negative one, so best is Ana.
+
+200
+00:12:29,222 --> 00:12:33,638
+Second: Ben, seventy five. Not higher.
+Third: Cy, eighty eight. Not higher.
+
+201
+00:12:34,088 --> 00:12:36,350
+hasNext is now false, so the loop ends.
+
+202
+00:12:37,500 --> 00:12:39,292
+The program prints Ana ninety.
+
+203
+00:12:39,742 --> 00:12:45,165
+The method using the file must say throws
+IOException, because the file might not
+
+204
+00:12:45,165 --> 00:12:50,387
+exist. And starting hi at negative one
+makes sure the first score always wins.
+
+205
+00:12:51,537 --> 00:12:55,654
+Your turn. If the file also had a line,
+Dee ninety five, what would print?
+
+206
+00:12:56,104 --> 00:12:57,299
+Pause the video now.
+
+207
+00:12:57,749 --> 00:12:58,816
+Dee ninety five.
+
+208
+00:12:59,266 --> 00:13:02,423
+Next, let's put Part 1 together in a
+complete program.
+
+209
+00:13:03,573 --> 00:13:08,171
+You've learned data sets, arrays,
+traversals, array algorithms and reading
+
+210
+00:13:08,171 --> 00:13:08,544
+files.
+
+211
+00:13:08,994 --> 00:13:14,047
+Now let's build a complete Java program
+that reads a week of temperatures from a
+
+212
+00:13:14,047 --> 00:13:15,500
+file and analyzes them.
+
+213
+00:13:16,650 --> 00:13:18,208
+Here's the plan: weather stats.
+
+214
+00:13:18,658 --> 00:13:24,346
+The file temps dot t x t holds seven daily
+highs. We'll find the average, the high
+
+215
+00:13:24,346 --> 00:13:28,023
+and low, count hot days, and print them
+newest first.
+
+216
+00:13:29,173 --> 00:13:34,781
+Part one: main says throws IOException. We
+make an array of seven ints, and a Scanner
+
+217
+00:13:34,781 --> 00:13:35,573
+on the file.
+
+218
+00:13:36,023 --> 00:13:41,184
+The while loop reads until the file runs
+out or the array is full, storing each
+
+219
+00:13:41,184 --> 00:13:42,295
+value at index n.
+
+220
+00:13:43,445 --> 00:13:48,519
+Part two: one enhanced for loop finds the
+sum, the max, and the min, starting max
+
+221
+00:13:48,519 --> 00:13:50,336
+and min at the first element.
+
+222
+00:13:50,786 --> 00:13:54,498
+Then an indexed loop counts the hot days,
+eighty degrees or more.
+
+223
+00:13:55,648 --> 00:13:59,744
+Part three: reverse in place, swapping
+pairs up to the halfway point.
+
+224
+00:14:00,194 --> 00:14:04,745
+Then print everything. An enhanced for
+prints the reversed temperatures on one
+
+225
+00:14:04,745 --> 00:14:05,036
+line.
+
+226
+00:14:06,186 --> 00:14:08,341
+Here's the file, then let's compile and
+run.
+
+227
+00:14:08,791 --> 00:14:14,016
+The average is about seventy eight point
+six. High ninety, low sixty eight, three
+
+228
+00:14:14,016 --> 00:14:16,855
+hot days, and the week printed newest
+first.
+
+229
+00:14:18,005 --> 00:14:22,243
+Your turn. If every day in the file is
+eighty, what are the average and the
+
+230
+00:14:22,243 --> 00:14:23,317
+number of hot days?
+
+231
+00:14:23,767 --> 00:14:24,962
+Pause the video now.
+
+232
+00:14:25,412 --> 00:14:30,477
+Average eighty point zero, and all seven
+are hot days, because the test is greater
+
+233
+00:14:30,477 --> 00:14:31,342
+than or equal.
+
+234
+00:14:31,792 --> 00:14:36,592
+That's Part 1. Next, Part 2: wrapper
+classes, ArrayList, and 2D arrays.
+
+235
+00:14:37,742 --> 00:14:42,171
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+236
+00:14:42,171 --> 00:14:42,564
+lesson.
+
+237
+00:14:43,014 --> 00:14:43,846
+See you there.
+
