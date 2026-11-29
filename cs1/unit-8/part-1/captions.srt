@@ -1,0 +1,733 @@
+1
+00:00:00,000 --> 00:00:04,529
+Welcome to School Computer Science,
+Explained. This is CS1, Unit 8, part one.
+
+2
+00:00:04,529 --> 00:00:09,057
+We'll measure how algorithms grow with
+Big-O, and see why binary search beats
+
+3
+00:00:09,057 --> 00:00:13,880
+linear search. After every lesson, we'll
+work through a full example step by step,
+
+4
+00:00:13,880 --> 00:00:16,939
+and we'll finish by putting the whole unit
+together.
+
+5
+00:00:18,112 --> 00:00:21,205
+Two programs give the same answer. Which
+one is faster?
+
+6
+00:00:21,655 --> 00:00:23,021
+Timing them isn't enough.
+
+7
+00:00:24,171 --> 00:00:28,930
+Timing depends on the computer, the
+language, and the input. A faster laptop
+
+8
+00:00:28,930 --> 00:00:30,933
+doesn't make a better algorithm.
+
+9
+00:00:32,083 --> 00:00:37,186
+Instead, count the basic steps the
+algorithm takes: comparisons, assignments,
+
+10
+00:00:37,186 --> 00:00:39,571
+arithmetic. Each counts as one step.
+
+11
+00:00:40,721 --> 00:00:45,971
+This loop adds up a list of n numbers. It
+does one step to start, then about two
+
+12
+00:00:45,971 --> 00:00:49,383
+steps per item. That's roughly two n plus
+one steps.
+
+13
+00:00:50,533 --> 00:00:55,717
+What matters most is how the count grows
+as n grows. Double n, and this loop does
+
+14
+00:00:55,717 --> 00:00:57,061
+about twice the work.
+
+15
+00:00:58,211 --> 00:01:03,297
+Your turn. A nested loop runs the inner
+loop n times for each of n outer passes.
+
+16
+00:01:03,297 --> 00:01:04,632
+About how many steps?
+
+17
+00:01:05,082 --> 00:01:06,277
+Pause the video now.
+
+18
+00:01:06,727 --> 00:01:10,268
+About n squared. Double n, and the work
+goes up four times.
+
+19
+00:01:10,718 --> 00:01:13,705
+Next, let's work through a full example,
+step by step.
+
+20
+00:01:14,855 --> 00:01:19,549
+Let's count the steps of a real function,
+and see how the count grows when the input
+
+21
+00:01:19,549 --> 00:01:19,996
+doubles.
+
+22
+00:01:21,146 --> 00:01:26,352
+The problem: this function checks a list
+for duplicates by comparing every pair.
+
+23
+00:01:26,352 --> 00:01:30,256
+How many comparisons for four items? For
+eight? For sixteen?
+
+24
+00:01:31,406 --> 00:01:36,056
+The outer loop picks an item. The inner
+loop compares it with every item after it.
+
+25
+00:01:36,506 --> 00:01:39,365
+The step we count is the comparison on
+line four.
+
+26
+00:01:40,515 --> 00:01:45,891
+With four items and no duplicates: three,
+plus two, plus one. Six comparisons.
+
+27
+00:01:46,341 --> 00:01:49,221
+With eight: seven plus six, down to one.
+Twenty eight.
+
+28
+00:01:49,671 --> 00:01:54,524
+With sixteen: one hundred twenty. Each
+time n doubles, the work goes up about
+
+29
+00:01:54,524 --> 00:01:55,218
+four times.
+
+30
+00:01:56,368 --> 00:02:01,232
+The count is n times n minus one, over
+two. That grows like n squared.
+
+31
+00:02:01,682 --> 00:02:06,508
+We didn't time anything. Counting steps
+tells us how the function scales on any
+
+32
+00:02:06,508 --> 00:02:07,058
+computer.
+
+33
+00:02:08,208 --> 00:02:12,282
+Your turn. How many comparisons for ten
+items with no duplicates?
+
+34
+00:02:12,732 --> 00:02:13,927
+Pause the video now.
+
+35
+00:02:14,377 --> 00:02:16,681
+Forty five. Ten times nine, over two.
+
+36
+00:02:17,131 --> 00:02:18,603
+Next, Big-O notation.
+
+37
+00:02:19,753 --> 00:02:23,956
+Computer scientists describe growth with
+one simple tool: Big-O.
+
+38
+00:02:25,106 --> 00:02:30,934
+Big-O describes the worst case growth rate
+of an algorithm, as the input size n gets
+
+39
+00:02:30,934 --> 00:02:31,698
+very large.
+
+40
+00:02:32,848 --> 00:02:38,798
+To find it, keep only the fastest growing
+term and drop constant factors. Three n
+
+41
+00:02:38,798 --> 00:02:42,618
+squared plus five n plus two becomes O of
+n squared.
+
+42
+00:02:43,768 --> 00:02:49,148
+Why drop them? For large n, the biggest
+term dominates. At a million, n squared is
+
+43
+00:02:49,148 --> 00:02:51,640
+a trillion. The five n hardly matters.
+
+44
+00:02:52,790 --> 00:02:57,737
+Big-O is about the shape of growth, not
+exact times. It tells you how an algorithm
+
+45
+00:02:57,737 --> 00:02:58,401
+will scale.
+
+46
+00:02:59,551 --> 00:03:02,836
+Your turn. What is the Big-O of four n
+plus one hundred?
+
+47
+00:03:03,286 --> 00:03:04,481
+Pause the video now.
+
+48
+00:03:04,931 --> 00:03:06,510
+O of n. Drop the constants.
+
+49
+00:03:06,960 --> 00:03:09,946
+Next, let's work through a full example,
+step by step.
+
+50
+00:03:11,096 --> 00:03:15,870
+Let's read a function, count its steps as
+a formula, and reduce the formula to
+
+51
+00:03:15,870 --> 00:03:16,237
+Big-O.
+
+52
+00:03:17,387 --> 00:03:22,649
+The problem: this function has one single
+loop, followed by one nested loop. What is
+
+53
+00:03:22,649 --> 00:03:23,275
+its Big-O?
+
+54
+00:03:24,425 --> 00:03:28,479
+The first loop runs n times. The nested
+loop runs n times n.
+
+55
+00:03:28,929 --> 00:03:33,003
+Loops one after another add. Loops inside
+each other multiply.
+
+56
+00:03:34,153 --> 00:03:36,009
+The total is n squared plus n.
+
+57
+00:03:36,459 --> 00:03:41,623
+At ten, that's one hundred ten. At one
+hundred: ten thousand one hundred. At one
+
+58
+00:03:41,623 --> 00:03:43,947
+thousand: one million, one thousand.
+
+59
+00:03:44,397 --> 00:03:48,707
+The n squared term is already ninety nine
+point nine percent of the total.
+
+60
+00:03:49,857 --> 00:03:53,483
+Keep the fastest growing term, drop the
+rest: O of n squared.
+
+61
+00:03:53,933 --> 00:03:58,681
+The single loop is real work, but for
+large n it doesn't change the shape of the
+
+62
+00:03:58,681 --> 00:03:59,096
+growth.
+
+63
+00:04:00,246 --> 00:04:05,292
+Your turn. A function runs three separate
+loops of n steps each, one after another.
+
+64
+00:04:05,292 --> 00:04:06,326
+What's its Big-O?
+
+65
+00:04:06,776 --> 00:04:07,971
+Pause the video now.
+
+66
+00:04:08,421 --> 00:04:11,237
+O of n. Three n, and we drop the constant
+three.
+
+67
+00:04:11,687 --> 00:04:13,692
+Next, common complexity classes.
+
+68
+00:04:14,842 --> 00:04:18,789
+Most algorithms you'll meet fall into a
+handful of growth classes.
+
+69
+00:04:19,939 --> 00:04:24,984
+O of one, constant time: looking up a list
+item by index. The size of the list
+
+70
+00:04:24,984 --> 00:04:25,955
+doesn't matter.
+
+71
+00:04:27,105 --> 00:04:32,902
+O of log n: each step cuts the problem in
+half, like binary search. A million items
+
+72
+00:04:32,902 --> 00:04:34,998
+takes only about twenty steps.
+
+73
+00:04:36,148 --> 00:04:41,699
+O of n, linear: looking at each item once.
+O of n log n: efficient sorting, like
+
+74
+00:04:41,699 --> 00:04:42,463
+merge sort.
+
+75
+00:04:43,613 --> 00:04:48,668
+O of n squared, quadratic: nested loops
+over the data. O of two to the n,
+
+76
+00:04:48,668 --> 00:04:52,338
+exponential: trying every subset. These
+blow up fast.
+
+77
+00:04:53,488 --> 00:04:58,098
+Here they are on one graph. As n grows,
+the gap between the classes becomes
+
+78
+00:04:58,098 --> 00:04:58,651
+enormous.
+
+79
+00:04:59,801 --> 00:05:04,566
+Your turn. Checking whether any two items
+in a list are equal, by comparing every
+
+80
+00:05:04,566 --> 00:05:05,625
+pair. Which class?
+
+81
+00:05:06,075 --> 00:05:07,269
+Pause the video now.
+
+82
+00:05:07,719 --> 00:05:08,829
+O of n squared.
+
+83
+00:05:09,279 --> 00:05:12,265
+Next, let's work through a full example,
+step by step.
+
+84
+00:05:13,415 --> 00:05:18,321
+Let's put real numbers on the complexity
+classes, and match five pieces of code to
+
+85
+00:05:18,321 --> 00:05:18,620
+them.
+
+86
+00:05:19,770 --> 00:05:24,421
+The problem: for a list of one thousand
+items, about how many steps does each of
+
+87
+00:05:24,421 --> 00:05:25,061
+these take?
+
+88
+00:05:26,211 --> 00:05:30,414
+Indexing is constant. Binary search is log
+n. Summing is linear.
+
+89
+00:05:30,864 --> 00:05:35,130
+Python's sorted is n log n. Comparing all
+pairs is quadratic.
+
+90
+00:05:36,280 --> 00:05:41,298
+Indexing: one step. Binary search: about
+ten, since two to the tenth is about a
+
+91
+00:05:41,298 --> 00:05:41,870
+thousand.
+
+92
+00:05:42,320 --> 00:05:45,136
+Summing: a thousand. Sorting: about ten
+thousand.
+
+93
+00:05:45,586 --> 00:05:50,428
+All pairs: about a million. Same list, a
+million times more work than indexing.
+
+94
+00:05:51,578 --> 00:05:54,181
+One, ten, a thousand, ten thousand, a
+million.
+
+95
+00:05:54,631 --> 00:06:00,010
+Now double n to two thousand. Binary
+search goes from ten to eleven. All pairs
+
+96
+00:06:00,010 --> 00:06:02,631
+goes from one million to four million.
+
+97
+00:06:03,781 --> 00:06:08,581
+Your turn. For one thousand items, which
+is more work: sorting once, or summing
+
+98
+00:06:08,581 --> 00:06:09,370
+twenty times?
+
+99
+00:06:09,820 --> 00:06:11,015
+Pause the video now.
+
+100
+00:06:11,465 --> 00:06:16,116
+Summing twenty times: twenty thousand
+steps, versus about ten thousand for the
+
+101
+00:06:16,116 --> 00:06:16,414
+sort.
+
+102
+00:06:16,864 --> 00:06:18,827
+Next, linear versus binary search.
+
+103
+00:06:19,977 --> 00:06:21,918
+How do you find one item in a list?
+
+104
+00:06:22,368 --> 00:06:24,416
+It depends on whether the list is sorted.
+
+105
+00:06:25,566 --> 00:06:30,751
+Linear search checks each item in order
+until it finds the target. It works on any
+
+106
+00:06:30,751 --> 00:06:32,585
+list, but takes O of n steps.
+
+107
+00:06:33,735 --> 00:06:38,392
+Binary search works only on sorted lists.
+Check the middle. If the target is
+
+108
+00:06:38,392 --> 00:06:41,884
+smaller, search the left half. Otherwise,
+the right half.
+
+109
+00:06:43,034 --> 00:06:47,685
+Each step halves the search space, so
+binary search takes O of log n steps.
+
+110
+00:06:48,835 --> 00:06:53,973
+For a billion items, linear search may
+take a billion steps. Binary search takes
+
+111
+00:06:53,973 --> 00:06:54,808
+about thirty.
+
+112
+00:06:55,958 --> 00:07:02,334
+Your turn. Binary search on a sorted list
+of 1024 items. About how many steps in the
+
+113
+00:07:02,334 --> 00:07:03,169
+worst case?
+
+114
+00:07:03,619 --> 00:07:04,814
+Pause the video now.
+
+115
+00:07:05,264 --> 00:07:08,741
+About ten, since two to the tenth is 1024.
+
+116
+00:07:09,191 --> 00:07:12,178
+Next, let's work through a full example,
+step by step.
+
+117
+00:07:13,328 --> 00:07:18,460
+Let's trace binary search by hand, with
+lo, hi and mid, and compare it with linear
+
+118
+00:07:18,460 --> 00:07:19,963
+search on the same list.
+
+119
+00:07:21,113 --> 00:07:25,728
+The problem: find thirty four in this
+sorted list of nine numbers. How many
+
+120
+00:07:25,728 --> 00:07:27,513
+checks does each search need?
+
+121
+00:07:28,663 --> 00:07:33,164
+lo and hi mark the part still worth
+searching. mid is the middle index.
+
+122
+00:07:33,614 --> 00:07:38,780
+If the middle value is too small, move lo
+past it. If it's too big, move hi before
+
+123
+00:07:38,780 --> 00:07:38,969
+it.
+
+124
+00:07:40,119 --> 00:07:45,634
+Start: lo zero, hi eight. mid is four, and
+the value there is twenty one. Too small,
+
+125
+00:07:45,634 --> 00:07:46,881
+so lo becomes five.
+
+126
+00:07:47,331 --> 00:07:52,952
+Now mid is five plus eight, over two: six.
+The value is thirty four. Found, at index
+
+127
+00:07:52,952 --> 00:07:53,219
+six.
+
+128
+00:07:53,669 --> 00:07:55,931
+Two checks. Linear search would need
+seven.
+
+129
+00:07:57,081 --> 00:07:59,982
+Binary search: two checks. Linear search:
+seven.
+
+130
+00:08:00,432 --> 00:08:05,488
+If the target isn't there, lo passes hi,
+the loop ends, and we return minus one.
+
+131
+00:08:06,638 --> 00:08:11,459
+Your turn. Search the same list for ten.
+Which values does binary search check?
+
+132
+00:08:11,909 --> 00:08:13,104
+Pause the video now.
+
+133
+00:08:13,554 --> 00:08:18,759
+Twenty one, then eight, then twelve. Then
+lo passes hi, and it returns minus one.
+
+134
+00:08:19,209 --> 00:08:20,916
+Next, let's put Part 1 together.
+
+135
+00:08:22,066 --> 00:08:26,709
+You've learned to count steps, to write
+Big-O, to recognize the common classes,
+
+136
+00:08:26,709 --> 00:08:28,061
+and to search two ways.
+
+137
+00:08:28,511 --> 00:08:32,820
+Now let's race the two searches, and let
+the program count the steps for us.
+
+138
+00:08:33,970 --> 00:08:37,831
+Here's the plan. Both searches return the
+index and the number of steps.
+
+139
+00:08:38,281 --> 00:08:43,150
+Then we run them on lists of a thousand,
+ten thousand, a hundred thousand and a
+
+140
+00:08:43,150 --> 00:08:46,047
+million items, always looking for the last
+one.
+
+141
+00:08:47,197 --> 00:08:51,655
+Part one: linear search, with a counter.
+One step for each item we look at.
+
+142
+00:08:52,105 --> 00:08:54,601
+It returns a tuple: the index, and the
+steps.
+
+143
+00:08:55,751 --> 00:08:59,549
+Part two: binary search, the same one we
+traced, plus a counter.
+
+144
+00:08:59,999 --> 00:09:02,217
+One step for each middle item we check.
+
+145
+00:09:03,367 --> 00:09:07,805
+Part three: for each size, build a sorted
+list, and search for the last item.
+
+146
+00:09:08,255 --> 00:09:12,116
+The assert checks that both searches
+agree, before we print the counts.
+
+147
+00:09:13,266 --> 00:09:18,419
+Let's run it. Linear search grows with n:
+a thousand, ten thousand, up to a million
+
+148
+00:09:18,419 --> 00:09:18,791
+steps.
+
+149
+00:09:19,241 --> 00:09:24,863
+Binary search goes ten, fourteen,
+seventeen, twenty. A thousand times more
+
+150
+00:09:24,863 --> 00:09:29,801
+data costs only ten more steps. That's O
+of n against O of log n.
+
+151
+00:09:30,951 --> 00:09:35,975
+Your turn. The list holds the even numbers
+below two thousand. What does binary
+
+152
+00:09:35,975 --> 00:09:37,501
+search for seven return?
+
+153
+00:09:37,951 --> 00:09:39,145
+Pause the video now.
+
+154
+00:09:39,595 --> 00:09:44,812
+Minus one, and ten steps. Seven isn't in
+the list, and it takes ten halvings of a
+
+155
+00:09:44,812 --> 00:09:46,486
+thousand items to be sure.
+
+156
+00:09:46,936 --> 00:09:50,989
+That's Part 1. Next, Part 2: sorting,
+hashing, stacks and queues.
+
+157
+00:09:52,139 --> 00:09:56,568
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+158
+00:09:56,568 --> 00:09:56,961
+lesson.
+
+159
+00:09:57,411 --> 00:09:58,243
+See you there.
+

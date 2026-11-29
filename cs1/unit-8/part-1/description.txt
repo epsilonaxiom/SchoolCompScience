@@ -1,0 +1,59 @@
+Counting Steps, Big-O, Complexity Classes & Linear vs Binary Search | College CS1 Unit 8 Part 1
+
+Unit 8, part 1 of 2, of a first college course in computer science, in Python. It covers counting steps, Big-O notation, the common complexity classes from O(1) to O(2^n), and linear vs binary search. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. This unit is split into 2 videos.
+
+Course: Intro College CS (CS1) · Unit 8: Algorithms and Complexity · Part 1 of 2
+Previous: CS1 Unit 7: Object-Oriented Programming in Python, Classes, Inheritance & Polymorphism
+Next: CS1 Unit 8 Part 2: Sorting, Hashing, Stacks and Queues
+
+0:00 Introduction
+0:18 Counting steps
+0:32 Basic steps
+0:50 How the count grows
+1:14 Worked example: counting the steps in a duplicate check
+1:31 The work
+1:56 Result and tips
+2:08 Your turn
+2:19 Big-O notation
+2:32 Dropping terms and constants
+2:43 Why the biggest term wins
+2:59 Your turn
+3:11 Worked example: finding the Big-O of a function
+3:24 The work
+3:49 Result and tips
+4:00 Your turn
+4:14 Complexity classes
+4:27 O(log n)
+4:43 O(n²) and O(2ⁿ)
+4:59 Your turn
+5:13 Worked example: five classes at n = 1,000
+5:26 The work
+5:36 Step by step
+5:51 Result and tips
+6:03 Your turn
+6:33 Binary search
+6:48 A billion items
+7:13 Worked example: tracing binary search
+7:28 The work
+7:40 Step by step
+7:57 Result and tips
+8:22 Putting Part 1 together: a search race
+8:33 The plan
+8:55 Binary search
+9:13 Run it
+9:30 Your turn
+
+Intro College CS (CS1), the complete course (9 units, full syllabus):
+• Unit 1: Computation and Python
+• Unit 2: Control Flow
+• Unit 3: Functions and Abstraction
+• Unit 4: Data Structures in Python
+• Unit 5: Recursion
+• Unit 6: Testing, Debugging and Exceptions
+• Unit 7: Object-Oriented Programming
+▶ Unit 8: Algorithms and Complexity  (you are here)
+• Unit 9: Beyond CS1
+Follow the whole course in order in the "Intro College CS: CS1 in Python (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#algorithms #computerscience #bigO
