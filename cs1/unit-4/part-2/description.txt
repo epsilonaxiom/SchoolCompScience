@@ -1,0 +1,49 @@
+Python Dictionaries, Sets & Choosing the Right Data Structure | College CS1 Unit 4 Part 2
+
+Unit 4, part 2 of 2, of a first college course in computer science, in Python. It covers dictionaries (lookup, items, counting with get), sets and their operations, and how to choose between a list, tuple, dictionary and set. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. This unit is split into 2 videos.
+
+Course: Intro College CS (CS1) · Unit 4: Data Structures in Python · Part 2 of 2
+Previous: CS1 Unit 4 Part 1: Tuples, Lists, Aliasing and Comprehensions
+Next: CS1 Unit 5: Recursion
+
+0:00 Introduction
+0:17 Dictionaries
+0:32 Look up, add, change
+0:49 Looping and get
+1:00 Counting
+1:22 Worked example: counting words with a dictionary
+1:35 The work
+1:48 Step by step
+2:07 Your turn
+2:19 Sets
+2:32 Fast membership
+2:50 Your turn
+3:03 Worked example: comparing two clubs with sets
+3:20 The work
+3:39 Result and tips
+3:58 Choosing the right structure
+4:09 Tuple
+4:24 Set
+4:46 Worked example: choosing structures for a library app
+5:05 The work
+5:31 Result and tips
+5:45 Your turn
+5:59 Putting Part 2 together: word statistics
+6:17 Count the words
+6:39 Report
+7:00 Your turn
+
+Intro College CS (CS1), the complete course (9 units, full syllabus):
+• Unit 1: Computation and Python
+• Unit 2: Control Flow
+• Unit 3: Functions and Abstraction
+▶ Unit 4: Data Structures in Python  (you are here)
+• Unit 5: Recursion
+• Unit 6: Testing, Debugging and Exceptions
+• Unit 7: Object-Oriented Programming
+• Unit 8: Algorithms and Complexity
+• Unit 9: Beyond CS1
+Follow the whole course in order in the "Intro College CS: CS1 in Python (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#python #computerscience #cs1

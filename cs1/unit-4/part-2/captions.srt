@@ -1,0 +1,548 @@
+1
+00:00:00,000 --> 00:00:04,225
+Welcome to School Computer Science,
+Explained. This is CS1, Unit 4, part two.
+
+2
+00:00:04,225 --> 00:00:08,504
+We'll look things up with dictionaries,
+remove duplicates with sets, and learn
+
+3
+00:00:08,504 --> 00:00:12,729
+which structure fits which job. After
+every lesson, we'll work through a full
+
+4
+00:00:12,729 --> 00:00:16,789
+example step by step, and we'll finish by
+putting the whole unit together.
+
+5
+00:00:17,963 --> 00:00:21,184
+What if you want to look things up by
+name, not by position?
+
+6
+00:00:21,634 --> 00:00:22,722
+Use a dictionary.
+
+7
+00:00:23,872 --> 00:00:30,448
+A dictionary maps keys to values, in curly
+braces. ages equals Ana colon fifteen, Ben
+
+8
+00:00:30,448 --> 00:00:31,531
+colon sixteen.
+
+9
+00:00:32,681 --> 00:00:38,426
+Look up a value with its key: ages at Ana
+is fifteen. Assigning to a key adds it, or
+
+10
+00:00:38,426 --> 00:00:39,657
+changes its value.
+
+11
+00:00:40,807 --> 00:00:46,111
+Keys must be immutable, like strings,
+numbers, or tuples, and each key appears
+
+12
+00:00:46,111 --> 00:00:48,423
+only once. Values can be anything.
+
+13
+00:00:49,573 --> 00:00:55,136
+Loop over the keys with for k in d, or
+over pairs with for k, v in d dot items.
+
+14
+00:00:55,136 --> 00:00:59,642
+get returns a default instead of an error
+when a key is missing.
+
+15
+00:01:00,792 --> 00:01:05,879
+Dictionaries are great for counting. For
+each word, add one to counts at that word,
+
+16
+00:01:05,879 --> 00:01:07,043
+starting from zero.
+
+17
+00:01:08,193 --> 00:01:13,974
+Your turn. d equals a colon one. d at b
+equals two. d at a equals five. What is d?
+
+18
+00:01:14,424 --> 00:01:15,619
+Pause the video now.
+
+19
+00:01:16,069 --> 00:01:18,202
+a maps to five, and b maps to two.
+
+20
+00:01:18,652 --> 00:01:21,639
+Next, let's work through a full example,
+step by step.
+
+21
+00:01:22,789 --> 00:01:27,401
+Let's count every word in a sentence with
+a dictionary, and find the most common
+
+22
+00:01:27,401 --> 00:01:27,632
+one.
+
+23
+00:01:28,782 --> 00:01:33,154
+The problem: count each word in, the cat
+and the hat and the bat. Which word
+
+24
+00:01:33,154 --> 00:01:33,902
+appears most?
+
+25
+00:01:35,052 --> 00:01:41,509
+split breaks the text into words. get of
+w, zero returns the count so far, or zero
+
+26
+00:01:41,509 --> 00:01:42,454
+if w is new.
+
+27
+00:01:42,904 --> 00:01:47,214
+max with key equals counts dot get finds
+the key with the biggest value.
+
+28
+00:01:48,364 --> 00:01:51,884
+the: new, so zero plus one is one. cat:
+one. and: one.
+
+29
+00:01:52,334 --> 00:01:55,299
+the again: one plus one, two. hat: one.
+and: two.
+
+30
+00:01:55,749 --> 00:01:56,944
+the: three. bat: one.
+
+31
+00:01:58,094 --> 00:02:02,790
+the appears three times, and appears
+twice, and the rest once. The most common
+
+32
+00:02:02,790 --> 00:02:03,512
+word is the.
+
+33
+00:02:03,962 --> 00:02:06,736
+get saves us an if statement for every new
+word.
+
+34
+00:02:07,886 --> 00:02:11,320
+Your turn. What does counts dot get of
+dog, zero, return?
+
+35
+00:02:11,770 --> 00:02:12,965
+Pause the video now.
+
+36
+00:02:13,415 --> 00:02:16,530
+Zero. dog isn't a key, so get returns the
+default.
+
+37
+00:02:16,980 --> 00:02:17,854
+Next, sets.
+
+38
+00:02:19,004 --> 00:02:23,918
+Sometimes you only care whether something
+is in a collection, not where or how many
+
+39
+00:02:23,918 --> 00:02:24,273
+times.
+
+40
+00:02:25,423 --> 00:02:30,807
+A set is an unordered collection with no
+duplicates. set of one, two, two, three is
+
+41
+00:02:30,807 --> 00:02:31,845
+one, two, three.
+
+42
+00:02:32,995 --> 00:02:38,497
+Checking membership with in is very fast
+for a set, even with millions of items.
+
+43
+00:02:38,497 --> 00:02:41,592
+For a list, Python has to check item by
+item.
+
+44
+00:02:42,742 --> 00:02:47,922
+Sets support math operations: union with a
+bar, intersection with an ampersand, and
+
+45
+00:02:47,922 --> 00:02:49,419
+difference with a minus.
+
+46
+00:02:50,569 --> 00:02:55,284
+Your turn. a is one, two, three. b is two,
+three, four. What is a ampersand b?
+
+47
+00:02:55,734 --> 00:02:56,929
+Pause the video now.
+
+48
+00:02:57,379 --> 00:02:58,872
+The intersection: two, three.
+
+49
+00:02:59,322 --> 00:03:02,309
+Next, let's work through a full example,
+step by step.
+
+50
+00:03:03,459 --> 00:03:08,515
+Let's answer three questions about two
+club rosters with one set operation each.
+
+51
+00:03:09,665 --> 00:03:15,276
+The problem: the chess club is Ana, Ben,
+Cy and Dee. The robotics club is Cy, Dee
+
+52
+00:03:15,276 --> 00:03:15,830
+and Eli.
+
+53
+00:03:16,280 --> 00:03:19,011
+Who's in both? Who's in either? Who's only
+in chess?
+
+54
+00:03:20,161 --> 00:03:25,759
+Ampersand is intersection: in both. Bar is
+union: in either. Minus is difference: in
+
+55
+00:03:25,759 --> 00:03:27,692
+the first but not the second.
+
+56
+00:03:28,842 --> 00:03:30,058
+Both: Cy and Dee.
+
+57
+00:03:30,508 --> 00:03:36,032
+Either: Ana, Ben, Cy, Dee and Eli. Cy and
+Dee appear once, because sets have no
+
+58
+00:03:36,032 --> 00:03:36,801
+duplicates.
+
+59
+00:03:37,251 --> 00:03:38,787
+Only chess: Ana and Ben.
+
+60
+00:03:39,937 --> 00:03:42,732
+Each question took one operator, with no
+loops.
+
+61
+00:03:43,182 --> 00:03:48,280
+Sets print in no particular order. If you
+need sorted output, use sorted of the set.
+
+62
+00:03:49,430 --> 00:03:51,862
+Your turn. What is len of set of
+mississippi?
+
+63
+00:03:52,312 --> 00:03:53,507
+Pause the video now.
+
+64
+00:03:53,957 --> 00:03:55,578
+Four: m, i, s and p.
+
+65
+00:03:56,028 --> 00:03:57,714
+Next, choosing the right structure.
+
+66
+00:03:58,863 --> 00:04:01,764
+You now know four collections. Which one
+should you use?
+
+67
+00:04:02,914 --> 00:04:07,981
+Use a list for an ordered sequence that
+changes, like a to-do list or a series of
+
+68
+00:04:07,981 --> 00:04:08,418
+scores.
+
+69
+00:04:09,568 --> 00:04:14,930
+Use a tuple for a fixed group of values
+that belong together, like a point x, y,
+
+70
+00:04:14,930 --> 00:04:17,142
+or a function's multiple results.
+
+71
+00:04:18,292 --> 00:04:23,241
+Use a dictionary to look up values by a
+key, like a phone book, or counting words.
+
+72
+00:04:24,391 --> 00:04:29,775
+Use a set to remove duplicates or test
+membership fast, like the set of usernames
+
+73
+00:04:29,775 --> 00:04:30,706
+already taken.
+
+74
+00:04:31,856 --> 00:04:35,810
+Your turn. You need to store each
+student's grade and look it up by name.
+
+75
+00:04:35,810 --> 00:04:36,677
+Which structure?
+
+76
+00:04:37,127 --> 00:04:38,322
+Pause the video now.
+
+77
+00:04:38,772 --> 00:04:42,078
+A dictionary, with names as keys and
+grades as values.
+
+78
+00:04:42,528 --> 00:04:45,515
+Next, let's work through a full example,
+step by step.
+
+79
+00:04:46,665 --> 00:04:51,239
+Let's design the data for a small library
+app, and pick the right structure for
+
+80
+00:04:51,239 --> 00:04:51,934
+every piece.
+
+81
+00:04:53,084 --> 00:04:58,302
+The problem: a library app needs four
+things. A book's title, author and year. A
+
+82
+00:04:58,302 --> 00:05:03,128
+member's fines, by card number. The
+waiting list for a book. And the ISBNs
+
+83
+00:05:03,128 --> 00:05:04,498
+already on the shelf.
+
+84
+00:05:05,648 --> 00:05:10,541
+Ask: is it ordered? Does it change? Do I
+look things up by a key? Do I just need to
+
+85
+00:05:10,541 --> 00:05:12,133
+know if something is there?
+
+86
+00:05:13,283 --> 00:05:17,379
+Book info is a fixed group of values that
+belong together: a tuple.
+
+87
+00:05:17,829 --> 00:05:20,624
+Fines are looked up by card number: a
+dictionary.
+
+88
+00:05:21,074 --> 00:05:26,909
+The waiting list is ordered, and changes
+as people join and leave: a list. ISBNs on
+
+89
+00:05:26,909 --> 00:05:30,354
+the shelf are only checked for membership:
+a set.
+
+90
+00:05:31,504 --> 00:05:33,466
+Four needs, four different structures.
+
+91
+00:05:33,916 --> 00:05:39,596
+The wrong choice still works, but it's
+slower or harder to read. Checking in on a
+
+92
+00:05:39,596 --> 00:05:44,434
+list of a million ISBNs checks item by
+item. A set answers instantly.
+
+93
+00:05:45,584 --> 00:05:50,414
+Your turn. Which structure would you use
+for a GPS point: a latitude and a
+
+94
+00:05:50,414 --> 00:05:51,066
+longitude?
+
+95
+00:05:51,516 --> 00:05:52,711
+Pause the video now.
+
+96
+00:05:53,161 --> 00:05:56,532
+A tuple. Two values that belong together,
+and don't change.
+
+97
+00:05:56,982 --> 00:05:58,667
+Next, let's put Part 2 together.
+
+98
+00:05:59,817 --> 00:06:02,932
+You've learned dictionaries, sets, and how
+to choose a structure.
+
+99
+00:06:03,382 --> 00:06:08,502
+Now let's write a word statistics program
+that uses every structure from Unit 4.
+
+100
+00:06:09,652 --> 00:06:14,603
+Here's the plan. Count every word in a
+short text, ignore common words like the
+
+101
+00:06:14,603 --> 00:06:16,734
+and and, and report the top three.
+
+102
+00:06:17,884 --> 00:06:22,798
+Part one: split gives a list of words. The
+dictionary counts them, with get for new
+
+103
+00:06:22,798 --> 00:06:23,154
+words.
+
+104
+00:06:24,304 --> 00:06:27,696
+Part two: a set of unique words, minus the
+stop words.
+
+105
+00:06:28,146 --> 00:06:33,820
+sorted ranks them by count, highest first.
+The key is a tuple: minus the count, then
+
+106
+00:06:33,820 --> 00:06:38,684
+the word, so ties are alphabetical. top is
+a list of word, count tuples.
+
+107
+00:06:39,834 --> 00:06:44,671
+Part three: print the totals, unpack each
+tuple in the top three, and count the
+
+108
+00:06:44,671 --> 00:06:45,957
+words used only once.
+
+109
+00:06:47,107 --> 00:06:51,838
+Let's run it. Nineteen words, twelve
+unique. Dog appears three times, fox
+
+110
+00:06:51,838 --> 00:06:52,227
+twice.
+
+111
+00:06:52,677 --> 00:06:57,715
+Brown is first of the words used once,
+because ties are sorted alphabetically.
+
+112
+00:06:57,715 --> 00:06:59,653
+Nine words are used only once.
+
+113
+00:07:00,803 --> 00:07:05,027
+Your turn. If dog were added to the stop
+words, what would the top three be?
+
+114
+00:07:05,477 --> 00:07:06,672
+Pause the video now.
+
+115
+00:07:07,122 --> 00:07:11,708
+Fox with two, then brown and jumps with
+one each, in alphabetical order.
+
+116
+00:07:12,158 --> 00:07:15,614
+That's the end of Unit 4. Next, Unit 5:
+recursion.
+
+117
+00:07:16,764 --> 00:07:21,193
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+118
+00:07:21,193 --> 00:07:21,586
+lesson.
+
+119
+00:07:22,036 --> 00:07:22,868
+See you there.
+
