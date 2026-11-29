@@ -1,0 +1,68 @@
+Testing, Debugging, Exceptions, Assertions & Files in Python | College CS1 Unit 6
+
+Unit 5 of a first college course in computer science, in Python. It covers black box and glass box testing, unit and regression tests, debugging strategies (reading tracebacks, print debugging, bisection), exceptions with try/except/else/finally and raise, assertions and defensive programming, and reading and writing files. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. 
+
+Course: Intro College CS (CS1) · Unit 6: Testing, Debugging and Exceptions · Complete
+Previous: CS1 Unit 5: Recursion in Python, Base Cases, Memoization & Recursion vs Loops
+Next: CS1 Unit 7 Part 1: Classes, Methods, Dunder Methods and Encapsulation
+
+0:00 Introduction
+0:18 Testing your code
+0:32 Black box testing
+0:44 Glass box testing
+0:55 Unit and regression tests
+1:06 Your turn
+1:22 Worked example: tests that catch a leap year bug
+1:39 The work
+1:53 Step by step
+2:11 Result and tips
+2:24 Your turn
+2:34 Debugging strategies
+2:47 Common errors
+2:57 Print debugging
+3:15 Your turn
+3:31 Worked example: finding a bug with print
+3:46 The work
+4:10 Result and tips
+4:23 Your turn
+4:34 Exceptions and try/except
+4:48 Try and except
+5:08 Raising exceptions
+5:33 Worked example: a division that never crashes
+5:48 The work
+6:14 Result and tips
+6:24 Your turn
+6:35 Assertions and defensive programming
+6:47 Checking assumptions
+7:03 Assert vs raise
+7:26 Worked example: failing fast with assert
+7:43 The work
+8:08 Result and tips
+8:19 Your turn
+8:30 Reading and writing files
+8:44 Reading line by line
+9:00 Missing files
+9:24 Worked example: write, append, read back
+9:36 The work
+10:00 Result and tips
+10:23 Putting Unit 6 together: a grade report that never crashes
+10:36 The plan
+10:46 The parser and its tests
+11:04 Read safely
+11:14 Write the report
+11:37 Your turn
+
+Intro College CS (CS1), the complete course (9 units, full syllabus):
+• Unit 1: Computation and Python
+• Unit 2: Control Flow
+• Unit 3: Functions and Abstraction
+• Unit 4: Data Structures in Python
+• Unit 5: Recursion
+▶ Unit 6: Testing, Debugging and Exceptions  (you are here)
+• Unit 7: Object-Oriented Programming
+• Unit 8: Algorithms and Complexity
+• Unit 9: Beyond CS1
+Follow the whole course in order in the "Intro College CS: CS1 in Python (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#python #computerscience #debugging
