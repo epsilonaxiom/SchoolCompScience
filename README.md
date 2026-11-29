@@ -37,6 +37,7 @@ Each video folder holds `video.mp4` (1080p60 with a caption track), `captions.sr
 | cs1/unit-7/part-1 | Python Classes & Objects, __init__, Special Methods & Encapsulation · College CS1 Unit 7 Part 1 |
 | cs1/unit-7/part-2 | Python Inheritance, super(), Polymorphism & Designing with Classes · College CS1 Unit 7 Part 2 |
 | cs1/unit-8/part-1 | Counting Steps, Big-O, Complexity Classes & Linear vs Binary Search · College CS1 Unit 8 Part 1 |
+| cs1/unit-8/part-2 | Selection, Insertion & Merge Sort, Hashing, Stacks & Queues in Python · College CS1 Unit 8 Part 2 |
 | intro-cs/unit-1/full | What Is a Computer? CPU, Memory, Storage & the Operating System · Intro to CS Unit 1 |
 | intro-cs/unit-2/full | Data and Binary: Bits, Hex, Text, Images, Sound & Compression · Intro to CS Unit 2 |
 | intro-cs/unit-3/full | Algorithms: Flowcharts, Linear & Binary Search, Selection Sort · Intro to CS Unit 3 |

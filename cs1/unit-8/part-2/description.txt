@@ -1,0 +1,58 @@
+Selection, Insertion & Merge Sort, Hashing, Stacks & Queues in Python | College CS1 Unit 8 Part 2
+
+Unit 8, part 2 of 2, of a first college course in computer science, in Python. It covers selection and insertion sort, merge sort, hashing and why dict and set are fast, and stacks and queues. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. This unit is split into 2 videos.
+
+Course: Intro College CS (CS1) · Unit 8: Algorithms and Complexity · Part 2 of 2
+Previous: CS1 Unit 8 Part 1: Big-O, Complexity Classes and Searching
+Next: CS1 Unit 9: Beyond CS1
+
+0:00 Introduction
+0:22 Selection sort
+0:40 Both are O(n²)
+0:52 Your turn
+1:09 Worked example: tracing insertion sort
+1:23 The work
+1:46 Result and tips
+1:58 Your turn
+2:12 Merge sort
+2:25 Merging
+2:42 N log n vs n²
+3:02 Worked example: tracing merge sort on eight numbers
+3:16 The work
+3:37 Result and tips
+3:48 Your turn
+3:59 Hashing
+4:12 Direct lookup
+4:28 O(1) on average
+4:52 Worked example: a tiny hash table by hand
+5:08 The work
+5:19 Step by step
+5:35 Result and tips
+5:51 Your turn
+6:04 Stacks and queues
+6:16 A list as a stack
+6:32 Deque
+6:51 Worked example: checking brackets with a stack
+7:06 The work
+7:26 Result and tips
+7:40 Your turn
+7:53 Putting Part 2 together: a help desk
+8:15 Merge sort, biggest first
+8:28 Queue, hash table, stack
+8:39 Undo, then rank
+9:01 Your turn
+
+Intro College CS (CS1), the complete course (9 units, full syllabus):
+• Unit 1: Computation and Python
+• Unit 2: Control Flow
+• Unit 3: Functions and Abstraction
+• Unit 4: Data Structures in Python
+• Unit 5: Recursion
+• Unit 6: Testing, Debugging and Exceptions
+• Unit 7: Object-Oriented Programming
+▶ Unit 8: Algorithms and Complexity  (you are here)
+• Unit 9: Beyond CS1
+Follow the whole course in order in the "Intro College CS: CS1 in Python (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#algorithms #computerscience #bigO
