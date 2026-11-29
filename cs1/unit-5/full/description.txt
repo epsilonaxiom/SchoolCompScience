@@ -1,0 +1,69 @@
+Recursion in Python, Base Cases, Memoization & Recursion vs Loops | College CS1 Unit 5
+
+Unit 5 of a first college course in computer science, in Python. It covers thinking recursively, base and recursive cases, tracing the call stack, recursion on lists and strings (sum, palindromes, flattening nested lists), memoization with Fibonacci, and when to choose recursion or a loop. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. 
+
+Course: Intro College CS (CS1) · Unit 5: Recursion · Complete
+Previous: CS1 Unit 4 Part 2: Dictionaries, Sets and Choosing a Structure
+Next: CS1 Unit 6: Testing, Debugging and Exceptions
+
+0:00 Introduction
+0:19 Thinking recursively
+0:37 The base case
+0:54 The leap of faith
+1:17 Worked example: sum to n, the recursive way
+1:31 The work
+1:57 Result and tips
+2:08 Your turn
+2:21 Base and recursive cases
+2:33 The power function
+2:51 Tracing the call stack
+3:13 Worked example: counting digits recursively
+3:28 The work
+3:39 Step by step
+3:54 Result and tips
+4:06 Your turn
+4:20 Recursion on lists and strings
+4:35 Palindromes
+4:46 Flattening nested lists
+4:56 Your turn
+5:10 Worked example: flattening a nested list
+5:25 The work
+5:36 Step by step
+5:52 Result and tips
+6:03 Your turn
+6:15 Memoization
+6:31 Repeated work
+6:42 Storing answers in a dict
+7:00 Your turn
+7:13 Worked example: counting calls with and without a memo
+7:25 The work
+7:51 Result and tips
+8:05 Your turn
+8:17 Recursion vs iteration
+8:34 Why loops
+8:44 Factorial both ways
+9:01 Your turn
+9:18 Worked example: reversing a string both ways
+9:30 The work
+9:55 Result and tips
+10:05 Your turn
+10:16 Putting Unit 5 together: a folder explorer
+10:31 The plan
+10:47 The drive and total_size
+11:10 Show the tree
+11:34 Your turn
+
+Intro College CS (CS1), the complete course (9 units, full syllabus):
+• Unit 1: Computation and Python
+• Unit 2: Control Flow
+• Unit 3: Functions and Abstraction
+• Unit 4: Data Structures in Python
+▶ Unit 5: Recursion  (you are here)
+• Unit 6: Testing, Debugging and Exceptions
+• Unit 7: Object-Oriented Programming
+• Unit 8: Algorithms and Complexity
+• Unit 9: Beyond CS1
+Follow the whole course in order in the "Intro College CS: CS1 in Python (Full Course)" playlist.
+
+School Computer Science, Explained covers the full school computer science syllabus: Intro to Computer Science, AP Computer Science Principles, AP Computer Science A and intro college CS (Python).
+#python #computerscience #recursion

@@ -1,0 +1,865 @@
+1
+00:00:00,000 --> 00:00:04,360
+Welcome to School Computer Science,
+Explained. This is CS1, Unit 5: recursion.
+
+2
+00:00:04,360 --> 00:00:08,776
+We'll solve problems by solving smaller
+copies of them, make sure our functions
+
+3
+00:00:08,776 --> 00:00:12,913
+always stop, and speed them up with
+memoization. After every lesson, we'll
+
+4
+00:00:12,913 --> 00:00:17,609
+work through a full example step by step,
+and we'll finish by putting the whole unit
+
+5
+00:00:17,609 --> 00:00:18,112
+together.
+
+6
+00:00:19,285 --> 00:00:22,357
+Some problems contain smaller copies of
+themselves.
+
+7
+00:00:22,807 --> 00:00:26,263
+Recursion solves them by solving the
+smaller copy first.
+
+8
+00:00:27,413 --> 00:00:31,637
+Think of a line of people. You want to
+know your position. Ask the person in
+
+9
+00:00:31,637 --> 00:00:36,138
+front of you for theirs, and add one. They
+do the same, all the way to the front.
+
+10
+00:00:37,288 --> 00:00:41,474
+The person at the front doesn't ask
+anyone. They just know they're number one.
+
+11
+00:00:41,474 --> 00:00:42,600
+That's the base case.
+
+12
+00:00:43,750 --> 00:00:48,784
+Every recursive solution has this shape:
+if the problem is small enough, answer it
+
+13
+00:00:48,784 --> 00:00:53,265
+directly. Otherwise, reduce it to a
+smaller problem, and use that answer.
+
+14
+00:00:54,415 --> 00:00:58,549
+The key leap of faith: assume the
+recursive call works for the smaller
+
+15
+00:00:58,549 --> 00:01:01,562
+problem. Then you only need to figure out
+one step.
+
+16
+00:01:02,712 --> 00:01:07,458
+Your turn. To add up the numbers from one
+to n recursively, what is the smaller
+
+17
+00:01:07,458 --> 00:01:07,938
+problem?
+
+18
+00:01:08,388 --> 00:01:09,583
+Pause the video now.
+
+19
+00:01:10,033 --> 00:01:13,361
+The sum from one to n minus one. Then add
+n to it.
+
+20
+00:01:13,811 --> 00:01:16,798
+Next, let's work through a full example,
+step by step.
+
+21
+00:01:17,948 --> 00:01:22,651
+Let's write our first recursive function,
+and use the leap of faith to get it right
+
+22
+00:01:22,651 --> 00:01:23,388
+in two lines.
+
+23
+00:01:24,538 --> 00:01:29,300
+The problem: add up the numbers from one
+to n, without a loop. Trace it for n
+
+24
+00:01:29,300 --> 00:01:30,042
+equals four.
+
+25
+00:01:31,192 --> 00:01:33,880
+Base case: the sum from one to one is just
+one.
+
+26
+00:01:34,330 --> 00:01:38,703
+Recursive case: trust that sum to of n
+minus one works. Then add n.
+
+27
+00:01:39,853 --> 00:01:44,870
+sum to four waits for sum to three, which
+waits for sum to two, which waits for sum
+
+28
+00:01:44,870 --> 00:01:45,293
+to one.
+
+29
+00:01:45,743 --> 00:01:48,495
+sum to one is the base case: it returns
+one.
+
+30
+00:01:48,945 --> 00:01:54,256
+Then the waiting calls finish in reverse:
+two plus one is three, three plus three is
+
+31
+00:01:54,256 --> 00:01:55,900
+six, four plus six is ten.
+
+32
+00:01:57,050 --> 00:01:58,053
+It prints ten.
+
+33
+00:01:58,503 --> 00:02:03,713
+Notice we never had to think about all the
+calls at once. Base case, plus one step
+
+34
+00:02:03,713 --> 00:02:07,335
+that trusts the smaller problem: that's
+the whole recipe.
+
+35
+00:02:08,485 --> 00:02:12,090
+Your turn. How many calls does sum to of
+six make in total?
+
+36
+00:02:12,540 --> 00:02:13,735
+Pause the video now.
+
+37
+00:02:14,185 --> 00:02:17,171
+Six: n equals six, five, four, three, two
+and one.
+
+38
+00:02:17,621 --> 00:02:20,075
+Next, base cases and recursive cases.
+
+39
+00:02:21,225 --> 00:02:25,342
+Let's write recursive functions in Python,
+and make sure they always stop.
+
+40
+00:02:26,492 --> 00:02:31,703
+A base case returns an answer directly. A
+recursive case calls the function on a
+
+41
+00:02:31,703 --> 00:02:32,615
+smaller input.
+
+42
+00:02:33,765 --> 00:02:39,518
+Here's the power function. If n is zero,
+return one. Otherwise, return b times
+
+43
+00:02:39,518 --> 00:02:41,509
+power of b and n minus one.
+
+44
+00:02:42,659 --> 00:02:48,044
+Each call must move toward the base case.
+If n doesn't get smaller, the calls never
+
+45
+00:02:48,044 --> 00:02:50,510
+end, and Python raises RecursionError.
+
+46
+00:02:51,660 --> 00:02:56,247
+To trace it, picture the call stack: each
+call waits for the one it made, then
+
+47
+00:02:56,247 --> 00:02:58,188
+finishes, from the top back down.
+
+48
+00:02:59,338 --> 00:03:03,092
+Your turn. power of two and three. How
+many calls are made in total?
+
+49
+00:03:03,542 --> 00:03:04,737
+Pause the video now.
+
+50
+00:03:05,187 --> 00:03:09,368
+Four calls: n equals three, two, one, and
+zero. The answer is eight.
+
+51
+00:03:09,818 --> 00:03:12,805
+Next, let's work through a full example,
+step by step.
+
+52
+00:03:13,955 --> 00:03:18,710
+Let's count the digits of a number with
+recursion, and check that every call moves
+
+53
+00:03:18,710 --> 00:03:19,928
+toward the base case.
+
+54
+00:03:21,078 --> 00:03:25,814
+The problem: how many digits does four
+thousand seven hundred twenty six have?
+
+55
+00:03:25,814 --> 00:03:27,393
+Use recursion, no strings.
+
+56
+00:03:28,543 --> 00:03:31,316
+Base case: a number below ten has one
+digit.
+
+57
+00:03:31,766 --> 00:03:37,027
+Recursive case: drop the last digit with
+double slash ten. That's a smaller number,
+
+58
+00:03:37,027 --> 00:03:38,358
+with one fewer digit.
+
+59
+00:03:39,508 --> 00:03:44,761
+four seven two six isn't below ten, so
+it's one plus num digits of four seven
+
+60
+00:03:44,761 --> 00:03:45,034
+two.
+
+61
+00:03:45,484 --> 00:03:50,326
+Then one plus num digits of forty seven,
+then one plus num digits of four.
+
+62
+00:03:50,776 --> 00:03:53,656
+Four is below ten: one. Back up: two,
+three, four.
+
+63
+00:03:54,806 --> 00:03:56,406
+Four digits, in four calls.
+
+64
+00:03:56,856 --> 00:04:02,413
+Each call divides n by ten, so n always
+shrinks toward the base case. If we wrote
+
+65
+00:04:02,413 --> 00:04:05,774
+n plus one by mistake, we'd get a
+RecursionError.
+
+66
+00:04:06,924 --> 00:04:10,316
+Your turn. How many calls does num digits
+of seven make?
+
+67
+00:04:10,766 --> 00:04:11,960
+Pause the video now.
+
+68
+00:04:12,410 --> 00:04:16,677
+One. Seven is already below ten, so the
+base case answers right away.
+
+69
+00:04:17,127 --> 00:04:19,068
+Next, recursion on lists and strings.
+
+70
+00:04:20,218 --> 00:04:25,402
+Lists and strings are naturally recursive:
+a first item, followed by a smaller list.
+
+71
+00:04:26,552 --> 00:04:32,139
+To sum a list: if it's empty, return zero.
+Otherwise, return the first item plus the
+
+72
+00:04:32,139 --> 00:04:34,467
+sum of the rest, L from one onward.
+
+73
+00:04:35,617 --> 00:04:40,152
+To check a palindrome: if the string has
+zero or one characters, it's True.
+
+74
+00:04:40,152 --> 00:04:45,110
+Otherwise, the first and last must match,
+and the middle must be a palindrome too.
+
+75
+00:04:46,260 --> 00:04:51,813
+Recursion shines on nested data, like
+lists inside lists. To flatten one, handle
+
+76
+00:04:51,813 --> 00:04:55,284
+each item: if it's a list, flatten it
+recursively.
+
+77
+00:04:56,434 --> 00:04:59,783
+Your turn. is palindrome of level. Which
+strings get checked?
+
+78
+00:05:00,233 --> 00:05:01,428
+Pause the video now.
+
+79
+00:05:01,878 --> 00:05:06,273
+level, then e v e, then v. Each time the
+ends match, so it's True.
+
+80
+00:05:06,723 --> 00:05:09,709
+Next, let's work through a full example,
+step by step.
+
+81
+00:05:10,859 --> 00:05:15,709
+Let's flatten a list with lists inside
+lists inside lists, where recursion really
+
+82
+00:05:15,709 --> 00:05:16,128
+shines.
+
+83
+00:05:17,278 --> 00:05:22,388
+The problem: turn one, two-three-four
+nested, five, into one flat list: one,
+
+84
+00:05:22,388 --> 00:05:23,934
+two, three, four, five.
+
+85
+00:05:25,084 --> 00:05:28,647
+Look at each item. A plain number goes
+straight into the output.
+
+86
+00:05:29,097 --> 00:05:33,983
+A list is a smaller version of the same
+problem, so flatten it recursively, and
+
+87
+00:05:33,983 --> 00:05:35,220
+add what comes back.
+
+88
+00:05:36,370 --> 00:05:40,782
+The first call sees one: append. Then a
+list, so it calls flatten on two,
+
+89
+00:05:40,782 --> 00:05:41,447
+three-four.
+
+90
+00:05:41,897 --> 00:05:46,633
+That call appends two, then calls flatten
+on three, four, which returns three, four.
+
+91
+00:05:47,083 --> 00:05:51,008
+Back up: two, three, four. Then five is
+appended at the top level.
+
+92
+00:05:52,158 --> 00:05:55,721
+Three calls, one for each list, however
+deep the nesting goes.
+
+93
+00:05:56,171 --> 00:06:01,286
+A loop alone can't do this without knowing
+the depth in advance. Recursion handles
+
+94
+00:06:01,286 --> 00:06:01,910
+any depth.
+
+95
+00:06:03,060 --> 00:06:07,518
+Your turn. Using the same idea, what is
+the sum of one, and two-three nested?
+
+96
+00:06:07,968 --> 00:06:09,163
+Pause the video now.
+
+97
+00:06:09,613 --> 00:06:12,472
+Six. One, plus the recursive sum of two
+and three.
+
+98
+00:06:12,922 --> 00:06:14,180
+Next, memoization.
+
+99
+00:06:15,331 --> 00:06:18,702
+Some recursive functions do the same work
+again and again.
+
+100
+00:06:19,152 --> 00:06:20,666
+Memoization fixes that.
+
+101
+00:06:21,816 --> 00:06:27,892
+The Fibonacci numbers: each one is the sum
+of the two before it. fib of n equals fib
+
+102
+00:06:27,892 --> 00:06:30,712
+of n minus one plus fib of n minus two.
+
+103
+00:06:31,862 --> 00:06:37,474
+The simple recursive version is very slow.
+fib of five calls fib of three twice, and
+
+104
+00:06:37,474 --> 00:06:41,014
+fib of two three times. The calls grow
+exponentially.
+
+105
+00:06:42,164 --> 00:06:47,059
+Memoization stores each answer in a
+dictionary the first time it's computed.
+
+106
+00:06:47,059 --> 00:06:49,055
+Next time, it just looks it up.
+
+107
+00:06:50,205 --> 00:06:55,075
+With a memo, each fib value is computed
+only once. fib of a hundred becomes
+
+108
+00:06:55,075 --> 00:06:59,165
+instant, instead of taking longer than the
+age of the universe.
+
+109
+00:07:00,315 --> 00:07:05,563
+Your turn. Without memoization, how many
+times is fib of one called when computing
+
+110
+00:07:06,781 --> 00:07:07,976
+Pause the video now.
+
+111
+00:07:08,426 --> 00:07:09,343
+Three times.
+
+112
+00:07:09,793 --> 00:07:12,780
+Next, let's work through a full example,
+step by step.
+
+113
+00:07:13,929 --> 00:07:18,516
+Let's count exactly how many calls
+Fibonacci makes, with and without a memo.
+
+114
+00:07:19,666 --> 00:07:24,295
+The problem: compute fib of ten and fib of
+twenty both ways, and count the calls.
+
+115
+00:07:25,445 --> 00:07:30,465
+The memo is a dictionary passed along with
+each call. Before computing, look it up.
+
+116
+00:07:30,465 --> 00:07:32,037
+After computing, store it.
+
+117
+00:07:33,187 --> 00:07:37,326
+The plain version makes one hundred
+seventy seven calls for fib of ten.
+
+118
+00:07:37,776 --> 00:07:42,683
+With a memo, it makes just nineteen. Every
+value is computed once, and the second
+
+119
+00:07:42,683 --> 00:07:43,834
+time it's a lookup.
+
+120
+00:07:44,284 --> 00:07:48,773
+For fib of twenty: twenty one thousand
+eight hundred ninety one calls without a
+
+121
+00:07:48,773 --> 00:07:50,535
+memo, and thirty nine with one.
+
+122
+00:07:51,685 --> 00:07:56,853
+Doubling n multiplied the plain calls by
+over a hundred, but only doubled the memo
+
+123
+00:07:56,853 --> 00:07:57,232
+calls.
+
+124
+00:07:57,682 --> 00:08:02,910
+Memoization turns exponential time into
+linear time, by trading a little memory
+
+125
+00:08:02,910 --> 00:08:04,167
+for a lot of speed.
+
+126
+00:08:05,317 --> 00:08:09,456
+Your turn. With the memo, roughly how many
+calls would fib of forty make?
+
+127
+00:08:09,906 --> 00:08:11,100
+Pause the video now.
+
+128
+00:08:11,550 --> 00:08:14,388
+About seventy nine: roughly two per value
+of n.
+
+129
+00:08:14,838 --> 00:08:16,800
+Next, recursion versus iteration.
+
+130
+00:08:17,951 --> 00:08:21,492
+Anything you can do with recursion, you
+can also do with a loop.
+
+131
+00:08:21,942 --> 00:08:23,137
+So which should you use?
+
+132
+00:08:24,287 --> 00:08:29,260
+Recursion often matches the problem's
+structure, so the code is short and clear,
+
+133
+00:08:29,260 --> 00:08:32,927
+especially for trees, nested lists, and
+divide-and-conquer.
+
+134
+00:08:34,077 --> 00:08:39,080
+Loops are usually faster and use less
+memory. Each recursive call adds a frame
+
+135
+00:08:39,080 --> 00:08:43,378
+to the call stack, and Python limits the
+depth to about a thousand.
+
+136
+00:08:44,528 --> 00:08:49,798
+Here's factorial both ways. The loop
+multiplies into a result. The recursive
+
+137
+00:08:49,798 --> 00:08:52,294
+version calls itself on n minus one.
+
+138
+00:08:53,444 --> 00:08:58,391
+A good rule: use recursion when it makes
+the code much simpler. Use a loop for
+
+139
+00:08:58,391 --> 00:09:00,548
+simple counting or long sequences.
+
+140
+00:09:01,698 --> 00:09:07,037
+Your turn. You need to process a list of a
+million numbers one by one. Recursion or a
+
+141
+00:09:07,037 --> 00:09:07,351
+loop?
+
+142
+00:09:07,801 --> 00:09:08,996
+Pause the video now.
+
+143
+00:09:09,446 --> 00:09:13,520
+A loop. A million recursive calls would
+hit Python's recursion limit.
+
+144
+00:09:13,970 --> 00:09:16,957
+Next, let's work through a full example,
+step by step.
+
+145
+00:09:18,107 --> 00:09:22,644
+Let's reverse a string with recursion and
+with a loop, then find the input that
+
+146
+00:09:22,644 --> 00:09:24,080
+breaks the recursive one.
+
+147
+00:09:25,230 --> 00:09:29,668
+The problem: reverse stressed. Then try a
+string of five thousand characters.
+
+148
+00:09:30,818 --> 00:09:35,468
+Recursive: the reverse of s is the reverse
+of the rest, plus the first character.
+
+149
+00:09:35,918 --> 00:09:38,948
+Loop: put each character in front of what
+we have so far.
+
+150
+00:09:40,098 --> 00:09:41,847
+Both turn stressed into desserts.
+
+151
+00:09:42,297 --> 00:09:47,218
+rev of the five thousand character string
+needs about five thousand frames on the
+
+152
+00:09:47,218 --> 00:09:47,886
+call stack.
+
+153
+00:09:48,336 --> 00:09:53,370
+Python's limit is about a thousand, so it
+raises RecursionError. The loop version
+
+154
+00:09:53,370 --> 00:09:54,054
+just works.
+
+155
+00:09:55,204 --> 00:09:58,361
+Same answer, but only the loop scales to
+long inputs.
+
+156
+00:09:58,811 --> 00:10:03,578
+Use recursion when the problem is
+naturally nested. Use a loop for long,
+
+157
+00:10:03,578 --> 00:10:04,571
+flat sequences.
+
+158
+00:10:05,721 --> 00:10:10,478
+Your turn. What does rev of a b c return?
+Trace each call before you answer.
+
+159
+00:10:10,928 --> 00:10:12,123
+Pause the video now.
+
+160
+00:10:12,573 --> 00:10:13,469
+c b a.
+
+161
+00:10:13,919 --> 00:10:15,818
+Next, let's put Unit 5 together.
+
+162
+00:10:16,967 --> 00:10:21,806
+You've learned to think recursively, write
+base and recursive cases, recurse on
+
+163
+00:10:21,806 --> 00:10:25,543
+nested data, memoize, and choose between
+recursion and loops.
+
+164
+00:10:25,993 --> 00:10:30,644
+Now let's explore a whole drive of folders
+inside folders, with recursion.
+
+165
+00:10:31,794 --> 00:10:37,324
+Here's the plan. A drive is a dictionary.
+Each name maps to a size for a file, or to
+
+166
+00:10:37,324 --> 00:10:39,431
+another dictionary for a folder.
+
+167
+00:10:39,881 --> 00:10:45,267
+Every function follows the same pattern: a
+file is the base case, and a folder is the
+
+168
+00:10:45,267 --> 00:10:46,217
+recursive case.
+
+169
+00:10:47,367 --> 00:10:50,354
+Part one: the drive, four folders deep in
+places.
+
+170
+00:10:50,804 --> 00:10:55,390
+total size adds files directly, and calls
+itself on every subfolder.
+
+171
+00:10:56,540 --> 00:11:01,540
+Part two: the same pattern, returning
+different things. count files adds one per
+
+172
+00:11:01,540 --> 00:11:01,852
+file.
+
+173
+00:11:02,302 --> 00:11:08,246
+biggest returns a tuple of size and name.
+Tuples compare by their first item, so the
+
+174
+00:11:08,246 --> 00:11:09,449
+larger size wins.
+
+175
+00:11:10,599 --> 00:11:15,356
+Part three: show prints the tree. depth
+plus one indents each level a little more.
+
+176
+00:11:16,506 --> 00:11:21,503
+Let's run it. The whole tree prints with
+sizes at every level. The school folder is
+
+177
+00:11:21,503 --> 00:11:23,610
+five hundred thirty nine kilobytes.
+
+178
+00:11:24,060 --> 00:11:28,994
+Four thousand seven hundred forty
+kilobytes in nine files, and the biggest
+
+179
+00:11:28,994 --> 00:11:33,127
+is trip dot jpg. We never had to know how
+deep the folders go.
+
+180
+00:11:34,277 --> 00:11:37,904
+Your turn. What does total size of the cs
+folder return?
+
+181
+00:11:38,354 --> 00:11:39,548
+Pause the video now.
+
+182
+00:11:39,998 --> 00:11:43,540
+Three hundred sixteen. Four, plus twelve,
+plus three hundred.
+
+183
+00:11:43,990 --> 00:11:49,472
+That's the end of Unit 5. Next, Unit 6:
+testing, debugging, exceptions and files.
+
+184
+00:11:50,622 --> 00:11:55,051
+If this helped, subscribe to School STEM,
+Explained, so you don't miss the next
+
+185
+00:11:55,051 --> 00:11:55,444
+lesson.
+
+186
+00:11:55,894 --> 00:11:56,726
+See you there.
+
