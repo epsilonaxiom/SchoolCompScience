@@ -587,7 +587,7 @@ That's an iterative process: you go around
 the cycle again whenever testing finds a
 
 127
-00:07:52,518 --> 00:07:52,000
+00:07:52,518 --> 00:07:54,018
 problem.
 
 128

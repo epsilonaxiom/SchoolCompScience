@@ -652,7 +652,7 @@ Here's the plan. The map is a graph.
 Breadth first search finds the route with
 
 142
-00:09:06,089 --> 00:09:06,000
+00:09:06,089 --> 00:09:07,450
 the fewest hops.
 
 143
