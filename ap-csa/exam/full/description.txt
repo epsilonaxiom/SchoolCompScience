@@ -1,4 +1,4 @@
-AP CSA Exam Prep: All 4 FRQ Types + Multiple Choice Strategy & Full Review
+AP CSA Exam Review: How to Solve All 4 FRQ Types + Multiple Choice Tips
 
 Get ready for the AP Computer Science A exam. This video walks through all four free-response question types (methods and control structures, class design, ArrayList and data analysis, and 2D arrays) with a worked example for each, then a multiple-choice strategy, the classic traps, and a fast review of all four units. Each section ends with a practice question. Every lesson is followed by a step-by-step worked example. 
 

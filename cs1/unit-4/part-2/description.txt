@@ -1,4 +1,4 @@
-Python Dictionaries, Sets & Choosing the Right Data Structure | College CS1 Unit 4 Part 2
+Python Dictionaries & Sets Explained: Which Data Structure to Use | College CS1 Unit 4 Part 2
 
 Unit 4, part 2 of 2, of a first college course in computer science, in Python. It covers dictionaries (lookup, items, counting with get), sets and their operations, and how to choose between a list, tuple, dictionary and set. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. This unit is split into 2 videos.
 

@@ -1,4 +1,4 @@
-Data and Binary: Bits, Hex, Text, Images, Sound & Compression | Intro to CS Unit 2
+Binary Explained for Beginners: Bits, Hex, Text, Images & Sound | Intro to CS Unit 2
 
 How does a computer store everything as 0s and 1s? This video covers all of Unit 2: counting in binary, hexadecimal, how text (ASCII and Unicode), images (pixels and RGB) and sound (sampling) become numbers, and how compression makes files smaller. Each topic ends with a practice problem. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Also covers AP Computer Science Principles Big Idea 2: Data.
 

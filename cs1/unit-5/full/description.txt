@@ -1,4 +1,4 @@
-Recursion in Python, Base Cases, Memoization & Recursion vs Loops | College CS1 Unit 5
+Recursion Explained in Python: Base Cases & Memoization Step by Step | College CS1 Unit 5
 
 Unit 5 of a first college course in computer science, in Python. It covers thinking recursively, base and recursive cases, tracing the call stack, recursion on lists and strings (sum, palindromes, flattening nested lists), memoization with Fibonacci, and when to choose recursion or a loop. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. 
 

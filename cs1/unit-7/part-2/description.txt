@@ -1,4 +1,4 @@
-Python Inheritance, super(), Polymorphism & Designing with Classes | College CS1 Unit 7 Part 2
+Python Inheritance & Polymorphism Explained with super() | College CS1 Unit 7 Part 2
 
 Unit 7, part 2 of 2, of a first college course in computer science, in Python. It covers inheritance with super(), overriding methods, polymorphism, and how to design a program with classes (is-a vs has-a). Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. This unit is split into 2 videos.
 

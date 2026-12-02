@@ -1,4 +1,4 @@
-Java References, static, Scope & the this Keyword | AP CSA Unit 3 Part 2 (3.6–3.9)
+Java static, Scope & this Explained (with References) | AP CSA Unit 3 (3.6–3.9)
 
 AP CSA Unit 3, Class Creation, part 2 of 2 (Topics 3.6 to 3.9). Learn passing and returning object references, static variables and methods, scope and access, and the this keyword. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. Unit 3 is split into 2 videos: Part 1 (designing and writing classes) and Part 2 (references, static, scope and this).
 

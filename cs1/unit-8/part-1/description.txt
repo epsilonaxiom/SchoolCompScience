@@ -1,4 +1,4 @@
-Counting Steps, Big-O, Complexity Classes & Linear vs Binary Search | College CS1 Unit 8 Part 1
+Big-O Notation Explained for Beginners: Linear vs Binary Search | College CS1 Unit 8 Part 1
 
 Unit 8, part 1 of 2, of a first college course in computer science, in Python. It covers counting steps, Big-O notation, the common complexity classes from O(1) to O(2^n), and linear vs binary search. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. This unit is split into 2 videos.
 

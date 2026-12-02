@@ -1,4 +1,4 @@
-What Is a Computer? CPU, Memory, Storage & the Operating System | Intro to CS Unit 1
+How Computers Work for Beginners: CPU, Memory & Storage Explained | Intro to CS Unit 1
 
 Start Intro to Computer Science here. This video covers all of Unit 1: the four jobs every computer does (input, processing, storage, output), what the CPU, memory and storage do, how the CPU runs instructions with fetch, decode, execute, why RAM forgets and storage doesn't, what the operating system does, and how software is written, compiled and interpreted. Each section ends with a practice problem. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Also covers AP Computer Science Principles Big Idea 4 basics: computing systems.
 

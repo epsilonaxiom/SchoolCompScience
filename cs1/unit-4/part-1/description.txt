@@ -1,4 +1,4 @@
-Python Tuples, Lists & Mutation, Aliasing & Cloning, List Comprehensions | College CS1 Unit 4 Part 1
+Python Lists & Tuples Explained: Mutation, Aliasing & Comprehensions | College CS1 Unit 4 Part 1
 
 Unit 4, part 1 of 2, of a first college course in computer science, in Python. It covers tuples and unpacking, lists and mutation (append, pop, sort vs sorted), aliasing and cloning, and list comprehensions. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. This unit is split into 2 videos.
 

@@ -1,8 +1,8 @@
-Java Loops: while, for, String Algorithms & Nested Loops | AP CSA Unit 2 (2.7–2.12)
+Java Loops Explained: while, for & Nested Loops Step by Step | AP CSA Unit 2 (2.7–2.12)
 
 AP CSA Topics 2.7 to 2.12, all about iteration: while loops, infinite loops and off-by-one errors, for loops and counting iterations, the standard algorithms (sum, average, count, min and max, digits, any and all), String algorithms (counting, reversing, finding substrings), nested loops, and informal run-time analysis. Extended edition: every topic is followed by a step-by-step worked example with a trace table (sum of digits, odd-number sums, smallest factor, counting a substring, nested-loop output, counting executions), plus AP-style practice problems. It ends with a complete Java program, NumberReport, that uses the whole unit, compiled and run on screen.
 
-Full program (NumberReport.java): https://github.com/sigmapubs/SchoolCompScience/blob/main/ap-csa/unit-2/part-2/NumberReport.java Unit 2 is split into 2 videos: Part 1 (2.1–2.6, selection) and Part 2 (2.7–2.12, iteration).
+Full program (NumberReport.java): https://github.com/epsilonaxiom/SchoolCompScience/blob/main/ap-csa/unit-2/part-2/NumberReport.java Unit 2 is split into 2 videos: Part 1 (2.1–2.6, selection) and Part 2 (2.7–2.12, iteration).
 
 Course: AP Computer Science A · Unit 2: Selection and Iteration · Part 2 of 2
 Previous: Java if Statements, Boolean Expressions & De Morgan's Laws (Unit 2, Part 1)

@@ -1,4 +1,4 @@
-Java ArrayList & 2D Arrays: Methods, Traversals, Algorithms | AP CSA Unit 4 (4.7–4.12)
+Java ArrayList & 2D Arrays Explained Step by Step | AP CSA Unit 4 (4.7–4.12)
 
 AP CSA Unit 4, Data Collections, part 2 (Topics 4.7 to 4.12). It covers wrapper classes with autoboxing and unboxing, ArrayList methods (add, get, set, remove, size), traversing ArrayLists and removing elements safely, ArrayList algorithms (filtering, removing all matches, inserting in order), creating and accessing 2D arrays, and row-major and column-major traversals. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. Unit 4 is split into 3 videos: Part 1 (arrays and files), Part 2 (ArrayList and 2D arrays), Part 3 (searching, sorting and recursion).
 

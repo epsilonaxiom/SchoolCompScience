@@ -1,4 +1,4 @@
-AP CSP Big Idea 5: Impact of Computing (Digital Divide, Bias, Crowdsourcing, Copyright, Safety)
+AP CSP Big Idea 5 Explained: Impact of Computing, Bias, Copyright & Online Safety
 
 AP CSP Big Idea 5, Impact of Computing, complete in one video. It covers beneficial and harmful effects of computing innovations, the digital divide, computing bias, crowdsourcing and citizen science, legal and ethical concerns (intellectual property, copyright, Creative Commons, open source), and safe computing (PII, authentication, encryption, malware and phishing). Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. 
 

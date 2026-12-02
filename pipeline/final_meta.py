@@ -9,7 +9,7 @@ COURSES = {
 }
 V = {
  "cs1_u9": dict(
-   title="Linked Lists, Binary Search Trees, Graphs, BFS & DFS | College CS1 Unit 9",
+   title="Linked Lists, Trees & Graphs Explained: BST, BFS & DFS in Python | College CS1 Unit 9",
    intro="Unit 9, the final unit of a first college course in computer science, in Python. It covers linked lists and nodes, trees and binary search trees, graphs as adjacency lists with breadth-first and depth-first search, and where to go after CS1. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro College CS (CS1)", unit=8, part="Unit 9: Beyond CS1 · Complete",
    prev="CS1 Unit 8 Part 2: Sorting, Hashing, Stacks and Queues", next="none, this is the final unit of CS1",
@@ -18,7 +18,7 @@ V = {
    tags="intro to computer science, cs1, linked list, binary search tree, bst, graphs, bfs, dfs, breadth first search, depth first search, data structures, python",
    tagsh="#datastructures #computerscience #python"),
  "cs1_u8_part1": dict(
-   title="Counting Steps, Big-O, Complexity Classes & Linear vs Binary Search | College CS1 Unit 8 Part 1",
+   title="Big-O Notation Explained for Beginners: Linear vs Binary Search | College CS1 Unit 8 Part 1",
    intro="Unit 8, part 1 of 2, of a first college course in computer science, in Python. It covers counting steps, Big-O notation, the common complexity classes from O(1) to O(2^n), and linear vs binary search. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro College CS (CS1)", unit=7, part="Unit 8: Algorithms and Complexity · Part 1 of 2",
    prev="CS1 Unit 7: Object-Oriented Programming in Python, Classes, Inheritance & Polymorphism", next="CS1 Unit 8 Part 2: Sorting, Hashing, Stacks and Queues",
@@ -27,7 +27,7 @@ V = {
    tags="intro to computer science, cs1, big o notation, time complexity, binary search, merge sort, insertion sort, selection sort, hashing, stacks and queues, algorithms",
    tagsh="#algorithms #computerscience #bigO"),
  "cs1_u8_part2": dict(
-   title="Selection, Insertion & Merge Sort, Hashing, Stacks & Queues in Python | College CS1 Unit 8 Part 2",
+   title="Sorting Algorithms Explained: Merge Sort, Hashing, Stacks & Queues | College CS1 Unit 8 Part 2",
    intro="Unit 8, part 2 of 2, of a first college course in computer science, in Python. It covers selection and insertion sort, merge sort, hashing and why dict and set are fast, and stacks and queues. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro College CS (CS1)", unit=7, part="Unit 8: Algorithms and Complexity · Part 2 of 2",
    prev="CS1 Unit 8 Part 1: Big-O, Complexity Classes and Searching", next="CS1 Unit 9: Beyond CS1",
@@ -36,7 +36,7 @@ V = {
    tags="intro to computer science, cs1, big o notation, time complexity, binary search, merge sort, insertion sort, selection sort, hashing, stacks and queues, algorithms",
    tagsh="#algorithms #computerscience #bigO"),
  "cs1_u7_part1": dict(
-   title="Python Classes & Objects, __init__, Special Methods & Encapsulation | College CS1 Unit 7 Part 1",
+   title="Python Classes & Objects Explained: __init__ and Special Methods | College CS1 Unit 7 Part 1",
    intro="Unit 7, part 1 of 2, of a first college course in computer science, in Python. It covers classes and objects, __init__, methods and self, special (dunder) methods like __str__, __add__ and __eq__, and encapsulation. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro College CS (CS1)", unit=6, part="Unit 7: Object-Oriented Programming · Part 1 of 2",
    prev="CS1 Unit 6: Testing, Debugging, Exceptions, Assertions & Files in Python", next="CS1 Unit 7 Part 2: Inheritance, Polymorphism and Designing with Classes",
@@ -45,7 +45,7 @@ V = {
    tags="intro to computer science, cs1, python classes, object oriented programming, oop, inheritance, polymorphism, encapsulation, dunder methods, learn python",
    tagsh="#python #computerscience #oop"),
  "cs1_u7_part2": dict(
-   title="Python Inheritance, super(), Polymorphism & Designing with Classes | College CS1 Unit 7 Part 2",
+   title="Python Inheritance & Polymorphism Explained with super() | College CS1 Unit 7 Part 2",
    intro="Unit 7, part 2 of 2, of a first college course in computer science, in Python. It covers inheritance with super(), overriding methods, polymorphism, and how to design a program with classes (is-a vs has-a). Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro College CS (CS1)", unit=6, part="Unit 7: Object-Oriented Programming · Part 2 of 2",
    prev="CS1 Unit 7 Part 1: Classes, Methods, Dunder Methods and Encapsulation", next="CS1 Unit 8: Algorithms and Complexity",
@@ -54,7 +54,7 @@ V = {
    tags="intro to computer science, cs1, python classes, object oriented programming, oop, inheritance, polymorphism, encapsulation, dunder methods, learn python",
    tagsh="#python #computerscience #oop"),
  "cs1_u6": dict(
-   title="Testing, Debugging, Exceptions, Assertions & Files in Python | College CS1 Unit 6",
+   title="Python Debugging & Testing Explained: Exceptions, Asserts & Files | College CS1 Unit 6",
    intro="Unit 5 of a first college course in computer science, in Python. It covers black box and glass box testing, unit and regression tests, debugging strategies (reading tracebacks, print debugging, bisection), exceptions with try/except/else/finally and raise, assertions and defensive programming, and reading and writing files. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro College CS (CS1)", unit=5, part="Unit 6: Testing, Debugging and Exceptions · Complete",
    prev="CS1 Unit 5: Recursion in Python, Base Cases, Memoization & Recursion vs Loops", next="CS1 Unit 7 Part 1: Classes, Methods, Dunder Methods and Encapsulation",
@@ -63,7 +63,7 @@ V = {
    tags="intro to computer science, cs1, testing, debugging, python exceptions, try except, assert, file io, defensive programming, learn python",
    tagsh="#python #computerscience #debugging"),
  "cs1_u5": dict(
-   title="Recursion in Python, Base Cases, Memoization & Recursion vs Loops | College CS1 Unit 5",
+   title="Recursion Explained in Python: Base Cases & Memoization Step by Step | College CS1 Unit 5",
    intro="Unit 5 of a first college course in computer science, in Python. It covers thinking recursively, base and recursive cases, tracing the call stack, recursion on lists and strings (sum, palindromes, flattening nested lists), memoization with Fibonacci, and when to choose recursion or a loop. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro College CS (CS1)", unit=4, part="Unit 5: Recursion · Complete",
    prev="CS1 Unit 4 Part 2: Dictionaries, Sets and Choosing a Structure", next="CS1 Unit 6: Testing, Debugging and Exceptions",
@@ -72,7 +72,7 @@ V = {
    tags="intro to computer science, cs1, recursion, python recursion, base case, memoization, fibonacci, call stack, recursion vs iteration, learn python",
    tagsh="#python #computerscience #recursion"),
  "cs1_u4_part1": dict(
-   title="Python Tuples, Lists & Mutation, Aliasing & Cloning, List Comprehensions | College CS1 Unit 4 Part 1",
+   title="Python Lists & Tuples Explained: Mutation, Aliasing & Comprehensions | College CS1 Unit 4 Part 1",
    intro="Unit 4, part 1 of 2, of a first college course in computer science, in Python. It covers tuples and unpacking, lists and mutation (append, pop, sort vs sorted), aliasing and cloning, and list comprehensions. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="Intro College CS (CS1)", unit=3, part="Unit 4: Data Structures in Python · Part 1 of 2",
    prev="CS1 Unit 3: Functions, Scope, Call Stack, Docstrings, lambda, map & filter", next="CS1 Unit 4 Part 2: Dictionaries, Sets and Choosing a Structure",
@@ -81,7 +81,7 @@ V = {
    tags="intro to computer science, cs1, python lists, tuples, dictionaries, sets, aliasing, list comprehension, data structures, learn python",
    tagsh="#python #computerscience #cs1"),
  "cs1_u4_part2": dict(
-   title="Python Dictionaries, Sets & Choosing the Right Data Structure | College CS1 Unit 4 Part 2",
+   title="Python Dictionaries & Sets Explained: Which Data Structure to Use | College CS1 Unit 4 Part 2",
    intro="Unit 4, part 2 of 2, of a first college course in computer science, in Python. It covers dictionaries (lookup, items, counting with get), sets and their operations, and how to choose between a list, tuple, dictionary and set. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="Intro College CS (CS1)", unit=3, part="Unit 4: Data Structures in Python · Part 2 of 2",
    prev="CS1 Unit 4 Part 1: Tuples, Lists, Aliasing and Comprehensions", next="CS1 Unit 5: Recursion",
@@ -90,7 +90,7 @@ V = {
    tags="intro to computer science, cs1, python lists, tuples, dictionaries, sets, aliasing, list comprehension, data structures, learn python",
    tagsh="#python #computerscience #cs1"),
  "cs1_u3": dict(
-   title="Functions, Scope, Call Stack, Docstrings, lambda, map & filter | College CS1 Unit 3",
+   title="Python Functions Explained: Scope, Call Stack, lambda, map & filter | College CS1 Unit 3",
    intro="Unit 3 of a first college course in computer science, in Python. It covers decomposition and abstraction, defining and calling functions with scope and the call stack, specifications and docstrings, functions as objects and lambda, modules and imports, and the higher-order functions map and filter. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="Intro College CS (CS1)", unit=2, part="Unit 3: Functions and Abstraction · Complete",
    prev="CS1 Unit 2: Branching, Loops, Invariants, Approximation & Bisection Search", next="CS1 Unit 4 Part 1: Tuples, Lists, Aliasing and Comprehensions",
@@ -99,7 +99,7 @@ V = {
    tags="intro to computer science, cs1, python functions, scope, call stack, docstring, lambda, map, filter, higher order functions, learn python",
    tagsh="#python #computerscience #cs1"),
  "cs1_u2": dict(
-   title="Branching, Loops, Invariants, Approximation & Bisection Search | College CS1 Unit 2",
+   title="Python if Statements & Loops Explained, plus Bisection Search | College CS1 Unit 2",
    intro="Unit 2 of a first college course in computer science, in Python. It covers branching with if, elif and else, while loops and loop invariants, for loops with range and the accumulate, count and search patterns, guess-and-check and approximation with epsilon, and bisection search for square roots. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="Intro College CS (CS1)", unit=1, part="Unit 2: Control Flow · Complete",
    prev="CS1 Unit 1: Computation, Python Types, Variables, Strings & I/O", next="CS1 Unit 3: Functions and Abstraction",
@@ -108,7 +108,7 @@ V = {
    tags="intro to computer science, cs1, python loops, while loop, for loop, loop invariant, bisection search, approximation, learn python",
    tagsh="#python #computerscience #cs1"),
  "cs1_u1": dict(
-   title="Computation, Python Types, Variables, Strings & I/O | College CS1 Unit 1",
+   title="Python Basics Explained: Types, Variables, Strings & Input | College CS1 Unit 1",
    intro="Unit 1 of a first college course in computer science, taught in Python. It covers what computation is (declarative vs imperative knowledge, algorithms, a square-root recipe), expressions and types in the Python interpreter, variables and program state, strings with indexing, slicing and methods, and input, output and f-string formatting. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="Intro College CS (CS1)", unit=0, part="Unit 1: Computation and Python · Complete",
    prev="AP CSA Exam Prep: All 4 FRQ Types + Multiple Choice", next="CS1 Unit 2: Control Flow",
@@ -117,7 +117,7 @@ V = {
    tags="intro to computer science, cs1, python for beginners, college computer science, python types, variables, strings, f-strings, learn python",
    tagsh="#python #computerscience #cs1"),
  "apcsa_exam": dict(
-   title="AP CSA Exam Prep: All 4 FRQ Types + Multiple Choice Strategy & Full Review",
+   title="AP CSA Exam Review: How to Solve All 4 FRQ Types + Multiple Choice Tips",
    intro="Get ready for the AP Computer Science A exam. This video walks through all four free-response question types (methods and control structures, class design, ArrayList and data analysis, and 2D arrays) with a worked example for each, then a multiple-choice strategy, the classic traps, and a fast review of all four units. Each section ends with a practice question. Every lesson is followed by a step-by-step worked example.",
    course="AP Computer Science A", unit=4, part="Exam Prep · Complete",
    prev="Java Searching, Sorting & Recursion (Unit 4, Part 3)", next="Intro College CS (CS1), Unit 1: Computation and Python",
@@ -126,7 +126,7 @@ V = {
    tags="AP CSA, ap computer science a exam, ap csa frq, free response, class design, arraylist frq, 2d array frq, ap csa multiple choice, ap csa review, java",
    tagsh="#APCSA #java #apexam"),
  "apcsa_u4_part3": dict(
-   title="Java Searching, Sorting & Recursion: Binary Search to Merge Sort | AP CSA Unit 4 (4.13–4.17)",
+   title="Java Recursion, Binary Search & Merge Sort Explained | AP CSA Unit 4 (4.13–4.17)",
    intro="AP CSA Unit 4, Data Collections, part 3 (Topics 4.13 to 4.17). It covers 2D array algorithms, linear and binary search, selection sort and insertion sort, recursion with base cases and tracing, and recursive binary search and merge sort. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="AP Computer Science A", unit=3, part="Unit 4: Data Collections · Part 3 of 3",
    prev="Java ArrayList & 2D Arrays (Unit 4, Part 2)", next="AP CSA Exam Prep: FRQs and Multiple Choice",
@@ -135,7 +135,7 @@ V = {
    tags="AP CSA, binary search, linear search, selection sort, insertion sort, merge sort, recursion, java tutorial",
    tagsh="#APCSA #java #computerscience"),
  "apcsa_u4_part2": dict(
-   title="Java ArrayList & 2D Arrays: Methods, Traversals, Algorithms | AP CSA Unit 4 (4.7–4.12)",
+   title="Java ArrayList & 2D Arrays Explained Step by Step | AP CSA Unit 4 (4.7–4.12)",
    intro="AP CSA Unit 4, Data Collections, part 2 (Topics 4.7 to 4.12). It covers wrapper classes with autoboxing and unboxing, ArrayList methods (add, get, set, remove, size), traversing ArrayLists and removing elements safely, ArrayList algorithms (filtering, removing all matches, inserting in order), creating and accessing 2D arrays, and row-major and column-major traversals. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="AP Computer Science A", unit=3, part="Unit 4: Data Collections · Part 2 of 3",
    prev="Java Arrays: Creation, Traversals, Algorithms & Reading Files (Unit 4, Part 1)", next="AP CSA Unit 4, Part 3: 2D Algorithms, Searching, Sorting and Recursion",
@@ -144,7 +144,7 @@ V = {
    tags="AP CSA, java arraylist, wrapper classes, autoboxing, 2d arrays, row major, column major, java tutorial",
    tagsh="#APCSA #java #computerscience"),
  "apcsa_u4_part1": dict(
-   title="Java Arrays: Creation, Traversals, Algorithms & Reading Files | AP CSA Unit 4 (4.1–4.6)",
+   title="Java Arrays Explained: Traversals, Algorithms & Reading Files | AP CSA Unit 4 (4.1–4.6)",
    intro="AP CSA Unit 4, Data Collections, part 1 (Topics 4.1 to 4.6). It covers ethical and social issues around data collection, data sets, creating and accessing arrays, traversing arrays with indexed and enhanced for loops, the standard array algorithms (sum, average, min and max, counting, reversing, any and all), and reading data from text files with Scanner. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="AP Computer Science A", unit=3, part="Unit 4: Data Collections · Part 1 of 3",
    prev="Java References, static, Scope & this (Unit 3, Part 2)", next="AP CSA Unit 4, Part 2: Wrapper Classes, ArrayList and 2D Arrays",
@@ -153,7 +153,7 @@ V = {
    tags="AP CSA, java arrays, array traversal, enhanced for loop, array algorithms, scanner file, data sets, java tutorial",
    tagsh="#APCSA #java #computerscience"),
  "apcsa_u3_part1": dict(
-   title="Writing Java Classes: Design, Instance Variables, Constructors & Methods | AP CSA Unit 3 (3.1–3.5)",
+   title="How to Write a Java Class: Constructors, Instance Variables & Methods | AP CSA Unit 3 (3.1–3.5)",
    intro="AP CSA Unit 3, Class Creation, part 1 of 2 (Topics 3.1 to 3.5). Learn abstraction and program design, the impact of program design, the anatomy of a class with private instance variables, constructors and overloading, and writing accessor and mutator methods and toString. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="AP Computer Science A", unit=2, part="Unit 3: Class Creation · Part 1 of 2",
    prev="Java Loops: while, for, String Algorithms & Nested Loops (Unit 2, Part 2)", next="AP CSA Unit 3, Part 2: References, static, Scope & this",
@@ -162,7 +162,7 @@ V = {
    tags="AP CSA, java classes, constructors, instance variables, accessor, mutator, toString, encapsulation, java tutorial",
    tagsh="#APCSA #java #computerscience"),
  "apcsa_u3_part2": dict(
-   title="Java References, static, Scope & the this Keyword | AP CSA Unit 3 Part 2 (3.6–3.9)",
+   title="Java static, Scope & this Explained (with References) | AP CSA Unit 3 (3.6–3.9)",
    intro="AP CSA Unit 3, Class Creation, part 2 of 2 (Topics 3.6 to 3.9). Learn passing and returning object references, static variables and methods, scope and access, and the this keyword. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="AP Computer Science A", unit=2, part="Unit 3: Class Creation · Part 2 of 2",
    prev="AP CSA Unit 3, Part 1: Designing and Writing Classes", next="AP Computer Science A, Unit 4: Data Collections",
@@ -171,7 +171,7 @@ V = {
    tags="AP CSA, java references, static variables, static methods, scope, this keyword, java tutorial",
    tagsh="#APCSA #java #computerscience"),
  "apcsp_exam": dict(
-   title="AP CSP Exam Prep: Create Performance Task, Written Response & Multiple Choice Review",
+   title="AP CSP Exam Review: Create Task, Written Response & Multiple Choice Tips",
    intro="Get ready for the AP Computer Science Principles exam. This video walks through the Create performance task requirements step by step (input, output, a list, a procedure with a parameter, the video and the Personalized Project Reference), how to answer the written response questions about your program, and a multiple-choice strategy with a fast review of all five Big Ideas. Each section ends with a practice question. Every lesson is followed by a step-by-step worked example.",
    course="AP Computer Science Principles", unit=5, part="Exam Prep · Complete",
    prev="AP CSP Big Idea 5: Impact of Computing", next="AP Computer Science A, Unit 1: Using Objects and Methods",
@@ -180,7 +180,7 @@ V = {
    tags="ap computer science principles, ap csp, ap csp exam, create performance task, create task, written response, personalized project reference, ap csp multiple choice, ap csp review, ap exam prep",
    tagsh="#apcsp #computerscience #apexam"),
  "apcsp_bi5": dict(
-   title="AP CSP Big Idea 5: Impact of Computing (Digital Divide, Bias, Crowdsourcing, Copyright, Safety)",
+   title="AP CSP Big Idea 5 Explained: Impact of Computing, Bias, Copyright & Online Safety",
    intro="AP CSP Big Idea 5, Impact of Computing, complete in one video. It covers beneficial and harmful effects of computing innovations, the digital divide, computing bias, crowdsourcing and citizen science, legal and ethical concerns (intellectual property, copyright, Creative Commons, open source), and safe computing (PII, authentication, encryption, malware and phishing). Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="AP Computer Science Principles", unit=4, part="Big Idea 5: Impact of Computing · Complete",
    prev="AP CSP Big Idea 4: The Internet, TCP/IP, Fault Tolerance, Parallel & Distributed Computing", next="AP CSP Exam Prep: Create Task and Multiple Choice",
@@ -189,7 +189,7 @@ V = {
    tags="ap computer science principles, ap csp, big idea 5, impact of computing, digital divide, computing bias, crowdsourcing, citizen science, creative commons, copyright, pii, encryption, phishing, ap csp review",
    tagsh="#apcsp #computerscience #apexam"),
  "apcsp_bi4": dict(
-   title="AP CSP Big Idea 4: The Internet, TCP/IP, Fault Tolerance, Parallel & Distributed Computing",
+   title="AP CSP Big Idea 4 Explained: How the Internet Works, TCP/IP & Parallel Computing",
    intro="AP CSP Big Idea 4, Computer Systems and Networks, complete in one video. It covers how the internet works (protocols, packets, routing, bandwidth, scalability), TCP, IP, UDP, HTTP and the layers, fault tolerance and redundancy, parallel computing with speedup calculations, and distributed computing. Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="AP Computer Science Principles", unit=3, part="Big Idea 4: Computer Systems and Networks · Complete",
    prev="AP CSP Big Idea 3 Part 5: Heuristics, Undecidable Problems and the Reference Sheet", next="AP CSP Big Idea 5: Impact of Computing",
@@ -198,7 +198,7 @@ V = {
    tags="ap computer science principles, ap csp, big idea 4, internet, tcp ip, packets, routing, fault tolerance, redundancy, parallel computing, speedup, distributed computing, ap csp review",
    tagsh="#apcsp #computerscience #apexam"),
  "apcsp_bi3_part4": dict(
-   title="AP CSP Big Idea 3 Part 4: APIs, RANDOM, Simulations & Algorithmic Efficiency",
+   title="AP CSP Explained: RANDOM, Simulations & Algorithm Efficiency | Big Idea 3 Part 4",
    intro="AP CSP Big Idea 3, Algorithms and Programming, part 4 of 5, in AP exam pseudocode. This video covers libraries and APIs, random values with RANDOM(a, b), simulations, and algorithmic efficiency (reasonable vs unreasonable time). Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="AP Computer Science Principles", unit=2, part="Big Idea 3: Algorithms and Programming · Part 4 of 5",
    prev="AP CSP Big Idea 3 Part 3: FOR EACH, Binary Search and Procedures", next="AP CSP Big Idea 3 Part 5: Heuristics, Undecidable Problems and the Reference Sheet",
@@ -207,7 +207,7 @@ V = {
    tags="ap computer science principles, ap csp, big idea 3, api, libraries, random, simulation, algorithmic efficiency, reasonable time, ap pseudocode, ap csp review",
    tagsh="#apcsp #computerscience #apexam"),
  "apcsp_bi3_part5": dict(
-   title="AP CSP Big Idea 3 Part 5: Heuristics, Undecidable Problems & the AP Reference Sheet",
+   title="AP CSP Explained: Heuristics, Undecidable Problems & Reference Sheet | Big Idea 3 Part 5",
    intro="AP CSP Big Idea 3, Algorithms and Programming, part 5 of 5. This video covers heuristics and when an approximate answer is good enough, undecidable problems and the halting problem, and a tour of the AP exam reference sheet. Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="AP Computer Science Principles", unit=2, part="Big Idea 3: Algorithms and Programming · Part 5 of 5",
    prev="AP CSP Big Idea 3 Part 4: APIs, RANDOM, Simulations and Efficiency", next="AP CSP Big Idea 4: Computer Systems and Networks",
@@ -216,7 +216,7 @@ V = {
    tags="ap computer science principles, ap csp, big idea 3, heuristic, undecidable problem, halting problem, ap reference sheet, ap pseudocode, ap csp review",
    tagsh="#apcsp #computerscience #apexam"),
  "apcsp_bi3_part3": dict(
-   title="AP CSP Big Idea 3 Part 3: FOR EACH, Binary Search & Procedures | AP Computer Science Principles",
+   title="AP CSP Explained: FOR EACH Loops, Binary Search & Procedures | Big Idea 3 Part 3",
    intro="AP CSP Big Idea 3, Algorithms and Programming, part 3 of 5, in AP exam pseudocode. This video covers traversing lists with FOR EACH and linear search, binary search and why it needs sorted data, calling procedures, writing procedures with parameters and RETURN, and procedural abstraction. Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="AP Computer Science Principles", unit=2, part="Big Idea 3: Algorithms and Programming · Part 3 of 5",
    prev="AP CSP Big Idea 3 Part 2: Conditionals, Iteration and List Operations", next="AP CSP Big Idea 3 Part 4: APIs, RANDOM, Simulations and Efficiency",
@@ -225,7 +225,7 @@ V = {
    tags="ap computer science principles, ap csp, big idea 3, ap pseudocode, for each, linear search, binary search, procedures, parameters, procedural abstraction, ap csp review",
    tagsh="#apcsp #computerscience #apexam"),
  "apcsp_bi3_part2": dict(
-   title="AP CSP Big Idea 3 Part 2: Conditionals, Nested IF, REPEAT Loops & List Operations",
+   title="AP CSP Pseudocode Explained: IF Statements, REPEAT Loops & Lists | Big Idea 3 Part 2",
    intro="AP CSP Big Idea 3, Algorithms and Programming, part 2 of 5, in AP exam pseudocode. This video covers IF and ELSE, nested conditionals and equivalent code, iteration with REPEAT n TIMES and REPEAT UNTIL, developing algorithms like finding the maximum, and the list operations APPEND, INSERT, REMOVE and LENGTH. Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="AP Computer Science Principles", unit=2, part="Big Idea 3: Algorithms and Programming · Part 2 of 5",
    prev="AP CSP Big Idea 3 Part 1: Variables, Lists, MOD, Strings and Booleans", next="AP CSP Big Idea 3 Part 3: Traversals, Binary Search and Procedures",
@@ -234,7 +234,7 @@ V = {
    tags="ap computer science principles, ap csp, big idea 3, ap pseudocode, conditionals, nested conditionals, repeat until, iteration, list operations, ap csp review",
    tagsh="#apcsp #computerscience #apexam"),
  "apcsp_bi3_part1": dict(
-   title="AP CSP Big Idea 3 Part 1: Variables, Lists, MOD, Strings & Boolean Expressions",
+   title="AP CSP Pseudocode Explained: Variables, Lists, MOD & Booleans | Big Idea 3 Part 1",
    intro="AP CSP Big Idea 3, Algorithms and Programming, part 1 of 5, in AP exam pseudocode. This video covers variables and the assignment arrow (and the swap trap), lists with indexes that start at 1, math expressions and MOD, strings with concatenation and substrings, and Boolean expressions with NOT, AND and OR. Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="AP Computer Science Principles", unit=2, part="Big Idea 3: Algorithms and Programming · Part 1 of 5",
    prev="AP CSP Big Idea 2: Data", next="AP CSP Big Idea 3 Part 2: Conditionals, Iteration and List Operations",
@@ -243,7 +243,7 @@ V = {
    tags="ap computer science principles, ap csp, big idea 3, ap pseudocode, variables, lists, mod operator, strings, boolean expressions, ap csp review",
    tagsh="#apcsp #computerscience #apexam"),
  "apcsp_bi2": dict(
-   title="AP CSP Big Idea 2: Data (Binary, Overflow, Compression, Metadata) | AP Computer Science Principles",
+   title="AP CSP Big Idea 2 Explained: Binary, Data Compression & Metadata | AP Exam Review",
    intro="Everything you need for AP CSP Big Idea 2, Data. This video covers bits and binary numbers with overflow and roundoff errors, lossless vs lossy compression, extracting information from data (and why correlation is not causation), cleaning, filtering and visualizing data with programs, and metadata. Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="AP Computer Science Principles", unit=1, part="Big Idea 2: Data (complete)",
    prev="AP CSP Big Idea 1: Creative Development", next="AP CSP Big Idea 3: Algorithms and Programming",
@@ -252,7 +252,7 @@ V = {
    tags="ap computer science principles, ap csp, big idea 2, data, binary, overflow error, lossless compression, lossy compression, metadata, ap csp review",
    tagsh="#apcsp #computerscience #apexam"),
  "apcsp_bi1": dict(
-   title="AP CSP Big Idea 1: Creative Development (Collaboration, Program Design, Errors)",
+   title="AP CSP Big Idea 1 Explained: Creative Development, Program Design & Debugging",
    intro="Start AP Computer Science Principles with Big Idea 1, Creative Development. This video covers collaboration and pair programming, program function and purpose (inputs, outputs, events), the iterative and incremental development process, and the four kinds of errors (syntax, logic, run time, overflow) with testing and debugging. Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="AP Computer Science Principles", unit=0, part="Big Idea 1: Creative Development (complete)",
    prev="Intro to Computer Science, Unit 6: Security and Society", next="AP CSP Big Idea 2: Data",
@@ -261,7 +261,7 @@ V = {
    tags="ap computer science principles, ap csp, big idea 1, creative development, collaboration, pair programming, program design, syntax error, logic error, ap csp review",
    tagsh="#apcsp #computerscience #apexam"),
  "introcs_u6_security": dict(
-   title="Cybersecurity Basics: Passwords, Encryption, Phishing, Malware & AI Bias | Intro to CS Unit 6",
+   title="Cybersecurity for Beginners: Passwords, Encryption & Phishing Explained | Intro to CS Unit 6",
    intro="How do you stay safe online, and how do computers affect society? This video covers all of Unit 6: passwords and two-factor authentication, the big idea of encryption (from the Caesar cipher to public keys and HTTPS), how to spot phishing and malware, and privacy, PII and bias in AI. Each section ends with a practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro to Computer Science", unit=5, part="Unit 6: Security and Society (complete unit)",
    prev="How the Internet Works (Unit 5)", next="AP Computer Science Principles",
@@ -270,7 +270,7 @@ V = {
    tags="cybersecurity for beginners, passwords, two factor authentication, encryption, caesar cipher, public key, phishing, malware, privacy, ai bias, computer science",
    tagsh="#cybersecurity #computerscience #encryption"),
  "introcs_u5_networks": dict(
-   title="How the Internet Works: Networks, Packets, IP Addresses, DNS, HTTP & the Cloud | Intro to CS Unit 5",
+   title="How the Internet Works, Explained: Packets, IP Addresses, DNS & HTTP | Intro to CS Unit 5",
    intro="What really happens when you load a web page? This video covers all of Unit 5: what a network is (LAN, WAN, bandwidth, latency), packets and routing, IP addresses and DNS, how the web works with HTTP, HTTPS and browsers, and what the cloud really is. Each section ends with a practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro to Computer Science", unit=4, part="Unit 5: Networks and the Internet (complete unit)",
    prev="Python Decisions, Loops, Functions & Lists (Unit 4, Part 2)", next="Intro to Computer Science, Unit 6: Security and Society",
@@ -279,7 +279,7 @@ V = {
    tags="how the internet works, computer networks, packets, routing, ip address, dns, http, https, the cloud, computer science",
    tagsh="#computerscience #internet #networking"),
  "introcs_u4_part2": dict(
-   title="Python if/else, while & for Loops, Functions and Lists for Beginners | Intro to CS Unit 4 (Part 2)",
+   title="Python for Beginners: if/else, Loops, Functions & Lists Explained | Intro to CS Unit 4 Part 2",
    intro="Make your Python programs decide, repeat and stay organized. This video covers Unit 4, lessons 7 to 12: if, elif and else, while loops, for loops with range, defining and calling functions, parameters and return values, and lists. Each section ends with a practice problem. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro to Computer Science", unit=3, part="Unit 4: Programming Basics in Python · Part 2 of 2",
    prev="Python Basics: print, Variables, Strings, Input (Unit 4, Part 1)", next="Intro to Computer Science, Unit 5: Networks and the Internet",
@@ -288,7 +288,7 @@ V = {
    tags="python for beginners, python if else, python while loop, python for loop, range, python functions, return, python lists, learn python, computer science",
    tagsh="#python #coding #computerscience"),
  "introcs_u4_part1": dict(
-   title="Python for Beginners: print, Variables, Math, Strings, Input & Booleans | Intro to CS Unit 4 Part 1",
+   title="Python for Beginners: Learn print, Variables, Strings & Input | Intro to CS Unit 4 Part 1",
    intro="Write your first real programs in Python. This video covers Unit 4, lessons 1 to 6: print and comments, variables and assignment, numbers and arithmetic (including //, % and **), strings (joining, indexes, slices, methods), input from the user with int() and float(), and Booleans and comparisons with and, or and not. Each section ends with a practice problem. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro to Computer Science", unit=3, part="Unit 4: Programming Basics in Python · Part 1 of 2",
    prev="Intro to Computer Science, Unit 3: Algorithms", next="Python Decisions, Loops, Functions & Lists (Unit 4, Part 2)",
@@ -297,7 +297,7 @@ V = {
    tags="python for beginners, python tutorial, print, variables, strings, input, booleans, learn python, computer science",
    tagsh="#python #coding #computerscience"),
  "introcs_u3_algorithms": dict(
-   title="Algorithms: Flowcharts, Linear & Binary Search, Selection Sort | Intro to CS Unit 3",
+   title="Algorithms Explained for Beginners: Binary Search & Sorting | Intro to CS Unit 3",
    intro="What is an algorithm, and how do you tell a good one from a slow one? This video covers all of Unit 3: sequence, selection and repetition, flowcharts and pseudocode, linear search, binary search, selection sort, and comparing algorithms by how their step count grows. Each section ends with a practice problem. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro to Computer Science", unit=2, part="Unit 3: Algorithms (the whole unit in one video)",
    prev="Intro to Computer Science, Unit 2: Data and Binary", next="Intro to Computer Science, Unit 4: Programming Basics in Python",
@@ -306,8 +306,8 @@ V = {
    tags="algorithms, flowchart, pseudocode, linear search, binary search, selection sort, algorithm efficiency, computer science, AP CSP",
    tagsh="#computerscience #algorithms #APCSP"),
  "apcsa_u2_part2": dict(
-   title="Java Loops: while, for, String Algorithms & Nested Loops | AP CSA Unit 2 (2.7–2.12)",
-   intro="AP CSA Topics 2.7 to 2.12, all about iteration: while loops, infinite loops and off-by-one errors, for loops and counting iterations, the standard algorithms (sum, average, count, min and max, digits, any and all), String algorithms (counting, reversing, finding substrings), nested loops, and informal run-time analysis. Extended edition: every topic is followed by a step-by-step worked example with a trace table (sum of digits, odd-number sums, smallest factor, counting a substring, nested-loop output, counting executions), plus AP-style practice problems. It ends with a complete Java program, NumberReport, that uses the whole unit, compiled and run on screen.\n\nFull program (NumberReport.java): https://github.com/sigmapubs/SchoolCompScience/blob/main/ap-csa/unit-2/part-2/NumberReport.java",
+   title="Java Loops Explained: while, for & Nested Loops Step by Step | AP CSA Unit 2 (2.7–2.12)",
+   intro="AP CSA Topics 2.7 to 2.12, all about iteration: while loops, infinite loops and off-by-one errors, for loops and counting iterations, the standard algorithms (sum, average, count, min and max, digits, any and all), String algorithms (counting, reversing, finding substrings), nested loops, and informal run-time analysis. Extended edition: every topic is followed by a step-by-step worked example with a trace table (sum of digits, odd-number sums, smallest factor, counting a substring, nested-loop output, counting executions), plus AP-style practice problems. It ends with a complete Java program, NumberReport, that uses the whole unit, compiled and run on screen.\n\nFull program (NumberReport.java): https://github.com/epsilonaxiom/SchoolCompScience/blob/main/ap-csa/unit-2/part-2/NumberReport.java",
    course="AP Computer Science A", unit=1, part="Unit 2: Selection and Iteration · Part 2 of 2",
    prev="Java if Statements, Boolean Expressions & De Morgan's Laws (Unit 2, Part 1)", next="AP Computer Science A, Unit 3: Class Creation",
    also="Unit 2 is split into 2 videos: Part 1 (2.1–2.6, selection) and Part 2 (2.7–2.12, iteration).",
@@ -315,7 +315,7 @@ V = {
    tags="AP CSA, java loops, while loop, for loop, nested loops, string algorithms, run time analysis, java tutorial",
    tagsh="#APCSA #java #computerscience"),
  "apcsa_u2_part1": dict(
-   title="Java if Statements, Boolean Expressions & De Morgan's Laws | AP CSA Unit 2 (2.1–2.6)",
+   title="Java if Statements Explained: Booleans, else if & De Morgan's Laws | AP CSA Unit 2 (2.1–2.6)",
    intro="AP CSA Topics 2.1 to 2.6, all about selection: algorithms with selection and repetition, Boolean expressions and relational operators, if, else and else if, nested ifs and the dangling else, compound conditions with &&, || and ! (including short-circuit evaluation), and equivalent expressions with De Morgan's laws. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="AP Computer Science A", unit=1, part="Unit 2: Selection and Iteration · Part 1 of 2",
    prev="Java Objects, the Math Class & String Methods (Unit 1, Part 3)", next="Java Loops: while, for, String Algorithms & Nested Loops (Unit 2, Part 2)",
@@ -324,7 +324,7 @@ V = {
    tags="AP CSA, java if statement, boolean expressions, else if, nested if, De Morgan's laws, short circuit, java tutorial",
    tagsh="#APCSA #java #computerscience"),
  "introcs_u1_what_is_a_computer": dict(
-   title="What Is a Computer? CPU, Memory, Storage & the Operating System | Intro to CS Unit 1",
+   title="How Computers Work for Beginners: CPU, Memory & Storage Explained | Intro to CS Unit 1",
    intro="Start Intro to Computer Science here. This video covers all of Unit 1: the four jobs every computer does (input, processing, storage, output), what the CPU, memory and storage do, how the CPU runs instructions with fetch, decode, execute, why RAM forgets and storage doesn't, what the operating system does, and how software is written, compiled and interpreted. Each section ends with a practice problem. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro to Computer Science", unit=0, part="Unit 1: What Is a Computer? (the whole unit in one video)",
    prev="Start of the course", next="Intro to Computer Science, Unit 2: Data and Binary",
@@ -333,7 +333,7 @@ V = {
    tags="what is a computer, CPU, RAM, memory vs storage, fetch decode execute, operating system, compiler, interpreter, computer science basics",
    tagsh="#computerscience #CPU #computerbasics"),
  "introcs_u2_data_and_binary": dict(
-   title="Data and Binary: Bits, Hex, Text, Images, Sound & Compression | Intro to CS Unit 2",
+   title="Binary Explained for Beginners: Bits, Hex, Text, Images & Sound | Intro to CS Unit 2",
    intro="How does a computer store everything as 0s and 1s? This video covers all of Unit 2: counting in binary, hexadecimal, how text (ASCII and Unicode), images (pixels and RGB) and sound (sampling) become numbers, and how compression makes files smaller. Each topic ends with a practice problem. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once.",
    course="Intro to Computer Science", unit=1, part="Unit 2: Data and Binary (the whole unit in one video)",
    prev="Intro to Computer Science, Unit 1: What Is a Computer?", next="Intro to Computer Science, Unit 3: Algorithms",
@@ -342,21 +342,21 @@ V = {
    tags="binary, hexadecimal, ascii, unicode, pixels, rgb, sampling, compression, computer science, AP CSP",
    tagsh="#computerscience #binary #APCSP"),
  "apcsa_u1_part1": dict(
-   title="Java Basics: Algorithms, Variables, Expressions, Input & Casting | AP CSA Unit 1 (1.1–1.5)",
+   title="Java for Beginners: Variables, Expressions, Input & Casting | AP CSA Unit 1 (1.1–1.5)",
    intro="Start AP Computer Science A here. Topics 1.1 to 1.5: algorithms and your first Java program, compilers and errors, variables and primitive types, expressions and output (including integer division and %), assignment and Scanner input, and casting, ranges and overflow. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="AP Computer Science A", unit=0, part="Unit 1: Using Objects and Methods · Part 1 of 3", prev="Start of the course", next="Java Methods: Compound Assignment, APIs, Comments & Method Calls (Unit 1, Part 2)", also="Unit 1 is split into 3 videos: Part 1 (1.1–1.5), Part 2 (1.6–1.10), Part 3 (1.11–1.15).",
    playlists=["AP Computer Science A (Full Course)", "AP CSA Unit 1: Using Objects and Methods"],
    tags="AP CSA, AP computer science A, java, variables, data types, integer division, casting, Scanner, java tutorial",
    tagsh="#APCSA #java #computerscience"),
  "apcsa_u1_part2": dict(
-   title="Java Methods: Compound Assignment, APIs, Comments & Method Calls | AP CSA Unit 1 (1.6–1.10)",
+   title="Java Methods Explained for Beginners: +=, APIs & Method Calls | AP CSA Unit 1 (1.6–1.10)",
    intro="AP CSA Topics 1.6 to 1.10: compound assignment (+=, ++), APIs and libraries, comments, Javadoc, preconditions and postconditions, method signatures and overloading, and calling class (static) methods with flow of control. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="AP Computer Science A", unit=0, part="Unit 1: Using Objects and Methods · Part 2 of 3", prev="Java Basics: Algorithms, Variables, Expressions, Input & Casting (Unit 1, Part 1)", next="Java Objects, the Math Class & String Methods (Unit 1, Part 3)", also="Unit 1 is split into 3 videos: Part 1 (1.1–1.5), Part 2 (1.6–1.10), Part 3 (1.11–1.15).",
    playlists=["AP Computer Science A (Full Course)", "AP CSA Unit 1: Using Objects and Methods"],
    tags="AP CSA, java methods, method signature, static methods, javadoc, precondition, compound assignment, java tutorial",
    tagsh="#APCSA #java #computerscience"),
  "apcsa_u1_part3": dict(
-   title="Java Objects, the Math Class & String Methods | AP CSA Unit 1 (1.11–1.15)",
+   title="Java Objects & String Methods Explained (substring, indexOf) | AP CSA Unit 1 (1.11–1.15)",
    intro="AP CSA Topics 1.11 to 1.15: the Math class (abs, pow, sqrt, random ints in a range), objects as instances of classes, creating objects with new and constructors, null and references, calling instance methods, and every String method on the exam: substring, indexOf, equals and compareTo. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem.",
    course="AP Computer Science A", unit=0, part="Unit 1: Using Objects and Methods · Part 3 of 3", prev="Java Methods: Compound Assignment, APIs, Comments & Method Calls (Unit 1, Part 2)", next="Java if Statements, Boolean Expressions & De Morgan's Laws (Unit 2, Part 1)", also="Unit 1 is split into 3 videos: Part 1 (1.1–1.5), Part 2 (1.6–1.10), Part 3 (1.11–1.15).",
    playlists=["AP Computer Science A (Full Course)", "AP CSA Unit 1: Using Objects and Methods"],

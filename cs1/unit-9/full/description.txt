@@ -1,4 +1,4 @@
-Linked Lists, Binary Search Trees, Graphs, BFS & DFS | College CS1 Unit 9
+Linked Lists, Trees & Graphs Explained: BST, BFS & DFS in Python | College CS1 Unit 9
 
 Unit 9, the final unit of a first college course in computer science, in Python. It covers linked lists and nodes, trees and binary search trees, graphs as adjacency lists with breadth-first and depth-first search, and where to go after CS1. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. 
 

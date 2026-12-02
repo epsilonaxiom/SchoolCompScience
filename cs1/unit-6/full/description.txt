@@ -1,4 +1,4 @@
-Testing, Debugging, Exceptions, Assertions & Files in Python | College CS1 Unit 6
+Python Debugging & Testing Explained: Exceptions, Asserts & Files | College CS1 Unit 6
 
 Unit 5 of a first college course in computer science, in Python. It covers black box and glass box testing, unit and regression tests, debugging strategies (reading tracebacks, print debugging, bisection), exceptions with try/except/else/finally and raise, assertions and defensive programming, and reading and writing files. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. 
 

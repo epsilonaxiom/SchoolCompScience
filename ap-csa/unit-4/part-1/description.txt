@@ -1,4 +1,4 @@
-Java Arrays: Creation, Traversals, Algorithms & Reading Files | AP CSA Unit 4 (4.1–4.6)
+Java Arrays Explained: Traversals, Algorithms & Reading Files | AP CSA Unit 4 (4.1–4.6)
 
 AP CSA Unit 4, Data Collections, part 1 (Topics 4.1 to 4.6). It covers ethical and social issues around data collection, data sets, creating and accessing arrays, traversing arrays with indexed and enhanced for loops, the standard array algorithms (sum, average, min and max, counting, reversing, any and all), and reading data from text files with Scanner. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. Unit 4 is split into 3 videos: Part 1 (arrays and files), Part 2 (ArrayList and 2D arrays), Part 3 (searching, sorting and recursion).
 

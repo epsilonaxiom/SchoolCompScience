@@ -1,4 +1,4 @@
-Java Searching, Sorting & Recursion: Binary Search to Merge Sort | AP CSA Unit 4 (4.13–4.17)
+Java Recursion, Binary Search & Merge Sort Explained | AP CSA Unit 4 (4.13–4.17)
 
 AP CSA Unit 4, Data Collections, part 3 (Topics 4.13 to 4.17). It covers 2D array algorithms, linear and binary search, selection sort and insertion sort, recursion with base cases and tracing, and recursive binary search and merge sort. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. Unit 4 is split into 3 videos: Part 1 (arrays and files), Part 2 (ArrayList and 2D arrays), Part 3 (searching, sorting and recursion).
 

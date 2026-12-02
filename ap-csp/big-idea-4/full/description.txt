@@ -1,4 +1,4 @@
-AP CSP Big Idea 4: The Internet, TCP/IP, Fault Tolerance, Parallel & Distributed Computing
+AP CSP Big Idea 4 Explained: How the Internet Works, TCP/IP & Parallel Computing
 
 AP CSP Big Idea 4, Computer Systems and Networks, complete in one video. It covers how the internet works (protocols, packets, routing, bandwidth, scalability), TCP, IP, UDP, HTTP and the layers, fault tolerance and redundancy, parallel computing with speedup calculations, and distributed computing. Each section ends with an AP-style practice question. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. 
 

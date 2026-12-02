@@ -1,4 +1,4 @@
-Java Objects, the Math Class & String Methods | AP CSA Unit 1 (1.11–1.15)
+Java Objects & String Methods Explained (substring, indexOf) | AP CSA Unit 1 (1.11–1.15)
 
 AP CSA Topics 1.11 to 1.15: the Math class (abs, pow, sqrt, random ints in a range), objects as instances of classes, creating objects with new and constructors, null and references, calling instance methods, and every String method on the exam: substring, indexOf, equals and compareTo. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. Unit 1 is split into 3 videos: Part 1 (1.1–1.5), Part 2 (1.6–1.10), Part 3 (1.11–1.15).
 

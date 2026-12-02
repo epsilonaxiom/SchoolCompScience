@@ -1,4 +1,4 @@
-AP CSP Exam Prep: Create Performance Task, Written Response & Multiple Choice Review
+AP CSP Exam Review: Create Task, Written Response & Multiple Choice Tips
 
 Get ready for the AP Computer Science Principles exam. This video walks through the Create performance task requirements step by step (input, output, a list, a procedure with a parameter, the video and the Personalized Project Reference), how to answer the written response questions about your program, and a multiple-choice strategy with a fast review of all five Big Ideas. Each section ends with a practice question. Every lesson is followed by a step-by-step worked example. 
 

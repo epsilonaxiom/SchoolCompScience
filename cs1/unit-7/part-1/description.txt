@@ -1,4 +1,4 @@
-Python Classes & Objects, __init__, Special Methods & Encapsulation | College CS1 Unit 7 Part 1
+Python Classes & Objects Explained: __init__ and Special Methods | College CS1 Unit 7 Part 1
 
 Unit 7, part 1 of 2, of a first college course in computer science, in Python. It covers classes and objects, __init__, methods and self, special (dunder) methods like __str__, __add__ and __eq__, and encapsulation. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. This unit is split into 2 videos.
 

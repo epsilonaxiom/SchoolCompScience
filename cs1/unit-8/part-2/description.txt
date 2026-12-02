@@ -1,4 +1,4 @@
-Selection, Insertion & Merge Sort, Hashing, Stacks & Queues in Python | College CS1 Unit 8 Part 2
+Sorting Algorithms Explained: Merge Sort, Hashing, Stacks & Queues | College CS1 Unit 8 Part 2
 
 Unit 8, part 2 of 2, of a first college course in computer science, in Python. It covers selection and insertion sort, merge sort, hashing and why dict and set are fast, and stacks and queues. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. This unit is split into 2 videos.
 

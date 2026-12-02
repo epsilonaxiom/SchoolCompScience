@@ -1,4 +1,4 @@
-Branching, Loops, Invariants, Approximation & Bisection Search | College CS1 Unit 2
+Python if Statements & Loops Explained, plus Bisection Search | College CS1 Unit 2
 
 Unit 2 of a first college course in computer science, in Python. It covers branching with if, elif and else, while loops and loop invariants, for loops with range and the accumulate, count and search patterns, guess-and-check and approximation with epsilon, and bisection search for square roots. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. 
 

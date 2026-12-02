@@ -1,4 +1,4 @@
-Functions, Scope, Call Stack, Docstrings, lambda, map & filter | College CS1 Unit 3
+Python Functions Explained: Scope, Call Stack, lambda, map & filter | College CS1 Unit 3
 
 Unit 3 of a first college course in computer science, in Python. It covers decomposition and abstraction, defining and calling functions with scope and the call stack, specifications and docstrings, functions as objects and lambda, modules and imports, and the higher-order functions map and filter. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. 
 

@@ -1,4 +1,4 @@
-Computation, Python Types, Variables, Strings & I/O | College CS1 Unit 1
+Python Basics Explained: Types, Variables, Strings & Input | College CS1 Unit 1
 
 Unit 1 of a first college course in computer science, taught in Python. It covers what computation is (declarative vs imperative knowledge, algorithms, a square-root recipe), expressions and types in the Python interpreter, variables and program state, strings with indexing, slicing and methods, and input, output and f-string formatting. Every lesson is followed by a step-by-step worked example, and the unit ends with a 'putting it together' example that uses everything at once. Each part ends with a practice problem. 
 
