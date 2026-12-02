@@ -1,0 +1,10 @@
+Title: Python Objects: Two Objects, Three Names #shorts
+Related video: (full lesson not published yet; post this Short only after it is)
+Full lesson: Python Classes & Objects Explained: __init__ and Special Methods | College CS1 Unit 7 Part 1
+
+Description:
+One worked example from the full lesson: Python Classes & Objects Explained: __init__ and Special Methods | College CS1 Unit 7 Part 1
+Watch the full lesson: on our channel
+
+School STEM, Explained
+#shorts #computerscience #coding

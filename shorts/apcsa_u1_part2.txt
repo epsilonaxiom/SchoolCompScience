@@ -1,0 +1,10 @@
+Title: Java: Trace Nested Method Calls #shorts
+Related video: (full lesson not published yet; post this Short only after it is)
+Full lesson: Java Methods Explained for Beginners: +=, APIs & Method Calls | AP CSA Unit 1 (1.6–1.10)
+
+Description:
+One worked example from the full lesson: Java Methods Explained for Beginners: +=, APIs & Method Calls | AP CSA Unit 1 (1.6–1.10)
+Watch the full lesson: on our channel
+
+School STEM, Explained
+#shorts #computerscience #coding

@@ -1,0 +1,10 @@
+Title: Java Strings Don't Change (Here's Why) #shorts
+Related video: (full lesson not published yet; post this Short only after it is)
+Full lesson: Java Objects & String Methods Explained (substring, indexOf) | AP CSA Unit 1 (1.11–1.15)
+
+Description:
+One worked example from the full lesson: Java Objects & String Methods Explained (substring, indexOf) | AP CSA Unit 1 (1.11–1.15)
+Watch the full lesson: on our channel
+
+School STEM, Explained
+#shorts #computerscience #coding

@@ -1,0 +1,10 @@
+Title: Binary Search: Find 34 in How Many Steps? #shorts
+Related video: (full lesson not published yet; post this Short only after it is)
+Full lesson: Big-O Notation Explained for Beginners: Linear vs Binary Search | College CS1 Unit 8 Part 1
+
+Description:
+One worked example from the full lesson: Big-O Notation Explained for Beginners: Linear vs Binary Search | College CS1 Unit 8 Part 1
+Watch the full lesson: on our channel
+
+School STEM, Explained
+#shorts #computerscience #coding

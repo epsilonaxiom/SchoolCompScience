@@ -1,0 +1,10 @@
+Title: Python: Trace the Call Stack #shorts
+Related video: (full lesson not published yet; post this Short only after it is)
+Full lesson: Python Functions Explained: Scope, Call Stack, lambda, map & filter | College CS1 Unit 3
+
+Description:
+One worked example from the full lesson: Python Functions Explained: Scope, Call Stack, lambda, map & filter | College CS1 Unit 3
+Watch the full lesson: on our channel
+
+School STEM, Explained
+#shorts #computerscience #coding

@@ -1,0 +1,10 @@
+Title: Trace Breadth-First Search on a Graph #shorts
+Related video: (full lesson not published yet; post this Short only after it is)
+Full lesson: Linked Lists, Trees & Graphs Explained: BST, BFS & DFS in Python | College CS1 Unit 9
+
+Description:
+One worked example from the full lesson: Linked Lists, Trees & Graphs Explained: BST, BFS & DFS in Python | College CS1 Unit 9
+Watch the full lesson: on our channel
+
+School STEM, Explained
+#shorts #computerscience #coding

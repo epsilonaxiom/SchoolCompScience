@@ -1,0 +1,10 @@
+Title: Java if Statements: Who Can Watch the Movie? #shorts
+Related video: (full lesson not published yet; post this Short only after it is)
+Full lesson: Java if Statements Explained: Booleans, else if & De Morgan's Laws | AP CSA Unit 2 (2.1–2.6)
+
+Description:
+One worked example from the full lesson: Java if Statements Explained: Booleans, else if & De Morgan's Laws | AP CSA Unit 2 (2.1–2.6)
+Watch the full lesson: on our channel
+
+School STEM, Explained
+#shorts #computerscience #coding

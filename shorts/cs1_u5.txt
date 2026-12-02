@@ -1,0 +1,10 @@
+Title: Python Memoization: Count the Calls #shorts
+Related video: (full lesson not published yet; post this Short only after it is)
+Full lesson: Recursion Explained in Python: Base Cases & Memoization Step by Step | College CS1 Unit 5
+
+Description:
+One worked example from the full lesson: Recursion Explained in Python: Base Cases & Memoization Step by Step | College CS1 Unit 5
+Watch the full lesson: on our channel
+
+School STEM, Explained
+#shorts #computerscience #coding

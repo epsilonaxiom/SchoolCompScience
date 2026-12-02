@@ -1,0 +1,10 @@
+Title: Java static Explained with Raffle Tickets #shorts
+Related video: (full lesson not published yet; post this Short only after it is)
+Full lesson: Java static, Scope & this Explained (with References) | AP CSA Unit 3 (3.6–3.9)
+
+Description:
+One worked example from the full lesson: Java static, Scope & this Explained (with References) | AP CSA Unit 3 (3.6–3.9)
+Watch the full lesson: on our channel
+
+School STEM, Explained
+#shorts #computerscience #coding

@@ -1,0 +1,10 @@
+Title: Java: Reverse an Array in Place #shorts
+Related video: (full lesson not published yet; post this Short only after it is)
+Full lesson: Java Arrays Explained: Traversals, Algorithms & Reading Files | AP CSA Unit 4 (4.1–4.6)
+
+Description:
+One worked example from the full lesson: Java Arrays Explained: Traversals, Algorithms & Reading Files | AP CSA Unit 4 (4.1–4.6)
+Watch the full lesson: on our channel
+
+School STEM, Explained
+#shorts #computerscience #coding
