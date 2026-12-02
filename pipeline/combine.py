@@ -122,6 +122,7 @@ def build(slug, parts):
     n = len(parts)
     fc = ";".join(filt) + ";" + "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a]"
     srt = f"{OUT}/{slug}/captions.srt"
+    cues = [(a, b if b > a + 0.2 else a + 1.0, t) for a, b, t in cues]  # guard: a cue must end after it starts (YouTube rejects the file otherwise)
     open(srt, "w").write("".join(f"{k+1}\n{s2ts(a)} --> {s2ts(b)}\n{t}\n\n" for k, (a, b, t) in enumerate(cues)))
     tmp = f"/tmp/{slug}_nosub.mp4"
     subprocess.check_call(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-r", "60", "-c:a", "aac", "-b:a", "192k", tmp])

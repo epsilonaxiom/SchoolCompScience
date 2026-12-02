@@ -1,0 +1,10 @@
+Title: AP CSP: Does This Loop Ever Stop? #shorts
+Related video: https://youtu.be/MbauMx4WuPk
+Full lesson: AP CSP Explained: Heuristics, Undecidable Problems & Reference Sheet | Big Idea 3 Part 5
+
+Description:
+One worked example from the full lesson: AP CSP Explained: Heuristics, Undecidable Problems & Reference Sheet | Big Idea 3 Part 5
+Watch the full lesson: https://youtu.be/MbauMx4WuPk
+
+School STEM, Explained
+#shorts #computerscience #coding

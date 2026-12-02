@@ -1,0 +1,10 @@
+Title: AP CSP: Run-Length Encoding by Hand #shorts
+Related video: https://youtu.be/RVv1A_Atg3o
+Full lesson: AP CSP Big Idea 2 Explained: Binary, Data Compression & Metadata | AP Exam Review
+
+Description:
+One worked example from the full lesson: AP CSP Big Idea 2 Explained: Binary, Data Compression & Metadata | AP Exam Review
+Watch the full lesson: https://youtu.be/RVv1A_Atg3o
+
+School STEM, Explained
+#shorts #computerscience #coding

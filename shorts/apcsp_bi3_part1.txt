@@ -1,0 +1,10 @@
+Title: AP CSP: Clock Math with MOD #shorts
+Related video: https://youtu.be/X3tXqQXgR0s
+Full lesson: AP CSP Pseudocode Explained: Variables, Lists, MOD & Booleans | Big Idea 3 Part 1
+
+Description:
+One worked example from the full lesson: AP CSP Pseudocode Explained: Variables, Lists, MOD & Booleans | Big Idea 3 Part 1
+Watch the full lesson: https://youtu.be/X3tXqQXgR0s
+
+School STEM, Explained
+#shorts #computerscience #coding

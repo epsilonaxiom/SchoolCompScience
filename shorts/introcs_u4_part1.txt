@@ -1,0 +1,10 @@
+Title: A Python Tip Calculator in 50 Seconds #shorts
+Related video: https://youtu.be/2rm4nXuNMbo
+Full lesson: Python for Beginners: Learn print, Variables, Strings & Input | Intro to CS Unit 4 Part 1
+
+Description:
+One worked example from the full lesson: Python for Beginners: Learn print, Variables, Strings & Input | Intro to CS Unit 4 Part 1
+Watch the full lesson: https://youtu.be/2rm4nXuNMbo
+
+School STEM, Explained
+#shorts #computerscience #coding
