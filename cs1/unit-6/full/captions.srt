@@ -1,881 +1,889 @@
 1
-00:00:00,000 --> 00:00:04,381
-Welcome to School Computer Science,
-Explained. This is CS1, Unit 6: testing,
+00:00:00,000 --> 00:00:04,928
+Half the lines in this file are broken,
+and your program still has to finish. By
 
 2
-00:00:04,381 --> 00:00:08,878
-debugging, and exceptions. We'll test our
-code, track down bugs, handle errors
+00:00:04,928 --> 00:00:09,795
+the end of this video, you'll write Python
+that never crashes, with tests, try,
 
 3
-00:00:08,878 --> 00:00:13,547
-gracefully, and save data to files. After
-every lesson, we'll work through a full
+00:00:09,795 --> 00:00:10,965
+except, and assert.
 
 4
-00:00:13,547 --> 00:00:17,813
-example step by step, and we'll finish by
-putting the whole unit together.
+00:00:12,115 --> 00:00:17,056
+This is School Computer Science,
+Explained. Intro College Computer Science,
 
 5
-00:00:18,987 --> 00:00:20,715
-Your code runs. But does it work?
+00:00:17,056 --> 00:00:22,589
+Unit 6, Testing, Debugging and Exceptions.
+Every lesson comes with a worked example.
 
 6
-00:00:21,165 --> 00:00:24,066
+00:00:22,589 --> 00:00:23,379
+Let's start.
+
+7
+00:00:24,555 --> 00:00:26,283
+Your code runs. But does it work?
+
+8
+00:00:26,733 --> 00:00:29,634
 Testing is how you find out before someone
 else does.
 
-7
-00:00:25,216 --> 00:00:29,767
+9
+00:00:30,784 --> 00:00:35,335
 A test runs your function on an input
 where you already know the right answer,
 
-8
-00:00:29,767 --> 00:00:31,808
+10
+00:00:35,335 --> 00:00:37,376
 and checks that the output matches.
 
-9
-00:00:32,958 --> 00:00:38,137
+11
+00:00:38,526 --> 00:00:43,705
 Black box testing looks only at the
 specification. Pick inputs from each kind
 
-10
-00:00:38,137 --> 00:00:43,113
+12
+00:00:43,705 --> 00:00:48,681
 of case, plus the edges: zero, negatives,
 empty lists, the largest values.
 
-11
-00:00:44,263 --> 00:00:49,337
+13
+00:00:49,831 --> 00:00:54,905
 Glass box testing looks at the code.
 Choose tests so every branch of every if
 
-12
-00:00:49,337 --> 00:00:53,884
+14
+00:00:54,905 --> 00:00:59,452
 statement runs, and every loop runs zero
 times, once, and many times.
 
-13
-00:00:55,034 --> 00:01:00,541
+15
+00:01:00,602 --> 00:01:06,109
 Write tests as you go. Unit tests check
 one function at a time. Regression tests
 
-14
-00:01:00,541 --> 00:01:05,360
+16
+00:01:06,109 --> 00:01:10,928
 rerun old tests after every change, so
 fixes don't break other things.
 
-15
-00:01:06,510 --> 00:01:12,197
+17
+00:01:12,078 --> 00:01:17,765
 Your turn. A function returns the absolute
 value of a number. Name three good black
 
-16
-00:01:12,197 --> 00:01:13,294
+18
+00:01:17,765 --> 00:01:18,862
 box test inputs.
 
-17
-00:01:13,744 --> 00:01:14,938
+19
+00:01:19,312 --> 00:01:20,506
 Pause the video now.
 
-18
-00:01:15,388 --> 00:01:18,140
+20
+00:01:20,956 --> 00:01:23,708
 A positive number, a negative number, and
 zero.
 
-19
-00:01:18,590 --> 00:01:21,577
+21
+00:01:24,158 --> 00:01:27,145
 Next, let's work through a full example,
 step by step.
 
-20
-00:01:22,727 --> 00:01:27,676
+22
+00:01:28,295 --> 00:01:33,244
 Let's write black box tests from the spec,
 and catch a bug the obvious tests miss.
 
-21
-00:01:28,826 --> 00:01:33,790
+23
+00:01:34,394 --> 00:01:39,358
 The spec: a year is a leap year if it's
 divisible by four, except century years,
 
-22
-00:01:33,790 --> 00:01:36,272
+24
+00:01:39,358 --> 00:01:41,840
 which must be divisible by four hundred.
 
-23
-00:01:36,722 --> 00:01:37,874
+25
+00:01:42,290 --> 00:01:43,442
 Test this function.
 
-24
-00:01:39,024 --> 00:01:43,659
+26
+00:01:44,592 --> 00:01:49,227
 Pick a case from every part of the spec:
 an ordinary leap year, an ordinary
 
-25
-00:01:43,659 --> 00:01:48,048
+27
+00:01:49,227 --> 00:01:53,616
 non-leap year, a century that isn't a leap
 year, and a century that is.
 
-26
-00:01:48,498 --> 00:01:52,316
+28
+00:01:54,066 --> 00:01:57,884
 Write down the expected answer from the
 spec before running anything.
 
-27
-00:01:53,466 --> 00:01:58,544
+29
+00:01:59,034 --> 00:02:04,112
 Twenty twenty four: true, as expected.
 Twenty twenty three: false, as expected.
 
-28
-00:01:58,994 --> 00:02:02,748
+30
+00:02:04,562 --> 00:02:08,316
 Nineteen hundred: divisible by a hundred,
 so false. Correct.
 
-29
-00:02:03,198 --> 00:02:08,449
+31
+00:02:08,766 --> 00:02:14,017
 Two thousand: expected true, because it's
 divisible by four hundred. The function
 
-30
-00:02:08,449 --> 00:02:09,876
+32
+00:02:14,017 --> 00:02:15,444
 says false. Bug found.
 
-31
-00:02:11,026 --> 00:02:16,190
+33
+00:02:16,594 --> 00:02:21,758
 Only the two thousand test failed. The
 fix: or y percent four hundred equals
 
-32
-00:02:16,190 --> 00:02:16,530
+34
+00:02:21,758 --> 00:02:22,098
 zero.
 
-33
-00:02:16,980 --> 00:02:21,315
+35
+00:02:22,548 --> 00:02:26,883
 The first two tests are the ones everyone
 writes, and they passed. The bug was
 
-34
-00:02:21,315 --> 00:02:23,038
+36
+00:02:26,883 --> 00:02:28,606
 hiding at the edge of the spec.
 
-35
-00:02:24,188 --> 00:02:26,599
+37
+00:02:29,756 --> 00:02:32,167
 Your turn. Is twenty one hundred a leap
 year?
 
-36
-00:02:27,049 --> 00:02:28,244
+38
+00:02:32,617 --> 00:02:33,812
 Pause the video now.
 
-37
-00:02:28,694 --> 00:02:32,064
+39
+00:02:34,262 --> 00:02:37,632
 No. It's a century, and not divisible by
 four hundred.
 
-38
-00:02:32,514 --> 00:02:33,581
+40
+00:02:38,082 --> 00:02:39,149
 Next, debugging.
 
-39
-00:02:34,731 --> 00:02:36,139
+41
+00:02:40,299 --> 00:02:41,707
 A test failed. Now what?
 
-40
-00:02:36,589 --> 00:02:38,978
+42
+00:02:42,157 --> 00:02:44,546
 Debugging is detective work, not guessing.
 
-41
-00:02:40,128 --> 00:02:44,781
+43
+00:02:45,696 --> 00:02:50,349
 First, read the error message. Python
 tells you the type of error and the line
 
-42
-00:02:44,781 --> 00:02:45,974
+44
+00:02:50,349 --> 00:02:51,542
 number. Start there.
 
-43
-00:02:47,124 --> 00:02:52,463
+45
+00:02:52,692 --> 00:02:58,031
 Common errors: IndexError, going past the
 end of a list. TypeError, mixing types
 
-44
-00:02:52,463 --> 00:02:56,468
+46
+00:02:58,031 --> 00:03:02,036
 like a string plus an int. NameError, a
 misspelled variable.
 
-45
-00:02:57,618 --> 00:03:01,949
+47
+00:03:03,186 --> 00:03:07,517
 Print statements help you see what's
 really happening. Print the values of
 
-46
-00:03:01,949 --> 00:03:04,700
+48
+00:03:07,517 --> 00:03:10,268
 variables before and after the suspicious
 line.
 
-47
-00:03:05,850 --> 00:03:10,371
+49
+00:03:11,418 --> 00:03:15,939
 Use bisection: put a print halfway
 through. If the values are already wrong,
 
-48
-00:03:10,371 --> 00:03:13,000
+50
+00:03:15,939 --> 00:03:19,568
 the bug is in the first half. Keep halving
 until you find it.
 
-49
-00:03:15,150 --> 00:03:20,605
+51
+00:03:20,718 --> 00:03:26,173
 Your turn. You run: print open quote age
 colon close quote plus 15. What error do
 
-50
-00:03:20,605 --> 00:03:21,144
+52
+00:03:26,173 --> 00:03:26,712
 you get?
 
-51
-00:03:21,594 --> 00:03:22,789
+53
+00:03:27,162 --> 00:03:28,357
 Pause the video now.
 
-52
-00:03:23,239 --> 00:03:27,399
+54
+00:03:28,807 --> 00:03:32,967
 TypeError. You can't add a string and an
 int. Use str of 15.
 
-53
-00:03:27,849 --> 00:03:30,836
+55
+00:03:33,417 --> 00:03:36,404
 Next, let's work through a full example,
 step by step.
 
-54
-00:03:31,985 --> 00:03:36,607
+56
+00:03:37,553 --> 00:03:42,175
 Let's track down a wrong answer with print
 statements, and see exactly where the
 
-55
-00:03:36,607 --> 00:03:37,532
+57
+00:03:42,175 --> 00:03:43,100
 values go wrong.
 
-56
-00:03:38,682 --> 00:03:43,407
+58
+00:03:44,250 --> 00:03:48,975
 The problem: average of two, four, six
 should be four. This function returns
 
-57
-00:03:43,407 --> 00:03:45,210
+59
+00:03:48,975 --> 00:03:50,778
 three point three three. Why?
 
-58
-00:03:46,360 --> 00:03:50,904
+60
+00:03:51,928 --> 00:03:56,472
 No error message here, just a wrong
 answer. So print the variables inside the
 
-59
-00:03:50,904 --> 00:03:53,442
+61
+00:03:56,472 --> 00:03:59,010
 loop, and compare them with what we
 expect.
 
-60
-00:03:54,592 --> 00:03:59,350
+62
+00:04:00,160 --> 00:04:04,918
 The prints show i equals one, total four.
 Then i equals two, total ten.
 
-61
-00:03:59,800 --> 00:04:05,090
+63
+00:04:05,368 --> 00:04:10,658
 i never equals zero, so the two is never
 added. Total is ten instead of twelve.
 
-62
-00:04:05,540 --> 00:04:09,444
+64
+00:04:11,108 --> 00:04:15,012
 The bug: range starts at one. Change it to
 range of len of L.
 
-63
-00:04:10,594 --> 00:04:14,712
+65
+00:04:16,162 --> 00:04:20,280
 After the fix, total is twelve, and the
 average is four point zero.
 
-64
-00:04:15,162 --> 00:04:19,988
+66
+00:04:20,730 --> 00:04:25,556
 The print showed the first value of i.
 That's where the actual values split from
 
-65
-00:04:19,988 --> 00:04:22,522
+67
+00:04:25,556 --> 00:04:28,090
 the expected ones. Then delete the prints.
 
-66
-00:04:23,672 --> 00:04:27,661
+68
+00:04:29,240 --> 00:04:33,229
 Your turn. L equals one, two, three. What
 happens with L at three?
 
-67
-00:04:28,111 --> 00:04:29,306
+69
+00:04:33,679 --> 00:04:34,874
 Pause the video now.
 
-68
-00:04:29,756 --> 00:04:31,996
+70
+00:04:35,324 --> 00:04:37,564
 IndexError. The last index is two.
 
-69
-00:04:32,446 --> 00:04:33,619
+71
+00:04:38,014 --> 00:04:39,187
 Next, exceptions.
 
-70
-00:04:34,769 --> 00:04:39,457
+72
+00:04:40,337 --> 00:04:45,025
 Some errors aren't bugs. A user types
 letters instead of a number, or a file is
 
-71
-00:04:39,457 --> 00:04:39,932
+73
+00:04:45,025 --> 00:04:45,500
 missing.
 
-72
-00:04:41,082 --> 00:04:45,868
+74
+00:04:46,650 --> 00:04:51,436
 When Python hits an error, it raises an
 exception. If nothing handles it, the
 
-73
-00:04:45,868 --> 00:04:46,863
+75
+00:04:51,436 --> 00:04:52,431
 program crashes.
 
-74
-00:04:48,013 --> 00:04:53,016
+76
+00:04:53,581 --> 00:04:58,584
 Wrap risky code in try. If an exception
 happens, Python jumps to the matching
 
-75
-00:04:53,016 --> 00:04:55,160
+77
+00:04:58,584 --> 00:05:00,728
 except block instead of crashing.
 
-76
-00:04:56,310 --> 00:05:01,553
+78
+00:05:01,878 --> 00:05:07,121
 You can catch specific exceptions, like
 ValueError or ZeroDivisionError, and
 
-77
-00:05:01,553 --> 00:05:07,211
+79
+00:05:07,121 --> 00:05:12,779
 handle each one differently. else runs if
 nothing went wrong. finally always runs.
 
-78
-00:05:08,361 --> 00:05:13,245
+80
+00:05:13,929 --> 00:05:18,813
 You can also raise your own exceptions, to
 signal that a function got input it can't
 
-79
-00:05:13,245 --> 00:05:13,652
+81
+00:05:18,813 --> 00:05:19,220
 handle.
 
-80
-00:05:14,802 --> 00:05:20,858
+82
+00:05:20,370 --> 00:05:26,426
 Your turn. Inside try, you run int of the
 string abc. Which except block catches it:
 
-81
-00:05:20,858 --> 00:05:22,588
+83
+00:05:26,426 --> 00:05:28,156
 ValueError or TypeError?
 
-82
-00:05:23,038 --> 00:05:24,233
+84
+00:05:28,606 --> 00:05:29,801
 Pause the video now.
 
-83
-00:05:24,683 --> 00:05:28,971
+85
+00:05:30,251 --> 00:05:34,539
 ValueError. The type is right, a string,
 but its value can't be converted.
 
-84
-00:05:29,421 --> 00:05:32,408
+86
+00:05:34,989 --> 00:05:37,976
 Next, let's work through a full example,
 step by step.
 
-85
-00:05:33,558 --> 00:05:38,433
+87
+00:05:39,126 --> 00:05:44,001
 Let's write a division that handles every
 bad input with a clear message, instead of
 
-86
-00:05:38,433 --> 00:05:38,955
+88
+00:05:44,001 --> 00:05:44,523
 crashing.
 
-87
-00:05:40,105 --> 00:05:45,575
+89
+00:05:45,673 --> 00:05:51,143
 The problem: the user types two numbers as
 text. Divide them. Handle text that isn't
 
-88
-00:05:45,575 --> 00:05:47,593
+90
+00:05:51,143 --> 00:05:53,161
 a number, and division by zero.
 
-89
-00:05:48,743 --> 00:05:52,839
+91
+00:05:54,311 --> 00:05:58,407
 Put the risky lines in try. Each except
 catches one kind of error.
 
-90
-00:05:53,289 --> 00:05:55,231
+92
+00:05:58,857 --> 00:06:00,799
 else runs only if nothing went wrong.
 
-91
-00:05:56,381 --> 00:05:59,751
+93
+00:06:01,949 --> 00:06:05,319
 Ten and four: no errors. else returns two
 point five.
 
-92
-00:06:00,201 --> 00:06:05,840
+94
+00:06:05,769 --> 00:06:11,408
 Ten and zero: a divided by b raises
 ZeroDivisionError. Python jumps to that
 
-93
-00:06:05,840 --> 00:06:06,367
+95
+00:06:11,408 --> 00:06:11,935
 except.
 
-94
-00:06:06,817 --> 00:06:12,519
+96
+00:06:12,385 --> 00:06:18,087
 Ten as text and two: int of ten raises
 ValueError right away. The division never
 
-95
-00:06:12,519 --> 00:06:12,875
+97
+00:06:18,087 --> 00:06:18,443
 runs.
 
-96
-00:06:14,025 --> 00:06:16,607
+98
+00:06:19,593 --> 00:06:22,175
 Three inputs, three clear results, and no
 crash.
 
-97
-00:06:17,057 --> 00:06:22,501
+99
+00:06:22,625 --> 00:06:28,069
 Catch specific exceptions. A bare except
 would also hide real bugs, like a typo in
 
-98
-00:06:22,501 --> 00:06:22,966
+100
+00:06:28,069 --> 00:06:28,534
 a name.
 
-99
-00:06:24,116 --> 00:06:27,380
+101
+00:06:29,684 --> 00:06:32,948
 Your turn. What does int of the string
 three point five raise?
 
-100
-00:06:27,830 --> 00:06:29,025
+102
+00:06:33,398 --> 00:06:34,593
 Pause the video now.
 
-101
-00:06:29,475 --> 00:06:32,312
+103
+00:06:35,043 --> 00:06:37,880
 ValueError. int can't read a decimal from
 a string.
 
-102
-00:06:32,762 --> 00:06:33,935
+104
+00:06:38,330 --> 00:06:39,503
 Next, assertions.
 
-103
-00:06:35,085 --> 00:06:38,690
+105
+00:06:40,653 --> 00:06:44,258
 Good programmers expect things to go
 wrong, and catch them early.
 
-104
-00:06:39,840 --> 00:06:44,341
+106
+00:06:45,408 --> 00:06:49,909
 An assert statement checks a condition. If
 it's false, Python stops with an
 
-105
-00:06:44,341 --> 00:06:46,262
+107
+00:06:49,909 --> 00:06:51,830
 AssertionError and your message.
 
-106
-00:06:47,412 --> 00:06:52,724
+108
+00:06:52,980 --> 00:06:58,292
 Use asserts to check assumptions: inputs
 have the right type, a list isn't empty, a
 
-107
-00:06:52,724 --> 00:06:53,940
+109
+00:06:58,292 --> 00:06:59,508
 result is in range.
 
-108
-00:06:55,090 --> 00:07:00,319
+110
+00:07:00,658 --> 00:07:05,887
 Defensive programming means failing fast
 and loudly, close to the bug, instead of
 
-109
-00:07:00,319 --> 00:07:02,514
+111
+00:07:05,887 --> 00:07:08,082
 producing a wrong answer far away.
 
-110
-00:07:03,664 --> 00:07:08,400
+112
+00:07:09,232 --> 00:07:13,968
 Asserts are for catching programmer
 mistakes. For bad user input, raise an
 
-111
-00:07:08,400 --> 00:07:09,872
+113
+00:07:13,968 --> 00:07:15,440
 exception or ask again.
 
-112
-00:07:11,022 --> 00:07:16,828
+114
+00:07:16,590 --> 00:07:22,396
 Your turn. assert len of L is greater than
 zero, comma, empty list. What happens if L
 
-113
-00:07:16,828 --> 00:07:17,443
+115
+00:07:22,396 --> 00:07:23,011
 is empty?
 
-114
-00:07:17,893 --> 00:07:19,088
+116
+00:07:23,461 --> 00:07:24,656
 Pause the video now.
 
-115
-00:07:19,538 --> 00:07:21,863
+117
+00:07:25,106 --> 00:07:27,431
 AssertionError, with the message empty
 list.
 
-116
-00:07:22,313 --> 00:07:25,300
+118
+00:07:27,881 --> 00:07:30,868
 Next, let's work through a full example,
 step by step.
 
-117
-00:07:26,450 --> 00:07:30,901
+119
+00:07:32,018 --> 00:07:36,469
 Let's guard a function with asserts, so a
 mistake stops the program right where it
 
-118
-00:07:30,901 --> 00:07:31,335
+120
+00:07:36,469 --> 00:07:36,903
 happens.
 
-119
-00:07:32,485 --> 00:07:37,603
+121
+00:07:38,053 --> 00:07:43,171
 The problem: mean score should only get a
 non-empty list of scores from zero to one
 
-120
-00:07:37,603 --> 00:07:38,096
+122
+00:07:43,171 --> 00:07:43,664
 hundred.
 
-121
-00:07:38,546 --> 00:07:42,535
+123
+00:07:44,114 --> 00:07:48,103
 What happens with a good list, an empty
 list, and a score of one ninety?
 
-122
-00:07:43,685 --> 00:07:47,824
+124
+00:07:49,253 --> 00:07:53,392
 Each assert checks one assumption, with a
 message that says what went wrong.
 
-123
-00:07:48,974 --> 00:07:52,409
+125
+00:07:54,542 --> 00:07:57,977
 Eighty and ninety pass both checks: eighty
 five point zero.
 
-124
-00:07:52,859 --> 00:07:57,946
+126
+00:07:58,427 --> 00:08:03,514
 The empty list fails the first assert:
 AssertionError, no scores. Without it,
 
-125
-00:07:57,946 --> 00:08:01,051
+127
+00:08:03,514 --> 00:08:06,619
 we'd get a confusing ZeroDivisionError
 instead.
 
-126
-00:08:01,501 --> 00:08:06,776
+128
+00:08:07,069 --> 00:08:12,344
 One ninety fails the second: score out of
 range. Without it, we'd silently return a
 
-127
-00:08:06,776 --> 00:08:07,666
+129
+00:08:12,344 --> 00:08:13,234
 wrong average.
 
-128
-00:08:08,816 --> 00:08:12,976
+130
+00:08:14,384 --> 00:08:18,544
 The bad calls stop immediately, with a
 message that names the problem.
 
-129
-00:08:13,426 --> 00:08:17,660
+131
+00:08:18,994 --> 00:08:23,228
 A wrong answer that travels through the
 program is much harder to find than a
 
-130
-00:08:17,660 --> 00:08:18,759
+132
+00:08:23,228 --> 00:08:24,327
 crash at the source.
 
-131
-00:08:19,909 --> 00:08:24,325
+133
+00:08:25,477 --> 00:08:29,893
 Your turn. What happens with assert two
 plus two equals five, comma, math?
 
-132
-00:08:24,775 --> 00:08:25,970
+134
+00:08:30,343 --> 00:08:31,538
 Pause the video now.
 
-133
-00:08:26,420 --> 00:08:28,340
+135
+00:08:31,988 --> 00:08:33,908
 AssertionError, with the message math.
 
-134
-00:08:28,790 --> 00:08:29,771
+136
+00:08:34,358 --> 00:08:35,339
 Next, files.
 
-135
-00:08:30,921 --> 00:08:33,353
+137
+00:08:36,489 --> 00:08:38,921
 Variables disappear when your program
 ends.
 
-136
-00:08:33,803 --> 00:08:35,083
+138
+00:08:39,371 --> 00:08:40,651
 Files let data last.
 
-137
-00:08:36,233 --> 00:08:40,936
+139
+00:08:41,801 --> 00:08:46,504
 Open a file with the with statement. It
 automatically closes the file when the
 
-138
-00:08:40,936 --> 00:08:43,166
+140
+00:08:46,504 --> 00:08:48,734
 block ends, even if there's an error.
 
-139
-00:08:44,316 --> 00:08:49,929
+141
+00:08:49,884 --> 00:08:55,497
 To read, open with mode r. Loop over the
 file to get one line at a time. Use strip
 
-140
-00:08:49,929 --> 00:08:52,188
+142
+00:08:55,497 --> 00:08:57,756
 to remove the newline at the end.
 
-141
-00:08:53,338 --> 00:08:58,891
+143
+00:08:58,906 --> 00:09:04,459
 To write, open with mode w. This erases
 the file first. Mode a appends to the end
 
-142
-00:08:58,891 --> 00:08:59,440
+144
+00:09:04,459 --> 00:09:05,008
 instead.
 
-143
-00:09:00,590 --> 00:09:06,329
+145
+00:09:06,158 --> 00:09:11,897
 Opening a file that doesn't exist raises
 FileNotFoundError. Handle it with try and
 
-144
-00:09:06,329 --> 00:09:06,819
+146
+00:09:11,897 --> 00:09:12,387
 except.
 
-145
-00:09:07,969 --> 00:09:13,853
+147
+00:09:13,537 --> 00:09:19,421
 Your turn. You open scores dot txt in mode
 w, and write one line. What happened to
 
-146
-00:09:13,853 --> 00:09:15,073
+148
+00:09:19,421 --> 00:09:20,641
 the old contents?
 
-147
-00:09:15,523 --> 00:09:16,718
+149
+00:09:21,091 --> 00:09:22,286
 Pause the video now.
 
-148
-00:09:17,168 --> 00:09:20,026
+150
+00:09:22,736 --> 00:09:25,594
 They're gone. Mode w erases the file
 first.
 
-149
-00:09:20,476 --> 00:09:23,463
+151
+00:09:26,044 --> 00:09:29,031
 Next, let's work through a full example,
 step by step.
 
-150
-00:09:24,613 --> 00:09:28,538
+152
+00:09:30,181 --> 00:09:34,106
 Let's write a file, add to it, read it
 back, and compute an average from it.
 
-151
-00:09:29,688 --> 00:09:34,840
+153
+00:09:35,256 --> 00:09:40,408
 The problem: save Ana's and Ben's scores,
 then add Cy's, then read the file and find
 
-152
-00:09:34,840 --> 00:09:35,576
+154
+00:09:40,408 --> 00:09:41,144
 the average.
 
-153
-00:09:36,726 --> 00:09:42,550
+155
+00:09:42,294 --> 00:09:48,118
 Mode w creates the file, or erases it.
 Mode a adds to the end. Mode r reads.
 
-154
-00:09:43,000 --> 00:09:45,262
+156
+00:09:48,568 --> 00:09:50,830
 with closes the file for us, every time.
 
-155
-00:09:46,412 --> 00:09:49,612
+157
+00:09:51,980 --> 00:09:55,180
 After w, the file has two lines: Ana and
 Ben.
 
-156
-00:09:50,062 --> 00:09:52,835
+158
+00:09:55,630 --> 00:09:58,403
 After a, Cy is added at the end: three
 lines.
 
-157
-00:09:53,285 --> 00:09:58,318
+159
+00:09:58,853 --> 00:10:03,886
 Reading gives each line with its newline.
 strip removes it. split on the comma gives
 
-158
-00:09:58,318 --> 00:09:58,917
+160
+00:10:03,886 --> 00:10:04,485
 the score.
 
-159
-00:10:00,067 --> 00:10:02,158
+161
+00:10:05,635 --> 00:10:07,726
 The average is eighty five point zero.
 
-160
-00:10:02,608 --> 00:10:07,569
+162
+00:10:08,176 --> 00:10:13,137
 Remember the difference: if we had opened
 with w the second time, Ana and Ben would
 
-161
-00:10:07,569 --> 00:10:08,048
+163
+00:10:13,137 --> 00:10:13,616
 be gone.
 
-162
-00:10:09,198 --> 00:10:13,742
+164
+00:10:14,766 --> 00:10:19,310
 Your turn. If both opens used mode w, what
 would the file contain?
 
-163
-00:10:14,192 --> 00:10:15,386
+165
+00:10:19,760 --> 00:10:20,954
 Pause the video now.
 
-164
-00:10:15,836 --> 00:10:20,466
+166
+00:10:21,404 --> 00:10:26,034
 Only Cy, seventy five. The second w erased
 the first two lines.
 
-165
-00:10:20,916 --> 00:10:22,793
+167
+00:10:26,484 --> 00:10:28,361
 Next, let's put Unit 6 together.
 
-166
-00:10:23,943 --> 00:10:27,655
+168
+00:10:29,511 --> 00:10:33,223
 You've learned testing, debugging,
 exceptions, assertions and files.
 
-167
-00:10:28,105 --> 00:10:32,881
+169
+00:10:33,673 --> 00:10:38,449
 Now let's read a grades file full of
 mistakes, skip the bad lines with clear
 
-168
-00:10:32,881 --> 00:10:35,081
+170
+00:10:38,449 --> 00:10:40,649
 messages, and write a clean report.
 
-169
-00:10:36,231 --> 00:10:41,326
+171
+00:10:41,799 --> 00:10:46,894
 Here's the plan. grades dot csv has six
 lines, and three of them are broken: a
 
-170
-00:10:41,326 --> 00:10:45,767
+172
+00:10:46,894 --> 00:10:51,335
 word instead of a number, a missing score,
 and a score of one forty.
 
-171
-00:10:46,917 --> 00:10:52,165
+173
+00:10:52,485 --> 00:10:57,733
 Part one: parse line raises ValueError for
 anything it can't handle, including our
 
-172
-00:10:52,165 --> 00:10:54,085
+174
+00:10:57,733 --> 00:10:59,653
 own check for the score range.
 
-173
-00:10:54,535 --> 00:10:59,514
+175
+00:11:00,103 --> 00:11:05,082
 The tests run first: one good line, and
 three bad ones that must raise. If any
 
-174
-00:10:59,514 --> 00:11:02,962
+176
+00:11:05,082 --> 00:11:08,530
 test fails, we find out before touching
 the real file.
 
-175
-00:11:04,112 --> 00:11:09,424
+177
+00:11:09,680 --> 00:11:14,992
 Part two: two layers of try. The inner one
 skips a bad line and says why. The outer
 
-176
-00:11:09,424 --> 00:11:11,152
+178
+00:11:14,992 --> 00:11:16,720
 one handles a missing file.
 
-177
-00:11:11,602 --> 00:11:13,628
+179
+00:11:17,170 --> 00:11:19,196
 One bad line never stops the rest.
 
-178
-00:11:14,778 --> 00:11:19,978
+180
+00:11:20,346 --> 00:11:25,546
 Part three: assert there's at least one
 good line, so we never divide by zero.
 
-179
-00:11:19,978 --> 00:11:22,245
+181
+00:11:25,546 --> 00:11:27,813
 Then write the report with mode w.
 
-180
-00:11:23,395 --> 00:11:27,628
+182
+00:11:28,963 --> 00:11:33,196
 Let's run it. Three lines are skipped,
 each with the reason: not a number, a
 
-181
-00:11:27,628 --> 00:11:29,411
+183
+00:11:33,196 --> 00:11:34,979
 missing score, and out of range.
 
-182
-00:11:29,861 --> 00:11:34,709
+184
+00:11:35,429 --> 00:11:40,277
 The report has the three good students,
 with an average of eighty five. No crash,
 
-183
-00:11:34,709 --> 00:11:36,325
+185
+00:11:40,277 --> 00:11:41,893
 and nothing silently wrong.
 
-184
-00:11:37,475 --> 00:11:41,208
+186
+00:11:43,043 --> 00:11:46,776
 Your turn. What happens if grades dot csv
 doesn't exist?
 
-185
-00:11:41,658 --> 00:11:42,853
+187
+00:11:47,226 --> 00:11:48,421
 Pause the video now.
 
-186
-00:11:43,303 --> 00:11:48,780
+188
+00:11:48,871 --> 00:11:54,348
 It prints grades dot csv not found. Then
 good is empty, so the assert stops the
 
-187
-00:11:48,780 --> 00:11:50,791
+189
+00:11:54,348 --> 00:11:56,359
 program with no valid grades.
 
-188
-00:11:51,241 --> 00:11:55,529
+190
+00:11:56,809 --> 00:12:01,097
 That's the end of Unit 6. Next, Unit 7:
 classes and objects.
 
-189
-00:11:56,679 --> 00:12:01,108
+191
+00:12:02,247 --> 00:12:06,676
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
-190
-00:12:01,108 --> 00:12:01,500
+192
+00:12:06,676 --> 00:12:07,068
 lesson.
 
-191
-00:12:01,950 --> 00:12:02,782
+193
+00:12:07,518 --> 00:12:08,350
 See you there.
 
