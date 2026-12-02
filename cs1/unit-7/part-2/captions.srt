@@ -1,578 +1,586 @@
 1
-00:00:00,000 --> 00:00:04,418
-Welcome to School Computer Science,
-Explained. This is CS1, Unit 7, part two.
+00:00:00,000 --> 00:00:04,783
+Savings and checking accounts share most
+of their code. By the end of this video,
 
 2
-00:00:04,418 --> 00:00:09,008
-We'll reuse code with inheritance, write
-one loop that works for many types, and
+00:00:04,783 --> 00:00:09,389
+you'll build a small bank with inheritance
+and polymorphism, without repeating
 
 3
-00:00:09,008 --> 00:00:13,770
-design programs with classes. After every
-lesson, we'll work through a full example
+00:00:09,389 --> 00:00:09,920
+yourself.
 
 4
-00:00:13,770 --> 00:00:17,557
-step by step, and we'll finish by putting
-the whole unit together.
+00:00:11,070 --> 00:00:16,249
+This is School Computer Science,
+Explained. Intro College Computer Science,
 
 5
-00:00:18,731 --> 00:00:20,587
-Cats and dogs are both animals.
+00:00:16,249 --> 00:00:21,566
+Unit 7, Object-Oriented Programming, Part
+2. Every lesson comes with a worked
 
 6
-00:00:21,037 --> 00:00:24,045
+00:00:21,566 --> 00:00:23,017
+example. Let's start.
+
+7
+00:00:24,192 --> 00:00:26,048
+Cats and dogs are both animals.
+
+8
+00:00:26,498 --> 00:00:29,506
 Inheritance lets classes share what they
 have in common.
 
-7
-00:00:25,195 --> 00:00:30,135
+9
+00:00:30,656 --> 00:00:35,596
 Write class Dog, with Animal in
 parentheses. Dog is the subclass. Animal
 
-8
-00:00:30,135 --> 00:00:34,731
+10
+00:00:35,596 --> 00:00:40,192
 is the superclass. Dog gets all of
 Animal's attributes and methods.
 
-9
-00:00:35,881 --> 00:00:39,529
+11
+00:00:41,342 --> 00:00:44,990
 A subclass can add new methods, like
 fetch, that only dogs have.
 
-10
-00:00:40,679 --> 00:00:45,988
+12
+00:00:46,140 --> 00:00:51,449
 It can also override a method, writing its
 own version of speak that replaces the one
 
-11
-00:00:45,988 --> 00:00:46,738
+13
+00:00:51,449 --> 00:00:52,199
 from Animal.
 
-12
-00:00:47,888 --> 00:00:53,419
+14
+00:00:53,349 --> 00:00:58,880
 Inside a subclass's init, call super dot
 init to let the superclass set up its part
 
-13
-00:00:53,419 --> 00:00:53,818
+15
+00:00:58,880 --> 00:00:59,279
 first.
 
-14
-00:00:54,968 --> 00:01:00,331
+16
+00:01:00,429 --> 00:01:05,792
 Your turn. Animal has a method eat. Dog
 inherits from Animal and doesn't define
 
-15
-00:01:00,331 --> 00:01:02,435
+17
+00:01:05,792 --> 00:01:07,896
 eat. Can rex dot eat be called?
 
-16
-00:01:02,885 --> 00:01:04,080
+18
+00:01:08,346 --> 00:01:09,541
 Pause the video now.
 
-17
-00:01:04,530 --> 00:01:06,492
+19
+00:01:09,991 --> 00:01:11,953
 Yes. Dog inherits eat from Animal.
 
-18
-00:01:06,942 --> 00:01:09,929
+20
+00:01:12,403 --> 00:01:15,390
 Next, let's work through a full example,
 step by step.
 
-19
-00:01:11,079 --> 00:01:16,057
+21
+00:01:16,540 --> 00:01:21,518
 Let's build a subclass that reuses its
 parent's code, overrides one method, and
 
-20
-00:01:16,057 --> 00:01:17,884
+22
+00:01:21,518 --> 00:01:23,345
 adds nothing it doesn't need.
 
-21
-00:01:19,034 --> 00:01:23,800
+23
+00:01:24,495 --> 00:01:29,261
 The problem: Rect has a width, a height,
 an area and a describe method. Write
 
-22
-00:01:23,800 --> 00:01:25,904
+24
+00:01:29,261 --> 00:01:31,365
 Square, which takes just one side.
 
-23
-00:01:27,054 --> 00:01:32,750
+25
+00:01:32,515 --> 00:01:38,211
 Square's init calls super dot init with
 the side twice. The parent stores w and h.
 
-24
-00:01:33,200 --> 00:01:36,720
+26
+00:01:38,661 --> 00:01:42,181
 Square overrides describe, but inherits
 area unchanged.
 
-25
-00:01:37,870 --> 00:01:42,520
+27
+00:01:43,331 --> 00:01:47,981
 s equals Square of four. super dot init
 sets w and h to four.
 
-26
-00:01:42,970 --> 00:01:47,578
+28
+00:01:48,431 --> 00:01:53,039
 s dot describe: Square has its own
 version, so it wins. square with side
 
-27
-00:01:47,578 --> 00:01:47,898
+29
+00:01:53,039 --> 00:01:53,359
 four.
 
-28
-00:01:48,348 --> 00:01:53,020
+30
+00:01:53,809 --> 00:01:58,481
 s dot area: Square doesn't define it, so
 Python looks in Rect. Sixteen.
 
-29
-00:01:54,170 --> 00:01:57,285
+31
+00:01:59,631 --> 00:02:02,746
 Square is four lines long, and it gets
 area for free.
 
-30
-00:01:57,735 --> 00:02:01,959
+32
+00:02:03,196 --> 00:02:07,420
 A Square is a Rect, so isinstance says
 True. That's the is-a relationship.
 
-31
-00:02:03,109 --> 00:02:06,096
+33
+00:02:08,570 --> 00:02:11,557
 Your turn. What does Square of three dot
 area return?
 
-32
-00:02:06,546 --> 00:02:07,740
+34
+00:02:12,007 --> 00:02:13,201
 Pause the video now.
 
-33
-00:02:08,190 --> 00:02:11,305
+35
+00:02:13,651 --> 00:02:16,766
 Nine. The inherited area multiplies three
 by three.
 
-34
-00:02:11,755 --> 00:02:13,120
+36
+00:02:17,216 --> 00:02:18,581
 Next, polymorphism.
 
-35
-00:02:14,270 --> 00:02:16,531
+37
+00:02:19,731 --> 00:02:21,992
 One line of code, many different
 behaviors.
 
-36
-00:02:17,681 --> 00:02:22,435
+38
+00:02:23,142 --> 00:02:27,896
 Polymorphism means different classes
 respond to the same method call in their
 
-37
-00:02:22,435 --> 00:02:22,929
+39
+00:02:27,896 --> 00:02:28,390
 own way.
 
-38
-00:02:24,079 --> 00:02:29,456
+40
+00:02:29,540 --> 00:02:34,917
 Here's a list holding a Dog, a Cat, and a
 Cow. The loop calls speak on each one.
 
-39
-00:02:29,456 --> 00:02:31,674
+41
+00:02:34,917 --> 00:02:37,135
 Each animal uses its own version.
 
-40
-00:02:32,824 --> 00:02:37,349
+42
+00:02:38,285 --> 00:02:42,810
 The loop doesn't need to check the type.
 It just trusts that every object has a
 
-41
-00:02:37,349 --> 00:02:38,093
+43
+00:02:42,810 --> 00:02:43,554
 speak method.
 
-42
-00:02:39,243 --> 00:02:44,508
+44
+00:02:44,704 --> 00:02:49,969
 This makes code easy to extend. Add a new
 animal class with a speak method, and the
 
-43
-00:02:44,508 --> 00:02:46,411
+45
+00:02:49,969 --> 00:02:51,872
 loop works with it, unchanged.
 
-44
-00:02:47,561 --> 00:02:53,086
+46
+00:02:53,022 --> 00:02:58,547
 Your turn. Cat overrides speak to return
 meow. Animal's speak returns dot dot dot.
 
-45
-00:02:53,086 --> 00:02:55,647
+47
+00:02:58,547 --> 00:03:01,108
 What does a Cat object's speak return?
 
-46
-00:02:56,097 --> 00:02:57,291
+48
+00:03:01,558 --> 00:03:02,752
 Pause the video now.
 
-47
-00:02:57,741 --> 00:02:59,853
+49
+00:03:03,202 --> 00:03:05,314
 meow. The subclass's version wins.
 
-48
-00:03:00,303 --> 00:03:03,290
+50
+00:03:05,764 --> 00:03:08,751
 Next, let's work through a full example,
 step by step.
 
-49
-00:03:04,440 --> 00:03:09,000
+51
+00:03:09,901 --> 00:03:14,461
 Let's run a payroll where every kind of
 employee is paid differently, with one
 
-50
-00:03:09,000 --> 00:03:10,520
+52
+00:03:14,461 --> 00:03:15,981
 loop and no if statements.
 
-51
-00:03:11,670 --> 00:03:16,781
+53
+00:03:17,131 --> 00:03:22,242
 The problem: Ana is salaried at sixty
 thousand a year. Ben is hourly: twenty
 
-52
-00:03:16,781 --> 00:03:21,825
+54
+00:03:22,242 --> 00:03:27,286
 dollars for eighty hours. Cy is a plain
 Employee, paid a flat one thousand.
 
-53
-00:03:22,275 --> 00:03:23,555
+55
+00:03:27,736 --> 00:03:29,016
 What's this month's total?
 
-54
-00:03:24,705 --> 00:03:27,307
+56
+00:03:30,166 --> 00:03:32,768
 Each subclass overrides pay with its own
 rule.
 
-55
-00:03:27,757 --> 00:03:31,875
+57
+00:03:33,218 --> 00:03:37,336
 The loop just calls e dot pay, and trusts
 each object to know how.
 
-56
-00:03:33,025 --> 00:03:37,313
+58
+00:03:38,486 --> 00:03:42,774
 Ana: Salaried's pay. Sixty thousand over
 twelve is five thousand.
 
-57
-00:03:37,763 --> 00:03:41,240
+59
+00:03:43,224 --> 00:03:46,701
 Ben: Hourly's pay. Twenty times eighty is
 sixteen hundred.
 
-58
-00:03:41,690 --> 00:03:44,954
+60
+00:03:47,151 --> 00:03:50,415
 Cy: no override, so Employee's pay. One
 thousand.
 
-59
-00:03:46,104 --> 00:03:48,387
+61
+00:03:51,565 --> 00:03:53,848
 The total is seven thousand six hundred.
 
-60
-00:03:48,837 --> 00:03:53,442
+62
+00:03:54,298 --> 00:03:58,903
 To add a Contractor next month, write one
 new class with a pay method. The loop
 
-61
-00:03:53,442 --> 00:03:54,725
+63
+00:03:58,903 --> 00:04:00,186
 doesn't change at all.
 
-62
-00:03:55,875 --> 00:04:01,011
+64
+00:04:01,336 --> 00:04:06,472
 Your turn. A new class Intern inherits
 from Employee and doesn't define pay. What
 
-63
-00:04:01,011 --> 00:04:02,787
+65
+00:04:06,472 --> 00:04:08,248
 does an Intern's pay return?
 
-64
-00:04:03,237 --> 00:04:04,431
+66
+00:04:08,698 --> 00:04:09,892
 Pause the video now.
 
-65
-00:04:04,881 --> 00:04:07,356
+67
+00:04:10,342 --> 00:04:12,817
 One thousand. It inherits Employee's pay.
 
-66
-00:04:07,806 --> 00:04:09,385
+68
+00:04:13,267 --> 00:04:14,846
 Next, designing with classes.
 
-67
-00:04:10,535 --> 00:04:13,842
+69
+00:04:15,996 --> 00:04:19,303
 You know the tools. Now, how do you design
 a program with them?
 
-68
-00:04:14,992 --> 00:04:19,982
+70
+00:04:20,453 --> 00:04:25,443
 Start with the nouns in the problem. A
 library system has books, members, and
 
-69
-00:04:19,982 --> 00:04:21,797
+71
+00:04:25,443 --> 00:04:27,258
 loans. Those become classes.
 
-70
-00:04:22,947 --> 00:04:27,704
+72
+00:04:28,408 --> 00:04:33,165
 The verbs become methods: check out,
 return, renew. Each method goes in the
 
-71
-00:04:27,704 --> 00:04:29,987
+73
+00:04:33,165 --> 00:04:35,448
 class that owns the data it changes.
 
-72
-00:04:31,137 --> 00:04:36,610
+74
+00:04:36,598 --> 00:04:42,071
 Use inheritance for is-a relationships: a
 Textbook is a Book. Use attributes for
 
-73
-00:04:36,610 --> 00:04:39,073
+75
+00:04:42,071 --> 00:04:44,534
 has-a: a Member has a list of loans.
 
-74
-00:04:40,223 --> 00:04:44,682
+76
+00:04:45,684 --> 00:04:50,143
 Keep each class small, with one clear job.
 If a class does too much, split it.
 
-75
-00:04:45,832 --> 00:04:51,198
+77
+00:04:51,293 --> 00:04:56,659
 Your turn. A Car has an Engine. Should Car
 inherit from Engine, or store an Engine as
 
-76
-00:04:51,198 --> 00:04:52,018
+78
+00:04:56,659 --> 00:04:57,479
 an attribute?
 
-77
-00:04:52,468 --> 00:04:53,663
+79
+00:04:57,929 --> 00:04:59,124
 Pause the video now.
 
-78
-00:04:54,113 --> 00:04:58,337
+80
+00:04:59,574 --> 00:05:03,798
 Store it as an attribute. A car has an
 engine; it is not an engine.
 
-79
-00:04:58,787 --> 00:05:01,774
+81
+00:05:04,248 --> 00:05:07,235
 Next, let's work through a full example,
 step by step.
 
-80
-00:05:02,923 --> 00:05:08,415
+82
+00:05:08,385 --> 00:05:13,877
 Let's go from a one sentence problem to a
 class design: nouns, verbs, is-a, and
 
-81
-00:05:08,415 --> 00:05:08,832
+83
+00:05:13,877 --> 00:05:14,294
 has-a.
 
-82
-00:05:09,982 --> 00:05:15,413
+84
+00:05:15,444 --> 00:05:20,875
 The problem: students enroll in courses. A
 course has a name and a limited number of
 
-83
-00:05:15,413 --> 00:05:18,452
+85
+00:05:20,875 --> 00:05:23,914
 seats. Enrolling fails when the course is
 full.
 
-84
-00:05:19,602 --> 00:05:22,418
+86
+00:05:25,064 --> 00:05:27,880
 Nouns: course, student, seats. Verb:
 enroll.
 
-85
-00:05:22,868 --> 00:05:27,687
+87
+00:05:28,330 --> 00:05:33,149
 A course has students, so it stores a
 list. That's has-a, not inheritance.
 
-86
-00:05:27,687 --> 00:05:31,465
+88
+00:05:33,149 --> 00:05:36,927
 enroll changes the course's list, so it
 belongs in Course.
 
-87
-00:05:32,615 --> 00:05:36,988
+89
+00:05:38,077 --> 00:05:42,450
 CS1 has two seats. Ana enrolls: True. Ben
 enrolls: True.
 
-88
-00:05:37,438 --> 00:05:41,833
+90
+00:05:42,900 --> 00:05:47,295
 Cy tries: the list already has two
 students, so enroll returns False.
 
-89
-00:05:42,283 --> 00:05:43,904
+91
+00:05:47,745 --> 00:05:49,366
 The list is still Ana and Ben.
 
-90
-00:05:45,054 --> 00:05:49,726
+92
+00:05:50,516 --> 00:05:55,188
 True, True, False. The rule lives in one
 place: the class that owns the data.
 
-91
-00:05:50,176 --> 00:05:55,040
+93
+00:05:55,638 --> 00:06:00,502
 Later, an OnlineCourse with unlimited
 seats could inherit from Course, and
 
-92
-00:05:55,040 --> 00:05:57,472
+94
+00:06:00,502 --> 00:06:02,934
 override enroll. That one is an is-a.
 
-93
-00:05:58,622 --> 00:06:03,742
+95
+00:06:04,084 --> 00:06:09,204
 Your turn. A Playlist and a Song. Should
 Playlist inherit from Song, or hold a list
 
-94
-00:06:03,742 --> 00:06:04,297
+96
+00:06:09,204 --> 00:06:09,759
 of Songs?
 
-95
-00:06:04,747 --> 00:06:05,942
+97
+00:06:10,209 --> 00:06:11,404
 Pause the video now.
 
-96
-00:06:06,392 --> 00:06:09,250
+98
+00:06:11,854 --> 00:06:14,712
 Hold a list. A playlist has songs. It
 isn't a song.
 
-97
-00:06:09,700 --> 00:06:11,386
+99
+00:06:15,162 --> 00:06:16,848
 Next, let's put Part 2 together.
 
-98
-00:06:12,536 --> 00:06:17,400
+100
+00:06:17,997 --> 00:06:22,861
 You've learned inheritance, overriding,
 polymorphism, and how to design with
 
-99
-00:06:17,400 --> 00:06:17,912
+101
+00:06:22,861 --> 00:06:23,373
 classes.
 
-100
-00:06:18,362 --> 00:06:22,744
+102
+00:06:23,823 --> 00:06:28,205
 Now let's build a small bank with two
 kinds of accounts, where each one handles
 
-101
-00:06:22,744 --> 00:06:24,741
+103
+00:06:28,205 --> 00:06:30,202
 the end of the month in its own way.
 
-102
-00:06:25,891 --> 00:06:30,883
+104
+00:06:31,352 --> 00:06:36,344
 Here's the plan. Account has the shared
 parts. Savings and Checking inherit from
 
-103
-00:06:30,883 --> 00:06:32,568
+105
+00:06:36,344 --> 00:06:38,029
 it, and override month end.
 
-104
-00:06:33,018 --> 00:06:36,346
+106
+00:06:38,479 --> 00:06:41,807
 A Bank has a list of accounts, and calls
 month end on each.
 
-105
-00:06:37,496 --> 00:06:42,746
+107
+00:06:42,957 --> 00:06:48,207
 Part one: Account protects its balance, as
 in Part 1. month end does nothing by
 
-106
-00:06:42,746 --> 00:06:43,277
+108
+00:06:48,207 --> 00:06:48,738
 default.
 
-107
-00:06:43,727 --> 00:06:46,778
+109
+00:06:49,188 --> 00:06:52,239
 str prints the owner, the class name, and
 the balance.
 
-108
-00:06:47,928 --> 00:06:53,489
+110
+00:06:53,389 --> 00:06:58,950
 Part two: Savings adds a rate, and calls
 super dot init for the rest. Its month end
 
-109
-00:06:53,489 --> 00:06:55,565
+111
+00:06:58,950 --> 00:07:01,026
 deposits one month of interest.
 
-110
-00:06:56,015 --> 00:07:00,525
+112
+00:07:01,476 --> 00:07:05,986
 Checking keeps Account's init, and its
 month end charges five dollars when the
 
-111
-00:07:00,525 --> 00:07:02,202
+113
+00:07:05,986 --> 00:07:07,663
 balance is under one hundred.
 
-112
-00:07:03,352 --> 00:07:07,720
+114
+00:07:08,813 --> 00:07:13,181
 Part three: the Bank has a list of
 accounts. Its month end loop never checks
 
-113
-00:07:07,720 --> 00:07:08,237
+115
+00:07:13,181 --> 00:07:13,698
 the type.
 
-114
-00:07:08,687 --> 00:07:12,293
+116
+00:07:14,148 --> 00:07:17,754
 We open three accounts, try two
 withdrawals, and close the month.
 
-115
-00:07:13,443 --> 00:07:17,155
+117
+00:07:18,904 --> 00:07:22,616
 Let's run it. Ben's withdrawal of two
 hundred is refused: False.
 
-116
-00:07:17,605 --> 00:07:22,936
+118
+00:07:23,066 --> 00:07:28,397
 At month end, Ana earns six dollars of
 interest. Ben's low balance costs him a
 
-117
-00:07:22,936 --> 00:07:28,335
+119
+00:07:28,397 --> 00:07:33,796
 five dollar fee. Cy withdrew two hundred,
 and with two fifty left, pays no fee.
 
-118
-00:07:29,485 --> 00:07:32,621
+120
+00:07:34,946 --> 00:07:38,082
 Your turn. What is Ana's balance after a
 second month end?
 
-119
-00:07:33,071 --> 00:07:34,266
+121
+00:07:38,532 --> 00:07:39,727
 Pause the video now.
 
-120
-00:07:34,716 --> 00:07:39,274
+122
+00:07:40,177 --> 00:07:44,735
 Twelve hundred twelve dollars and three
 cents. This month's interest is six
 
-121
-00:07:39,274 --> 00:07:42,737
+123
+00:07:44,735 --> 00:07:48,198
 dollars and three cents, because interest
 earns interest.
 
-122
-00:07:43,187 --> 00:07:47,411
+124
+00:07:48,648 --> 00:07:52,872
 That's the end of Unit 7. Next, Unit 8:
 how fast is your code?
 
-123
-00:07:48,561 --> 00:07:52,990
+125
+00:07:54,022 --> 00:07:58,451
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
-124
-00:07:52,990 --> 00:07:53,383
+126
+00:07:58,451 --> 00:07:58,844
 lesson.
 
-125
-00:07:53,833 --> 00:07:54,665
+127
+00:07:59,294 --> 00:08:00,126
 See you there.
 
