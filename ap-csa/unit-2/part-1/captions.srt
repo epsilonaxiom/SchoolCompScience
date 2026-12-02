@@ -1,1363 +1,1367 @@
 1
-00:00:00,000 --> 00:00:04,126
-Welcome to School Computer Science,
-Explained. This is AP Computer Science A,
+00:00:00,000 --> 00:00:04,657
+A ticket price depends on your age, the
+day, and whether you're a student. By the
 
 2
-00:00:04,126 --> 00:00:08,628
-Unit 2, part one: topics two point one to
-two point six. We'll teach our programs to
+00:00:04,657 --> 00:00:09,142
+end of this video, you'll write the Java
+if statements that get it right every
 
 3
-00:00:08,628 --> 00:00:12,808
-make decisions with if statements and
-Boolean logic. After every lesson, we'll
+00:00:09,142 --> 00:00:09,429
+time.
 
 4
-00:00:12,808 --> 00:00:17,310
-work through a full example step by step,
-and we'll finish by putting the whole unit
+00:00:10,579 --> 00:00:15,789
+This is School Computer Science,
+Explained. AP Computer Science A, Unit 2,
 
 5
-00:00:17,310 --> 00:00:17,792
-together.
+00:00:15,789 --> 00:00:21,421
+Selection and Iteration, Part 1. Every
+lesson comes with a worked example. Let's
 
 6
-00:00:18,965 --> 00:00:23,573
+00:00:21,421 --> 00:00:21,843
+start.
+
+7
+00:00:23,019 --> 00:00:27,627
 So far, our programs run every line, top
 to bottom, exactly once.
 
-7
-00:00:24,023 --> 00:00:28,759
+8
+00:00:28,077 --> 00:00:32,813
 Real programs make choices, and repeat
 work. That's what Unit two is about.
 
-8
-00:00:29,909 --> 00:00:32,725
+9
+00:00:33,963 --> 00:00:36,779
 Every algorithm is built from three
 building blocks.
 
-9
-00:00:33,175 --> 00:00:38,473
+10
+00:00:37,229 --> 00:00:42,527
 Sequencing means doing steps in order.
 Selection means choosing a path based on a
 
-10
-00:00:38,473 --> 00:00:42,135
+11
+00:00:42,527 --> 00:00:46,189
 condition. Repetition means doing steps
 again and again.
 
-11
-00:00:43,285 --> 00:00:45,589
+12
+00:00:47,339 --> 00:00:49,643
 Selection answers a yes or no question.
 
-12
-00:00:46,039 --> 00:00:49,644
+13
+00:00:50,093 --> 00:00:53,698
 If it's raining, take an umbrella.
 Otherwise, wear sunglasses.
 
-13
-00:00:50,094 --> 00:00:51,865
+14
+00:00:54,148 --> 00:00:55,919
 Only one of the two paths runs.
 
-14
-00:00:53,015 --> 00:00:55,810
+15
+00:00:57,069 --> 00:00:59,864
 Repetition keeps going while a condition
 is true.
 
-15
-00:00:56,260 --> 00:00:58,777
+16
+00:01:00,314 --> 00:01:02,831
 While the dishes aren't done, wash one
 more dish.
 
-16
-00:00:59,227 --> 00:01:01,360
+17
+00:01:03,281 --> 00:01:05,414
 Each time through is called an iteration.
 
-17
-00:01:02,510 --> 00:01:07,652
+18
+00:01:06,564 --> 00:01:11,706
 Most algorithms mix all three. Here's one
 for finding the biggest number in a list.
 
-18
-00:01:08,102 --> 00:01:12,670
+19
+00:01:12,156 --> 00:01:16,724
 Set max to the first number. Then, for
 each other number, if it's bigger than
 
-19
-00:01:12,670 --> 00:01:13,798
+20
+00:01:16,724 --> 00:01:17,852
 max, set max to it.
 
-20
-00:01:14,248 --> 00:01:17,213
+21
+00:01:18,302 --> 00:01:21,267
 Sequence, repetition, and selection,
 working together.
 
-21
-00:01:18,363 --> 00:01:22,793
+22
+00:01:22,417 --> 00:01:26,847
 Before you write code, it helps to write
 the steps in plain words, or draw a
 
-22
-00:01:22,793 --> 00:01:23,376
+23
+00:01:26,847 --> 00:01:27,430
 flowchart.
 
-23
-00:01:23,826 --> 00:01:27,517
+24
+00:01:27,880 --> 00:01:31,571
 Diamonds are decisions. Arrows that loop
 back are repetition.
 
-24
-00:01:28,667 --> 00:01:33,509
+25
+00:01:32,721 --> 00:01:37,563
 Your turn. Keep asking for a password
 until it's correct. Is that selection or
 
-25
-00:01:33,509 --> 00:01:34,192
+26
+00:01:37,563 --> 00:01:38,246
 repetition?
 
-26
-00:01:34,642 --> 00:01:35,837
+27
+00:01:38,696 --> 00:01:39,891
 Pause the video now.
 
-27
-00:01:36,287 --> 00:01:39,914
+28
+00:01:40,341 --> 00:01:43,968
 It's repetition. The asking repeats while
 the password is wrong.
 
-28
-00:01:40,364 --> 00:01:43,350
+29
+00:01:44,418 --> 00:01:47,404
 Next, let's work through a full example,
 step by step.
 
-29
-00:01:44,501 --> 00:01:49,264
+30
+00:01:48,554 --> 00:01:53,317
 Let's design a real algorithm with all
 three building blocks, and trace it with
 
-30
-00:01:49,264 --> 00:01:50,048
+31
+00:01:53,317 --> 00:01:54,101
 sample input.
 
-31
-00:01:51,198 --> 00:01:56,765
+32
+00:01:55,251 --> 00:02:00,818
 The problem: a phone lets you try your PIN
 up to three times. If you get it right, it
 
-32
-00:01:56,765 --> 00:01:59,582
+33
+00:02:00,818 --> 00:02:03,635
 unlocks. After three wrong tries, it
 locks.
 
-33
-00:02:00,032 --> 00:02:04,320
+34
+00:02:04,085 --> 00:02:08,373
 Write the algorithm, and point out
 sequencing, selection and repetition.
 
-34
-00:02:05,470 --> 00:02:07,454
+35
+00:02:09,523 --> 00:02:11,507
 Here's the algorithm in pseudocode.
 
-35
-00:02:07,904 --> 00:02:12,707
+36
+00:02:11,957 --> 00:02:16,760
 The while is repetition. The if is
 selection. And the steps inside, in order,
 
-36
-00:02:12,707 --> 00:02:13,642
+37
+00:02:16,760 --> 00:02:17,695
 are sequencing.
 
-37
-00:02:14,792 --> 00:02:20,461
+38
+00:02:18,845 --> 00:02:24,514
 The PIN is four three two one. Try one:
 the user types one one one one. Wrong.
 
-38
-00:02:20,461 --> 00:02:21,406
+39
+00:02:24,514 --> 00:02:25,459
 tries is one.
 
-39
-00:02:21,856 --> 00:02:25,269
+40
+00:02:25,909 --> 00:02:29,322
 Try two: four three two one. Right!
 unlocked becomes true.
 
-40
-00:02:25,719 --> 00:02:30,645
+41
+00:02:29,772 --> 00:02:34,698
 The loop condition is now false, so it
 stops after two tries, and the home screen
 
-41
-00:02:30,645 --> 00:02:31,010
+42
+00:02:34,698 --> 00:02:35,063
 shows.
 
-42
-00:02:32,160 --> 00:02:34,101
+43
+00:02:36,213 --> 00:02:38,154
 The phone unlocks on the second try.
 
-43
-00:02:34,551 --> 00:02:39,410
+44
+00:02:38,604 --> 00:02:43,463
 Notice the loop has two ways to stop:
 running out of tries, or getting it right.
 
-44
-00:02:39,410 --> 00:02:41,292
+45
+00:02:43,463 --> 00:02:45,345
 Both are part of the condition.
 
-45
-00:02:42,442 --> 00:02:47,541
+46
+00:02:46,495 --> 00:02:51,594
 Your turn. The user types one one one one,
 two two two two, and three three three
 
-46
-00:02:47,541 --> 00:02:48,800
+47
+00:02:51,594 --> 00:02:52,853
 three. What happens?
 
-47
-00:02:49,250 --> 00:02:50,444
+48
+00:02:53,303 --> 00:02:54,497
 Pause the video now.
 
-48
-00:02:50,894 --> 00:02:55,117
+49
+00:02:54,947 --> 00:02:59,170
 All three are wrong, so tries reaches
 three, the loop stops, and the phone
 
-49
-00:02:55,117 --> 00:02:55,460
+50
+00:02:59,170 --> 00:02:59,513
 locks.
 
-50
-00:02:55,910 --> 00:02:57,446
+51
+00:02:59,963 --> 00:03:01,499
 Next, Boolean expressions.
 
-51
-00:02:58,595 --> 00:03:03,911
+52
+00:03:02,649 --> 00:03:07,965
 Every choice a program makes comes down to
 a question with only two answers: true or
 
-52
-00:03:03,911 --> 00:03:04,291
+53
+00:03:07,965 --> 00:03:08,345
 false.
 
-53
-00:03:04,741 --> 00:03:07,386
+54
+00:03:08,795 --> 00:03:11,440
 In Java, those values have the type
 boolean.
 
-54
-00:03:08,536 --> 00:03:12,995
+55
+00:03:12,590 --> 00:03:17,049
 A Boolean expression is any expression
 that evaluates to true or false.
 
-55
-00:03:13,445 --> 00:03:17,562
+56
+00:03:17,499 --> 00:03:21,616
 The most common ones compare two values
 with a relational operator.
 
-56
-00:03:18,712 --> 00:03:21,059
+57
+00:03:22,766 --> 00:03:25,113
 Java has six relational operators.
 
-57
-00:03:21,509 --> 00:03:26,767
+58
+00:03:25,563 --> 00:03:30,821
 Less than, greater than, less than or
 equal to, greater than or equal to, equal
 
-58
-00:03:26,767 --> 00:03:28,165
+59
+00:03:30,821 --> 00:03:32,219
 to, and not equal to.
 
-59
-00:03:28,615 --> 00:03:33,458
+60
+00:03:32,669 --> 00:03:37,512
 Notice that equal to is two equals signs.
 One equals sign is assignment.
 
-60
-00:03:34,608 --> 00:03:36,997
+61
+00:03:38,662 --> 00:03:41,051
 Let's evaluate some. Say x is seven.
 
-61
-00:03:37,447 --> 00:03:43,241
+62
+00:03:41,501 --> 00:03:47,295
 x greater than five is true. x equals
 equals ten is false. x not equals ten is
 
-62
-00:03:43,241 --> 00:03:43,612
+63
+00:03:47,295 --> 00:03:47,666
 true.
 
-63
-00:03:44,062 --> 00:03:48,052
+64
+00:03:48,116 --> 00:03:52,106
 x percent two equals equals one is true,
 because seven is odd.
 
-64
-00:03:49,202 --> 00:03:51,015
+65
+00:03:53,256 --> 00:03:55,069
 That last one is a common pattern.
 
-65
-00:03:51,465 --> 00:03:55,966
+66
+00:03:55,519 --> 00:04:00,020
 A number percent two equals equals zero is
 true when the number is even.
 
-66
-00:03:56,416 --> 00:04:01,600
+67
+00:04:00,470 --> 00:04:05,654
 And n percent k equals equals zero tells
 you whether n is a multiple of k.
 
-67
-00:04:02,750 --> 00:04:05,140
+68
+00:04:06,804 --> 00:04:09,194
 You can store a Boolean result in a
 variable.
 
-68
-00:04:05,590 --> 00:04:09,238
+69
+00:04:09,644 --> 00:04:13,292
 boolean passed equals score greater than
 or equal to sixty.
 
-69
-00:04:09,688 --> 00:04:11,842
+70
+00:04:13,742 --> 00:04:15,896
 If score is seventy two, passed is true.
 
-70
-00:04:12,992 --> 00:04:18,362
+71
+00:04:17,046 --> 00:04:22,416
 Your turn. int a equals four, int b equals
 nine. What is b percent a equals equals
 
-71
-00:04:18,362 --> 00:04:18,624
+72
+00:04:22,416 --> 00:04:22,678
 one?
 
-72
-00:04:19,074 --> 00:04:20,269
+73
+00:04:23,128 --> 00:04:24,323
 Pause the video now.
 
-73
-00:04:20,719 --> 00:04:24,730
+74
+00:04:24,773 --> 00:04:28,784
 Nine percent four is one. One equals one,
 so the answer is true.
 
-74
-00:04:25,180 --> 00:04:28,166
+75
+00:04:29,234 --> 00:04:32,220
 Next, let's work through a full example,
 step by step.
 
-75
-00:04:29,317 --> 00:04:34,416
+76
+00:04:33,370 --> 00:04:38,469
 Let's evaluate five Boolean expressions,
 step by step, the way the exam expects.
 
-76
-00:04:35,566 --> 00:04:40,366
+77
+00:04:39,619 --> 00:04:44,419
 The problem: x is seven and y is three. Is
 each expression true or false?
 
-77
-00:04:41,516 --> 00:04:44,886
+78
+00:04:45,569 --> 00:04:48,939
 Work out the arithmetic first. Then apply
 the comparison.
 
-78
-00:04:45,336 --> 00:04:49,987
+79
+00:04:49,389 --> 00:04:54,040
 Remember, double equals compares, and
 exclamation equals means not equal.
 
-79
-00:04:51,137 --> 00:04:55,765
+80
+00:04:55,190 --> 00:04:59,818
 Seven greater than three: true. Seven
 equals three plus four, which is seven:
 
-80
-00:04:55,765 --> 00:04:56,065
+81
+00:04:59,818 --> 00:05:00,118
 true.
 
-81
-00:04:56,515 --> 00:05:01,379
+82
+00:05:00,568 --> 00:05:05,432
 Seven mod two is one. Is one equal to
 zero? False. So seven is odd.
 
-82
-00:05:01,829 --> 00:05:07,099
+83
+00:05:05,882 --> 00:05:11,152
 Seven not equal to seven: false. Seven
 minus three is four, and four is at least
 
-83
-00:05:07,099 --> 00:05:07,824
+84
+00:05:11,152 --> 00:05:11,877
 four: true.
 
-84
-00:05:08,974 --> 00:05:11,470
+85
+00:05:13,027 --> 00:05:15,523
 The output is true, true, false, false,
 true.
 
-85
-00:05:11,920 --> 00:05:17,796
+86
+00:05:15,973 --> 00:05:21,849
 Tip: x mod two equals zero is the standard
 test for even numbers. Arithmetic always
 
-86
-00:05:17,796 --> 00:05:19,920
+87
+00:05:21,849 --> 00:05:23,973
 happens before the comparison.
 
-87
-00:05:21,070 --> 00:05:25,379
+88
+00:05:25,123 --> 00:05:29,432
 Your turn. With a equal to ten, what is a
 divided by four equals two?
 
-88
-00:05:25,829 --> 00:05:27,024
+89
+00:05:29,882 --> 00:05:31,077
 Pause the video now.
 
-89
-00:05:27,474 --> 00:05:29,948
+90
+00:05:31,527 --> 00:05:34,001
 True. Ten divided by four with ints is
 two.
 
-90
-00:05:30,398 --> 00:05:31,636
+91
+00:05:34,451 --> 00:05:35,689
 Next, if statements.
 
-91
-00:05:32,785 --> 00:05:37,244
+92
+00:05:36,839 --> 00:05:41,298
 A Boolean expression asks a question. An
 if statement acts on the answer.
 
-92
-00:05:37,694 --> 00:05:39,486
+93
+00:05:41,748 --> 00:05:43,540
 This is how Java makes a choice.
 
-93
-00:05:40,636 --> 00:05:45,520
+94
+00:05:44,690 --> 00:05:49,574
 Here's the shape. The word if, a condition
 in parentheses, then a block in curly
 
-94
-00:05:45,520 --> 00:05:45,948
+95
+00:05:49,574 --> 00:05:50,002
 braces.
 
-95
-00:05:46,398 --> 00:05:50,536
+96
+00:05:50,452 --> 00:05:54,590
 If the condition is true, the block runs.
 If it's false, Java skips it.
 
-96
-00:05:51,686 --> 00:05:53,542
+97
+00:05:55,740 --> 00:05:57,596
 An if else statement gives two paths.
 
-97
-00:05:53,992 --> 00:05:57,235
+98
+00:05:58,046 --> 00:06:01,289
 If temp is above thirty, print hot. Else,
 print not hot.
 
-98
-00:05:57,685 --> 00:06:00,394
+99
+00:06:01,739 --> 00:06:04,448
 Exactly one of the two blocks runs, never
 both.
 
-99
-00:06:01,544 --> 00:06:03,656
+100
+00:06:05,598 --> 00:06:07,710
 For more than two choices, chain else if.
 
-100
-00:06:04,106 --> 00:06:08,954
+101
+00:06:08,160 --> 00:06:13,008
 Java checks each condition from the top,
 and runs the first block whose condition
 
-101
-00:06:08,954 --> 00:06:10,869
+102
+00:06:13,008 --> 00:06:14,923
 is true. Then it skips the rest.
 
-102
-00:06:11,319 --> 00:06:13,367
+103
+00:06:15,373 --> 00:06:17,421
 So the order of the conditions matters.
 
-103
-00:06:14,517 --> 00:06:17,525
+104
+00:06:18,571 --> 00:06:21,579
 Let's trace a grade program. Score is
 eighty five.
 
-104
-00:06:17,975 --> 00:06:22,900
+105
+00:06:22,029 --> 00:06:26,954
 Is it at least ninety? No. At least
 eighty? Yes. So grade is B, and Java skips
 
-105
-00:06:22,900 --> 00:06:24,226
+106
+00:06:26,954 --> 00:06:28,280
 the remaining checks.
 
-106
-00:06:25,376 --> 00:06:28,917
+107
+00:06:29,430 --> 00:06:32,971
 A classic mistake: a semicolon right after
 the condition.
 
-107
-00:06:29,367 --> 00:06:34,684
+108
+00:06:33,421 --> 00:06:38,738
 if, x greater than five, semicolon. That
 semicolon ends the if statement, so the
 
-108
-00:06:34,684 --> 00:06:36,279
+109
+00:06:38,738 --> 00:06:40,333
 block below always runs.
 
-109
-00:06:36,729 --> 00:06:42,102
+110
+00:06:40,783 --> 00:06:46,156
 Another tip: always use curly braces, even
 for one line. It prevents bugs when you
 
-110
-00:06:42,102 --> 00:06:43,150
+111
+00:06:46,156 --> 00:06:47,204
 add lines later.
 
-111
-00:06:44,300 --> 00:06:49,466
+112
+00:06:48,354 --> 00:06:53,520
 Your turn. n is twelve. If n is greater
 than twenty, print A. Else if n is greater
 
-112
-00:06:49,466 --> 00:06:52,364
+113
+00:06:53,520 --> 00:06:56,418
 than ten, print B. Else, print C. What
 prints?
 
-113
-00:06:52,814 --> 00:06:54,009
+114
+00:06:56,868 --> 00:06:58,063
 Pause the video now.
 
-114
-00:06:54,459 --> 00:06:58,939
+115
+00:06:58,513 --> 00:07:02,993
 Twelve isn't greater than twenty, but it
 is greater than ten. So it prints B.
 
-115
-00:06:59,389 --> 00:07:02,376
+116
+00:07:03,443 --> 00:07:06,430
 Next, let's work through a full example,
 step by step.
 
-116
-00:07:03,526 --> 00:07:07,497
+117
+00:07:07,579 --> 00:07:11,550
 Let's use if and else to decide the
 shipping cost, and test the boundary
 
-117
-00:07:07,497 --> 00:07:08,049
+118
+00:07:11,550 --> 00:07:12,102
 carefully.
 
-118
-00:07:09,199 --> 00:07:14,231
+119
+00:07:13,252 --> 00:07:18,284
 The problem: an online store gives free
 shipping on orders of fifty dollars or
 
-119
-00:07:14,231 --> 00:07:17,135
+120
+00:07:18,284 --> 00:07:21,188
 more. Otherwise shipping is five ninety
 nine.
 
-120
-00:07:17,585 --> 00:07:22,875
+121
+00:07:21,638 --> 00:07:26,928
 Find the final cost for orders of forty
 nine ninety nine, fifty, and seventy five.
 
-121
-00:07:24,025 --> 00:07:29,061
+122
+00:07:28,078 --> 00:07:33,114
 The if checks the condition. If it's true,
 the first block runs. Otherwise, the else
 
-122
-00:07:29,061 --> 00:07:30,980
+123
+00:07:33,114 --> 00:07:35,033
 block runs. Exactly one of them.
 
-123
-00:07:31,430 --> 00:07:33,883
+124
+00:07:35,483 --> 00:07:37,936
 Then the final cost adds shipping to the
 total.
 
-124
-00:07:35,033 --> 00:07:40,265
+125
+00:07:39,086 --> 00:07:44,318
 Forty nine ninety nine: not fifty or more,
 so shipping is five ninety nine. Total:
 
-125
-00:07:40,265 --> 00:07:41,796
+126
+00:07:44,318 --> 00:07:45,849
 fifty five ninety eight.
 
-126
-00:07:42,246 --> 00:07:46,833
+127
+00:07:46,299 --> 00:07:50,886
 Exactly fifty: greater than or equal is
 true. Free shipping, so fifty.
 
-127
-00:07:47,283 --> 00:07:49,864
+128
+00:07:51,336 --> 00:07:53,917
 Seventy five: true. Free shipping, seventy
 five.
 
-128
-00:07:51,014 --> 00:07:54,769
+129
+00:07:55,067 --> 00:07:58,822
 Funny result: spending one cent more saves
 you five ninety eight.
 
-129
-00:07:55,219 --> 00:08:00,314
+130
+00:07:59,272 --> 00:08:04,367
 Always test the boundary value, exactly
 fifty. If you wrote greater than instead
 
-130
-00:08:00,314 --> 00:08:04,072
+131
+00:08:04,367 --> 00:08:08,125
 of greater than or equal, fifty would
 wrongly pay shipping.
 
-131
-00:08:05,222 --> 00:08:07,611
+132
+00:08:09,275 --> 00:08:11,664
 Your turn. What does this print when n is
 four?
 
-132
-00:08:08,061 --> 00:08:09,256
+133
+00:08:12,114 --> 00:08:13,309
 Pause the video now.
 
-133
-00:08:09,706 --> 00:08:14,933
+134
+00:08:13,759 --> 00:08:18,986
 Just B. Without braces, only the first
 line belongs to the if. B always prints.
 
-134
-00:08:15,383 --> 00:08:16,897
+135
+00:08:19,436 --> 00:08:20,950
 Next, nested if statements.
 
-135
-00:08:18,047 --> 00:08:21,034
+136
+00:08:22,101 --> 00:08:25,088
 Sometimes a decision depends on an earlier
 decision.
 
-136
-00:08:21,484 --> 00:08:25,452
+137
+00:08:25,538 --> 00:08:29,506
 That's when you put one if statement
 inside another. It's called nesting.
 
-137
-00:08:26,602 --> 00:08:31,693
+138
+00:08:30,656 --> 00:08:35,747
 Here's an example. If the user is logged
 in, then check: if they're an admin, show
 
-138
-00:08:31,693 --> 00:08:34,239
+139
+00:08:35,747 --> 00:08:38,293
 the admin page. Else, show the home page.
 
-139
-00:08:34,689 --> 00:08:36,993
+140
+00:08:38,743 --> 00:08:41,047
 If they aren't logged in, show the login
 page.
 
-140
-00:08:37,443 --> 00:08:40,515
+141
+00:08:41,497 --> 00:08:44,569
 The inner if only runs when the outer
 condition is true.
 
-141
-00:08:41,665 --> 00:08:43,308
+142
+00:08:45,719 --> 00:08:47,362
 Let's trace it with three users.
 
-142
-00:08:43,758 --> 00:08:49,447
+143
+00:08:47,812 --> 00:08:53,501
 Logged in and admin: admin page. Logged
 in, not admin: home page. Not logged in:
 
-143
-00:08:49,447 --> 00:08:52,718
+144
+00:08:53,501 --> 00:08:56,772
 login page, and the inner if is never
 checked.
 
-144
-00:08:53,868 --> 00:08:55,468
+145
+00:08:57,922 --> 00:08:59,522
 Watch out for the dangling else.
 
-145
-00:08:55,918 --> 00:09:00,508
+146
+00:08:59,972 --> 00:09:04,562
 Without braces, an else matches the
 closest if above it, no matter how it's
 
-146
-00:09:00,508 --> 00:09:01,059
+147
+00:09:04,562 --> 00:09:05,113
 indented.
 
-147
-00:09:01,509 --> 00:09:05,456
+148
+00:09:05,563 --> 00:09:09,510
 Indentation is for people. Java only
 follows the braces.
 
-148
-00:09:06,606 --> 00:09:11,448
+149
+00:09:10,660 --> 00:09:15,502
 Nested ifs can often be flattened into an
 else if chain, which is easier to read.
 
-149
-00:09:11,898 --> 00:09:16,127
+150
+00:09:15,952 --> 00:09:20,181
 Use nesting when the inner question only
 makes sense after the outer one is
 
-150
-00:09:16,127 --> 00:09:16,634
+151
+00:09:20,181 --> 00:09:20,688
 answered.
 
-151
-00:09:17,784 --> 00:09:21,390
+152
+00:09:21,838 --> 00:09:25,444
 On the AP exam, trace nested ifs one level
 at a time.
 
-152
-00:09:21,840 --> 00:09:26,149
+153
+00:09:25,894 --> 00:09:30,203
 Evaluate the outer condition first. Only
 step inside when it's true.
 
-153
-00:09:27,299 --> 00:09:32,916
+154
+00:09:31,353 --> 00:09:36,970
 Your turn. x is five and y is two. If x is
 greater than three: if y is greater than
 
-154
-00:09:32,916 --> 00:09:37,112
+155
+00:09:36,970 --> 00:09:41,166
 three, print A, else print B. Otherwise,
 print C. What prints?
 
-155
-00:09:37,562 --> 00:09:38,757
+156
+00:09:41,616 --> 00:09:42,811
 Pause the video now.
 
-156
-00:09:39,207 --> 00:09:44,663
+157
+00:09:43,261 --> 00:09:48,717
 x is greater than three, so we go inside.
 y isn't greater than three, so it prints
 
-157
-00:09:44,663 --> 00:09:44,796
+158
+00:09:48,717 --> 00:09:49,717
 B.
 
-158
-00:09:45,246 --> 00:09:48,233
+159
+00:09:49,300 --> 00:09:52,287
 Next, let's work through a full example,
 step by step.
 
-159
-00:09:49,383 --> 00:09:53,692
+160
+00:09:53,437 --> 00:09:57,746
 Let's trace nested if statements for a
 movie rating, and check every path.
 
-160
-00:09:54,842 --> 00:10:00,211
+161
+00:09:58,896 --> 00:10:04,265
 The problem: a PG thirteen movie. Viewers
 thirteen or older can watch. Younger
 
-161
-00:10:00,211 --> 00:10:02,757
+162
+00:10:04,265 --> 00:10:06,811
 viewers can watch only with a parent.
 
-162
-00:10:03,207 --> 00:10:05,831
+163
+00:10:07,261 --> 00:10:09,885
 Write it with a nested if, and trace three
 viewers.
 
-163
-00:10:06,981 --> 00:10:11,903
+164
+00:10:11,035 --> 00:10:15,957
 The outer if checks the age. Only if the
 viewer is younger do we ask the second
 
-164
-00:10:11,903 --> 00:10:12,464
+165
+00:10:15,957 --> 00:10:16,518
 question.
 
-165
-00:10:12,914 --> 00:10:15,452
+166
+00:10:16,968 --> 00:10:19,506
 The inner if and else live inside the
 outer else.
 
-166
-00:10:16,602 --> 00:10:21,786
+167
+00:10:20,656 --> 00:10:25,840
 Age fifteen: the outer condition is true.
 Enjoy the movie. The inner if never runs.
 
-167
-00:10:22,236 --> 00:10:26,396
+168
+00:10:26,290 --> 00:10:30,450
 Age ten, with a parent: outer false, inner
 true. Enjoy, with your parent.
 
-168
-00:10:26,846 --> 00:10:30,644
+169
+00:10:30,900 --> 00:10:34,698
 Age ten, alone: outer false, inner false.
 Sorry, not today.
 
-169
-00:10:31,794 --> 00:10:33,586
+170
+00:10:35,848 --> 00:10:37,640
 Three viewers, three different paths.
 
-170
-00:10:34,036 --> 00:10:38,821
+171
+00:10:38,090 --> 00:10:42,875
 Tip: always use braces with nested ifs.
 Without them, an else belongs to the
 
-171
-00:10:38,821 --> 00:10:41,780
+172
+00:10:42,875 --> 00:10:45,834
 nearest if, which may not be the one you
 meant.
 
-172
-00:10:42,930 --> 00:10:46,002
+173
+00:10:46,984 --> 00:10:50,056
 Your turn. Age fifteen and withParent
 true. What prints?
 
-173
-00:10:46,452 --> 00:10:47,646
+174
+00:10:50,506 --> 00:10:51,700
 Pause the video now.
 
-174
-00:10:48,096 --> 00:10:52,086
+175
+00:10:52,150 --> 00:10:56,140
 Enjoy the movie. The outer condition is
 true, so the inner if is skipped.
 
-175
-00:10:52,536 --> 00:10:54,562
+176
+00:10:56,590 --> 00:10:58,616
 Next, compound Boolean expressions.
 
-176
-00:10:55,713 --> 00:11:00,108
+177
+00:10:59,766 --> 00:11:04,161
 A movie ticket is cheaper if you're under
 twelve, or if you're sixty five and over.
 
-177
-00:11:00,558 --> 00:11:05,806
+178
+00:11:04,611 --> 00:11:09,859
 That's two conditions in one decision.
 Java joins them with logical operators.
 
-178
-00:11:06,956 --> 00:11:09,217
+179
+00:11:11,009 --> 00:11:13,270
 Java has three logical operators.
 
-179
-00:11:09,667 --> 00:11:13,358
+180
+00:11:13,720 --> 00:11:17,411
 And is two ampersands. It's true only when
 both sides are true.
 
-180
-00:11:13,808 --> 00:11:17,733
+181
+00:11:17,861 --> 00:11:21,786
 Or is two vertical bars. It's true when at
 least one side is true.
 
-181
-00:11:18,183 --> 00:11:22,428
+182
+00:11:22,236 --> 00:11:26,481
 Not is an exclamation mark. It flips true
 to false, and false to true.
 
-182
-00:11:23,578 --> 00:11:25,434
+183
+00:11:27,631 --> 00:11:29,487
 A truth table shows every case.
 
-183
-00:11:25,884 --> 00:11:30,940
+184
+00:11:29,937 --> 00:11:34,993
 For and, only true and true gives true.
 For or, only false or false gives false.
 
-184
-00:11:32,090 --> 00:11:37,788
+185
+00:11:36,143 --> 00:11:41,841
 Let's check a range. To test whether x is
 between one and ten, write x greater than
 
-185
-00:11:37,788 --> 00:11:41,221
+186
+00:11:41,841 --> 00:11:45,274
 or equal to one, and, x less than or equal
 to ten.
 
-186
-00:11:41,671 --> 00:11:47,310
+187
+00:11:45,724 --> 00:11:51,363
 You can't write one less than or equal to
 x less than or equal to ten in Java. Each
 
-187
-00:11:47,310 --> 00:11:49,756
+188
+00:11:51,363 --> 00:11:53,809
 comparison needs its own expression.
 
-188
-00:11:50,906 --> 00:11:53,253
+189
+00:11:54,959 --> 00:11:57,306
 Java uses short circuit evaluation.
 
-189
-00:11:53,703 --> 00:11:58,527
+190
+00:11:57,756 --> 00:12:02,580
 With and, if the left side is false, the
 whole thing must be false, so Java skips
 
-190
-00:11:58,527 --> 00:11:59,420
+191
+00:12:02,580 --> 00:12:03,473
 the right side.
 
-191
-00:11:59,870 --> 00:12:03,412
+192
+00:12:03,923 --> 00:12:07,465
 With or, if the left side is true, Java
 skips the right side.
 
-192
-00:12:03,862 --> 00:12:09,155
+193
+00:12:07,915 --> 00:12:13,208
 That's useful. In count not equals zero
 and total divided by count greater than
 
-193
-00:12:09,155 --> 00:12:12,438
+194
+00:12:13,208 --> 00:12:16,491
 five, the division never runs when count
 is zero.
 
-194
-00:12:13,588 --> 00:12:17,641
+195
+00:12:17,641 --> 00:12:21,694
 When an expression mixes operators, not
 goes first, then and, then or.
 
-195
-00:12:18,091 --> 00:12:21,227
+196
+00:12:22,144 --> 00:12:25,280
 When in doubt, add parentheses. They make
 your meaning clear.
 
-196
-00:12:22,377 --> 00:12:25,940
+197
+00:12:26,430 --> 00:12:29,993
 Your turn. a is true and b is false. What
 is not a, or b?
 
-197
-00:12:26,390 --> 00:12:27,584
+198
+00:12:30,443 --> 00:12:31,637
 Pause the video now.
 
-198
-00:12:28,034 --> 00:12:30,424
+199
+00:12:32,087 --> 00:12:34,477
 Not a is false. False or false is false.
 
-199
-00:12:30,874 --> 00:12:33,860
+200
+00:12:34,927 --> 00:12:37,913
 Next, let's work through a full example,
 step by step.
 
-200
-00:12:35,010 --> 00:12:40,304
+201
+00:12:39,063 --> 00:12:44,357
 Let's write the real leap year rule as one
 compound Boolean expression, and test it
 
-201
-00:12:40,304 --> 00:12:41,325
+202
+00:12:44,357 --> 00:12:45,378
 on tricky years.
 
-202
-00:12:42,475 --> 00:12:48,014
+203
+00:12:46,528 --> 00:12:52,067
 The problem: a year is a leap year if it's
 divisible by four but not by one hundred,
 
-203
-00:12:48,014 --> 00:12:50,453
+204
+00:12:52,067 --> 00:12:54,506
 or if it's divisible by four hundred.
 
-204
-00:12:50,903 --> 00:12:55,575
+205
+00:12:54,956 --> 00:12:59,628
 Test twenty twenty four, nineteen hundred,
 two thousand and twenty twenty three.
 
-205
-00:12:56,725 --> 00:13:02,371
+206
+00:13:00,778 --> 00:13:06,424
 Divisible means the remainder is zero. Use
 and inside the parentheses, and or for the
 
-206
-00:13:02,371 --> 00:13:03,168
+207
+00:13:06,424 --> 00:13:07,221
 second rule.
 
-207
-00:13:04,318 --> 00:13:09,694
+208
+00:13:08,371 --> 00:13:13,747
 Twenty twenty four: divisible by four, not
 by one hundred. The left side is true, so
 
-208
-00:13:09,694 --> 00:13:13,086
+209
+00:13:13,747 --> 00:13:17,139
 leap is true. Java doesn't even check the
 right side.
 
-209
-00:13:13,536 --> 00:13:19,047
+210
+00:13:17,589 --> 00:13:23,100
 Nineteen hundred: divisible by four, but
 also by one hundred, so the left side is
 
-210
-00:13:19,047 --> 00:13:22,517
+211
+00:13:23,100 --> 00:13:26,570
 false. Not by four hundred either. Not a
 leap year.
 
-211
-00:13:22,967 --> 00:13:28,290
+212
+00:13:27,020 --> 00:13:32,343
 Two thousand: the left side is false, but
 it's divisible by four hundred. Leap year.
 
-212
-00:13:28,290 --> 00:13:31,458
+213
+00:13:32,343 --> 00:13:35,511
 Twenty twenty three: not divisible by
 four. False.
 
-213
-00:13:32,608 --> 00:13:37,462
+214
+00:13:36,661 --> 00:13:41,515
 Twenty twenty four and two thousand are
 leap years. Nineteen hundred and twenty
 
-214
-00:13:37,462 --> 00:13:38,752
+215
+00:13:41,515 --> 00:13:42,805
 twenty three are not.
 
-215
-00:13:39,202 --> 00:13:44,132
+216
+00:13:43,255 --> 00:13:48,185
 Short circuit: with and, if the left is
 false, Java skips the right. With or, if
 
-216
-00:13:44,132 --> 00:13:46,413
+217
+00:13:48,185 --> 00:13:50,466
 the left is true, it skips the right.
 
-217
-00:13:47,563 --> 00:13:49,973
+218
+00:13:51,616 --> 00:13:54,026
 Your turn. Is twenty one hundred a leap
 year?
 
-218
-00:13:50,423 --> 00:13:51,618
+219
+00:13:54,476 --> 00:13:55,671
 Pause the video now.
 
-219
-00:13:52,068 --> 00:13:55,652
+220
+00:13:56,121 --> 00:13:59,705
 No. It's divisible by one hundred, and not
 by four hundred.
 
-220
-00:13:56,102 --> 00:13:58,982
+221
+00:14:00,155 --> 00:14:03,035
 Next, equivalent expressions and De
 Morgan's laws.
 
-221
-00:14:00,132 --> 00:14:04,834
+222
+00:14:04,185 --> 00:14:08,887
 Two Boolean expressions are equivalent if
 they give the same result in every
 
-222
-00:14:04,834 --> 00:14:05,700
+223
+00:14:08,887 --> 00:14:09,753
 possible case.
 
-223
-00:14:06,150 --> 00:14:10,182
+224
+00:14:10,203 --> 00:14:14,235
 The AP exam loves asking whether two
 conditions are equivalent.
 
-224
-00:14:11,332 --> 00:14:16,304
+225
+00:14:15,385 --> 00:14:20,357
 One way to check is a truth table. List
 every combination of inputs, and compare
 
-225
-00:14:16,304 --> 00:14:17,049
+226
+00:14:20,357 --> 00:14:21,102
 the results.
 
-226
-00:14:17,499 --> 00:14:20,742
+227
+00:14:21,552 --> 00:14:24,795
 If any row is different, the expressions
 are not equivalent.
 
-227
-00:14:21,892 --> 00:14:25,369
+228
+00:14:25,945 --> 00:14:29,422
 De Morgan's laws give a shortcut for
 negating and, and or.
 
-228
-00:14:25,819 --> 00:14:28,657
+229
+00:14:29,872 --> 00:14:32,710
 Not, a and b, is the same as not a, or not
 b.
 
-229
-00:14:29,107 --> 00:14:32,008
+230
+00:14:33,160 --> 00:14:36,061
 Not, a or b, is the same as not a, and not
 b.
 
-230
-00:14:32,458 --> 00:14:35,765
+231
+00:14:36,511 --> 00:14:39,818
 Push the not inside, and flip and to or,
 or or to and.
 
-231
-00:14:36,915 --> 00:14:41,395
+232
+00:14:40,968 --> 00:14:45,448
 Here's a real example. Not, x greater than
 zero and x less than ten.
 
-232
-00:14:41,845 --> 00:14:46,154
+233
+00:14:45,898 --> 00:14:50,207
 Apply De Morgan: not x greater than zero,
 or not x less than ten.
 
-233
-00:14:46,604 --> 00:14:52,467
+234
+00:14:50,657 --> 00:14:56,520
 Then flip each comparison: x less than or
 equal to zero, or x greater than or equal
 
-234
-00:14:52,467 --> 00:14:52,961
+235
+00:14:56,520 --> 00:14:57,014
 to ten.
 
-235
-00:14:54,111 --> 00:14:59,658
+236
+00:14:58,164 --> 00:15:03,711
 Notice how comparisons flip. Not less than
 becomes greater than or equal to. Not
 
-236
-00:14:59,658 --> 00:15:01,599
+237
+00:15:03,711 --> 00:15:05,652
 equal to becomes not equals.
 
-237
-00:15:02,049 --> 00:15:04,887
+238
+00:15:06,102 --> 00:15:08,940
 A common mistake is to forget the or equal
 part.
 
-238
-00:15:06,037 --> 00:15:09,322
+239
+00:15:10,090 --> 00:15:13,375
 Equivalent expressions are also a tool for
 cleaner code.
 
-239
-00:15:09,772 --> 00:15:14,039
+240
+00:15:13,825 --> 00:15:18,092
 You can rewrite a confusing negation into
 a version that reads naturally.
 
-240
-00:15:15,189 --> 00:15:21,050
+241
+00:15:19,242 --> 00:15:25,103
 Your turn. Which is equivalent to not, a
 or b? Option one: not a or not b. Option
 
-241
-00:15:21,050 --> 00:15:22,570
+242
+00:15:25,103 --> 00:15:26,623
 two: not a and not b.
 
-242
-00:15:23,020 --> 00:15:24,215
+243
+00:15:27,073 --> 00:15:28,268
 Pause the video now.
 
-243
-00:15:24,665 --> 00:15:27,929
+244
+00:15:28,718 --> 00:15:31,982
 Option two. Not, a or b, equals not a and
 not b.
 
-244
-00:15:28,379 --> 00:15:31,365
+245
+00:15:32,432 --> 00:15:35,418
 Next, let's work through a full example,
 step by step.
 
-245
-00:15:32,515 --> 00:15:37,571
+246
+00:15:36,569 --> 00:15:41,625
 Let's simplify a negated condition with De
 Morgan's laws, then prove it with a table.
 
-246
-00:15:38,721 --> 00:15:43,700
+247
+00:15:42,775 --> 00:15:47,754
 The problem: simplify not, open
 parenthesis, age at least thirteen and age
 
-247
-00:15:43,700 --> 00:15:44,844
+248
+00:15:47,754 --> 00:15:48,898
 at most nineteen.
 
-248
-00:15:45,294 --> 00:15:50,347
+249
+00:15:49,348 --> 00:15:54,401
 Then check that both versions agree for
 ages ten, thirteen, sixteen and twenty
 
-249
-00:15:50,347 --> 00:15:50,606
+250
+00:15:54,401 --> 00:15:54,660
 two.
 
-250
-00:15:51,756 --> 00:15:54,913
+251
+00:15:55,810 --> 00:15:58,967
 De Morgan: not, a and b, becomes not a, or
 not b.
 
-251
-00:15:55,363 --> 00:16:00,814
+252
+00:15:59,417 --> 00:16:04,868
 Not, age at least thirteen, is age less
 than thirteen. Not, age at most nineteen,
 
-252
-00:16:00,814 --> 00:16:02,766
+253
+00:16:04,868 --> 00:16:06,820
 is age greater than nineteen.
 
-253
-00:16:03,916 --> 00:16:09,242
+254
+00:16:07,970 --> 00:16:13,296
 Age ten: inside the parentheses is false,
 so the original is true. Ten is less than
 
-254
-00:16:09,242 --> 00:16:11,617
+255
+00:16:13,296 --> 00:16:15,671
 thirteen, so the new one is true too.
 
-255
-00:16:12,067 --> 00:16:16,035
+256
+00:16:16,121 --> 00:16:20,089
 Thirteen and sixteen: inside is true, so
 both versions are false.
 
-256
-00:16:16,485 --> 00:16:21,826
+257
+00:16:20,539 --> 00:16:25,880
 Twenty two: inside is false, so true. And
 twenty two is greater than nineteen: true.
 
-257
-00:16:21,826 --> 00:16:22,970
+258
+00:16:25,880 --> 00:16:27,024
 Every row matches.
 
-258
-00:16:24,120 --> 00:16:26,574
+259
+00:16:28,174 --> 00:16:30,628
 The two expressions are equivalent: not a
 teen.
 
-259
-00:16:27,024 --> 00:16:32,098
+260
+00:16:31,078 --> 00:16:36,152
 Common mistake: flipping greater than or
 equal to greater than. The opposite of at
 
-260
-00:16:32,098 --> 00:16:35,749
+261
+00:16:36,152 --> 00:16:39,803
 least thirteen is less than thirteen, not
 at most thirteen.
 
-261
-00:16:36,899 --> 00:16:42,808
+262
+00:16:40,953 --> 00:16:46,862
 Your turn. Simplify not, open parenthesis,
 x equals zero, or y greater than five.
 
-262
-00:16:43,258 --> 00:16:44,453
+263
+00:16:47,312 --> 00:16:48,507
 Pause the video now.
 
-263
-00:16:44,903 --> 00:16:47,740
+264
+00:16:48,957 --> 00:16:51,794
 x not equal to zero, and y at most five.
 
-264
-00:16:48,190 --> 00:16:51,348
+265
+00:16:52,244 --> 00:16:55,402
 Next, let's put Part 1 together in a
 complete program.
 
-265
-00:16:52,498 --> 00:16:56,821
+266
+00:16:56,551 --> 00:17:00,874
 You've learned Boolean expressions, if
 statements, nested ifs, compound
 
-266
-00:16:56,821 --> 00:16:58,770
+267
+00:17:00,874 --> 00:17:02,823
 conditions and De Morgan's laws.
 
-267
-00:16:59,220 --> 00:17:04,425
+268
+00:17:03,273 --> 00:17:08,478
 Now let's build a complete Java program
 that compiles and runs, using all of them.
 
-268
-00:17:05,575 --> 00:17:08,114
+269
+00:17:09,628 --> 00:17:12,167
 Here's the plan: a movie theater ticket
 pricer.
 
-269
-00:17:08,564 --> 00:17:13,029
+270
+00:17:12,617 --> 00:17:17,082
 It reads the viewer's age, the day, and
 whether they're a student, then prints the
 
-270
-00:17:13,029 --> 00:17:14,772
+271
+00:17:17,082 --> 00:17:18,825
 ticket price and a club message.
 
-271
-00:17:15,922 --> 00:17:21,262
+272
+00:17:19,975 --> 00:17:25,315
 Part one: read three values. nextInt for
 the age, next for the day as a word, and
 
-272
-00:17:21,262 --> 00:17:23,239
+273
+00:17:25,315 --> 00:17:27,292
 nextBoolean for true or false.
 
-273
-00:17:24,389 --> 00:17:29,762
+274
+00:17:28,442 --> 00:17:33,815
 Part two: the base price. Under five is
 free. Children or seniors pay eight, using
 
-274
-00:17:29,762 --> 00:17:31,728
+275
+00:17:33,815 --> 00:17:35,781
 or. Everyone else pays twelve.
 
-275
-00:17:32,178 --> 00:17:34,119
+276
+00:17:36,231 --> 00:17:38,172
 Only one branch of the chain runs.
 
-276
-00:17:35,269 --> 00:17:40,741
+277
+00:17:39,322 --> 00:17:44,794
 Part three: weekend is a Boolean variable,
 built with or. Students get two dollars
 
-277
-00:17:40,741 --> 00:17:44,144
+278
+00:17:44,794 --> 00:17:48,197
 off, but only on weekdays: student and not
 weekend.
 
-278
-00:17:44,594 --> 00:17:46,429
+279
+00:17:48,647 --> 00:17:50,482
 Then a nested if picks the message.
 
-279
-00:17:47,579 --> 00:17:52,927
+280
+00:17:51,632 --> 00:17:56,980
 Part four: the teen club. Instead of not,
 teen, we use De Morgan's simpler form: age
 
-280
-00:17:52,927 --> 00:17:55,792
+281
+00:17:56,980 --> 00:17:59,845
 less than thirteen, or greater than
 nineteen.
 
-281
-00:17:56,942 --> 00:18:02,272
+282
+00:18:00,995 --> 00:18:06,325
 Let's compile and run it. A sixteen year
 old student on Tuesday pays twelve minus
 
-282
-00:18:02,272 --> 00:18:05,497
+283
+00:18:06,325 --> 00:18:09,550
 two: ten dollars, and gets the teen club
 message.
 
-283
-00:18:05,947 --> 00:18:10,858
+284
+00:18:10,000 --> 00:18:14,911
 A seventy year old on Saturday pays the
 senior price, eight dollars, and isn't in
 
-284
-00:18:10,858 --> 00:18:11,707
+285
+00:18:14,911 --> 00:18:15,760
 the teen club.
 
-285
-00:18:12,857 --> 00:18:17,507
+286
+00:18:16,910 --> 00:18:21,560
 Your turn. A sixteen year old student on
 Saturday. What are the two output lines?
 
-286
-00:18:17,957 --> 00:18:19,152
+287
+00:18:22,010 --> 00:18:23,205
 Pause the video now.
 
-287
-00:18:19,602 --> 00:18:24,497
+288
+00:18:23,655 --> 00:18:28,550
 Weekend ticket, twelve dollars. The
 student discount is weekdays only. Then,
 
-288
-00:18:24,497 --> 00:18:26,429
+289
+00:18:28,550 --> 00:18:30,482
 ask about the teen movie club.
 
-289
-00:18:26,879 --> 00:18:31,295
+290
+00:18:30,932 --> 00:18:35,348
 That's Part 1. Next, Part 2: while loops,
 for loops, and loop algorithms.
 
-290
-00:18:32,445 --> 00:18:36,874
+291
+00:18:36,498 --> 00:18:40,927
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
-291
-00:18:36,874 --> 00:18:37,266
+292
+00:18:40,927 --> 00:18:41,319
 lesson.
 
-292
-00:18:37,716 --> 00:18:38,548
+293
+00:18:41,769 --> 00:18:42,601
 See you there.
 
