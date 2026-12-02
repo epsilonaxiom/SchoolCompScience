@@ -1,1023 +1,1023 @@
 1
-00:00:00,000 --> 00:00:04,475
-Welcome to School Computer Science,
-Explained. This is AP Computer Science A,
+00:00:00,000 --> 00:00:05,317
+A theater has empty seats and a waitlist.
+By the end of this video, you'll write the
 
 2
-00:00:04,475 --> 00:00:09,008
-Unit 4, part two. We'll use ArrayLists
-that grow and shrink, and 2D arrays for
+00:00:05,317 --> 00:00:09,685
+Java program that fills the seats, using
+an ArrayList and a 2D array.
 
 3
-00:00:09,008 --> 00:00:13,831
-data in a grid. After every lesson, we'll
-work through a full example step by step,
+00:00:10,835 --> 00:00:16,012
+This is School Computer Science,
+Explained. AP Computer Science A, Unit 4,
 
 4
-00:00:13,831 --> 00:00:16,853
-and we'll finish by putting the whole unit
-together.
+00:00:16,012 --> 00:00:21,609
+Data Collections, Part 2. Every lesson
+comes with a worked example. Let's start.
 
 5
-00:00:18,027 --> 00:00:21,803
+00:00:22,784 --> 00:00:26,560
 An ArrayList can only hold objects, not
 primitives like int.
 
 6
-00:00:22,253 --> 00:00:24,109
+00:00:27,010 --> 00:00:28,866
 So how do we store numbers in one?
 
 7
-00:00:25,259 --> 00:00:29,479
+00:00:30,016 --> 00:00:34,236
 Java has a wrapper class for each
 primitive. Integer wraps an int, and
 
 8
-00:00:29,479 --> 00:00:30,806
+00:00:34,236 --> 00:00:35,563
 Double wraps a double.
 
 9
-00:00:31,956 --> 00:00:37,457
+00:00:36,713 --> 00:00:42,214
 Autoboxing converts a primitive into its
 wrapper automatically. Writing Integer n
 
 10
-00:00:37,457 --> 00:00:41,193
+00:00:42,214 --> 00:00:45,950
 equals five works, because Java wraps the
 five for you.
 
 11
-00:00:42,343 --> 00:00:47,644
+00:00:47,100 --> 00:00:52,401
 Unboxing goes the other way. When you use
 an Integer in math, Java takes the int
 
 12
-00:00:47,644 --> 00:00:49,234
+00:00:52,401 --> 00:00:53,991
 value out automatically.
 
 13
-00:00:50,384 --> 00:00:57,075
+00:00:55,141 --> 00:01:01,832
 Integer dot MAX VALUE and Integer dot MIN
 VALUE hold the largest and smallest int.
 
 14
-00:00:57,075 --> 00:01:00,176
+00:01:01,832 --> 00:01:04,933
 Go past them, and the value overflows.
 
 15
-00:01:01,326 --> 00:01:05,969
+00:01:06,083 --> 00:01:10,726
 Your turn. Which type goes inside the
 angle brackets for an ArrayList of whole
 
 16
-00:01:05,969 --> 00:01:06,446
+00:01:10,726 --> 00:01:11,203
 numbers?
 
 17
-00:01:06,896 --> 00:01:08,090
+00:01:11,653 --> 00:01:12,847
 Pause the video now.
 
 18
-00:01:08,540 --> 00:01:11,932
+00:01:13,297 --> 00:01:16,689
 Integer, the wrapper class. ArrayList of
 int won't compile.
 
 19
-00:01:12,382 --> 00:01:15,369
+00:01:17,139 --> 00:01:20,126
 Next, let's work through a full example,
 step by step.
 
 20
-00:01:16,519 --> 00:01:21,761
+00:01:21,276 --> 00:01:26,518
 Let's watch Java box and unbox numbers
 automatically, and catch the one case that
 
 21
-00:01:21,761 --> 00:01:22,279
+00:01:26,518 --> 00:01:27,036
 crashes.
 
 22
-00:01:23,429 --> 00:01:28,907
+00:01:28,186 --> 00:01:33,664
 The problem: for each line, say whether
 Java boxes, unboxes, or crashes, and what
 
 23
-00:01:28,907 --> 00:01:29,786
+00:01:33,664 --> 00:01:34,543
 the value is.
 
 24
-00:01:30,936 --> 00:01:36,248
+00:01:35,693 --> 00:01:41,005
 Boxing wraps an int into an Integer
 object. Unboxing takes the int back out.
 
 25
-00:01:36,698 --> 00:01:41,840
+00:01:41,455 --> 00:01:46,597
 An Integer variable can also be null.
 Unboxing null has no int to take out.
 
 26
-00:01:42,990 --> 00:01:47,832
+00:01:47,747 --> 00:01:52,589
 add of five: five is an int, but the list
 holds Integers. Java boxes it.
 
 27
-00:01:48,282 --> 00:01:53,082
+00:01:53,039 --> 00:01:57,839
 get of zero returns an Integer. Adding one
 unboxes it, so y is six.
 
 28
-00:01:53,532 --> 00:01:59,138
+00:01:58,289 --> 00:02:03,895
 Integer dot MAX VALUE is boxed into big:
 two billion one hundred forty seven
 
 29
-00:01:59,138 --> 00:02:00,466
+00:02:03,895 --> 00:02:05,223
 million and so on.
 
 30
-00:02:00,916 --> 00:02:06,121
+00:02:05,673 --> 00:02:10,878
 int q equals z: z is null, so unboxing
 throws a NullPointerException.
 
 31
-00:02:07,271 --> 00:02:09,596
+00:02:12,028 --> 00:02:14,353
 Three lines work, and the last one
 crashes.
 
 32
-00:02:10,046 --> 00:02:15,092
+00:02:14,803 --> 00:02:19,849
 You need wrappers because ArrayList can
 only hold objects. ArrayList of int
 
 33
-00:02:15,092 --> 00:02:17,918
+00:02:19,849 --> 00:02:22,675
 doesn't compile. Use ArrayList of Integer.
 
 34
-00:02:19,068 --> 00:02:22,866
+00:02:23,825 --> 00:02:27,623
 Your turn. Does ArrayList of double, in
 angle brackets, compile?
 
 35
-00:02:23,316 --> 00:02:24,510
+00:02:28,073 --> 00:02:29,267
 Pause the video now.
 
 36
-00:02:24,960 --> 00:02:27,840
+00:02:29,717 --> 00:02:32,597
 No. Use the wrapper class, Double, with a
 capital D.
 
 37
-00:02:28,290 --> 00:02:29,720
+00:02:33,047 --> 00:02:34,477
 Next, ArrayList methods.
 
 38
-00:02:30,869 --> 00:02:33,941
+00:02:35,627 --> 00:02:38,699
 An ArrayList is like an array that can
 grow and shrink.
 
 39
-00:02:35,091 --> 00:02:40,429
+00:02:39,849 --> 00:02:45,187
 Create one with new ArrayList, and the
 element type in angle brackets. It starts
 
 40
-00:02:40,429 --> 00:02:41,896
+00:02:45,187 --> 00:02:46,654
 empty, with size zero.
 
 41
-00:02:43,046 --> 00:02:48,408
+00:02:47,804 --> 00:02:53,166
 add with one argument puts a value at the
 end. add with an index and a value inserts
 
 42
-00:02:48,408 --> 00:02:51,089
+00:02:53,166 --> 00:02:55,847
 it there, and shifts later elements right.
 
 43
-00:02:52,239 --> 00:02:57,487
+00:02:56,997 --> 00:03:02,245
 get returns the element at an index. set
 replaces it, and returns the old value.
 
 44
-00:02:58,637 --> 00:03:04,181
+00:03:03,395 --> 00:03:08,939
 remove at an index takes that element out,
 shifts later elements left, and returns
 
 45
-00:03:04,181 --> 00:03:08,237
+00:03:08,939 --> 00:03:12,995
 the removed value. size returns how many
 elements there are.
 
 46
-00:03:09,387 --> 00:03:15,044
+00:03:14,145 --> 00:03:19,802
 Your turn. A list holds A, B, C. After add
 at index one of X, then remove at index
 
 47
-00:03:15,044 --> 00:03:16,768
+00:03:19,802 --> 00:03:21,526
 zero, what's in the list?
 
 48
-00:03:17,218 --> 00:03:18,413
+00:03:21,976 --> 00:03:23,171
 Pause the video now.
 
 49
-00:03:18,863 --> 00:03:25,178
+00:03:23,621 --> 00:03:29,936
 Adding X at index one gives A, X, B, C.
 Removing index zero leaves X, B, C.
 
 50
-00:03:25,628 --> 00:03:28,614
+00:03:30,386 --> 00:03:33,372
 Next, let's work through a full example,
 step by step.
 
 51
-00:03:29,765 --> 00:03:34,589
+00:03:34,522 --> 00:03:39,346
 Let's trace a list through add, insert,
 set and remove, including what each one
 
 52
-00:03:34,589 --> 00:03:35,077
+00:03:39,346 --> 00:03:39,834
 returns.
 
 53
-00:03:36,227 --> 00:03:40,110
+00:03:40,984 --> 00:03:44,867
 The problem: show the list, and any
 returned value, after each line.
 
 54
-00:03:41,260 --> 00:03:46,626
+00:03:46,017 --> 00:03:51,383
 add at an index inserts and shifts the
 rest right. set replaces, and returns the
 
 55
-00:03:46,626 --> 00:03:47,297
+00:03:51,383 --> 00:03:52,054
 old value.
 
 56
-00:03:47,747 --> 00:03:52,806
+00:03:52,504 --> 00:03:57,563
 remove at an index takes the element out,
 shifts the rest left, and returns what it
 
 57
-00:03:52,806 --> 00:03:53,294
+00:03:57,563 --> 00:03:58,051
 removed.
 
 58
-00:03:54,444 --> 00:03:58,966
+00:03:59,201 --> 00:04:03,723
 red, then blue at the end. Insert green at
 index one: red, green, blue.
 
 59
-00:03:59,416 --> 00:04:02,000
+00:04:04,173 --> 00:04:07,757
 set index zero to pink. It returns the old
 value, red.
 
 60
-00:04:03,450 --> 00:04:08,550
+00:04:08,207 --> 00:04:13,307
 remove index one takes out green and
 returns it. The list is pink, blue. Size
 
 61
-00:04:08,550 --> 00:04:10,405
+00:04:13,307 --> 00:04:15,162
 two, and get of one is blue.
 
 62
-00:04:11,555 --> 00:04:13,198
+00:04:16,312 --> 00:04:17,955
 The program prints two, blue.
 
 63
-00:04:13,648 --> 00:04:19,105
+00:04:18,405 --> 00:04:23,862
 Watch the indexes shift. After an insert
 or a remove, every element after it has a
 
 64
-00:04:19,105 --> 00:04:19,770
+00:04:23,862 --> 00:04:24,527
 new index.
 
 65
-00:04:20,920 --> 00:04:26,727
+00:04:25,677 --> 00:04:31,484
 Your turn. A list holds five, seven, nine.
 After list dot remove of zero, what does
 
 66
-00:04:26,727 --> 00:04:28,686
+00:04:31,484 --> 00:04:33,443
 list dot get of zero return?
 
 67
-00:04:29,136 --> 00:04:30,330
+00:04:33,893 --> 00:04:35,087
 Pause the video now.
 
 68
-00:04:30,780 --> 00:04:34,748
+00:04:35,537 --> 00:04:39,505
 Seven. Removing index zero shifts seven
 down to index zero.
 
 69
-00:04:35,198 --> 00:04:36,798
+00:04:39,955 --> 00:04:41,555
 Next, ArrayList traversals.
 
 70
-00:04:37,948 --> 00:04:41,980
+00:04:42,705 --> 00:04:46,737
 You can traverse an ArrayList just like an
 array, with a few changes.
 
 71
-00:04:43,130 --> 00:04:47,162
+00:04:47,887 --> 00:04:51,919
 Use size instead of length, and get of i
 instead of square brackets.
 
 72
-00:04:48,312 --> 00:04:52,109
+00:04:53,069 --> 00:04:56,866
 The enhanced for loop works too, and gives
 you each element in order.
 
 73
-00:04:53,259 --> 00:04:58,493
+00:04:58,016 --> 00:05:03,250
 But don't add or remove elements inside an
 enhanced for loop. Java throws a
 
 74
-00:04:58,493 --> 00:05:00,726
+00:05:03,250 --> 00:05:05,483
 ConcurrentModificationException.
 
 75
-00:05:01,876 --> 00:05:07,152
+00:05:06,633 --> 00:05:11,909
 Removing in an indexed loop is tricky.
 After a removal, the next element shifts
 
 76
-00:05:07,152 --> 00:05:12,628
+00:05:11,909 --> 00:05:17,385
 into the same index. So only add one to i
 when you don't remove, or loop backward.
 
 77
-00:05:13,778 --> 00:05:18,322
+00:05:18,535 --> 00:05:23,079
 Your turn. Why can this loop skip
 elements? It removes even numbers and
 
 78
-00:05:18,322 --> 00:05:19,858
+00:05:23,079 --> 00:05:24,615
 always does i plus plus.
 
 79
-00:05:20,308 --> 00:05:21,503
+00:05:25,065 --> 00:05:26,260
 Pause the video now.
 
 80
-00:05:21,953 --> 00:05:27,281
+00:05:26,710 --> 00:05:32,038
 After a removal, the next element slides
 into index i, and i plus plus skips over
 
 81
-00:05:27,281 --> 00:05:27,478
+00:05:32,038 --> 00:05:33,038
 it.
 
 82
-00:05:27,928 --> 00:05:30,915
+00:05:32,685 --> 00:05:35,672
 Next, let's work through a full example,
 step by step.
 
 83
-00:05:32,065 --> 00:05:36,652
+00:05:36,822 --> 00:05:41,409
 Let's remove short words from a list, find
 the bug in the obvious loop, and fix it.
 
 84
-00:05:37,802 --> 00:05:42,775
+00:05:42,559 --> 00:05:47,532
 The problem: remove every word with fewer
 than three letters from hi, a, an, sun,
 
 85
-00:05:42,775 --> 00:05:44,863
+00:05:47,532 --> 00:05:49,620
 of. The answer should be just sun.
 
 86
-00:05:46,013 --> 00:05:51,379
+00:05:50,770 --> 00:05:56,136
 The obvious loop goes forward and removes
 as it goes. But after a removal, the next
 
 87
-00:05:51,379 --> 00:05:54,482
+00:05:56,136 --> 00:05:59,239
 word shifts into the same index, and i
 skips it.
 
 88
-00:05:54,932 --> 00:05:58,239
+00:05:59,689 --> 00:06:02,996
 The fix: loop backward, from the last
 index down to zero.
 
 89
-00:05:59,389 --> 00:06:05,236
+00:06:04,146 --> 00:06:09,993
 Forward. i zero: hi is short, remove it.
 Now a is at index zero, but i moves to one
 
 90
-00:06:05,236 --> 00:06:06,152
+00:06:09,993 --> 00:06:10,909
 and skips it.
 
 91
-00:06:06,602 --> 00:06:12,526
+00:06:11,359 --> 00:06:17,283
 i one: an, remove. Now sun is at one, but
 i moves to two. i two: of, remove. Result:
 
 92
-00:06:12,526 --> 00:06:13,514
+00:06:17,283 --> 00:06:18,271
 a, sun. Wrong!
 
 93
-00:06:13,964 --> 00:06:18,337
+00:06:18,721 --> 00:06:23,094
 Backward: of, removed. sun, kept. an, a,
 hi, all removed. Result: sun.
 
 94
-00:06:19,487 --> 00:06:23,782
+00:06:24,244 --> 00:06:28,539
 Going backward works, because removing
 shifts only the elements you've already
 
 95
-00:06:23,782 --> 00:06:24,223
+00:06:28,539 --> 00:06:28,980
 checked.
 
 96
-00:06:24,673 --> 00:06:29,170
+00:06:29,430 --> 00:06:33,927
 And never add or remove inside an enhanced
 for loop. That throws a
 
 97
-00:06:29,170 --> 00:06:31,350
+00:06:33,927 --> 00:06:36,107
 ConcurrentModificationException.
 
 98
-00:06:32,500 --> 00:06:36,127
+00:06:37,257 --> 00:06:40,884
 Your turn. Another fix keeps the forward
 loop. What could you change?
 
 99
-00:06:36,577 --> 00:06:37,772
+00:06:41,334 --> 00:06:42,529
 Pause the video now.
 
 100
-00:06:38,222 --> 00:06:43,233
+00:06:42,979 --> 00:06:47,990
 Only add one to i when you don't remove.
 After a removal, check the same index
 
 101
-00:06:43,233 --> 00:06:43,619
+00:06:47,990 --> 00:06:48,376
 again.
 
 102
-00:06:44,069 --> 00:06:45,712
+00:06:48,826 --> 00:06:50,469
 Next, ArrayList algorithms.
 
 103
-00:06:46,861 --> 00:06:51,630
+00:06:51,619 --> 00:06:56,388
 The same standard algorithms work on
 ArrayLists, plus a few that use adding and
 
 104
-00:06:51,630 --> 00:06:52,173
+00:06:56,388 --> 00:06:56,931
 removing.
 
 105
-00:06:53,323 --> 00:06:58,515
+00:06:58,081 --> 00:07:03,273
 Sum, average, minimum, maximum, and
 counting all work the same way. Just use
 
 106
-00:06:58,515 --> 00:06:59,403
+00:07:03,273 --> 00:07:04,161
 get and size.
 
 107
-00:07:00,553 --> 00:07:05,279
+00:07:05,311 --> 00:07:10,037
 Filtering builds a new list. Loop through
 the original, and add only the elements
 
 108
-00:07:05,279 --> 00:07:06,270
+00:07:10,037 --> 00:07:11,028
 that pass a test.
 
 109
-00:07:07,420 --> 00:07:12,443
+00:07:12,178 --> 00:07:17,201
 Removing all matching elements works best
 with a backward loop, from the last index
 
 110
-00:07:12,443 --> 00:07:16,679
+00:07:17,201 --> 00:07:21,437
 down to zero. Shifting never affects
 elements you haven't checked yet.
 
 111
-00:07:17,829 --> 00:07:22,837
+00:07:22,587 --> 00:07:27,595
 Inserting in order: find the first element
 larger than the new value, and add the new
 
 112
-00:07:22,837 --> 00:07:24,016
+00:07:27,595 --> 00:07:28,774
 value at that index.
 
 113
-00:07:25,166 --> 00:07:30,435
+00:07:29,924 --> 00:07:35,193
 Your turn. A loop goes from size minus one
 down to zero, and removes every word
 
 114
-00:07:30,435 --> 00:07:34,638
+00:07:35,193 --> 00:07:39,396
 shorter than three letters. List: to, cat,
 a, dog. What's left?
 
 115
-00:07:35,088 --> 00:07:36,282
+00:07:39,846 --> 00:07:41,040
 Pause the video now.
 
 116
-00:07:36,732 --> 00:07:39,591
+00:07:41,490 --> 00:07:44,349
 cat and dog. The short words to and a are
 removed.
 
 117
-00:07:40,041 --> 00:07:43,028
+00:07:44,799 --> 00:07:47,786
 Next, let's work through a full example,
 step by step.
 
 118
-00:07:44,178 --> 00:07:48,253
+00:07:48,935 --> 00:07:53,010
 Let's insert a new score into a sorted
 list, so the list stays sorted.
 
 119
-00:07:49,403 --> 00:07:54,348
+00:07:54,160 --> 00:07:59,105
 The problem: the list fifty, sixty,
 seventy, eighty is sorted. Insert sixty
 
 120
-00:07:54,348 --> 00:07:55,931
+00:07:59,105 --> 00:08:00,688
 five in the right place.
 
 121
-00:07:57,081 --> 00:08:02,130
+00:08:01,838 --> 00:08:06,887
 Find the first index whose value is not
 smaller than the new one. Then add at that
 
 122
-00:08:02,130 --> 00:08:02,499
+00:08:06,887 --> 00:08:07,256
 index.
 
 123
-00:08:02,949 --> 00:08:06,960
+00:08:07,706 --> 00:08:11,717
 Check i is less than size first, so we
 never call get past the end.
 
 124
-00:08:08,110 --> 00:08:11,331
+00:08:12,867 --> 00:08:16,088
 i zero: fifty is less than sixty five,
 keep going.
 
 125
-00:08:11,781 --> 00:08:14,085
+00:08:16,538 --> 00:08:18,842
 i one: sixty, still less. Keep going.
 
 126
-00:08:14,535 --> 00:08:19,953
+00:08:19,292 --> 00:08:24,710
 i two: seventy is not less. Stop. add at
 index two, and seventy and eighty shift
 
 127
-00:08:19,953 --> 00:08:20,359
+00:08:24,710 --> 00:08:25,116
 right.
 
 128
-00:08:21,509 --> 00:08:25,200
+00:08:26,266 --> 00:08:29,957
 The list is now fifty, sixty, sixty five,
 seventy, eighty.
 
 129
-00:08:25,650 --> 00:08:30,051
+00:08:30,407 --> 00:08:34,808
 If the new value is bigger than
 everything, i reaches size, and add at
 
 130
-00:08:30,051 --> 00:08:34,013
+00:08:34,808 --> 00:08:38,770
 size puts it at the end. That's why the
 size check comes first.
 
 131
-00:08:35,163 --> 00:08:37,595
+00:08:39,920 --> 00:08:42,352
 Your turn. Where does ninety go, and what
 is i?
 
 132
-00:08:38,045 --> 00:08:39,239
+00:08:42,802 --> 00:08:43,996
 Pause the video now.
 
 133
-00:08:39,689 --> 00:08:42,804
+00:08:44,446 --> 00:08:47,561
 i reaches five, the size, so ninety goes
 at the end.
 
 134
-00:08:43,254 --> 00:08:44,555
+00:08:48,011 --> 00:08:49,312
 Next, 2D arrays.
 
 135
-00:08:45,705 --> 00:08:50,249
+00:08:50,463 --> 00:08:55,007
 Some data comes in a grid, like seats in a
 theater or pixels in an image.
 
 136
-00:08:50,699 --> 00:08:52,640
+00:08:55,457 --> 00:08:57,398
 For that, Java has 2D arrays.
 
 137
-00:08:53,790 --> 00:08:59,318
+00:08:58,548 --> 00:09:04,076
 A 2D array is an array of arrays. new int,
 three, four makes three rows and four
 
 138
-00:08:59,318 --> 00:08:59,870
+00:09:04,076 --> 00:09:04,628
 columns.
 
 139
-00:09:01,020 --> 00:09:06,697
+00:09:05,778 --> 00:09:11,455
 Access an element with two indexes: row
 first, then column. grid at one, two is in
 
 140
-00:09:06,697 --> 00:09:08,082
+00:09:11,455 --> 00:09:12,840
 row one, column two.
 
 141
-00:09:09,232 --> 00:09:14,307
+00:09:13,990 --> 00:09:19,065
 grid dot length is the number of rows.
 grid at zero dot length is the number of
 
 142
-00:09:14,307 --> 00:09:14,821
+00:09:19,065 --> 00:09:19,579
 columns.
 
 143
-00:09:15,971 --> 00:09:20,792
+00:09:20,729 --> 00:09:25,550
 You can also use an initializer list, with
 one inner pair of braces for each row.
 
 144
-00:09:21,942 --> 00:09:27,446
+00:09:26,700 --> 00:09:32,204
 Your turn. int grid equals one two three,
 four five six. What is grid at one, zero?
 
 145
-00:09:27,896 --> 00:09:29,091
+00:09:32,654 --> 00:09:33,849
 Pause the video now.
 
 146
-00:09:29,541 --> 00:09:32,784
+00:09:34,299 --> 00:09:37,542
 Row one is four, five, six. Column zero is
 four.
 
 147
-00:09:33,234 --> 00:09:36,220
+00:09:37,992 --> 00:09:40,978
 Next, let's work through a full example,
 step by step.
 
 148
-00:09:37,371 --> 00:09:41,040
+00:09:42,128 --> 00:09:45,797
 Let's build a 2D array, set a few cells,
 and read its sizes.
 
 149
-00:09:42,190 --> 00:09:47,411
+00:09:46,947 --> 00:09:52,168
 The problem: create a grid with three rows
 and four columns. Set two cells, then find
 
 150
-00:09:47,411 --> 00:09:51,342
+00:09:52,168 --> 00:09:56,099
 the number of rows, the number of columns,
 and one cell's value.
 
 151
-00:09:52,492 --> 00:09:57,292
+00:09:57,249 --> 00:10:02,049
 The first number is rows, the second is
 columns. Every cell starts at zero.
 
 152
-00:09:57,742 --> 00:10:00,110
+00:10:02,499 --> 00:10:04,867
 Access is always row first, then column.
 
 153
-00:10:01,260 --> 00:10:04,695
+00:10:06,017 --> 00:10:09,452
 t at one, two is row one, column two. It
 becomes seven.
 
 154
-00:10:05,145 --> 00:10:09,390
+00:10:09,902 --> 00:10:14,147
 t at two, three is the bottom right
 corner. Seven plus one is eight.
 
 155
-00:10:09,840 --> 00:10:14,427
+00:10:14,597 --> 00:10:19,184
 t dot length is three rows. t at zero dot
 length is four columns.
 
 156
-00:10:15,577 --> 00:10:17,518
+00:10:20,334 --> 00:10:22,275
 The program prints three, four, eight.
 
 157
-00:10:17,968 --> 00:10:24,006
+00:10:22,725 --> 00:10:28,763
 A 2D array is an array of rows. That's why
 t dot length counts rows, and t at zero
 
 158
-00:10:24,006 --> 00:10:27,099
+00:10:28,763 --> 00:10:31,856
 dot length counts the columns in row zero.
 
 159
-00:10:28,249 --> 00:10:33,540
+00:10:33,006 --> 00:10:38,297
 Your turn. int grid equals, rows one two,
 and three four. What is grid at one, zero?
 
 160
-00:10:33,990 --> 00:10:35,184
+00:10:38,747 --> 00:10:39,941
 Pause the video now.
 
 161
-00:10:35,634 --> 00:10:37,298
+00:10:40,391 --> 00:10:42,055
 Three: row one, column zero.
 
 162
-00:10:37,748 --> 00:10:39,540
+00:10:42,505 --> 00:10:44,297
 Next, 2D array traversals.
 
 163
-00:10:40,690 --> 00:10:44,189
+00:10:45,447 --> 00:10:48,946
 To visit every element in a 2D array, you
 need two loops.
 
 164
-00:10:45,339 --> 00:10:50,030
+00:10:50,096 --> 00:10:54,787
 Row-major order is the most common. The
 outer loop goes through rows, and the
 
 165
-00:10:50,030 --> 00:10:52,955
+00:10:54,787 --> 00:10:57,712
 inner loop goes through the columns of
 each row.
 
 166
-00:10:54,105 --> 00:10:58,961
+00:10:58,862 --> 00:11:03,718
 Column-major order swaps the loops. The
 outer loop goes through columns, and the
 
 167
-00:10:58,961 --> 00:11:00,782
+00:11:03,718 --> 00:11:05,539
 inner loop goes down the rows.
 
 168
-00:11:01,932 --> 00:11:06,873
+00:11:06,689 --> 00:11:11,630
 Enhanced for loops work too. The outer
 loop gives each row, which is a 1D array.
 
 169
-00:11:06,873 --> 00:11:09,591
+00:11:11,630 --> 00:11:14,348
 The inner loop gives each value in that
 row.
 
 170
-00:11:10,741 --> 00:11:15,930
+00:11:15,498 --> 00:11:20,687
 Keep the bounds straight. Rows use grid
 dot length, and columns use grid at zero
 
 171
-00:11:15,930 --> 00:11:20,277
+00:11:20,687 --> 00:11:25,034
 dot length. Mixing them up causes an
 exception on non-square grids.
 
 172
-00:11:21,427 --> 00:11:26,463
+00:11:26,184 --> 00:11:31,220
 Your turn. Print one two three, four five
 six in column-major order. What's the
 
 173
-00:11:26,463 --> 00:11:26,909
+00:11:31,220 --> 00:11:31,666
 output?
 
 174
-00:11:27,359 --> 00:11:28,554
+00:11:32,116 --> 00:11:33,311
 Pause the video now.
 
 175
-00:11:29,004 --> 00:11:33,825
+00:11:33,761 --> 00:11:38,582
 One, four, two, five, three, six. Down
 each column before moving to the next.
 
 176
-00:11:34,275 --> 00:11:37,262
+00:11:39,032 --> 00:11:42,019
 Next, let's work through a full example,
 step by step.
 
 177
-00:11:38,412 --> 00:11:44,024
+00:11:43,169 --> 00:11:48,781
 Let's traverse the same grid in row-major
 and column-major order, to get row sums
 
 178
-00:11:44,024 --> 00:11:45,132
+00:11:48,781 --> 00:11:49,889
 and column sums.
 
 179
-00:11:46,282 --> 00:11:51,753
+00:11:51,039 --> 00:11:56,510
 The problem: the grid has rows two, four,
 six, and one, three, five. Find the sum of
 
 180
-00:11:51,753 --> 00:11:53,642
+00:11:56,510 --> 00:11:58,399
 each row, and of each column.
 
 181
-00:11:54,792 --> 00:12:00,004
+00:11:59,549 --> 00:12:04,761
 Row sums: the outer loop goes over rows,
 the inner over columns. Reset the total
 
 182
-00:12:00,004 --> 00:12:00,851
+00:12:04,761 --> 00:12:05,608
 for each row.
 
 183
-00:12:01,301 --> 00:12:04,970
+00:12:06,058 --> 00:12:09,727
 Column sums: swap the loops. The outer
 loop goes over columns.
 
 184
-00:12:06,120 --> 00:12:11,724
+00:12:10,877 --> 00:12:16,481
 Row zero: two plus four plus six is
 twelve. Row one: one plus three plus five
 
 185
-00:12:11,724 --> 00:12:12,307
+00:12:16,481 --> 00:12:17,064
 is nine.
 
 186
-00:12:12,757 --> 00:12:18,763
+00:12:17,514 --> 00:12:23,520
 Column zero: two plus one, three. Column
 one: four plus three, seven. Column two:
 
 187
-00:12:18,763 --> 00:12:20,394
+00:12:23,520 --> 00:12:25,151
 six plus five, eleven.
 
 188
-00:12:21,544 --> 00:12:26,691
+00:12:26,301 --> 00:12:31,448
 Row sums twelve and nine. Column sums
 three, seven and eleven. Both add up to
 
 189
-00:12:26,691 --> 00:12:28,563
+00:12:31,448 --> 00:12:33,320
 twenty one, the grand total.
 
 190
-00:12:29,013 --> 00:12:34,474
+00:12:33,770 --> 00:12:39,231
 Keep the bounds straight: rows use g dot
 length, columns use g at zero dot length.
 
 191
-00:12:35,624 --> 00:12:39,613
+00:12:40,381 --> 00:12:44,370
 Your turn. In row-major order, which
 element is visited fourth?
 
 192
-00:12:40,063 --> 00:12:41,258
+00:12:44,820 --> 00:12:46,015
 Pause the video now.
 
 193
-00:12:41,708 --> 00:12:45,505
+00:12:46,465 --> 00:12:50,262
 One. Two, four, six fill row zero, then
 one starts row one.
 
 194
-00:12:45,955 --> 00:12:49,027
+00:12:50,712 --> 00:12:53,784
 Next, let's put Part 2 together in a
 complete program.
 
 195
-00:12:50,177 --> 00:12:54,977
+00:12:54,935 --> 00:12:59,735
 You've learned wrapper classes, ArrayList
 methods and algorithms, and 2D arrays.
 
 196
-00:12:55,427 --> 00:13:00,514
+00:13:00,185 --> 00:13:05,272
 Now let's build a complete Java program
 that seats people in a theater, using all
 
 197
-00:13:00,514 --> 00:13:01,016
+00:13:05,272 --> 00:13:05,774
 of them.
 
 198
-00:13:02,166 --> 00:13:04,492
+00:13:06,924 --> 00:13:09,250
 Here's the plan: a theater seating
 program.
 
 199
-00:13:04,942 --> 00:13:10,710
+00:13:09,700 --> 00:13:15,468
 Seats are a 2D array of zeros and ones. A
 waitlist is an ArrayList. We'll fill empty
 
 200
-00:13:10,710 --> 00:13:14,350
+00:13:15,468 --> 00:13:19,108
 seats from the front of the list, in
 row-major order.
 
 201
-00:13:15,500 --> 00:13:20,150
+00:13:20,258 --> 00:13:24,908
 Part one: a three by four seating chart.
 Zero is empty, one is taken.
 
 202
-00:13:20,600 --> 00:13:25,627
+00:13:25,358 --> 00:13:30,385
 The waitlist gets four names, then Eli is
 inserted at index one, so he's second in
 
 203
-00:13:25,627 --> 00:13:25,934
+00:13:30,385 --> 00:13:30,692
 line.
 
 204
-00:13:27,084 --> 00:13:30,646
+00:13:31,842 --> 00:13:35,404
 Part two: count the empty seats in each
 row with nested loops.
 
 205
-00:13:31,096 --> 00:13:36,472
+00:13:35,854 --> 00:13:41,230
 freePerRow is an ArrayList of Integer. add
 of free boxes the int automatically.
 
 206
-00:13:37,622 --> 00:13:42,521
+00:13:42,380 --> 00:13:47,279
 Part three: row-major order, front to
 back. For each empty seat, remove the
 
 207
-00:13:42,521 --> 00:13:46,113
+00:13:47,279 --> 00:13:50,871
 first name from the waitlist. remove
 returns that name.
 
 208
-00:13:46,563 --> 00:13:50,744
+00:13:51,321 --> 00:13:55,502
 Then a for-each loop unboxes each Integer
 to total the free seats.
 
 209
-00:13:51,894 --> 00:13:57,448
+00:13:56,652 --> 00:14:02,206
 Let's compile and run it. Row zero has one
 free seat, row one has three, row two is
 
 210
-00:13:57,448 --> 00:13:57,782
+00:14:02,206 --> 00:14:02,540
 full.
 
 211
-00:13:58,232 --> 00:14:03,798
+00:14:02,990 --> 00:14:08,556
 Ana, then Eli the VIP, then Ben and Cy get
 seats. Four seats were free, so Dee is
 
 212
-00:14:03,798 --> 00:14:04,760
+00:14:08,556 --> 00:14:09,518
 still waiting.
 
 213
-00:14:05,910 --> 00:14:10,704
+00:14:10,668 --> 00:14:15,462
 Your turn. Change row two to zero, one,
 one, one. Where does Dee sit, and who is
 
 214
-00:14:10,704 --> 00:14:11,542
+00:14:15,462 --> 00:14:16,300
 still waiting?
 
 215
-00:14:11,992 --> 00:14:13,187
+00:14:16,750 --> 00:14:17,945
 Pause the video now.
 
 216
-00:14:13,637 --> 00:14:16,986
+00:14:18,395 --> 00:14:21,744
 Dee gets row two, seat zero, and the
 waitlist is empty.
 
 217
-00:14:17,436 --> 00:14:21,276
+00:14:22,194 --> 00:14:26,034
 That's Part 2. Next, Part 3: searching,
 sorting, and recursion.
 
 218
-00:14:22,426 --> 00:14:26,855
+00:14:27,184 --> 00:14:31,613
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 219
-00:14:26,855 --> 00:14:27,248
+00:14:31,613 --> 00:14:32,006
 lesson.
 
 220
-00:14:27,698 --> 00:14:28,530
+00:14:32,456 --> 00:14:33,288
 See you there.
 
