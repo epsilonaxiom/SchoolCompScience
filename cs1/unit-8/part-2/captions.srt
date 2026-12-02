@@ -1,700 +1,704 @@
 1
-00:00:00,000 --> 00:00:04,520
-Welcome to School Computer Science,
-Explained. This is CS1, Unit 8, part two.
+00:00:00,000 --> 00:00:04,909
+A queue, a stack, a dictionary, and merge
+sort, all in one program. By the end of
 
 2
-00:00:04,520 --> 00:00:09,334
-We'll compare sorting algorithms, see why
-dictionaries are so fast, and use stacks
+00:00:04,909 --> 00:00:09,152
+this video, you'll build a help desk that
+uses each one where it fits.
 
 3
-00:00:09,334 --> 00:00:14,206
-and queues. After every lesson, we'll work
-through a full example step by step, and
+00:00:10,302 --> 00:00:15,439
+This is School Computer Science,
+Explained. Intro College Computer Science,
 
 4
-00:00:14,206 --> 00:00:17,024
-we'll finish by putting the whole unit
-together.
+00:00:15,439 --> 00:00:21,192
+Unit 8, Algorithms and Complexity, Part 2.
+Every lesson comes with a worked example.
 
 5
-00:00:18,197 --> 00:00:20,117
-Binary search needs sorted data.
+00:00:21,192 --> 00:00:22,014
+Let's start.
 
 6
-00:00:20,567 --> 00:00:21,719
-So how do we sort?
+00:00:23,189 --> 00:00:25,109
+Binary search needs sorted data.
 
 7
-00:00:22,869 --> 00:00:27,699
+00:00:25,559 --> 00:00:26,711
+So how do we sort?
+
+8
+00:00:27,861 --> 00:00:32,691
 Selection sort: find the smallest item,
 and swap it to the front. Then find the
 
-8
-00:00:27,699 --> 00:00:29,717
+9
+00:00:32,691 --> 00:00:34,709
 smallest of the rest, and repeat.
 
-9
-00:00:30,867 --> 00:00:35,708
+10
+00:00:35,859 --> 00:00:40,700
 Insertion sort: take the next item, and
 slide it left into its place among the
 
-10
-00:00:35,708 --> 00:00:39,059
+11
+00:00:40,700 --> 00:00:44,051
 already-sorted items, like sorting cards
 in your hand.
 
-11
-00:00:40,209 --> 00:00:44,220
+12
+00:00:45,201 --> 00:00:49,212
 Both use nested loops, so both are O of n
 squared in the worst case.
 
-12
-00:00:45,370 --> 00:00:50,503
+13
+00:00:50,362 --> 00:00:55,495
 Insertion sort is fast on lists that are
 already nearly sorted, because each item
 
-13
-00:00:50,503 --> 00:00:51,834
+14
+00:00:55,495 --> 00:00:56,826
 only slides a little.
 
-14
-00:00:52,984 --> 00:00:58,058
+15
+00:00:57,976 --> 00:01:03,050
 Your turn. Selection sort on 5, 2, 8, 1.
 What does the list look like after the
 
-15
-00:00:58,058 --> 00:00:58,765
+16
+00:01:03,050 --> 00:01:03,757
 first pass?
 
-16
-00:00:59,215 --> 00:01:00,410
+17
+00:01:04,207 --> 00:01:05,402
 Pause the video now.
 
-17
-00:01:00,860 --> 00:01:04,870
+18
+00:01:05,852 --> 00:01:09,862
 1, 2, 8, 5. The smallest, 1, swaps with 5
 at the front.
 
-18
-00:01:05,320 --> 00:01:08,307
+19
+00:01:10,312 --> 00:01:13,299
 Next, let's work through a full example,
 step by step.
 
-19
-00:01:09,457 --> 00:01:14,897
+20
+00:01:14,449 --> 00:01:19,889
 Let's trace insertion sort pass by pass,
 and count how far each item has to slide.
 
-20
-00:01:16,047 --> 00:01:20,715
+21
+00:01:21,039 --> 00:01:25,707
 The problem: sort seven, three, nine,
 four, one with insertion sort. What does
 
-21
-00:01:20,715 --> 00:01:22,810
+22
+00:01:25,707 --> 00:01:27,802
 the list look like after each pass?
 
-22
-00:01:23,960 --> 00:01:29,016
+23
+00:01:28,952 --> 00:01:34,008
 x is the item we're inserting. The while
 loop shifts bigger items one place right.
 
-23
-00:01:29,466 --> 00:01:31,002
+24
+00:01:34,458 --> 00:01:35,994
 Then x drops into the gap.
 
-24
-00:01:32,152 --> 00:01:34,840
+25
+00:01:37,144 --> 00:01:39,832
 Pass one: three slides past seven. One
 shift.
 
-25
-00:01:35,290 --> 00:01:40,510
+26
+00:01:40,282 --> 00:01:45,502
 Pass two: nine is already in place. No
 shifts. Pass three: four slides past nine
 
-26
-00:01:40,510 --> 00:01:41,946
+27
+00:01:45,502 --> 00:01:46,938
 and seven. Two shifts.
 
-27
-00:01:42,396 --> 00:01:45,361
+28
+00:01:47,388 --> 00:01:50,353
 Pass four: one slides past everything.
 Four shifts.
 
-28
-00:01:46,511 --> 00:01:48,474
+29
+00:01:51,503 --> 00:01:53,466
 Sorted, with seven shifts in total.
 
-29
-00:01:48,924 --> 00:01:54,524
+30
+00:01:53,916 --> 00:01:59,516
 The left part is always sorted. On a list
 that's already sorted, every pass has zero
 
-30
-00:01:54,524 --> 00:01:57,457
+31
+00:01:59,516 --> 00:02:02,449
 shifts, so insertion sort takes just O of
 n.
 
-31
-00:01:58,607 --> 00:02:02,907
+32
+00:02:03,599 --> 00:02:07,899
 Your turn. Selection sort on the same
 list. What's the list after the first
 
-32
-00:02:02,907 --> 00:02:03,194
+33
+00:02:07,899 --> 00:02:08,186
 pass?
 
-33
-00:02:03,644 --> 00:02:04,838
+34
+00:02:08,636 --> 00:02:09,830
 Pause the video now.
 
-34
-00:02:05,288 --> 00:02:09,783
+35
+00:02:10,280 --> 00:02:14,775
 One, three, nine, four, seven. The
 smallest, one, swaps with seven at the
 
-35
-00:02:09,783 --> 00:02:10,152
+36
+00:02:14,775 --> 00:02:15,144
 front.
 
-36
-00:02:10,602 --> 00:02:11,712
+37
+00:02:15,594 --> 00:02:16,704
 Next, merge sort.
 
-37
-00:02:12,862 --> 00:02:14,654
+38
+00:02:17,854 --> 00:02:19,646
 Can we sort faster than n squared?
 
-38
-00:02:15,104 --> 00:02:16,683
+39
+00:02:20,096 --> 00:02:21,675
 Yes, with divide and conquer.
 
-39
-00:02:17,833 --> 00:02:23,015
+40
+00:02:22,825 --> 00:02:28,007
 Merge sort splits the list in half, sorts
 each half recursively, and then merges the
 
-40
-00:02:23,015 --> 00:02:24,126
+41
+00:02:28,007 --> 00:02:29,118
 two sorted halves.
 
-41
-00:02:25,276 --> 00:02:30,143
+42
+00:02:30,268 --> 00:02:35,135
 Merging is the key step. Compare the
 fronts of the two halves, take the smaller
 
-42
-00:02:30,143 --> 00:02:32,423
+43
+00:02:35,135 --> 00:02:37,415
 one, and repeat until both are empty.
 
-43
-00:02:33,573 --> 00:02:39,531
+44
+00:02:38,565 --> 00:02:44,523
 The list is halved log n times. At each
 level, merging touches all n items. So
 
-44
-00:02:39,531 --> 00:02:41,594
+45
+00:02:44,523 --> 00:02:46,586
 merge sort is O of n log n.
 
-45
-00:02:42,744 --> 00:02:47,570
+46
+00:02:47,736 --> 00:02:52,562
 For a million items, that's about twenty
 million steps, instead of a trillion for n
 
-46
-00:02:47,570 --> 00:02:48,035
+47
+00:02:52,562 --> 00:02:53,027
 squared.
 
-47
-00:02:49,185 --> 00:02:53,409
+48
+00:02:54,177 --> 00:02:58,401
 Your turn. Merge the sorted lists 1, 4, 7
 and 2, 3, 9.
 
-48
-00:02:53,859 --> 00:02:55,053
+49
+00:02:58,851 --> 00:03:00,045
 Pause the video now.
 
-49
-00:02:55,503 --> 00:02:57,445
+50
+00:03:00,495 --> 00:03:02,437
 1, 2, 3, 4, 7, 9.
 
-50
-00:02:57,895 --> 00:03:00,881
+51
+00:03:02,887 --> 00:03:05,873
 Next, let's work through a full example,
 step by step.
 
-51
-00:03:02,031 --> 00:03:06,831
+52
+00:03:07,023 --> 00:03:11,823
 Let's follow merge sort all the way down,
 and all the way back up, on eight numbers.
 
-52
-00:03:07,981 --> 00:03:12,964
+53
+00:03:12,973 --> 00:03:17,956
 The problem: sort six, two, eight, five,
 three, seven, one, four with merge sort.
 
-53
-00:03:12,964 --> 00:03:14,872
+54
+00:03:17,956 --> 00:03:19,864
 What gets merged at each level?
 
-54
-00:03:16,022 --> 00:03:19,200
+55
+00:03:21,014 --> 00:03:24,192
 The base case: a list of one item is
 already sorted.
 
-55
-00:03:19,650 --> 00:03:22,914
+56
+00:03:24,642 --> 00:03:27,906
 Otherwise split in the middle, sort both
 halves, and merge them.
 
-56
-00:03:24,064 --> 00:03:27,563
+57
+00:03:29,056 --> 00:03:32,555
 Splitting gives eight single items. Then
 the merges begin.
 
-57
-00:03:28,013 --> 00:03:31,554
+58
+00:03:33,005 --> 00:03:36,546
 Level one: pairs. Two six, five eight,
 three seven, one four.
 
-58
-00:03:32,004 --> 00:03:36,442
+59
+00:03:36,996 --> 00:03:41,434
 Level two: fours. Level three: one final
 merge of two sorted halves.
 
-59
-00:03:37,592 --> 00:03:42,477
+60
+00:03:42,584 --> 00:03:47,469
 Three levels, because eight halves three
 times. Each level touches all eight items.
 
-60
-00:03:42,927 --> 00:03:47,044
+61
+00:03:47,919 --> 00:03:52,036
 That's n times log n: eight times three,
 twenty four item moves.
 
-61
-00:03:48,194 --> 00:03:51,586
+62
+00:03:53,186 --> 00:03:56,578
 Your turn. Merge the sorted lists two, six
 and one, nine.
 
-62
-00:03:52,036 --> 00:03:53,231
+63
+00:03:57,028 --> 00:03:58,223
 Pause the video now.
 
-63
-00:03:53,681 --> 00:03:57,222
+64
+00:03:58,673 --> 00:04:02,214
 One, two, six, nine. Always take the
 smaller front item.
 
-64
-00:03:57,672 --> 00:03:58,718
+65
+00:04:02,664 --> 00:04:03,710
 Next, hashing.
 
-65
-00:03:59,868 --> 00:04:04,860
+66
+00:04:04,860 --> 00:04:09,852
 How does a Python dictionary find a key
 instantly, even with a million entries?
 
-66
-00:04:06,010 --> 00:04:11,039
+67
+00:04:11,002 --> 00:04:16,031
 A hash function turns a key into a number.
 That number picks a slot, called a bucket,
 
-67
-00:04:11,039 --> 00:04:11,749
+68
+00:04:16,031 --> 00:04:16,741
 in an array.
 
-68
-00:04:12,899 --> 00:04:17,511
+69
+00:04:17,891 --> 00:04:22,503
 To look up a key, hash it, and go straight
 to its bucket. No searching through the
 
-69
-00:04:17,511 --> 00:04:18,467
+70
+00:04:22,503 --> 00:04:23,459
 whole collection.
 
-70
-00:04:19,617 --> 00:04:24,154
+71
+00:04:24,609 --> 00:04:29,146
 Sometimes two keys land in the same
 bucket. That's a collision. The bucket
 
-71
-00:04:24,154 --> 00:04:27,403
+72
+00:04:29,146 --> 00:04:32,395
 holds a short list, and Python checks just
 those few.
 
-72
-00:04:28,553 --> 00:04:33,640
+73
+00:04:33,545 --> 00:04:38,632
 With a good hash function, lookups,
 inserts, and deletes take O of one time on
 
-73
-00:04:33,640 --> 00:04:36,575
+74
+00:04:38,632 --> 00:04:41,567
 average. That's why dict and set are so
 fast.
 
-74
-00:04:37,725 --> 00:04:42,866
+75
+00:04:42,717 --> 00:04:47,858
 Your turn. Is checking x in a list or x in
 a set faster for large collections?
 
-75
-00:04:43,316 --> 00:04:44,511
+76
+00:04:48,308 --> 00:04:49,503
 Pause the video now.
 
-76
-00:04:44,961 --> 00:04:48,374
+77
+00:04:49,953 --> 00:04:53,366
 The set. O of one on average, versus O of
 n for a list.
 
-77
-00:04:48,824 --> 00:04:51,811
+78
+00:04:53,816 --> 00:04:56,803
 Next, let's work through a full example,
 step by step.
 
-78
-00:04:52,961 --> 00:04:57,740
+79
+00:04:57,953 --> 00:05:02,732
 Let's build a hash table with five buckets
 by hand, and watch a collision happen.
 
-79
-00:04:58,890 --> 00:05:03,627
+80
+00:05:03,882 --> 00:05:08,619
 The problem: our hash adds up the
 character codes of the key, and takes the
 
-80
-00:05:03,627 --> 00:05:06,975
+81
+00:05:08,619 --> 00:05:11,967
 remainder by five. Where do cat, dog, hen
 and act go?
 
-81
-00:05:08,125 --> 00:05:13,347
+82
+00:05:13,117 --> 00:05:18,339
 ord gives each character's code. The
 remainder by five is always zero to four:
 
-82
-00:05:13,347 --> 00:05:14,418
+83
+00:05:18,339 --> 00:05:19,410
 a bucket number.
 
-83
-00:05:14,868 --> 00:05:18,751
+84
+00:05:19,860 --> 00:05:23,743
 To look up a key later, we hash it again,
 and go straight to that bucket.
 
-84
-00:05:19,901 --> 00:05:24,232
+85
+00:05:24,893 --> 00:05:29,224
 cat: ninety nine, ninety seven, one
 sixteen. Three twelve. Remainder two.
 
-85
-00:05:24,682 --> 00:05:28,991
+86
+00:05:29,674 --> 00:05:33,983
 dog: three fourteen, bucket four. hen:
 three fifteen, bucket zero.
 
-86
-00:05:29,441 --> 00:05:34,199
+87
+00:05:34,433 --> 00:05:39,191
 act has the same letters as cat, so the
 same sum: three twelve, bucket two. A
 
-87
-00:05:34,199 --> 00:05:34,817
+88
+00:05:39,191 --> 00:05:39,809
 collision.
 
-88
-00:05:35,967 --> 00:05:41,163
+89
+00:05:40,959 --> 00:05:46,155
 Bucket two holds both cat and act. A
 lookup for act hashes to two, then checks
 
-89
-00:05:41,163 --> 00:05:42,495
+90
+00:05:46,155 --> 00:05:47,487
 just those two keys.
 
-90
-00:05:42,945 --> 00:05:47,930
+91
+00:05:47,937 --> 00:05:52,922
 Real hash functions spread keys much
 better, and the table grows as it fills.
 
-91
-00:05:47,930 --> 00:05:50,454
+92
+00:05:52,922 --> 00:05:55,446
 That keeps lookups O of one on average.
 
-92
-00:05:51,604 --> 00:05:55,615
+93
+00:05:56,596 --> 00:06:00,607
 Your turn. The codes of fox add up to
 three thirty three. Which bucket?
 
-93
-00:05:56,065 --> 00:05:57,260
+94
+00:06:01,057 --> 00:06:02,252
 Pause the video now.
 
-94
-00:05:57,710 --> 00:06:01,272
+95
+00:06:02,702 --> 00:06:06,264
 Bucket three. Three thirty three divided
 by five leaves three.
 
-95
-00:06:01,722 --> 00:06:03,109
+96
+00:06:06,714 --> 00:06:08,101
 Next, stacks and queues.
 
-96
-00:06:04,259 --> 00:06:07,288
+97
+00:06:09,251 --> 00:06:12,280
 Two simple structures show up everywhere
 in computing.
 
-97
-00:06:08,438 --> 00:06:13,820
+98
+00:06:13,430 --> 00:06:18,812
 A stack is last in, first out. Push adds
 to the top. Pop removes from the top. Like
 
-98
-00:06:13,820 --> 00:06:14,988
+99
+00:06:18,812 --> 00:06:19,980
 a stack of plates.
 
-99
-00:06:16,138 --> 00:06:21,511
+100
+00:06:21,130 --> 00:06:26,503
 In Python, a list works as a stack: append
 to push, pop to pop. Both are O of one.
 
-100
-00:06:21,511 --> 00:06:23,476
+101
+00:06:26,503 --> 00:06:28,468
 The call stack works this way.
 
-101
-00:06:24,626 --> 00:06:29,820
+102
+00:06:29,618 --> 00:06:34,812
 A queue is first in, first out. Items join
 at the back and leave from the front, like
 
-102
-00:06:29,820 --> 00:06:30,920
+103
+00:06:34,812 --> 00:06:35,912
 a line at a store.
 
-103
-00:06:32,070 --> 00:06:37,292
+104
+00:06:37,062 --> 00:06:42,284
 Use collections dot deque for a queue:
 append to add, popleft to remove. Both are
 
-104
-00:06:37,292 --> 00:06:37,872
+105
+00:06:42,284 --> 00:06:42,864
 O of one.
 
-105
-00:06:39,022 --> 00:06:42,713
+106
+00:06:44,014 --> 00:06:47,705
 Your turn. Push 1, push 2, push 3, then
 pop. What comes out?
 
-106
-00:06:43,163 --> 00:06:44,358
+107
+00:06:48,155 --> 00:06:49,350
 Pause the video now.
 
-107
-00:06:44,808 --> 00:06:47,069
+108
+00:06:49,800 --> 00:06:52,061
 3. The last one in is the first one out.
 
-108
-00:06:47,519 --> 00:06:50,506
+109
+00:06:52,511 --> 00:06:55,498
 Next, let's work through a full example,
 step by step.
 
-109
-00:06:51,655 --> 00:06:55,700
+110
+00:06:56,647 --> 00:07:00,692
 Let's solve a classic problem with a
 stack: are the brackets in this text
 
-110
-00:06:55,700 --> 00:06:56,199
+111
+00:07:00,692 --> 00:07:01,191
 balanced?
 
-111
-00:06:57,349 --> 00:07:02,553
+112
+00:07:02,341 --> 00:07:07,545
 The problem: every opening bracket needs
 the matching closing bracket, in the right
 
-112
-00:07:02,553 --> 00:07:05,562
+113
+00:07:07,545 --> 00:07:10,554
 order. Check curly, square, round, and
 back out.
 
-113
-00:07:06,712 --> 00:07:11,299
+114
+00:07:11,704 --> 00:07:16,291
 Push each opening bracket. On a closing
 bracket, pop, and check that it matches.
 
-114
-00:07:11,749 --> 00:07:13,648
+115
+00:07:16,741 --> 00:07:18,640
 At the end, the stack must be empty.
 
-115
-00:07:14,798 --> 00:07:16,824
+116
+00:07:19,790 --> 00:07:21,816
 Three opening brackets: three pushes.
 
-116
-00:07:17,274 --> 00:07:22,220
+117
+00:07:22,266 --> 00:07:27,212
 Then a round close: pop gives the round
 open. Match. Square close: match. Curly
 
-117
-00:07:22,220 --> 00:07:23,034
+118
+00:07:27,212 --> 00:07:28,026
 close: match.
 
-118
-00:07:23,484 --> 00:07:25,426
+119
+00:07:28,476 --> 00:07:30,418
 The stack is empty, so it's balanced.
 
-119
-00:07:26,576 --> 00:07:31,344
+120
+00:07:31,568 --> 00:07:36,336
 The first one is balanced. The second
 isn't: at the square close, the top of the
 
-120
-00:07:31,344 --> 00:07:32,656
+121
+00:07:36,336 --> 00:07:37,648
 stack is a round open.
 
-121
-00:07:33,106 --> 00:07:38,294
+122
+00:07:38,098 --> 00:07:43,286
 A stack fits because the most recent
 opening bracket must close first. Last in,
 
-122
-00:07:38,294 --> 00:07:38,951
+123
+00:07:43,286 --> 00:07:43,943
 first out.
 
-123
-00:07:40,101 --> 00:07:44,515
+124
+00:07:45,093 --> 00:07:49,507
 Your turn. What does balanced return for
 two opening round brackets and one
 
-124
-00:07:44,515 --> 00:07:44,986
+125
+00:07:49,507 --> 00:07:49,978
 closing?
 
-125
-00:07:45,436 --> 00:07:46,631
+126
+00:07:50,428 --> 00:07:51,623
 Pause the video now.
 
-126
-00:07:47,081 --> 00:07:50,409
+127
+00:07:52,073 --> 00:07:55,401
 False. One opening bracket is left on the
 stack at the end.
 
-127
-00:07:50,859 --> 00:07:52,544
+128
+00:07:55,851 --> 00:07:57,536
 Next, let's put Part 2 together.
 
-128
-00:07:53,695 --> 00:07:56,084
+129
+00:07:58,687 --> 00:08:01,076
 You've learned sorting, hashing, stacks
 and queues.
 
-129
-00:07:56,534 --> 00:08:01,441
+130
+00:08:01,526 --> 00:08:06,433
 Now let's use all four in one small
 program: a help desk that handles tickets.
 
-130
-00:08:02,591 --> 00:08:07,568
+131
+00:08:07,583 --> 00:08:12,560
 Here's the plan. Tickets are served first
 come, first served: a queue. A dictionary
 
-131
-00:08:07,568 --> 00:08:09,247
+132
+00:08:12,560 --> 00:08:14,239
 counts tickets per customer.
 
-132
-00:08:09,697 --> 00:08:14,226
+133
+00:08:14,689 --> 00:08:19,218
 A stack remembers what we closed, so we
 can undo. And merge sort ranks the
 
-133
-00:08:14,226 --> 00:08:14,838
+134
+00:08:19,218 --> 00:08:19,830
 customers.
 
-134
-00:08:15,988 --> 00:08:20,982
+135
+00:08:20,980 --> 00:08:25,974
 Part one: merge sort on name and count
 pairs. The comparison looks at index one,
 
-135
-00:08:20,982 --> 00:08:23,604
+136
+00:08:25,974 --> 00:08:28,596
 the count, and takes the bigger one first.
 
-136
-00:08:24,054 --> 00:08:27,148
+137
+00:08:29,046 --> 00:08:32,140
 Greater or equal keeps ties in their
 original order.
 
-137
-00:08:28,298 --> 00:08:33,247
+138
+00:08:33,290 --> 00:08:38,239
 Part two: seven tickets join the queue.
 popleft serves them in arrival order.
 
-138
-00:08:33,697 --> 00:08:38,241
+139
+00:08:38,689 --> 00:08:43,233
 Each one is counted in the dictionary in O
 of one, and pushed on the closed stack.
 
-139
-00:08:39,391 --> 00:08:44,117
+140
+00:08:44,383 --> 00:08:49,109
 Part three: pop gives the most recently
 closed ticket. We take it off the count,
 
-140
-00:08:44,117 --> 00:08:45,535
+141
+00:08:49,109 --> 00:08:50,527
 and put it back in line.
 
-141
-00:08:45,985 --> 00:08:47,692
+142
+00:08:50,977 --> 00:08:52,684
 Then merge sort ranks everyone.
 
-142
-00:08:48,842 --> 00:08:53,282
+143
+00:08:53,834 --> 00:08:58,274
 Let's run it. The last ticket closed was
 Dee's, so that's the one the stack gives
 
-143
-00:08:53,282 --> 00:08:53,556
+144
+00:08:58,274 --> 00:08:58,548
 back.
 
-144
-00:08:54,006 --> 00:08:59,153
+145
+00:08:58,998 --> 00:09:04,145
 Then the ranking: Ana three, Ben two, Cy
 one, and Dee zero, because her ticket is
 
-145
-00:08:59,153 --> 00:08:59,852
+146
+00:09:04,145 --> 00:09:04,844
 open again.
 
-146
-00:09:01,002 --> 00:09:05,375
+147
+00:09:05,994 --> 00:09:10,367
 Your turn. If we pop the closed stack one
 more time, whose ticket comes back?
 
-147
-00:09:05,825 --> 00:09:07,020
+148
+00:09:10,817 --> 00:09:12,012
 Pause the video now.
 
-148
-00:09:07,470 --> 00:09:10,968
+149
+00:09:12,462 --> 00:09:15,960
 Ana's. Her third ticket was the one closed
 just before Dee's.
 
-149
-00:09:11,418 --> 00:09:15,920
+150
+00:09:16,410 --> 00:09:20,912
 That's the end of Unit 8. Next, Unit 9:
 linked lists, trees and graphs.
 
-150
-00:09:17,070 --> 00:09:21,499
+151
+00:09:22,062 --> 00:09:26,491
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
-151
-00:09:21,499 --> 00:09:21,891
+152
+00:09:26,491 --> 00:09:26,883
 lesson.
 
-152
-00:09:22,341 --> 00:09:23,173
+153
+00:09:27,333 --> 00:09:28,165
 See you there.
 
