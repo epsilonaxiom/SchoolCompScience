@@ -1,871 +1,880 @@
 1
-00:00:00,000 --> 00:00:04,571
-Welcome to School Computer Science,
-Explained. This is AP Computer Science A
+00:00:00,000 --> 00:00:05,181
+Four free response questions, and five
+classic traps. By the end of this review,
 
 2
-00:00:04,571 --> 00:00:09,382
-exam prep. We'll walk through all four
-free-response question types, then review
+00:00:05,181 --> 00:00:10,363
+you'll know how to solve every FRQ type,
+and how to avoid the mistakes that cost
 
 3
-00:00:09,382 --> 00:00:14,074
-the whole course for multiple choice.
-After every lesson, we'll work through a
+00:00:10,363 --> 00:00:10,816
+points.
 
 4
-00:00:14,074 --> 00:00:15,637
-full example step by step.
+00:00:11,966 --> 00:00:17,093
+This is School Computer Science,
+Explained. AP Computer Science A, Exam
 
 5
-00:00:16,811 --> 00:00:22,725
+00:00:17,093 --> 00:00:22,797
+Prep, FRQs and Multiple Choice. Every
+lesson comes with a worked example. Let's
+
+6
+00:00:22,797 --> 00:00:23,230
+start.
+
+7
+00:00:24,405 --> 00:00:30,319
 The AP CSA exam has four free-response
 questions, where you write Java code by
 
-6
-00:00:22,725 --> 00:00:23,104
+8
+00:00:30,319 --> 00:00:30,698
 hand.
 
-7
-00:00:23,554 --> 00:00:26,797
+9
+00:00:31,148 --> 00:00:34,391
 Question one is about methods and control
 structures.
 
-8
-00:00:27,947 --> 00:00:32,440
+10
+00:00:35,541 --> 00:00:40,034
 You get a class that's already written,
 and you write one or two of its methods.
 
-9
-00:00:32,440 --> 00:00:35,136
+11
+00:00:40,034 --> 00:00:42,730
 They use ifs, loops, and calls to other
 methods.
 
-10
-00:00:36,286 --> 00:00:40,690
+12
+00:00:43,880 --> 00:00:48,284
 Step one: read the method header
 carefully. Note the parameters, the return
 
-11
-00:00:40,690 --> 00:00:42,686
+13
+00:00:48,284 --> 00:00:50,280
 type, and what the method must do.
 
-12
-00:00:43,836 --> 00:00:48,763
+14
+00:00:51,430 --> 00:00:56,357
 Step two: use the methods you're given. If
 the class has a helper method, call it.
 
-13
-00:00:48,763 --> 00:00:52,007
+15
+00:00:56,357 --> 00:00:59,601
 Rewriting it yourself wastes time and can
 lose points.
 
-14
-00:00:53,157 --> 00:00:58,015
+16
+00:01:00,751 --> 00:01:05,609
 Here's a typical task. Count how many
 times a helper method isValid returns
 
-15
-00:00:58,015 --> 00:01:00,346
+17
+00:01:05,609 --> 00:01:07,940
 true, for the numbers from one to n.
 
-16
-00:01:01,496 --> 00:01:06,764
+18
+00:01:09,090 --> 00:01:14,358
 The answer: start a count at zero, loop i
 from one to n, call isValid of i, add one
 
-17
-00:01:06,764 --> 00:01:09,112
+19
+00:01:14,358 --> 00:01:16,706
 when it's true, and return the count.
 
-18
-00:01:10,262 --> 00:01:15,319
+20
+00:01:17,856 --> 00:01:22,913
 Common mistakes: forgetting to return a
 value, off-by-one loop bounds, and using
 
-19
-00:01:15,319 --> 00:01:18,796
+21
+00:01:22,913 --> 00:01:26,390
 equals equals to compare Strings instead
 of dot equals.
 
-20
-00:01:19,946 --> 00:01:24,532
+22
+00:01:27,540 --> 00:01:32,126
 Your turn. In the count loop, what should
 the bounds be to include both one and n?
 
-21
-00:01:24,982 --> 00:01:26,177
+23
+00:01:32,576 --> 00:01:33,771
 Pause the video now.
 
-22
-00:01:26,627 --> 00:01:30,232
+24
+00:01:34,221 --> 00:01:37,826
 int i equals one, while i is less than or
 equal to n.
 
-23
-00:01:30,682 --> 00:01:33,669
+25
+00:01:38,276 --> 00:01:41,263
 Next, let's work through a full example,
 step by step.
 
-24
-00:01:34,819 --> 00:01:39,988
+26
+00:01:42,413 --> 00:01:47,582
 Let's solve a full FRQ one style question,
 from reading the prompt to checking the
 
-25
-00:01:39,988 --> 00:01:40,430
+27
+00:01:47,582 --> 00:01:48,024
 answer.
 
-26
-00:01:41,580 --> 00:01:46,261
+28
+00:01:49,174 --> 00:01:53,855
 The prompt: write scoreWord. Each
 consonant is worth one point and each
 
-27
-00:01:46,261 --> 00:01:51,009
+29
+00:01:53,855 --> 00:01:58,603
 vowel two points. Words with six or more
 letters get a five point bonus.
 
-28
-00:01:51,459 --> 00:01:54,723
+30
+00:01:59,053 --> 00:02:02,317
 Examples: cat scores four. banana scores
 fourteen.
 
-29
-00:01:55,873 --> 00:02:00,668
+31
+00:02:03,467 --> 00:02:08,262
 Read the header: it takes a String and
 returns an int. Loop over every letter
 
-30
-00:02:00,668 --> 00:02:02,785
+32
+00:02:08,262 --> 00:02:10,379
 with substring of i to i plus one.
 
-31
-00:02:03,235 --> 00:02:08,233
+33
+00:02:10,829 --> 00:02:15,827
 Check if the letter is a vowel with
 indexOf on the string a e i o u. Add the
 
-32
-00:02:08,233 --> 00:02:09,614
+34
+00:02:15,827 --> 00:02:17,208
 bonus after the loop.
 
-33
-00:02:10,764 --> 00:02:15,990
+35
+00:02:18,358 --> 00:02:23,584
 Check with the examples. cat: c one, a
 two, t one. Four. Three letters, no bonus.
 
-34
-00:02:16,440 --> 00:02:22,073
+36
+00:02:24,034 --> 00:02:29,667
 banana: b one, a two, n one, a two, n one,
 a two. Nine. Six letters, plus five:
 
-35
-00:02:22,073 --> 00:02:24,355
+37
+00:02:29,667 --> 00:02:31,949
 fourteen. Both match the prompt.
 
-36
-00:02:25,505 --> 00:02:30,673
+38
+00:02:33,099 --> 00:02:38,267
 The method matches every example in the
 prompt. On the exam, always test your code
 
-37
-00:02:30,673 --> 00:02:32,374
+39
+00:02:38,267 --> 00:02:39,968
 against the given examples.
 
-38
-00:02:32,824 --> 00:02:37,172
+40
+00:02:40,418 --> 00:02:44,766
 Points come from the parts: loop over the
 letters, the vowel check, the bonus, and
 
-39
-00:02:37,172 --> 00:02:38,286
+41
+00:02:44,766 --> 00:02:45,880
 returning the result.
 
-40
-00:02:39,436 --> 00:02:42,124
+42
+00:02:47,030 --> 00:02:49,718
 Your turn. What does scoreWord of quiet
 return?
 
-41
-00:02:42,574 --> 00:02:43,768
+43
+00:02:50,168 --> 00:02:51,362
 Pause the video now.
 
-42
-00:02:44,218 --> 00:02:48,997
+44
+00:02:51,812 --> 00:02:56,591
 Eight. q one, u two, i two, e two, t one.
 Five letters, so no bonus.
 
-43
-00:02:49,447 --> 00:02:51,580
+45
+00:02:57,041 --> 00:02:59,174
 Next, FRQ two: class design.
 
-44
-00:02:52,730 --> 00:02:57,231
+46
+00:03:00,325 --> 00:03:04,826
 Free-response question two asks you to
 write a whole class from a description.
 
-45
-00:02:58,381 --> 00:03:02,917
+47
+00:03:05,976 --> 00:03:10,512
 Read the description and the example
 calls. They tell you the class name, the
 
-46
-00:03:02,917 --> 00:03:07,217
+48
+00:03:10,512 --> 00:03:14,812
 constructor's parameters, and every
 method's name, parameters, and return
 
-47
-00:03:07,217 --> 00:03:07,512
+49
+00:03:14,812 --> 00:03:15,107
 type.
 
-48
-00:03:08,662 --> 00:03:13,512
+50
+00:03:16,257 --> 00:03:21,107
 Step one: decide the instance variables.
 What does each object need to remember
 
-49
-00:03:13,512 --> 00:03:16,214
+51
+00:03:21,107 --> 00:03:23,809
 between method calls? Make them all
 private.
 
-50
-00:03:17,364 --> 00:03:22,163
+52
+00:03:24,959 --> 00:03:29,758
 Step two: write the constructor. Give
 every instance variable a starting value,
 
-51
-00:03:22,163 --> 00:03:23,743
+53
+00:03:29,758 --> 00:03:31,338
 often from the parameters.
 
-52
-00:03:24,893 --> 00:03:30,099
+54
+00:03:32,488 --> 00:03:37,694
 Step three: write each method. Accessors
 return information. Mutators update the
 
-53
-00:03:30,099 --> 00:03:31,335
+55
+00:03:37,694 --> 00:03:38,930
 instance variables.
 
-54
-00:03:32,485 --> 00:03:37,284
+56
+00:03:40,080 --> 00:03:44,879
 Here's an example. A Counter class has a
 constructor with a limit, a method click
 
-55
-00:03:37,284 --> 00:03:40,720
+57
+00:03:44,879 --> 00:03:48,315
 that adds one but never goes past the
 limit, and getCount.
 
-56
-00:03:41,870 --> 00:03:47,147
+58
+00:03:49,465 --> 00:03:54,742
 The class needs two private ints: count
 and limit. The constructor sets limit and
 
-57
-00:03:47,147 --> 00:03:51,577
+59
+00:03:54,742 --> 00:03:59,172
 sets count to zero. click adds one only if
 count is less than limit.
 
-58
-00:03:52,727 --> 00:03:55,244
+60
+00:04:00,322 --> 00:04:02,839
 Your turn. Why should count and limit be
 private?
 
-59
-00:03:55,694 --> 00:03:56,889
+61
+00:04:03,289 --> 00:04:04,484
 Pause the video now.
 
-60
-00:03:57,339 --> 00:04:02,143
+62
+00:04:04,934 --> 00:04:09,738
 Encapsulation. Other classes can only
 change them through the methods, so count
 
-61
-00:04:02,143 --> 00:04:03,845
+63
+00:04:09,738 --> 00:04:11,440
 can never go past the limit.
 
-62
-00:04:04,295 --> 00:04:07,282
+64
+00:04:11,890 --> 00:04:14,877
 Next, let's work through a full example,
 step by step.
 
-63
-00:04:08,432 --> 00:04:13,131
+65
+00:04:16,027 --> 00:04:20,726
 Let's write a complete class from a
 description and example calls, like FRQ
 
-64
-00:04:13,131 --> 00:04:13,381
+66
+00:04:20,726 --> 00:04:20,976
 two.
 
-65
-00:04:14,531 --> 00:04:19,658
+67
+00:04:22,126 --> 00:04:27,253
 The prompt: a TicketMachine is built with
 a ticket price in cents. insert adds
 
-66
-00:04:19,658 --> 00:04:24,786
+68
+00:04:27,253 --> 00:04:32,381
 coins. buy returns true and takes the
 price if there's enough money, otherwise
 
-67
-00:04:24,786 --> 00:04:27,481
+69
+00:04:32,381 --> 00:04:35,076
 false. getBalance returns the money left.
 
-68
-00:04:28,631 --> 00:04:33,447
+70
+00:04:36,226 --> 00:04:41,042
 What must each machine remember between
 calls? The price, and the money inserted.
 
-69
-00:04:33,447 --> 00:04:34,220
+71
+00:04:41,042 --> 00:04:41,815
 Both private.
 
-70
-00:04:34,670 --> 00:04:38,211
+72
+00:04:42,265 --> 00:04:45,806
 The constructor sets the price and starts
 the balance at zero.
 
-71
-00:04:39,361 --> 00:04:44,640
+73
+00:04:46,956 --> 00:04:52,235
 Price two fifty. insert one hundred. buy:
 one hundred is less than two fifty, so
 
-72
-00:04:44,640 --> 00:04:45,036
+74
+00:04:52,235 --> 00:04:52,631
 false.
 
-73
-00:04:45,486 --> 00:04:50,526
+75
+00:04:53,081 --> 00:04:58,121
 insert two hundred: three hundred. buy:
 enough, so subtract two fifty and return
 
-74
-00:04:50,526 --> 00:04:50,841
+76
+00:04:58,121 --> 00:04:58,436
 true.
 
-75
-00:04:51,291 --> 00:04:52,848
+77
+00:04:58,886 --> 00:05:00,443
 getBalance returns fifty.
 
-76
-00:04:53,998 --> 00:04:56,729
+78
+00:05:01,593 --> 00:05:04,324
 Every example call gives the expected
 result.
 
-77
-00:04:57,179 --> 00:05:02,446
+79
+00:05:04,774 --> 00:05:10,041
 FRQ two points come from: private instance
 variables, a constructor that sets them,
 
-78
-00:05:02,446 --> 00:05:04,667
+80
+00:05:10,041 --> 00:05:12,262
 and each method's header and logic.
 
-79
-00:05:05,817 --> 00:05:10,792
+81
+00:05:13,412 --> 00:05:18,387
 Your turn. A new machine with price one
 hundred. insert three hundred, then buy
 
-80
-00:05:10,792 --> 00:05:12,430
+82
+00:05:18,387 --> 00:05:20,025
 twice. What is getBalance?
 
-81
-00:05:12,880 --> 00:05:14,075
+83
+00:05:20,475 --> 00:05:21,670
 Pause the video now.
 
-82
-00:05:14,525 --> 00:05:16,978
+84
+00:05:22,120 --> 00:05:24,573
 One hundred. Each buy takes one hundred.
 
-83
-00:05:17,428 --> 00:05:19,817
+85
+00:05:25,023 --> 00:05:27,412
 Next, FRQ three: ArrayList data.
 
-84
-00:05:20,967 --> 00:05:24,636
+86
+00:05:28,562 --> 00:05:32,231
 Free-response question three is about data
 in an ArrayList.
 
-85
-00:05:25,786 --> 00:05:30,751
+87
+00:05:33,381 --> 00:05:38,346
 You'll get a list of objects, like a list
 of Book objects, and write a method that
 
-86
-00:05:30,751 --> 00:05:32,506
+88
+00:05:38,346 --> 00:05:40,101
 analyzes or changes the list.
 
-87
-00:05:33,656 --> 00:05:38,710
+89
+00:05:41,251 --> 00:05:46,305
 Typical tasks: find an average, find the
 object with the largest value, count
 
-88
-00:05:38,710 --> 00:05:42,254
+90
+00:05:46,305 --> 00:05:49,849
 matches, or remove the elements that meet
 a condition.
 
-89
-00:05:43,404 --> 00:05:48,660
+91
+00:05:50,999 --> 00:05:56,255
 Remember to use get and size, not square
 brackets and length. And call the object's
 
-90
-00:05:48,660 --> 00:05:51,510
+92
+00:05:56,255 --> 00:05:59,105
 own methods, like getPages, to read its
 data.
 
-91
-00:05:52,660 --> 00:05:57,632
+93
+00:06:00,255 --> 00:06:05,227
 When removing, loop backward, or only move
 forward when you don't remove. Otherwise
 
-92
-00:05:57,632 --> 00:05:58,890
+94
+00:06:05,227 --> 00:06:06,485
 you'll skip elements.
 
-93
-00:06:00,040 --> 00:06:05,239
+95
+00:06:07,635 --> 00:06:12,834
 Example: return the average number of
 pages of all books. Add up getPages for
 
-94
-00:06:05,239 --> 00:06:08,210
+96
+00:06:12,834 --> 00:06:15,805
 each book, then divide by size, as a
 double.
 
-95
-00:06:09,360 --> 00:06:13,243
+97
+00:06:16,955 --> 00:06:20,838
 Your turn. To find the longest book, what
 should you start the maximum at?
 
-96
-00:06:13,693 --> 00:06:14,888
+98
+00:06:21,288 --> 00:06:22,483
 Pause the video now.
 
-97
-00:06:15,338 --> 00:06:19,348
+99
+00:06:22,933 --> 00:06:26,943
 The first book, or its page count. Then
 compare every other book to it.
 
-98
-00:06:19,798 --> 00:06:22,785
+100
+00:06:27,393 --> 00:06:30,380
 Next, let's work through a full example,
 step by step.
 
-99
-00:06:23,935 --> 00:06:28,223
+101
+00:06:31,530 --> 00:06:35,818
 Let's solve an ArrayList FRQ that removes
 objects and counts them.
 
-100
-00:06:29,373 --> 00:06:34,609
+102
+00:06:36,968 --> 00:06:42,204
 The prompt: removeShort removes every Book
 with fewer than min pages from the list,
 
-101
-00:06:34,609 --> 00:06:36,754
+103
+00:06:42,204 --> 00:06:44,349
 and returns how many were removed.
 
-102
-00:06:37,204 --> 00:06:43,168
+104
+00:06:44,799 --> 00:06:50,763
 The list holds Atlas, three twenty pages.
 Poems, forty five. Comics, sixty. Novel,
 
-103
-00:06:43,168 --> 00:06:45,204
+105
+00:06:50,763 --> 00:06:52,799
 two ten. min is one hundred.
 
-104
-00:06:46,354 --> 00:06:51,557
+106
+00:06:53,949 --> 00:06:59,152
 Use the Book's method, getPages, to read
 its data. Use get and size, not brackets
 
-105
-00:06:51,557 --> 00:06:52,264
+107
+00:06:59,152 --> 00:06:59,859
 and length.
 
-106
-00:06:52,714 --> 00:06:54,250
+108
+00:07:00,309 --> 00:07:01,845
 Removing, so loop backward.
 
-107
-00:06:55,400 --> 00:06:57,917
+109
+00:07:02,995 --> 00:07:05,512
 i three: Novel, two ten pages. Keep.
 
-108
-00:06:58,367 --> 00:07:02,804
+110
+00:07:05,962 --> 00:07:10,399
 i two: Comics, sixty. Remove. i one:
 Poems, forty five. Remove.
 
-109
-00:07:03,254 --> 00:07:06,433
+111
+00:07:10,849 --> 00:07:14,028
 i zero: Atlas, three twenty. Keep. Two
 were removed.
 
-110
-00:07:07,583 --> 00:07:10,228
+112
+00:07:15,178 --> 00:07:17,823
 It returns two, and the list is Atlas,
 Novel.
 
-111
-00:07:10,678 --> 00:07:15,583
+113
+00:07:18,273 --> 00:07:23,178
 Common lost points: a forward loop that
 skips elements, or using brackets on an
 
-112
-00:07:15,583 --> 00:07:16,204
+114
+00:07:23,178 --> 00:07:23,799
 ArrayList.
 
-113
-00:07:17,354 --> 00:07:21,770
+115
+00:07:24,949 --> 00:07:29,365
 Your turn. With the original list, what
 does removeShort of fifty return?
 
-114
-00:07:22,220 --> 00:07:23,414
+116
+00:07:29,815 --> 00:07:31,009
 Pause the video now.
 
-115
-00:07:23,864 --> 00:07:26,510
+117
+00:07:31,459 --> 00:07:34,105
 One. Only Poems has fewer than fifty
 pages.
 
-116
-00:07:26,960 --> 00:07:29,200
+118
+00:07:34,555 --> 00:07:36,795
 Next, FRQ four: 2D arrays.
 
-117
-00:07:30,350 --> 00:07:33,550
+119
+00:07:37,945 --> 00:07:41,145
 Free-response question four is about a 2D
 array.
 
-118
-00:07:34,700 --> 00:07:39,288
+120
+00:07:42,295 --> 00:07:46,883
 You'll get a grid, like a seating chart or
 a game board, and write a method that
 
-119
-00:07:39,288 --> 00:07:40,033
+121
+00:07:46,883 --> 00:07:47,628
 traverses it.
 
-120
-00:07:41,183 --> 00:07:46,654
+122
+00:07:48,778 --> 00:07:54,249
 Decide the order first. Row-major is
 usual, but some tasks need column-major,
 
-121
-00:07:46,654 --> 00:07:48,501
+123
+00:07:54,249 --> 00:07:56,096
 or just one row or column.
 
-122
-00:07:49,651 --> 00:07:54,966
+124
+00:07:57,246 --> 00:08:02,561
 Use grid dot length for rows, and grid at
 zero dot length for columns. Swapping them
 
-123
-00:07:54,966 --> 00:07:57,181
+125
+00:08:02,561 --> 00:08:04,776
 only works when the grid is square.
 
-124
-00:07:58,331 --> 00:08:03,382
+126
+00:08:05,926 --> 00:08:10,977
 When a task looks at neighbors, check the
 bounds before you use an index like r plus
 
-125
-00:08:03,382 --> 00:08:03,622
+127
+00:08:10,977 --> 00:08:11,217
 one.
 
-126
-00:08:04,772 --> 00:08:10,576
+128
+00:08:12,367 --> 00:08:18,171
 Example: count how many seats in column c
 are empty. Loop r over the rows, and check
 
-127
-00:08:10,576 --> 00:08:12,580
+129
+00:08:18,171 --> 00:08:20,175
 whether grid at r, c is null.
 
-128
-00:08:13,730 --> 00:08:17,613
+130
+00:08:21,325 --> 00:08:25,208
 Your turn. Which index changes in that
 loop, and which stays the same?
 
-129
-00:08:18,063 --> 00:08:19,257
+131
+00:08:25,658 --> 00:08:26,852
 Pause the video now.
 
-130
-00:08:19,707 --> 00:08:22,929
+132
+00:08:27,302 --> 00:08:30,524
 The row r changes. The column c stays the
 same.
 
-131
-00:08:23,379 --> 00:08:26,365
+133
+00:08:30,974 --> 00:08:33,960
 Next, let's work through a full example,
 step by step.
 
-132
-00:08:27,515 --> 00:08:31,760
+134
+00:08:35,110 --> 00:08:39,355
 Let's solve a 2D array FRQ that needs
 column-major order.
 
-133
-00:08:32,910 --> 00:08:37,412
+135
+00:08:40,505 --> 00:08:45,007
 The prompt: bestColumn returns the index
 of the column with the largest sum.
 
-134
-00:08:37,862 --> 00:08:42,150
+136
+00:08:45,457 --> 00:08:49,745
 The grid has rows three, eight, one; four,
 two, nine; and five, seven, two.
 
-135
-00:08:43,300 --> 00:08:48,034
+137
+00:08:50,895 --> 00:08:55,629
 We need a sum per column, so the outer
 loop goes over columns, and the inner loop
 
-136
-00:08:48,034 --> 00:08:49,145
+138
+00:08:55,629 --> 00:08:56,740
 goes down the rows.
 
-137
-00:08:49,595 --> 00:08:53,371
+139
+00:08:57,190 --> 00:09:00,966
 Track the best sum and its column. Start
 the best sum very low.
 
-138
-00:08:54,521 --> 00:08:58,937
+140
+00:09:02,116 --> 00:09:06,532
 Column zero: three plus four plus five,
 twelve. That's the best so far.
 
-139
-00:08:59,387 --> 00:09:04,038
+141
+00:09:06,982 --> 00:09:11,633
 Column one: eight plus two plus seven,
 seventeen. New best: column one.
 
-140
-00:09:04,488 --> 00:09:07,922
+142
+00:09:12,083 --> 00:09:15,517
 Column two: one plus nine plus two,
 twelve. Not better.
 
-141
-00:09:09,072 --> 00:09:10,587
+143
+00:09:16,667 --> 00:09:18,182
 bestColumn returns one.
 
-142
-00:09:11,037 --> 00:09:17,045
+144
+00:09:18,632 --> 00:09:24,640
 Using Integer dot MIN VALUE as the
 starting best works even if every value is
 
-143
-00:09:17,045 --> 00:09:22,194
+145
+00:09:24,640 --> 00:09:29,789
 negative. Columns use g at zero dot
 length, rows use g dot length.
 
-144
-00:09:23,344 --> 00:09:28,025
+146
+00:09:30,939 --> 00:09:35,620
 Your turn. If the bottom left value were
 twelve instead of five, which column would
 
-145
-00:09:28,025 --> 00:09:28,251
+147
+00:09:35,620 --> 00:09:35,846
 win?
 
-146
-00:09:28,701 --> 00:09:29,896
+148
+00:09:36,296 --> 00:09:37,491
 Pause the video now.
 
-147
-00:09:30,346 --> 00:09:31,946
+149
+00:09:37,941 --> 00:09:39,541
 Column zero, with nineteen.
 
-148
-00:09:32,396 --> 00:09:34,209
+150
+00:09:39,991 --> 00:09:41,804
 Next, multiple choice strategy.
 
-149
-00:09:35,359 --> 00:09:39,156
+151
+00:09:42,954 --> 00:09:46,751
 The multiple choice section is half of
 your AP CSA score.
 
-150
-00:09:39,606 --> 00:09:42,081
+152
+00:09:47,201 --> 00:09:49,676
 Let's plan for it, then review the whole
 course.
 
-151
-00:09:43,231 --> 00:09:47,996
+153
+00:09:50,826 --> 00:09:55,591
 There are forty-two questions in ninety
 minutes, about two minutes each. There's
 
-152
-00:09:47,996 --> 00:09:50,676
+154
+00:09:55,591 --> 00:09:58,271
 no penalty for guessing, so answer every
 one.
 
-153
-00:09:51,826 --> 00:09:56,694
+155
+00:09:59,421 --> 00:10:04,289
 For code questions, trace with a table.
 Write down each variable, and update it
 
-154
-00:09:56,694 --> 00:09:59,528
+156
+00:10:04,289 --> 00:10:07,123
 line by line. Don't try to do it in your
 head.
 
-155
-00:10:00,678 --> 00:10:05,798
+157
+00:10:08,273 --> 00:10:13,393
 Watch for classic traps: integer division,
 String comparison with equals equals,
 
-156
-00:10:05,798 --> 00:10:08,806
+158
+00:10:13,393 --> 00:10:16,401
 off-by-one loops, and short-circuit
 evaluation.
 
-157
-00:10:09,956 --> 00:10:15,395
+159
+00:10:17,551 --> 00:10:22,990
 Unit one: types, casting, expressions,
 String methods, and the Math class. Unit
 
-158
-00:10:15,395 --> 00:10:19,044
+160
+00:10:22,990 --> 00:10:26,639
 two: Boolean logic, De Morgan's laws, ifs,
 and loops.
 
-159
-00:10:20,194 --> 00:10:25,168
+161
+00:10:27,789 --> 00:10:32,763
 Unit three: classes, constructors,
 methods, static, scope, and this. Unit
 
-160
-00:10:25,168 --> 00:10:30,007
+162
+00:10:32,763 --> 00:10:37,602
 four: arrays, ArrayLists, 2D arrays,
 searching, sorting, and recursion.
 
-161
-00:10:31,157 --> 00:10:36,372
+163
+00:10:38,752 --> 00:10:43,967
 Your turn. What does this print? int x
 equals seven divided by two, then print x
 
-162
-00:10:36,372 --> 00:10:37,024
+164
+00:10:43,967 --> 00:10:44,619
 times two.
 
-163
-00:10:37,474 --> 00:10:38,668
+165
+00:10:45,069 --> 00:10:46,263
 Pause the video now.
 
-164
-00:10:39,118 --> 00:10:44,494
+166
+00:10:46,713 --> 00:10:52,089
 Seven divided by two is three, because of
 integer division. Three times two is six.
 
-165
-00:10:44,944 --> 00:10:47,931
+167
+00:10:52,539 --> 00:10:55,526
 Next, let's work through a full example,
 step by step.
 
-166
-00:10:49,081 --> 00:10:53,781
+168
+00:10:56,676 --> 00:11:01,376
 Let's work through five quick multiple
 choice style questions, each hiding a
 
-167
-00:10:53,781 --> 00:10:54,585
+169
+00:11:01,376 --> 00:11:02,180
 classic trap.
 
-168
-00:10:55,735 --> 00:11:00,698
+170
+00:11:03,330 --> 00:11:08,293
 The problem: predict the result of each
 line. Every one of them is a trap students
 
-169
-00:11:00,698 --> 00:11:01,303
+171
+00:11:08,293 --> 00:11:08,898
 fall into.
 
-170
-00:11:02,453 --> 00:11:07,338
+172
+00:11:10,048 --> 00:11:14,933
 Slow down and trace each one, exactly as
 Java would. Here are the five lines. Read
 
-171
-00:11:07,338 --> 00:11:12,224
+173
+00:11:14,933 --> 00:11:19,819
 each one carefully, and decide what you
 think it does before we check it together.
 
-172
-00:11:13,374 --> 00:11:18,366
+174
+00:11:20,969 --> 00:11:25,961
 Five over two is two, with ints. Times two
 point zero is four point zero.
 
-173
-00:11:18,816 --> 00:11:23,645
+175
+00:11:26,411 --> 00:11:31,240
 Double equals compares references, not
 characters. A new String is a different
 
-174
-00:11:23,645 --> 00:11:24,512
+176
+00:11:31,240 --> 00:11:32,107
 object: false.
 
-175
-00:11:24,962 --> 00:11:28,652
+177
+00:11:32,557 --> 00:11:36,247
 Less than or equal to length goes to index
 three: out of bounds.
 
-176
-00:11:29,102 --> 00:11:34,627
+178
+00:11:36,697 --> 00:11:42,222
 n is zero, so the left side is false, and
 the division never runs. No crash. And
 
-177
-00:11:34,627 --> 00:11:36,974
+179
+00:11:42,222 --> 00:11:44,569
 remove of zero leaves seven, nine.
 
-178
-00:11:38,124 --> 00:11:41,474
+180
+00:11:45,719 --> 00:11:49,069
 Four point zero, false, a crash, false,
 and seven, nine.
 
-179
-00:11:41,924 --> 00:11:46,659
+181
+00:11:49,519 --> 00:11:54,254
 Trace with a table, check every operator,
 and answer every question. There's no
 
-180
-00:11:46,659 --> 00:11:47,918
+182
+00:11:54,254 --> 00:11:55,513
 penalty for guessing.
 
-181
-00:11:49,068 --> 00:11:53,335
+183
+00:11:56,663 --> 00:12:00,930
 Last one. What does seven divided by two,
 plus seven mod two, print?
 
-182
-00:11:53,785 --> 00:11:54,980
+184
+00:12:01,380 --> 00:12:02,575
 Pause the video now.
 
-183
-00:11:55,430 --> 00:11:56,752
+185
+00:12:03,025 --> 00:12:04,347
 Four. Three plus one.
 
-184
-00:11:57,202 --> 00:12:01,128
+186
+00:12:04,797 --> 00:12:08,723
 That's the end of AP Computer Science A.
 Good luck on your exam!
 
-185
-00:12:02,278 --> 00:12:06,707
+187
+00:12:09,873 --> 00:12:14,302
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
-186
-00:12:06,707 --> 00:12:07,099
+188
+00:12:14,302 --> 00:12:14,694
 lesson.
 
-187
-00:12:07,549 --> 00:12:08,381
+189
+00:12:15,144 --> 00:12:15,976
 See you there.
 
