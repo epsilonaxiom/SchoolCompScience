@@ -1,937 +1,937 @@
 1
-00:00:00,000 --> 00:00:04,097
-Welcome to School Computer Science,
-Explained. This is a first college course
+00:00:00,000 --> 00:00:04,457
+Can you turn a full name and a birth year
+into a username, with a few lines of
 
 2
-00:00:04,097 --> 00:00:08,300
-in computer science, Unit 1: computation
-and Python. We'll learn what computing
+00:00:04,457 --> 00:00:08,171
+Python? By the end of this video, you'll
+write the whole program.
 
 3
-00:00:08,300 --> 00:00:12,503
-really means, and write our first Python
-expressions. After every lesson, we'll
+00:00:09,321 --> 00:00:14,451
+This is School Computer Science,
+Explained. Intro College Computer Science,
 
 4
-00:00:12,503 --> 00:00:16,972
-work through a full example step by step,
-and we'll finish by putting the whole unit
+00:00:14,451 --> 00:00:19,854
+Unit 1, Computation and Python. Every
+lesson comes with a worked example. Let's
 
 5
-00:00:16,972 --> 00:00:17,451
-together.
+00:00:19,854 --> 00:00:20,265
+start.
 
 6
-00:00:18,624 --> 00:00:21,696
+00:00:21,440 --> 00:00:24,512
 Welcome to a first college course in
 computer science.
 
 7
-00:00:22,146 --> 00:00:25,303
+00:00:24,962 --> 00:00:28,119
 We start with a big question: what does it
 mean to compute?
 
 8
-00:00:26,453 --> 00:00:30,752
+00:00:29,269 --> 00:00:33,568
 There are two kinds of knowledge.
 Declarative knowledge says what is true:
 
 9
-00:00:30,752 --> 00:00:34,005
+00:00:33,568 --> 00:00:36,821
 the square root of x is a number that,
 squared, gives x.
 
 10
-00:00:34,455 --> 00:00:38,125
+00:00:37,271 --> 00:00:40,941
 Imperative knowledge says how to find it:
 a recipe of steps.
 
 11
-00:00:39,275 --> 00:00:44,663
+00:00:42,091 --> 00:00:47,479
 Computation is following an imperative
 recipe, an algorithm, step by step, to
 
 12
-00:00:44,663 --> 00:00:46,272
+00:00:47,479 --> 00:00:49,088
 turn input into output.
 
 13
-00:00:47,422 --> 00:00:53,211
+00:00:50,238 --> 00:00:56,027
 Here's a recipe for the square root of x.
 Start with a guess g. If g times g is
 
 14
-00:00:53,211 --> 00:00:58,561
+00:00:56,027 --> 00:01:01,377
 close enough to x, stop. Otherwise,
 replace g with the average of g and x
 
 15
-00:00:58,561 --> 00:01:00,393
+00:01:01,377 --> 00:01:03,209
 divided by g, and repeat.
 
 16
-00:01:01,543 --> 00:01:06,343
+00:01:04,359 --> 00:01:09,159
 A computer only does two things: it
 performs calculations, and it remembers
 
 17
-00:01:06,343 --> 00:01:09,479
+00:01:09,159 --> 00:01:12,295
 results. But it does billions of them per
 second.
 
 18
-00:01:10,629 --> 00:01:16,047
+00:01:13,445 --> 00:01:18,863
 A programming language is a precise way to
 write recipes. Python has simple rules,
 
 19
-00:01:16,047 --> 00:01:20,805
+00:01:18,863 --> 00:01:23,621
 called syntax, and every statement has one
 exact meaning, its semantics.
 
 20
-00:01:21,955 --> 00:01:26,834
+00:01:24,771 --> 00:01:29,650
 Your turn. Is this declarative or
 imperative? To make tea, boil water, add a
 
 21
-00:01:26,834 --> 00:01:28,888
+00:01:29,650 --> 00:01:31,704
 tea bag, and wait three minutes.
 
 22
-00:01:29,338 --> 00:01:30,533
+00:01:32,154 --> 00:01:33,349
 Pause the video now.
 
 23
-00:01:30,983 --> 00:01:33,479
+00:01:33,799 --> 00:01:36,295
 Imperative. It tells you how, step by
 step.
 
 24
-00:01:33,929 --> 00:01:36,915
+00:01:36,745 --> 00:01:39,731
 Next, let's work through a full example,
 step by step.
 
 25
-00:01:38,065 --> 00:01:42,652
+00:01:40,881 --> 00:01:45,468
 Let's run the square root recipe by hand,
 and watch it close in on the answer.
 
 26
-00:01:43,802 --> 00:01:49,256
+00:01:46,618 --> 00:01:52,072
 The problem: find the square root of
 twenty five, starting with a guess of one.
 
 27
-00:01:49,256 --> 00:01:53,743
+00:01:52,072 --> 00:01:56,559
 Stop when g times g is within zero point
 zero one of twenty five.
 
 28
-00:01:54,893 --> 00:02:00,484
+00:01:57,709 --> 00:02:03,300
 The recipe: if g squared is close enough,
 stop. Otherwise, replace g with the
 
 29
-00:02:00,484 --> 00:02:02,808
+00:02:03,300 --> 00:02:05,624
 average of g and x divided by g.
 
 30
-00:02:03,258 --> 00:02:08,138
+00:02:06,074 --> 00:02:10,954
 Here it is in Python. Don't worry about
 every detail yet; we'll learn while loops
 
 31
-00:02:08,138 --> 00:02:08,740
+00:02:10,954 --> 00:02:11,556
 in Unit 2.
 
 32
-00:02:09,890 --> 00:02:14,584
+00:02:12,706 --> 00:02:17,400
 One squared is one. Too far. The average
 of one and twenty five is thirteen.
 
 33
-00:02:15,034 --> 00:02:20,751
+00:02:17,850 --> 00:02:23,567
 Then seven point four six, then five point
 four one, then five point zero one five.
 
 34
-00:02:21,201 --> 00:02:27,169
+00:02:24,017 --> 00:02:29,985
 Then five point zero zero zero zero two.
 Its square is within zero point zero one
 
 35
-00:02:27,169 --> 00:02:29,158
+00:02:29,985 --> 00:02:31,974
 of twenty five, so we stop.
 
 36
-00:02:30,308 --> 00:02:35,172
+00:02:33,124 --> 00:02:37,988
 Five steps from a terrible guess to five
 point zero zero zero zero two.
 
 37
-00:02:35,622 --> 00:02:40,849
+00:02:38,438 --> 00:02:43,665
 That's imperative knowledge: a recipe that
 a computer can follow, step by step, with
 
 38
-00:02:40,849 --> 00:02:42,342
+00:02:43,665 --> 00:02:45,158
 no understanding at all.
 
 39
-00:02:43,492 --> 00:02:47,977
+00:02:46,308 --> 00:02:50,793
 Your turn. If we start with a guess of
 four for the square root of sixteen, how
 
 40
-00:02:47,977 --> 00:02:50,191
+00:02:50,793 --> 00:02:53,007
 many replacements does the recipe make?
 
 41
-00:02:50,641 --> 00:02:51,836
+00:02:53,457 --> 00:02:54,652
 Pause the video now.
 
 42
-00:02:52,286 --> 00:02:56,467
+00:02:55,102 --> 00:02:59,283
 Zero. Four times four is already sixteen,
 so it stops right away.
 
 43
-00:02:56,917 --> 00:02:58,538
+00:02:59,733 --> 00:03:01,354
 Next, expressions and types.
 
 44
-00:02:59,689 --> 00:03:03,081
+00:03:02,505 --> 00:03:05,897
 Python runs your code with a program
 called the interpreter.
 
 45
-00:03:03,531 --> 00:03:06,070
+00:03:06,347 --> 00:03:08,886
 You type an expression, and it gives you a
 value.
 
 46
-00:03:07,220 --> 00:03:12,447
+00:03:10,036 --> 00:03:15,263
 Every value has a type. int for whole
 numbers, float for decimals, bool for True
 
 47
-00:03:12,447 --> 00:03:16,564
+00:03:15,263 --> 00:03:19,380
 and False, and str for text. The type
 function tells you which.
 
 48
-00:03:17,714 --> 00:03:22,918
+00:03:20,530 --> 00:03:25,734
 An expression combines values with
 operators. Plus, minus, and times work as
 
 49
-00:03:22,918 --> 00:03:28,466
+00:03:25,734 --> 00:03:31,282
 you'd expect. Slash always gives a float,
 so seven slash two is three point five.
 
 50
-00:03:29,616 --> 00:03:34,943
+00:03:32,432 --> 00:03:37,759
 Double slash is floor division, so seven
 double slash two is three. Percent gives
 
 51
-00:03:34,943 --> 00:03:38,362
+00:03:37,759 --> 00:03:41,178
 the remainder, which is one. Double star
 is a power.
 
 52
-00:03:39,512 --> 00:03:44,989
+00:03:42,328 --> 00:03:47,805
 You can convert between types. int of
 three point nine is three, it cuts off the
 
 53
-00:03:44,989 --> 00:03:50,328
+00:03:47,805 --> 00:03:53,144
 decimal. float of three is three point
 zero. And str of five is the text five.
 
 54
-00:03:51,478 --> 00:03:56,432
+00:03:54,294 --> 00:03:59,248
 Mixing types matters. Adding an int and a
 float gives a float. Adding a string and
 
 55
-00:03:56,432 --> 00:03:57,580
+00:03:59,248 --> 00:04:00,396
 an int is an error.
 
 56
-00:03:58,730 --> 00:04:03,313
+00:04:01,546 --> 00:04:06,129
 Your turn. What does seventeen double
 slash five plus seventeen percent five
 
 57
-00:04:03,313 --> 00:04:03,615
+00:04:06,129 --> 00:04:06,431
 give?
 
 58
-00:04:04,065 --> 00:04:05,260
+00:04:06,881 --> 00:04:08,076
 Pause the video now.
 
 59
-00:04:05,710 --> 00:04:10,855
+00:04:08,526 --> 00:04:13,671
 Seventeen double slash five is three, and
 seventeen percent five is two. So the
 
 60
-00:04:10,855 --> 00:04:11,832
+00:04:13,671 --> 00:04:14,648
 answer is five.
 
 61
-00:04:12,282 --> 00:04:15,269
+00:04:15,098 --> 00:04:18,085
 Next, let's work through a full example,
 step by step.
 
 62
-00:04:16,419 --> 00:04:21,430
+00:04:19,235 --> 00:04:24,246
 Let's predict exactly what Python gives
 for six expressions, value and type,
 
 63
-00:04:21,430 --> 00:04:24,398
+00:04:24,246 --> 00:04:27,214
 including one that surprises almost
 everyone.
 
 64
-00:04:25,548 --> 00:04:29,004
+00:04:28,364 --> 00:04:31,820
 The problem: what value and type does each
 expression produce?
 
 65
-00:04:30,154 --> 00:04:35,188
+00:04:32,970 --> 00:04:38,004
 Slash always gives a float. Double slash
 rounds down. Percent is the remainder.
 
 66
-00:04:35,638 --> 00:04:41,070
+00:04:38,454 --> 00:04:43,886
 Double star happens before plus. int cuts
 off the decimal. An int plus a float is a
 
 67
-00:04:41,070 --> 00:04:41,462
+00:04:43,886 --> 00:04:44,278
 float.
 
 68
-00:04:42,612 --> 00:04:48,024
+00:04:45,428 --> 00:04:50,840
 Seven slash two is three point five, a
 float. Seven double slash two is three.
 
 69
-00:04:48,024 --> 00:04:49,759
+00:04:50,840 --> 00:04:52,575
 Seven percent two is one.
 
 70
-00:04:50,209 --> 00:04:55,423
+00:04:53,025 --> 00:04:58,239
 Two to the third is eight, plus one is
 nine. int of nine point nine nine is nine,
 
 71
-00:04:55,423 --> 00:04:57,676
+00:04:58,239 --> 00:05:00,492
 not ten. It cuts, it doesn't round.
 
 72
-00:04:58,126 --> 00:05:01,667
+00:05:00,942 --> 00:05:04,483
 Three plus two point zero is five point
 zero, a float.
 
 73
-00:05:02,817 --> 00:05:07,446
+00:05:05,633 --> 00:05:10,262
 The two traps: slash always gives a float,
 and int cuts off instead of rounding.
 
 74
-00:05:07,896 --> 00:05:12,003
+00:05:10,712 --> 00:05:14,819
 If you're ever unsure, ask the
 interpreter. type tells you the type of
 
 75
-00:05:12,003 --> 00:05:12,590
+00:05:14,819 --> 00:05:15,406
 any value.
 
 76
-00:05:13,740 --> 00:05:17,089
+00:05:16,556 --> 00:05:19,905
 Your turn. What is minus seven double
 slash two? Careful.
 
 77
-00:05:17,539 --> 00:05:18,734
+00:05:20,355 --> 00:05:21,550
 Pause the video now.
 
 78
-00:05:19,184 --> 00:05:24,517
+00:05:21,000 --> 00:05:27,333
 Minus four. Double slash rounds down,
 toward minus infinity, not toward zero.
 
 79
-00:05:24,967 --> 00:05:26,482
+00:05:27,783 --> 00:05:29,298
 Next, variables and state.
 
 80
-00:05:27,631 --> 00:05:29,551
+00:05:30,447 --> 00:05:32,367
 To remember a value, give it a name.
 
 81
-00:05:30,001 --> 00:05:31,068
+00:05:32,817 --> 00:05:33,884
 That's a variable.
 
 82
-00:05:32,218 --> 00:05:37,263
+00:05:35,034 --> 00:05:40,079
 The equals sign is assignment. Python
 evaluates the right side first, then binds
 
 83
-00:05:37,263 --> 00:05:39,471
+00:05:40,079 --> 00:05:42,287
 the name on the left to that value.
 
 84
-00:05:40,621 --> 00:05:45,388
+00:05:43,437 --> 00:05:48,204
 The state of a program is the set of all
 its current bindings. Each assignment
 
 85
-00:05:45,388 --> 00:05:46,488
+00:05:48,204 --> 00:05:49,304
 changes the state.
 
 86
-00:05:47,638 --> 00:05:52,761
+00:05:50,454 --> 00:05:55,577
 Reassigning a name makes it point to a new
 value. The old value isn't changed, the
 
 87
-00:05:52,761 --> 00:05:53,760
+00:05:55,577 --> 00:05:56,576
 name just moves.
 
 88
-00:05:54,910 --> 00:06:00,705
+00:05:57,726 --> 00:06:03,521
 Python can swap two variables in one line:
 a comma b equals b comma a. Both right
 
 89
-00:06:00,705 --> 00:06:04,425
+00:06:03,521 --> 00:06:07,241
 side values are computed before either
 name changes.
 
 90
-00:06:05,575 --> 00:06:10,178
+00:06:08,391 --> 00:06:12,994
 Good names make code readable. Use
 lowercase words with underscores, like
 
 91
-00:06:10,178 --> 00:06:14,151
+00:06:12,994 --> 00:06:16,967
 total score, and avoid one-letter names
 except for short loops.
 
 92
-00:06:15,301 --> 00:06:21,360
+00:06:18,117 --> 00:06:24,176
 Your turn. x equals three. y equals x. x
 equals x plus one. What are x and y?
 
 93
-00:06:21,810 --> 00:06:23,004
+00:06:24,626 --> 00:06:25,820
 Pause the video now.
 
 94
-00:06:23,454 --> 00:06:28,617
+00:06:26,270 --> 00:06:31,433
 x is four, and y is still three. y was
 bound to the value three, not to x.
 
 95
-00:06:29,067 --> 00:06:32,054
+00:06:31,883 --> 00:06:34,870
 Next, let's work through a full example,
 step by step.
 
 96
-00:06:33,204 --> 00:06:38,132
+00:06:36,020 --> 00:06:40,948
 Let's trace the state of a program after
 every line, including a one line swap.
 
 97
-00:06:39,282 --> 00:06:41,714
+00:06:42,098 --> 00:06:44,530
 The problem: what are a and b after each
 line?
 
 98
-00:06:42,864 --> 00:06:47,371
+00:06:45,680 --> 00:06:50,187
 For each line, evaluate the right side
 using the current state, then bind the
 
 99
-00:06:47,371 --> 00:06:47,664
+00:06:50,187 --> 00:06:50,480
 name.
 
 100
-00:06:48,114 --> 00:06:51,442
+00:06:50,930 --> 00:06:54,258
 In the swap, both values on the right are
 computed first.
 
 101
-00:06:52,592 --> 00:06:54,704
+00:06:55,408 --> 00:06:57,520
 a is five. b is a times two: ten.
 
 102
-00:06:55,154 --> 00:06:58,717
+00:06:57,970 --> 00:07:01,533
 a is a plus b: five plus ten, fifteen. b
 doesn't change.
 
 103
-00:06:59,167 --> 00:07:04,436
+00:07:01,983 --> 00:07:07,252
 The swap computes b, a: ten, fifteen. Then
 a becomes ten, and b becomes fifteen.
 
 104
-00:07:05,586 --> 00:07:07,442
+00:07:08,402 --> 00:07:10,258
 The program prints ten, fifteen.
 
 105
-00:07:07,892 --> 00:07:13,574
+00:07:10,708 --> 00:07:16,390
 Changing a in line three didn't change b.
 b was bound to the value ten, not to a
 
 106
-00:07:13,574 --> 00:07:14,143
+00:07:16,390 --> 00:07:16,959
 formula.
 
 107
-00:07:15,293 --> 00:07:21,522
+00:07:18,109 --> 00:07:24,338
 Your turn. x equals one. x equals x times
 three. x equals x plus x. What is x?
 
 108
-00:07:21,972 --> 00:07:23,167
+00:07:24,788 --> 00:07:25,983
 Pause the video now.
 
 109
-00:07:23,617 --> 00:07:26,945
+00:07:26,433 --> 00:07:29,761
 Six. One times three is three, and three
 plus three is six.
 
 110
-00:07:27,395 --> 00:07:28,419
+00:07:30,211 --> 00:07:31,235
 Next, strings.
 
 111
-00:07:29,569 --> 00:07:33,814
+00:07:32,385 --> 00:07:36,630
 Strings hold text, and Python gives you
 powerful tools to work with them.
 
 112
-00:07:34,964 --> 00:07:40,077
+00:07:37,780 --> 00:07:42,893
 A string is a sequence of characters,
 inside single or double quotes. len gives
 
 113
-00:07:40,077 --> 00:07:40,788
+00:07:42,893 --> 00:07:43,604
 its length.
 
 114
-00:07:41,938 --> 00:07:47,932
+00:07:44,754 --> 00:07:50,748
 Indexing gets one character. s at zero is
 the first. Negative indexes count from the
 
 115
-00:07:47,932 --> 00:07:50,429
+00:07:50,748 --> 00:07:53,245
 end, so s at minus one is the last.
 
 116
-00:07:51,579 --> 00:07:57,090
+00:07:54,395 --> 00:07:59,906
 Slicing gets a substring. s from one to
 four gives the characters at indexes one,
 
 117
-00:07:57,090 --> 00:08:00,219
+00:07:59,906 --> 00:08:03,035
 two, and three. The end index is not
 included.
 
 118
-00:08:01,369 --> 00:08:06,166
+00:08:04,185 --> 00:08:08,982
 Strings are immutable: you can't change a
 character in place. Instead, you build a
 
 119
-00:08:06,166 --> 00:08:06,809
+00:08:08,982 --> 00:08:09,625
 new string.
 
 120
-00:08:07,959 --> 00:08:13,367
+00:08:10,775 --> 00:08:16,183
 String methods return new strings or
 answers: upper, lower, replace, find, and
 
 121
-00:08:13,367 --> 00:08:16,556
+00:08:16,183 --> 00:08:19,372
 strip. Call them with a dot, like s dot
 upper.
 
 122
-00:08:17,706 --> 00:08:23,104
+00:08:20,522 --> 00:08:25,920
 Your turn. s equals python. What is s from
 one to four, and what is s at minus one?
 
 123
-00:08:23,554 --> 00:08:24,748
+00:08:26,370 --> 00:08:27,564
 Pause the video now.
 
 124
-00:08:25,198 --> 00:08:29,380
+00:08:28,014 --> 00:08:32,196
 s from one to four is y, t, h. And s at
 minus one is n.
 
 125
-00:08:29,830 --> 00:08:32,816
+00:08:32,646 --> 00:08:35,632
 Next, let's work through a full example,
 step by step.
 
 126
-00:08:33,966 --> 00:08:38,911
+00:08:36,782 --> 00:08:41,727
 Let's take a messy email address, and use
 string methods and slicing to pull out the
 
 127
-00:08:38,911 --> 00:08:40,089
+00:08:41,727 --> 00:08:42,905
 name and the domain.
 
 128
-00:08:41,239 --> 00:08:46,435
+00:08:44,055 --> 00:08:49,251
 The problem: a user typed their email with
 extra spaces and capital letters. Clean
 
 129
-00:08:46,435 --> 00:08:49,857
+00:08:49,251 --> 00:08:52,673
 it, then split it into the user's name and
 the domain.
 
 130
-00:08:51,007 --> 00:08:54,826
+00:08:53,823 --> 00:08:57,642
 strip removes spaces at both ends. lower
 makes it lowercase.
 
 131
-00:08:55,276 --> 00:09:00,486
+00:08:58,092 --> 00:09:03,302
 find returns the index of the at sign.
 Slices before and after it give the two
 
 132
-00:09:00,486 --> 00:09:00,887
+00:09:03,302 --> 00:09:03,703
 parts.
 
 133
-00:09:02,037 --> 00:09:06,111
+00:09:04,853 --> 00:09:08,927
 strip, then lower, gives ada dot lovelace
 at example dot com.
 
 134
-00:09:06,561 --> 00:09:11,383
+00:09:09,377 --> 00:09:14,199
 The at sign is at index twelve. clean up
 to twelve is ada dot lovelace.
 
 135
-00:09:11,833 --> 00:09:17,066
+00:09:14,649 --> 00:09:19,882
 From thirteen on is example dot com.
 Replacing the dot with a space gives ada
 
 136
-00:09:17,066 --> 00:09:17,678
+00:09:19,882 --> 00:09:20,494
 lovelace.
 
 137
-00:09:18,828 --> 00:09:23,560
+00:09:21,644 --> 00:09:26,376
 Each method returned a new string. The
 original email never changed, because
 
 138
-00:09:23,560 --> 00:09:24,929
+00:09:26,376 --> 00:09:27,745
 strings are immutable.
 
 139
-00:09:25,379 --> 00:09:29,923
+00:09:28,195 --> 00:09:32,739
 Chaining methods with dots, like strip
 then lower, applies them left to right.
 
 140
-00:09:31,073 --> 00:09:36,080
+00:09:33,889 --> 00:09:38,896
 Your turn. What is banana dot find of n,
 and what is banana from minus three to the
 
 141
-00:09:36,080 --> 00:09:36,321
+00:09:38,896 --> 00:09:39,137
 end?
 
 142
-00:09:36,771 --> 00:09:37,966
+00:09:39,587 --> 00:09:40,782
 Pause the video now.
 
 143
-00:09:38,416 --> 00:09:43,810
+00:09:41,232 --> 00:09:46,626
 Two, and a n a. The first n is at index
 two, and the last three characters are a n
 
 144
-00:09:43,810 --> 00:09:43,941
+00:09:46,626 --> 00:09:47,626
 a.
 
 145
-00:09:44,391 --> 00:09:45,799
+00:09:47,207 --> 00:09:48,615
 Next, input and output.
 
 146
-00:09:46,949 --> 00:09:49,744
+00:09:49,765 --> 00:09:52,560
 Programs talk to people through input and
 output.
 
 147
-00:09:50,894 --> 00:09:56,187
+00:09:53,710 --> 00:09:59,003
 print shows values on the screen. Give it
 several values separated by commas, and it
 
 148
-00:09:56,187 --> 00:09:57,763
+00:09:59,003 --> 00:10:00,579
 puts spaces between them.
 
 149
-00:09:58,913 --> 00:10:03,820
+00:10:01,729 --> 00:10:06,636
 input shows a prompt and waits for the
 user to type. It always returns a string.
 
 150
-00:10:04,970 --> 00:10:09,706
+00:10:07,786 --> 00:10:12,522
 So to do math with input, convert it
 first: int of input, or float of input.
 
 151
-00:10:10,856 --> 00:10:16,440
+00:10:13,672 --> 00:10:19,256
 f-strings make output neat. Put f before
 the quotes, and any expression in braces
 
 152
-00:10:16,440 --> 00:10:20,370
+00:10:19,256 --> 00:10:23,186
 is filled in. Colon point two f shows two
 decimal places.
 
 153
-00:10:21,520 --> 00:10:26,292
+00:10:24,336 --> 00:10:29,108
 Your turn. What does this print? price
 equals four point five. print f, total,
 
 154
-00:10:26,292 --> 00:10:28,923
+00:10:29,108 --> 00:10:31,739
 price times two, formatted to two
 decimals.
 
 155
-00:10:29,373 --> 00:10:30,568
+00:10:32,189 --> 00:10:33,384
 Pause the video now.
 
 156
-00:10:31,018 --> 00:10:33,514
+00:10:33,834 --> 00:10:36,330
 It prints total: nine point zero zero.
 
 157
-00:10:33,964 --> 00:10:36,950
+00:10:36,780 --> 00:10:39,766
 Next, let's work through a full example,
 step by step.
 
 158
-00:10:38,101 --> 00:10:42,955
+00:10:40,917 --> 00:10:45,771
 Let's turn typed input into numbers, and
 print a neat receipt line, and see the bug
 
 159
-00:10:42,955 --> 00:10:44,885
+00:10:45,771 --> 00:10:47,701
 you get if you forget to convert.
 
 160
-00:10:46,035 --> 00:10:51,411
+00:10:48,851 --> 00:10:54,227
 The problem: the user types a quantity of
 three and a price of two forty nine. Print
 
 161
-00:10:51,411 --> 00:10:55,059
+00:10:54,227 --> 00:10:57,875
 three x Notebook, colon, and the total
 with two decimals.
 
 162
-00:10:56,209 --> 00:11:01,645
+00:10:59,025 --> 00:11:04,461
 input always returns a string, so convert
 first: int for the quantity, float for the
 
 163
-00:11:01,645 --> 00:11:02,033
+00:11:04,461 --> 00:11:04,849
 price.
 
 164
-00:11:02,483 --> 00:11:06,600
+00:11:05,299 --> 00:11:09,416
 In the f-string, colon point two f shows
 exactly two decimals.
 
 165
-00:11:07,750 --> 00:11:11,356
+00:11:10,566 --> 00:11:14,172
 input gives the string three. int turns it
 into the number three.
 
 166
-00:11:11,806 --> 00:11:15,774
+00:11:14,622 --> 00:11:18,590
 input gives the string two point four
 nine, and float makes it a number.
 
 167
-00:11:16,224 --> 00:11:21,585
+00:11:19,040 --> 00:11:24,401
 Three times two point four nine is seven
 point four seven. The f-string fills in
 
 168
-00:11:21,585 --> 00:11:22,389
+00:11:24,401 --> 00:11:25,205
 both values.
 
 169
-00:11:23,539 --> 00:11:26,312
+00:11:26,355 --> 00:11:29,128
 It prints three x Notebook, seven forty
 seven.
 
 170
-00:11:26,762 --> 00:11:31,730
+00:11:29,578 --> 00:11:34,546
 Without int, qty would be the string
 three, and qty times two would be the
 
 171
-00:11:31,730 --> 00:11:33,610
+00:11:34,546 --> 00:11:36,426
 string three three, not six.
 
 172
-00:11:34,760 --> 00:11:38,536
+00:11:37,576 --> 00:11:41,352
 Your turn. What does print of the string
 three plus the string four show?
 
 173
-00:11:38,986 --> 00:11:40,181
+00:11:41,802 --> 00:11:42,997
 Pause the video now.
 
 174
-00:11:40,631 --> 00:11:43,532
+00:11:43,447 --> 00:11:46,348
 Three four. Plus joins strings, it doesn't
 add them.
 
 175
-00:11:43,982 --> 00:11:45,710
+00:11:46,798 --> 00:11:48,526
 Next, let's put Unit 1 together.
 
 176
-00:11:46,860 --> 00:11:51,116
+00:11:49,676 --> 00:11:53,932
 You've learned expressions and types,
 variables, strings and their methods,
 
 177
-00:11:51,116 --> 00:11:52,364
+00:11:53,932 --> 00:11:55,180
 input, and formatting.
 
 178
-00:11:52,814 --> 00:11:58,275
+00:11:55,630 --> 00:12:01,091
 Now let's write one complete program that
 uses all of them: a username generator.
 
 179
-00:11:59,425 --> 00:12:03,137
+00:12:02,241 --> 00:12:05,953
 Here's the plan. The program asks for a
 full name and a birth year.
 
 180
-00:12:03,587 --> 00:12:08,289
+00:12:06,403 --> 00:12:11,105
 It builds a username from the first three
 letters of the first name, the last name,
 
 181
-00:12:08,289 --> 00:12:10,329
+00:12:11,105 --> 00:12:13,145
 and the last two digits of the year.
 
 182
-00:12:11,479 --> 00:12:14,593
+00:12:14,295 --> 00:12:17,409
 Part one: read the name, and strip any
 extra spaces.
 
 183
-00:12:15,043 --> 00:12:17,774
+00:12:17,859 --> 00:12:20,590
 The year comes in as a string, so int
 converts it.
 
 184
-00:12:18,924 --> 00:12:21,911
+00:12:21,740 --> 00:12:24,727
 Part two: find the space, and slice the
 name around it.
 
 185
-00:12:22,361 --> 00:12:28,041
+00:12:25,177 --> 00:12:30,857
 year percent one hundred gives the last
 two digits. Colon zero two d pads it to
 
 186
-00:12:28,041 --> 00:12:32,067
+00:12:30,857 --> 00:12:34,883
 two digits, so two thousand one gives zero
 one, not one.
 
 187
-00:12:33,217 --> 00:12:37,761
+00:12:36,033 --> 00:12:40,577
 Part three: the results. The letter count
 is the length minus one, for the space.
 
 188
-00:12:38,211 --> 00:12:43,884
+00:12:41,027 --> 00:12:46,700
 The last line uses colon comma point zero
 f: commas between thousands, and no
 
 189
-00:12:43,884 --> 00:12:44,547
+00:12:46,700 --> 00:12:47,363
 decimals.
 
 190
-00:12:45,697 --> 00:12:50,689
+00:12:48,513 --> 00:12:53,505
 Let's run it, with extra spaces around Ada
 Lovelace, born in two thousand nine.
 
 191
-00:12:51,139 --> 00:12:56,761
+00:12:53,955 --> 00:12:59,577
 The username is ada lovelace zero nine.
 Eleven letters, seventeen years old, about
 
 192
-00:12:56,761 --> 00:12:59,161
+00:12:59,577 --> 00:13:01,977
 six thousand two hundred nine days.
 
 193
-00:13:00,311 --> 00:13:04,471
+00:13:03,127 --> 00:13:07,287
 Your turn. Alan Turing, born in two
 thousand one. What's the username?
 
 194
-00:13:04,921 --> 00:13:06,115
+00:13:07,737 --> 00:13:08,931
 Pause the video now.
 
 195
-00:13:06,565 --> 00:13:11,923
+00:13:09,381 --> 00:13:14,739
 a l a turing zero one. The first three
 letters of alan, then turing, then zero
 
 196
-00:13:11,923 --> 00:13:12,197
+00:13:14,739 --> 00:13:15,013
 one.
 
 197
-00:13:12,647 --> 00:13:17,021
+00:13:15,463 --> 00:13:19,837
 That's the end of Unit 1. Next, Unit 2:
 branching, loops, and search.
 
 198
-00:13:18,171 --> 00:13:22,600
+00:13:20,987 --> 00:13:25,416
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 199
-00:13:22,600 --> 00:13:22,992
+00:13:25,416 --> 00:13:25,808
 lesson.
 
 200
-00:13:23,442 --> 00:13:24,274
+00:13:26,258 --> 00:13:27,090
 See you there.
 
