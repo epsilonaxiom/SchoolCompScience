@@ -1,742 +1,746 @@
 1
-00:00:00,000 --> 00:00:04,317
-Welcome to School Computer Science,
-Explained. This is CS1, Unit 7, part one.
+00:00:00,000 --> 00:00:04,162
+What if one half plus one quarter just
+worked in Python? By the end of this
 
 2
-00:00:04,317 --> 00:00:08,971
-We'll design our own types with classes,
-give them methods, and make them work with
+00:00:04,162 --> 00:00:07,381
+video, you'll build a Fraction class that
+makes it happen.
 
 3
-00:00:08,971 --> 00:00:13,345
-print, plus, and equals. After every
-lesson, we'll work through a full example
+00:00:08,531 --> 00:00:13,711
+This is School Computer Science,
+Explained. Intro College Computer Science,
 
 4
-00:00:13,345 --> 00:00:17,045
-step by step, and we'll finish by putting
-the whole unit together.
+00:00:13,711 --> 00:00:19,028
+Unit 7, Object-Oriented Programming, Part
+1. Every lesson comes with a worked
 
 5
-00:00:18,219 --> 00:00:21,035
+00:00:19,028 --> 00:00:20,478
+example. Let's start.
+
+6
+00:00:21,653 --> 00:00:24,469
 Python has built-in types like int, list,
 and dict.
 
-6
-00:00:21,485 --> 00:00:23,405
+7
+00:00:24,919 --> 00:00:26,839
 With classes, you can create your own.
 
-7
-00:00:24,555 --> 00:00:29,800
+8
+00:00:27,989 --> 00:00:33,234
 A class is a blueprint. It describes what
 data an object holds, and what it can do.
 
-8
-00:00:29,800 --> 00:00:32,896
+9
+00:00:33,234 --> 00:00:36,330
 An object is one thing built from that
 blueprint.
 
-9
-00:00:34,046 --> 00:00:39,347
+10
+00:00:37,480 --> 00:00:42,781
 Here's the simplest class: class Dog,
 colon, pass. Calling Dog with parentheses
 
-10
-00:00:39,347 --> 00:00:42,366
+11
+00:00:42,781 --> 00:00:45,800
 creates a new Dog object, called an
 instance.
 
-11
-00:00:43,516 --> 00:00:48,667
+12
+00:00:46,950 --> 00:00:52,101
 Each instance is separate. rex and fido
 are both Dogs, but they're two different
 
-12
-00:00:48,667 --> 00:00:50,727
+13
+00:00:52,101 --> 00:00:54,161
 objects, each with its own data.
 
-13
-00:00:51,877 --> 00:00:56,862
+14
+00:00:55,311 --> 00:01:00,296
 Data stored in an object is called an
 attribute. You reach it with a dot: rex
 
-14
-00:00:56,862 --> 00:00:57,445
+15
+00:01:00,296 --> 00:01:00,879
 dot name.
 
-15
-00:00:58,595 --> 00:01:03,694
+16
+00:01:02,029 --> 00:01:07,128
 Your turn. You write a equals Dog, b
 equals Dog. Is a the same object as b?
 
-16
-00:01:04,144 --> 00:01:05,338
+17
+00:01:07,578 --> 00:01:08,772
 Pause the video now.
 
-17
-00:01:05,788 --> 00:01:09,180
+18
+00:01:09,222 --> 00:01:12,614
 No. Each call creates a new instance, so a
 is b is False.
 
-18
-00:01:09,630 --> 00:01:12,617
+19
+00:01:13,064 --> 00:01:16,051
 Next, let's work through a full example,
 step by step.
 
-19
-00:01:13,767 --> 00:01:18,611
+20
+00:01:17,201 --> 00:01:22,045
 Let's create objects from a class, give
 them attributes, and see what happens when
 
-20
-00:01:18,611 --> 00:01:20,679
+21
+00:01:22,045 --> 00:01:24,113
 two names point at the same object.
 
-21
-00:01:21,829 --> 00:01:27,239
+22
+00:01:25,263 --> 00:01:30,673
 The problem: we make two dogs, rex and
 fido, and name them. Then spot equals rex,
 
-22
-00:01:27,239 --> 00:01:28,976
+23
+00:01:30,673 --> 00:01:32,410
 and we change spot's name.
 
-23
-00:01:29,426 --> 00:01:31,602
+24
+00:01:32,860 --> 00:01:35,036
 What are rex's and fido's names now?
 
-24
-00:01:32,752 --> 00:01:35,546
+25
+00:01:36,186 --> 00:01:38,980
 Each call to Dog makes a new, separate
 object.
 
-25
-00:01:35,996 --> 00:01:40,868
+26
+00:01:39,430 --> 00:01:44,302
 But spot equals rex doesn't make a new
 dog. It's a second name for the same one,
 
-26
-00:01:40,868 --> 00:01:42,695
+27
+00:01:44,302 --> 00:01:46,129
 just like aliasing with lists.
 
-27
-00:01:43,845 --> 00:01:48,048
+28
+00:01:47,279 --> 00:01:51,482
 Two calls to Dog: two objects. Each gets
 its own name attribute.
 
-28
-00:01:48,498 --> 00:01:52,188
+29
+00:01:51,932 --> 00:01:55,622
 spot equals rex: now spot and rex are the
 same object.
 
-29
-00:01:52,638 --> 00:01:58,576
+30
+00:01:56,072 --> 00:02:02,010
 Changing spot dot name changes that one
 object, so rex dot name is Spot too. fido
 
-30
-00:01:58,576 --> 00:01:59,529
+31
+00:02:02,010 --> 00:02:02,963
 is untouched.
 
-31
-00:02:00,679 --> 00:02:02,044
+32
+00:02:04,113 --> 00:02:05,478
 It prints Spot, Fido.
 
-32
-00:02:02,494 --> 00:02:07,164
+33
+00:02:05,928 --> 00:02:10,598
 Two instances are separate, but two names
 for one instance share everything. is
 
-33
-00:02:07,164 --> 00:02:08,937
+34
+00:02:10,598 --> 00:02:12,371
 tells you which case you have.
 
-34
-00:02:10,087 --> 00:02:13,500
+35
+00:02:13,521 --> 00:02:16,934
 Your turn. After this code, how many Dog
 objects exist?
 
-35
-00:02:13,950 --> 00:02:15,145
+36
+00:02:17,384 --> 00:02:18,579
 Pause the video now.
 
-36
-00:02:15,595 --> 00:02:18,752
+37
+00:02:19,029 --> 00:02:22,186
 Two. spot is just another name for rex's
 object.
 
-37
-00:02:19,202 --> 00:02:20,504
+38
+00:02:22,636 --> 00:02:23,938
 Next, methods and init.
 
-38
-00:02:21,653 --> 00:02:24,789
+39
+00:02:25,088 --> 00:02:28,224
 Objects should start life with their data
 already set up.
 
-39
-00:02:25,939 --> 00:02:31,411
+40
+00:02:29,374 --> 00:02:34,846
 The special method init runs automatically
 when you create an object. Its job is to
 
-40
-00:02:31,411 --> 00:02:33,256
+41
+00:02:34,846 --> 00:02:36,691
 set the object's attributes.
 
-41
-00:02:34,406 --> 00:02:39,978
+42
+00:02:37,841 --> 00:02:43,413
 The first parameter, self, is the object
 being created. self dot name equals name
 
-42
-00:02:39,978 --> 00:02:42,385
+43
+00:02:43,413 --> 00:02:45,820
 stores the name inside that object.
 
-43
-00:02:43,535 --> 00:02:48,918
+44
+00:02:46,970 --> 00:02:52,353
 A method is a function defined inside a
 class. It always takes self, so it can use
 
-44
-00:02:48,918 --> 00:02:50,362
+45
+00:02:52,353 --> 00:02:53,797
 the object's own data.
 
-45
-00:02:51,512 --> 00:02:56,821
+46
+00:02:54,947 --> 00:03:00,256
 When you call rex dot speak, Python passes
 rex as self automatically. You don't write
 
-46
-00:02:56,821 --> 00:02:57,570
+47
+00:03:00,256 --> 00:03:01,005
 it yourself.
 
-47
-00:02:58,720 --> 00:03:04,096
+48
+00:03:02,155 --> 00:03:07,531
 Your turn. The init method has parameters
 self, name, and age. How many arguments do
 
-48
-00:03:04,096 --> 00:03:06,080
+49
+00:03:07,531 --> 00:03:09,515
 you pass when you create a Dog?
 
-49
-00:03:06,530 --> 00:03:07,725
+50
+00:03:09,965 --> 00:03:11,160
 Pause the video now.
 
-50
-00:03:08,175 --> 00:03:11,268
+51
+00:03:11,610 --> 00:03:14,703
 Two: the name and the age. Python fills in
 self.
 
-51
-00:03:11,718 --> 00:03:14,705
+52
+00:03:15,153 --> 00:03:18,140
 Next, let's work through a full example,
 step by step.
 
-52
-00:03:15,855 --> 00:03:20,555
+53
+00:03:19,290 --> 00:03:23,990
 Let's write a class with init and three
 methods, and trace how self connects each
 
-53
-00:03:20,555 --> 00:03:21,658
+54
+00:03:23,990 --> 00:03:25,093
 call to its object.
 
-54
-00:03:22,808 --> 00:03:27,311
+55
+00:03:26,243 --> 00:03:30,746
 The problem: write a Rectangle with a
 width and a height, an area, a perimeter,
 
-55
-00:03:27,311 --> 00:03:29,592
+56
+00:03:30,746 --> 00:03:33,027
 and a scale method that makes it bigger.
 
-56
-00:03:30,742 --> 00:03:33,835
+57
+00:03:34,177 --> 00:03:37,270
 init stores the width and height in the
 object, through self.
 
-57
-00:03:34,285 --> 00:03:37,357
+58
+00:03:37,720 --> 00:03:40,792
 area and perimeter read them. scale
 changes them.
 
-58
-00:03:38,507 --> 00:03:43,883
+59
+00:03:41,942 --> 00:03:47,318
 r equals Rectangle of three, four. init
 sets w to three and h to four.
 
-59
-00:03:44,333 --> 00:03:47,853
+60
+00:03:47,768 --> 00:03:51,288
 r dot area: self is r, so three times
 four, twelve.
 
-60
-00:03:48,303 --> 00:03:53,881
+61
+00:03:51,738 --> 00:03:57,316
 r dot scale of two changes r itself: six
 by eight. Now the area is forty eight, and
 
-61
-00:03:53,881 --> 00:03:55,898
+62
+00:03:57,316 --> 00:03:59,333
 the perimeter is twenty eight.
 
-62
-00:03:57,048 --> 00:03:59,992
+63
+00:04:00,483 --> 00:04:03,427
 Twelve, then forty eight and twenty eight
 after scaling.
 
-63
-00:04:00,442 --> 00:04:05,604
+64
+00:04:03,877 --> 00:04:09,039
 We write r dot area with no arguments.
 Python passes r as self for us.
 
-64
-00:04:06,754 --> 00:04:10,040
+65
+00:04:10,189 --> 00:04:13,475
 Your turn. What is the perimeter of
 Rectangle five, five?
 
-65
-00:04:10,490 --> 00:04:11,684
+66
+00:04:13,925 --> 00:04:15,119
 Pause the video now.
 
-66
-00:04:12,134 --> 00:04:14,225
+67
+00:04:15,569 --> 00:04:17,660
 Twenty. Two times five plus five.
 
-67
-00:04:14,675 --> 00:04:15,998
+68
+00:04:18,110 --> 00:04:19,433
 Next, special methods.
 
-68
-00:04:17,148 --> 00:04:20,519
+69
+00:04:20,583 --> 00:04:23,954
 Why can you add two numbers with plus, or
 print a list nicely?
 
-69
-00:04:20,969 --> 00:04:22,035
+70
+00:04:24,404 --> 00:04:25,470
 Special methods.
 
-70
-00:04:23,185 --> 00:04:28,206
+71
+00:04:26,620 --> 00:04:31,641
 Names with double underscores on both
 sides, like init, are special methods.
 
-71
-00:04:28,206 --> 00:04:31,377
+72
+00:04:31,641 --> 00:04:34,812
 Python calls them for you in certain
 situations.
 
-72
-00:04:32,527 --> 00:04:37,510
+73
+00:04:35,962 --> 00:04:40,945
 str defines what print shows. Without it,
 printing an object shows something
 
-73
-00:04:37,510 --> 00:04:39,674
+74
+00:04:40,945 --> 00:04:43,109
 unhelpful, like a memory address.
 
-74
-00:04:40,824 --> 00:04:46,212
+75
+00:04:44,259 --> 00:04:49,647
 add lets you use the plus sign. For a
 Point class, p plus q calls p dot add of
 
-75
-00:04:46,212 --> 00:04:48,077
+76
+00:04:49,647 --> 00:04:51,512
 q, and returns a new Point.
 
-76
-00:04:49,227 --> 00:04:54,682
+77
+00:04:52,662 --> 00:04:58,117
 eq defines what equals equals means. lt
 defines less than, which lets sorted put
 
-77
-00:04:54,682 --> 00:04:56,182
+78
+00:04:58,117 --> 00:04:59,617
 your objects in order.
 
-78
-00:04:57,332 --> 00:05:01,236
+79
+00:05:00,767 --> 00:05:04,671
 Your turn. Which special method runs when
 you write len of my object?
 
-79
-00:05:01,686 --> 00:05:02,881
+80
+00:05:05,121 --> 00:05:06,316
 Pause the video now.
 
-80
-00:05:03,331 --> 00:05:04,141
+81
+00:05:06,766 --> 00:05:07,576
 Dunder len.
 
-81
-00:05:04,591 --> 00:05:07,578
+82
+00:05:08,026 --> 00:05:11,013
 Next, let's work through a full example,
 step by step.
 
-82
-00:05:08,728 --> 00:05:13,297
+83
+00:05:12,163 --> 00:05:16,732
 Let's give a class four special methods,
 so it works with print, plus, equals
 
-83
-00:05:13,297 --> 00:05:14,424
+84
+00:05:16,732 --> 00:05:17,859
 equals, and sorted.
 
-84
-00:05:15,574 --> 00:05:20,509
+85
+00:05:19,009 --> 00:05:23,944
 The problem: a Time holds hours and
 minutes. One forty five plus zero thirty
 
-85
-00:05:20,509 --> 00:05:24,470
+86
+00:05:23,944 --> 00:05:27,905
 should print as two fifteen. And a list of
 Times should sort.
 
-86
-00:05:25,620 --> 00:05:30,911
+87
+00:05:29,055 --> 00:05:34,346
 init carries extra minutes into hours. str
 formats with two digits for minutes.
 
-87
-00:05:31,361 --> 00:05:36,118
+88
+00:05:34,796 --> 00:05:39,553
 add returns a new Time. eq and lt compare
 hours and minutes as tuples.
 
-88
-00:05:37,268 --> 00:05:42,840
+89
+00:05:40,703 --> 00:05:46,275
 Plus calls add: Time of one, seventy five.
 init turns seventy five minutes into one
 
-89
-00:05:42,840 --> 00:05:44,585
+90
+00:05:46,275 --> 00:05:48,020
 hour fifteen: two fifteen.
 
-90
-00:05:45,035 --> 00:05:47,723
+91
+00:05:48,470 --> 00:05:51,158
 print calls str: two colon one five.
 
-91
-00:05:48,173 --> 00:05:54,413
+92
+00:05:51,608 --> 00:05:57,848
 equals equals calls eq: true. sorted calls
 lt, and gives zero fifty, one fifteen, two
 
-92
-00:05:54,413 --> 00:05:55,000
+93
+00:05:57,848 --> 00:05:58,435
 o'clock.
 
-93
-00:05:56,150 --> 00:05:58,689
+94
+00:05:59,585 --> 00:06:02,124
 Our own type now behaves like a built in
 one.
 
-94
-00:05:59,139 --> 00:06:04,684
+95
+00:06:02,574 --> 00:06:08,119
 Without str, print would show something
 like Time object at zero x seven f.
 
-95
-00:06:04,684 --> 00:06:07,864
+96
+00:06:08,119 --> 00:06:11,299
 Without lt, sorted would raise a
 TypeError.
 
-96
-00:06:09,014 --> 00:06:11,958
+97
+00:06:12,449 --> 00:06:15,393
 Your turn. What does print of Time zero,
 five show?
 
-97
-00:06:12,408 --> 00:06:13,603
+98
+00:06:15,843 --> 00:06:17,038
 Pause the video now.
 
-98
-00:06:14,053 --> 00:06:18,298
+99
+00:06:17,488 --> 00:06:21,733
 Zero colon zero five. The format pads
 minutes to two digits.
 
-99
-00:06:18,748 --> 00:06:20,156
+100
+00:06:22,183 --> 00:06:23,591
 Next, encapsulation.
 
-100
-00:06:21,306 --> 00:06:25,125
+101
+00:06:24,741 --> 00:06:28,560
 A good class hides its details, and offers
 a clean way to use it.
 
-101
-00:06:26,275 --> 00:06:31,735
+102
+00:06:29,710 --> 00:06:35,170
 Encapsulation means bundling data with the
 methods that use it, and controlling how
 
-102
-00:06:31,735 --> 00:06:34,104
+103
+00:06:35,170 --> 00:06:37,539
 the outside world changes that data.
 
-103
-00:06:35,254 --> 00:06:39,753
+104
+00:06:38,689 --> 00:06:43,188
 In Python, a leading underscore, like
 underscore balance, means: this is
 
-104
-00:06:39,753 --> 00:06:42,315
+105
+00:06:43,188 --> 00:06:45,750
 internal. Please don't touch it directly.
 
-105
-00:06:43,465 --> 00:06:48,447
+106
+00:06:46,900 --> 00:06:51,882
 Instead, provide methods like deposit and
 withdraw. They can check the rules, like
 
-106
-00:06:48,447 --> 00:06:51,060
+107
+00:06:51,882 --> 00:06:54,495
 refusing to withdraw more than the
 balance.
 
-107
-00:06:52,210 --> 00:06:56,983
+108
+00:06:55,645 --> 00:07:00,418
 Now you can change how the class works
 inside, without breaking any code that
 
-108
-00:06:56,983 --> 00:06:57,479
+109
+00:07:00,418 --> 00:07:00,914
 uses it.
 
-109
-00:06:58,629 --> 00:07:03,314
+110
+00:07:02,064 --> 00:07:06,749
 Your turn. Why should withdraw be a method
 instead of letting code change balance
 
-110
-00:07:03,314 --> 00:07:03,835
+111
+00:07:06,749 --> 00:07:07,270
 directly?
 
-111
-00:07:04,285 --> 00:07:05,479
+112
+00:07:07,720 --> 00:07:08,914
 Pause the video now.
 
-112
-00:07:05,929 --> 00:07:09,812
+113
+00:07:09,364 --> 00:07:13,247
 So the class can enforce its rules, like
 never going below zero.
 
-113
-00:07:10,262 --> 00:07:13,249
+114
+00:07:13,697 --> 00:07:16,684
 Next, let's work through a full example,
 step by step.
 
-114
-00:07:14,399 --> 00:07:19,350
+115
+00:07:17,833 --> 00:07:22,784
 Let's write a bank account that can never
 go below zero, because the only way in is
 
-115
-00:07:19,350 --> 00:07:20,543
+116
+00:07:22,784 --> 00:07:23,977
 through its methods.
 
-116
-00:07:21,693 --> 00:07:26,298
+117
+00:07:25,127 --> 00:07:29,732
 The problem: deposit fifty, withdraw
 thirty, then try to withdraw one hundred.
 
-117
-00:07:26,298 --> 00:07:29,309
+118
+00:07:29,732 --> 00:07:32,743
 What does each call return, and what's the
 balance?
 
-118
-00:07:30,459 --> 00:07:34,278
+119
+00:07:33,893 --> 00:07:37,712
 The balance is stored as underscore
 balance: internal, hands off.
 
-119
-00:07:34,728 --> 00:07:38,013
+120
+00:07:38,162 --> 00:07:41,447
 withdraw checks the rule first, and
 returns True or False.
 
-120
-00:07:39,163 --> 00:07:41,531
+121
+00:07:42,597 --> 00:07:44,965
 deposit fifty: the balance is fifty.
 
-121
-00:07:41,981 --> 00:07:46,762
+122
+00:07:45,415 --> 00:07:50,196
 withdraw thirty: thirty isn't more than
 fifty, so it's allowed. Balance twenty,
 
-122
-00:07:46,762 --> 00:07:47,549
+123
+00:07:50,196 --> 00:07:50,983
 returns True.
 
-123
-00:07:47,999 --> 00:07:52,692
+124
+00:07:51,433 --> 00:07:56,126
 withdraw one hundred: more than twenty. It
 returns False, and the balance doesn't
 
-124
-00:07:52,692 --> 00:07:53,098
+125
+00:07:56,126 --> 00:07:56,532
 change.
 
-125
-00:07:54,248 --> 00:07:56,104
+126
+00:07:57,682 --> 00:07:59,538
 True, False, and a balance of twenty.
 
-126
-00:07:56,554 --> 00:08:01,942
+127
+00:07:59,988 --> 00:08:05,376
 If outside code wrote acct dot underscore
 balance minus equals one hundred, the rule
 
-127
-00:08:01,942 --> 00:08:06,175
+128
+00:08:05,376 --> 00:08:09,609
 would be skipped. That's why the
 underscore says: use the methods.
 
-128
-00:08:07,325 --> 00:08:11,686
+129
+00:08:10,759 --> 00:08:15,120
 Your turn. Starting from that balance of
 twenty, what does withdraw of twenty
 
-129
-00:08:11,686 --> 00:08:12,082
+130
+00:08:15,120 --> 00:08:15,516
 return?
 
-130
-00:08:12,532 --> 00:08:13,727
+131
+00:08:15,966 --> 00:08:17,161
 Pause the video now.
 
-131
-00:08:14,177 --> 00:08:18,524
+132
+00:08:17,611 --> 00:08:21,958
 True. Twenty isn't more than twenty, so
 it's allowed, and the balance becomes
 
-132
-00:08:18,524 --> 00:08:18,806
+133
+00:08:21,958 --> 00:08:22,240
 zero.
 
-133
-00:08:19,256 --> 00:08:20,963
+134
+00:08:22,690 --> 00:08:24,397
 Next, let's put Part 1 together.
 
-134
-00:08:22,113 --> 00:08:26,759
+135
+00:08:25,547 --> 00:08:30,193
 You've learned classes and objects, init
 and methods, special methods, and
 
-135
-00:08:26,759 --> 00:08:27,638
+136
+00:08:30,193 --> 00:08:31,072
 encapsulation.
 
-136
-00:08:28,088 --> 00:08:32,739
+137
+00:08:31,522 --> 00:08:36,173
 Now let's build a type Python doesn't give
 us by default: an exact fraction.
 
-137
-00:08:33,889 --> 00:08:39,062
+138
+00:08:37,323 --> 00:08:42,496
 Here's the plan. A Fraction keeps itself
 in lowest terms, so two quarters is always
 
-138
-00:08:39,062 --> 00:08:40,246
+139
+00:08:42,496 --> 00:08:43,680
 stored as one half.
 
-139
-00:08:40,696 --> 00:08:45,445
+140
+00:08:44,130 --> 00:08:48,879
 Then special methods make it work with
 print, plus, times, equals, and min and
 
-140
-00:08:45,445 --> 00:08:45,688
+141
+00:08:48,879 --> 00:08:49,122
 max.
 
-141
-00:08:46,838 --> 00:08:52,012
+142
+00:08:50,272 --> 00:08:55,446
 Part one: init asserts the denominator
 isn't zero, then divides both parts by
 
-142
-00:08:52,012 --> 00:08:54,028
+143
+00:08:55,446 --> 00:08:57,462
 their greatest common divisor.
 
-143
-00:08:54,478 --> 00:08:59,738
+144
+00:08:57,912 --> 00:09:03,172
 The underscores mark them as internal.
 Nobody outside can break the lowest terms
 
-144
-00:08:59,738 --> 00:09:00,067
+145
+00:09:03,172 --> 00:09:03,501
 rule.
 
-145
-00:09:01,217 --> 00:09:06,017
+146
+00:09:04,651 --> 00:09:09,451
 Part two: add uses a common denominator,
 and mul multiplies straight across.
 
-146
-00:09:06,467 --> 00:09:10,307
+147
+00:09:09,901 --> 00:09:13,741
 Both return a new Fraction, and init
 reduces it automatically.
 
-147
-00:09:11,457 --> 00:09:16,982
+148
+00:09:14,891 --> 00:09:20,416
 Part three: eq works because both sides
 are in lowest terms. lt cross multiplies.
 
-148
-00:09:17,432 --> 00:09:18,968
+149
+00:09:20,866 --> 00:09:22,402
 Then we use it like any number.
 
-149
-00:09:20,118 --> 00:09:25,229
+150
+00:09:23,552 --> 00:09:28,663
 Let's run it. A half plus a third is five
 sixths. Times gives one sixth. Two
 
-150
-00:09:25,229 --> 00:09:27,180
+151
+00:09:28,663 --> 00:09:30,614
 quarters equals a half: True.
 
-151
-00:09:27,630 --> 00:09:33,461
+152
+00:09:31,064 --> 00:09:36,895
 min and max work through lt. And the last
 line shows why this matters: floats give
 
-152
-00:09:33,461 --> 00:09:39,363
+153
+00:09:36,895 --> 00:09:42,797
 zero point three zero zero zero zero four.
 Our fractions give exactly three tenths.
 
-153
-00:09:40,513 --> 00:09:44,698
+154
+00:09:43,947 --> 00:09:48,132
 Your turn. What is a quarter plus a
 quarter? And three quarters times two
 
-154
-00:09:44,698 --> 00:09:45,100
+155
+00:09:48,132 --> 00:09:48,534
 thirds?
 
-155
-00:09:45,550 --> 00:09:46,744
+156
+00:09:48,984 --> 00:09:50,178
 Pause the video now.
 
-156
-00:09:47,194 --> 00:09:52,404
+157
+00:09:50,628 --> 00:09:55,838
 Both print one half. Two quarters reduces
 to one half, and six twelfths reduces to
 
-157
-00:09:52,404 --> 00:09:52,976
+158
+00:09:55,838 --> 00:09:56,410
 one half.
 
-158
-00:09:53,426 --> 00:09:57,436
+159
+00:09:56,860 --> 00:10:00,870
 That's Part 1. Next, Part 2: inheritance
 and polymorphism.
 
-159
-00:09:58,586 --> 00:10:03,015
+160
+00:10:02,020 --> 00:10:06,449
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
-160
-00:10:03,015 --> 00:10:03,408
+161
+00:10:06,449 --> 00:10:06,842
 lesson.
 
-161
-00:10:03,858 --> 00:10:04,690
+162
+00:10:07,292 --> 00:10:08,124
 See you there.
 
