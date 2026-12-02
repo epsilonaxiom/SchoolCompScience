@@ -1,797 +1,797 @@
 1
-00:00:00,000 --> 00:00:04,149
-Welcome to School Computer Science,
-Explained. This is AP Computer Science A,
+00:00:00,000 --> 00:00:04,485
+Why does one method change your object,
+and another change nothing at all? By the
 
 2
-00:00:04,149 --> 00:00:08,298
-Unit 3, part 2. We'll pass and return
-object references, use static variables
+00:00:04,485 --> 00:00:08,582
+end of this video, you'll know exactly
+why, and you'll build a pet shelter
 
 3
-00:00:08,298 --> 00:00:12,717
-and methods, and learn about scope and the
-this keyword. After every lesson, we'll
+00:00:08,582 --> 00:00:09,856
+program that proves it.
 
 4
-00:00:12,717 --> 00:00:17,243
-work through a full example step by step,
-and we'll finish by putting the whole unit
+00:00:11,006 --> 00:00:16,220
+This is School Computer Science,
+Explained. AP Computer Science A, Unit 3,
 
 5
-00:00:17,243 --> 00:00:17,728
-together.
+00:00:16,220 --> 00:00:21,715
+Class Creation, Part 2. Every lesson comes
+with a worked example. Let's start.
 
 6
-00:00:18,901 --> 00:00:22,805
+00:00:22,891 --> 00:00:26,795
 When you pass an object to a method, Java
 doesn't copy the object.
 
 7
-00:00:23,255 --> 00:00:24,556
+00:00:27,245 --> 00:00:28,546
 It copies something else.
 
 8
-00:00:25,706 --> 00:00:30,792
+00:00:29,696 --> 00:00:34,782
 A variable that holds an object really
 holds a reference, the object's address in
 
 9
-00:00:30,792 --> 00:00:31,232
+00:00:34,782 --> 00:00:35,222
 memory.
 
 10
-00:00:31,682 --> 00:00:35,871
+00:00:35,672 --> 00:00:39,861
 Passing it to a method copies the
 reference, so both point to the same
 
 11
-00:00:35,871 --> 00:00:36,290
+00:00:39,861 --> 00:00:40,280
 object.
 
 12
-00:00:37,440 --> 00:00:42,613
+00:00:41,430 --> 00:00:46,603
 That means a method can change the object
 you passed in. If a method calls deposit
 
 13
-00:00:42,613 --> 00:00:46,336
+00:00:46,603 --> 00:00:50,326
 on the account parameter, the caller's
 account changes too.
 
 14
-00:00:47,486 --> 00:00:52,583
+00:00:51,476 --> 00:00:56,573
 But assigning the parameter to a new
 object only changes the local copy of the
 
 15
-00:00:52,583 --> 00:00:56,766
+00:00:56,573 --> 00:01:00,756
 reference. The caller's variable still
 points to the old object.
 
 16
-00:00:57,916 --> 00:01:03,134
+00:01:01,906 --> 00:01:07,124
 Primitives like int and double are copied
 by value. Changing a primitive parameter
 
 17
-00:01:03,134 --> 00:01:05,425
+00:01:07,124 --> 00:01:09,415
 never affects the caller's variable.
 
 18
-00:01:06,575 --> 00:01:11,568
+00:01:10,565 --> 00:01:15,558
 A method can also return a reference to an
 object, like a method that returns a new
 
 19
-00:01:11,568 --> 00:01:13,252
+00:01:15,558 --> 00:01:17,242
 account with the same owner.
 
 20
-00:01:14,402 --> 00:01:20,057
+00:01:18,392 --> 00:01:24,047
 Your turn. A method sets its int parameter
 x to zero. The caller passed in a variable
 
 21
-00:01:20,057 --> 00:01:22,850
+00:01:24,047 --> 00:01:26,840
 n equal to five. What is n after the call?
 
 22
-00:01:23,300 --> 00:01:24,495
+00:01:27,290 --> 00:01:28,485
 Pause the video now.
 
 23
-00:01:24,945 --> 00:01:29,148
+00:01:28,935 --> 00:01:33,138
 Still five. Primitives are copied, so
 changing x doesn't change n.
 
 24
-00:01:29,598 --> 00:01:32,584
+00:01:33,588 --> 00:01:36,574
 Next, let's work through a full example,
 step by step.
 
 25
-00:01:33,735 --> 00:01:38,235
+00:01:37,724 --> 00:01:42,224
 Let's trace three method calls, and see
 exactly which ones change the caller's
 
 26
-00:01:38,235 --> 00:01:38,812
+00:01:42,224 --> 00:01:42,801
 variables.
 
 27
-00:01:39,962 --> 00:01:44,742
+00:01:43,951 --> 00:01:48,731
 The problem: acct starts with twenty
 dollars, and k is three. After these three
 
 28
-00:01:44,742 --> 00:01:46,981
+00:01:48,731 --> 00:01:50,970
 calls, what are acct's balance and k?
 
 29
-00:01:48,131 --> 00:01:51,779
+00:01:52,120 --> 00:01:55,768
 bonus calls a method on the object,
 through the copied reference.
 
 30
-00:01:52,229 --> 00:01:57,989
+00:01:56,218 --> 00:02:01,978
 reset points its local copy at a brand new
 object. addOne changes a copy of an int.
 
 31
-00:01:59,139 --> 00:02:04,070
+00:02:03,128 --> 00:02:08,059
 bonus: a and acct point to the same
 object. Depositing ten makes it thirty.
 
 32
-00:02:04,070 --> 00:02:05,582
+00:02:08,059 --> 00:02:09,571
 The caller sees thirty.
 
 33
-00:02:06,032 --> 00:02:10,995
+00:02:10,021 --> 00:02:14,984
 reset: a now points to a new object, but
 acct still points to the old one. Still
 
 34
-00:02:10,995 --> 00:02:11,429
+00:02:14,984 --> 00:02:15,418
 thirty.
 
 35
-00:02:11,879 --> 00:02:17,106
+00:02:15,868 --> 00:02:21,095
 addOne: n is a copy of three. n becomes
 four, then disappears. k is still three.
 
 36
-00:02:18,256 --> 00:02:20,538
+00:02:22,245 --> 00:02:24,527
 acct ends at thirty, and k stays three.
 
 37
-00:02:20,988 --> 00:02:26,224
+00:02:24,977 --> 00:02:30,213
 Rule: a method can change the object you
 pass in, but it can't change which object
 
 38
-00:02:26,224 --> 00:02:29,927
+00:02:30,213 --> 00:02:33,916
 your variable refers to. And primitives
 are always copied.
 
 39
-00:02:31,077 --> 00:02:36,154
+00:02:35,066 --> 00:02:40,143
 Your turn. A method does s equals s plus
 exclamation mark, on a String parameter.
 
 40
-00:02:36,154 --> 00:02:38,160
+00:02:40,143 --> 00:02:42,149
 Does the caller's String change?
 
 41
-00:02:38,610 --> 00:02:39,804
+00:02:42,599 --> 00:02:43,793
 Pause the video now.
 
 42
-00:02:40,254 --> 00:02:45,246
+00:02:44,243 --> 00:02:49,235
 No. Strings never change, and reassigning
 s only changes the local copy.
 
 43
-00:02:45,696 --> 00:02:47,680
+00:02:49,685 --> 00:02:51,669
 Next, static variables and methods.
 
 44
-00:02:48,830 --> 00:02:52,414
+00:02:52,819 --> 00:02:56,403
 Some data belongs to the whole class, not
 to any one object.
 
 45
-00:02:53,564 --> 00:02:58,921
+00:02:57,553 --> 00:03:02,910
 A static variable is shared by all objects
 of the class. There's only one copy, no
 
 46
-00:02:58,921 --> 00:03:00,881
+00:03:02,910 --> 00:03:04,870
 matter how many objects exist.
 
 47
-00:03:02,031 --> 00:03:07,254
+00:03:06,020 --> 00:03:11,243
 A common use is counting objects. The
 constructor adds one to a static count
 
 48
-00:03:07,254 --> 00:03:09,178
+00:03:11,243 --> 00:03:13,167
 each time an object is made.
 
 49
-00:03:10,328 --> 00:03:16,120
+00:03:14,317 --> 00:03:20,109
 A static method belongs to the class. You
 call it with the class name, like Math dot
 
 50
-00:03:16,120 --> 00:03:18,051
+00:03:20,109 --> 00:03:22,040
 sqrt. It has no this object.
 
 51
-00:03:19,201 --> 00:03:23,916
+00:03:23,190 --> 00:03:27,905
 So a static method can't use instance
 variables or call instance methods
 
 52
-00:03:23,916 --> 00:03:27,649
+00:03:27,905 --> 00:03:31,638
 directly. It only knows static things and
 its parameters.
 
 53
-00:03:28,799 --> 00:03:34,134
+00:03:32,788 --> 00:03:38,123
 Your turn. Three BankAccount objects are
 created. Each constructor does count plus
 
 54
-00:03:34,134 --> 00:03:37,908
+00:03:38,123 --> 00:03:41,897
 plus on a static count that starts at
 zero. What is count?
 
 55
-00:03:38,358 --> 00:03:39,553
+00:03:42,347 --> 00:03:43,542
 Pause the video now.
 
 56
-00:03:40,003 --> 00:03:42,008
+00:03:43,992 --> 00:03:45,997
 Three. All the objects share one count.
 
 57
-00:03:42,458 --> 00:03:45,445
+00:03:46,447 --> 00:03:49,434
 Next, let's work through a full example,
 step by step.
 
 58
-00:03:46,595 --> 00:03:50,776
+00:03:50,584 --> 00:03:54,765
 Let's use a static variable to give every
 new object its own number.
 
 59
-00:03:51,926 --> 00:03:56,922
+00:03:55,915 --> 00:04:00,911
 The problem: a raffle hands out tickets
 numbered one, two, three, and so on. Each
 
 60
-00:03:56,922 --> 00:04:01,548
+00:04:00,911 --> 00:04:05,537
 Ticket object needs its own number, and we
 want to know how many were made.
 
 61
-00:04:02,698 --> 00:04:07,990
+00:04:06,687 --> 00:04:11,979
 count is static: one shared copy for the
 whole class. id is an instance variable:
 
 62
-00:04:07,990 --> 00:04:08,970
+00:04:11,979 --> 00:04:12,959
 one per ticket.
 
 63
-00:04:09,420 --> 00:04:13,772
+00:04:13,409 --> 00:04:17,761
 The constructor adds one to count, then
 copies it into this ticket's id.
 
 64
-00:04:14,922 --> 00:04:18,868
+00:04:18,911 --> 00:04:22,857
 The first new Ticket: count becomes one,
 and t one's id is one.
 
 65
-00:04:19,318 --> 00:04:22,348
+00:04:23,307 --> 00:04:26,337
 The second: count becomes two, t two's id
 is two.
 
 66
-00:04:22,798 --> 00:04:27,128
+00:04:26,787 --> 00:04:31,117
 The third: count three, id three. Ticket
 dot getCount returns three.
 
 67
-00:04:28,278 --> 00:04:32,268
+00:04:32,267 --> 00:04:36,257
 Each ticket keeps its own id, and the
 class keeps one shared count.
 
 68
-00:04:32,718 --> 00:04:37,931
+00:04:36,707 --> 00:04:41,920
 getCount is static, so call it on the
 class: Ticket dot getCount. It can't use
 
 69
-00:04:37,931 --> 00:04:41,272
+00:04:41,920 --> 00:04:45,261
 id, because a static method has no current
 object.
 
 70
-00:04:42,422 --> 00:04:46,975
+00:04:46,411 --> 00:04:50,964
 Your turn. Two more tickets are made. What
 is Ticket dot getCount, and the new
 
 71
-00:04:46,975 --> 00:04:47,734
+00:04:50,964 --> 00:04:51,723
 tickets' ids?
 
 72
-00:04:48,184 --> 00:04:49,379
+00:04:52,173 --> 00:04:53,368
 Pause the video now.
 
 73
-00:04:49,829 --> 00:04:52,965
+00:04:53,818 --> 00:04:56,954
 count is five. The new tickets have ids
 four and five.
 
 74
-00:04:53,415 --> 00:04:54,823
+00:04:57,404 --> 00:04:58,812
 Next, scope and access.
 
 75
-00:04:55,973 --> 00:04:58,960
+00:04:59,962 --> 00:05:02,949
 Where you declare a variable decides where
 you can use it.
 
 76
-00:04:59,410 --> 00:05:00,455
+00:05:03,399 --> 00:05:04,444
 That's called scope.
 
 77
-00:05:01,605 --> 00:05:06,491
+00:05:05,594 --> 00:05:10,480
 Local variables are declared inside a
 method or a block. They only exist there,
 
 78
-00:05:06,491 --> 00:05:08,965
+00:05:10,480 --> 00:05:12,954
 and they disappear when the method ends.
 
 79
-00:05:10,115 --> 00:05:14,984
+00:05:14,104 --> 00:05:18,973
 Parameters are local to their method too.
 Instance variables can be used in any
 
 80
-00:05:14,984 --> 00:05:16,216
+00:05:18,973 --> 00:05:20,205
 method of the class.
 
 81
-00:05:17,366 --> 00:05:22,606
+00:05:21,355 --> 00:05:26,595
 If a local variable or parameter has the
 same name as an instance variable, the
 
 82
-00:05:22,606 --> 00:05:26,518
+00:05:26,595 --> 00:05:30,507
 local one wins inside that method. That's
 called shadowing.
 
 83
-00:05:27,668 --> 00:05:32,825
+00:05:31,657 --> 00:05:36,814
 Access modifiers control who can use
 something. Private means only this class.
 
 84
-00:05:32,825 --> 00:05:34,346
+00:05:36,814 --> 00:05:38,335
 Public means any class.
 
 85
-00:05:35,496 --> 00:05:40,392
+00:05:39,485 --> 00:05:44,381
 Your turn. A variable total is declared
 inside a for loop. Can you print it after
 
 86
-00:05:40,392 --> 00:05:40,936
+00:05:44,381 --> 00:05:44,925
 the loop?
 
 87
-00:05:41,386 --> 00:05:42,580
+00:05:45,375 --> 00:05:46,569
 Pause the video now.
 
 88
-00:05:43,030 --> 00:05:46,828
+00:05:47,019 --> 00:05:50,817
 No. Its scope is the loop's block, so it
 doesn't exist after the loop.
 
 89
-00:05:47,278 --> 00:05:50,264
+00:05:51,267 --> 00:05:54,253
 Next, let's work through a full example,
 step by step.
 
 90
-00:05:51,414 --> 00:05:55,339
+00:05:55,403 --> 00:05:59,328
 Let's find two scope bugs: one the
 compiler catches, and one it doesn't.
 
 91
-00:05:56,489 --> 00:06:01,440
+00:06:00,478 --> 00:06:05,429
 The problem: this Counter class should add
 up the numbers one to n, and remember the
 
 92
-00:06:01,440 --> 00:06:03,444
+00:06:05,429 --> 00:06:07,433
 total. It has two bugs. Find them.
 
 93
-00:06:04,594 --> 00:06:07,645
+00:06:08,583 --> 00:06:11,634
 Check where each variable is declared, and
 where it's used.
 
 94
-00:06:08,095 --> 00:06:11,785
+00:06:12,084 --> 00:06:15,774
 A variable declared in a block only exists
 inside that block.
 
 95
-00:06:12,935 --> 00:06:17,657
+00:06:16,924 --> 00:06:21,646
 Bug one: print i, after the loop. i was
 declared in the for loop, so it doesn't
 
 96
-00:06:17,657 --> 00:06:19,271
+00:06:21,646 --> 00:06:23,260
 exist there. Compile error.
 
 97
-00:06:19,721 --> 00:06:25,253
+00:06:23,710 --> 00:06:29,242
 Bug two: int total equals zero declares a
 new local variable with the same name. It
 
 98
-00:06:25,253 --> 00:06:27,252
+00:06:29,242 --> 00:06:31,241
 shadows the instance variable.
 
 99
-00:06:27,702 --> 00:06:32,254
+00:06:31,691 --> 00:06:36,243
 The loop adds to the local total, which
 vanishes when the method ends. The
 
 100
-00:06:32,254 --> 00:06:34,038
+00:06:36,243 --> 00:06:38,027
 instance variable stays zero.
 
 101
-00:06:35,188 --> 00:06:40,524
+00:06:39,177 --> 00:06:44,513
 Remove the declaration, so total means the
 instance variable, and remove the print of
 
 102
-00:06:40,524 --> 00:06:40,649
+00:06:44,513 --> 00:06:45,513
 i.
 
 103
-00:06:41,099 --> 00:06:45,643
+00:06:45,088 --> 00:06:49,632
 Now sumTo of four sets total to ten, and
 it stays after the method ends.
 
 104
-00:06:46,793 --> 00:06:51,562
+00:06:50,782 --> 00:06:55,551
 Your turn. In the original buggy code, if
 we delete the print line, what is the
 
 105
-00:06:51,562 --> 00:06:54,217
+00:06:55,551 --> 00:06:58,206
 instance variable total after sumTo of
 four?
 
 106
-00:06:54,667 --> 00:06:55,862
+00:06:58,656 --> 00:06:59,851
 Pause the video now.
 
 107
-00:06:56,312 --> 00:06:58,957
+00:07:00,301 --> 00:07:02,946
 Zero. The loop only changed the local
 total.
 
 108
-00:06:59,407 --> 00:07:00,645
+00:07:03,396 --> 00:07:04,634
 Next, the this keyword.
 
 109
-00:07:01,795 --> 00:07:05,038
+00:07:05,784 --> 00:07:09,027
 Inside a method, how does an object refer
 to itself?
 
 110
-00:07:05,488 --> 00:07:06,704
+00:07:09,477 --> 00:07:10,693
 With the keyword this.
 
 111
-00:07:07,854 --> 00:07:12,611
+00:07:11,843 --> 00:07:16,600
 this is a reference to the current object:
 the one whose method or constructor is
 
 112
-00:07:12,611 --> 00:07:13,080
+00:07:16,600 --> 00:07:17,069
 running.
 
 113
-00:07:14,230 --> 00:07:19,536
+00:07:18,219 --> 00:07:23,525
 Its most common use is fixing shadowing.
 When a parameter has the same name as an
 
 114
-00:07:19,536 --> 00:07:23,532
+00:07:23,525 --> 00:07:27,521
 instance variable, this dot name means the
 instance variable.
 
 115
-00:07:24,682 --> 00:07:28,891
+00:07:28,671 --> 00:07:32,880
 You can also pass this to another method,
 giving it a reference to the current
 
 116
-00:07:28,891 --> 00:07:29,268
+00:07:32,880 --> 00:07:33,257
 object.
 
 117
-00:07:30,418 --> 00:07:34,642
+00:07:34,407 --> 00:07:38,631
 Static methods have no current object, so
 you can't use this inside them.
 
 118
-00:07:35,792 --> 00:07:39,962
+00:07:39,781 --> 00:07:43,951
 Your turn. In a constructor with a
 parameter balance, what does balance
 
 119
-00:07:39,962 --> 00:07:41,019
+00:07:43,951 --> 00:07:45,008
 equals balance do?
 
 120
-00:07:41,469 --> 00:07:42,664
+00:07:45,458 --> 00:07:46,653
 Pause the video now.
 
 121
-00:07:43,114 --> 00:07:47,952
+00:07:47,103 --> 00:07:51,941
 Nothing useful. It assigns the parameter
 to itself. You need this dot balance
 
 122
-00:07:47,952 --> 00:07:48,895
+00:07:51,941 --> 00:07:52,884
 equals balance.
 
 123
-00:07:49,345 --> 00:07:52,332
+00:07:53,334 --> 00:07:56,321
 Next, let's work through a full example,
 step by step.
 
 124
-00:07:53,481 --> 00:07:58,238
+00:07:57,471 --> 00:08:02,228
 Let's fix a classic constructor bug with
 this, and use this to compare two objects.
 
 125
-00:07:59,388 --> 00:08:03,801
+00:08:03,378 --> 00:08:07,791
 The problem: new BankAccount of fifty
 should have a balance of fifty, but it
 
 126
-00:08:03,801 --> 00:08:08,562
+00:08:07,791 --> 00:08:12,552
 prints zero. Why? Then write a method that
 compares this account with another one.
 
 127
-00:08:09,712 --> 00:08:14,431
+00:08:13,702 --> 00:08:18,421
 The parameter is named balance, the same
 as the instance variable. Inside the
 
 128
-00:08:14,431 --> 00:08:16,944
+00:08:18,421 --> 00:08:20,934
 constructor, balance means the parameter.
 
 129
-00:08:17,394 --> 00:08:22,273
+00:08:21,384 --> 00:08:26,263
 So balance equals balance copies the
 parameter into itself. this dot balance
 
 130
-00:08:22,273 --> 00:08:24,071
+00:08:26,263 --> 00:08:28,061
 means the instance variable.
 
 131
-00:08:25,221 --> 00:08:30,397
+00:08:29,211 --> 00:08:34,387
 Buggy version: the instance variable is
 never set, so it keeps its default, zero
 
 132
-00:08:30,397 --> 00:08:31,109
+00:08:34,387 --> 00:08:35,099
 point zero.
 
 133
-00:08:31,559 --> 00:08:34,098
+00:08:35,549 --> 00:08:38,088
 Fixed version: this dot balance gets
 fifty.
 
 134
-00:08:34,548 --> 00:08:40,011
+00:08:38,538 --> 00:08:44,001
 a has fifty and b has thirty. a dot
 hasMore of b: this is a, other is b. Fifty
 
 135
-00:08:40,011 --> 00:08:41,972
+00:08:44,001 --> 00:08:45,962
 greater than thirty is true.
 
 136
-00:08:43,122 --> 00:08:46,556
+00:08:47,112 --> 00:08:50,546
 this means the object whose method or
 constructor is running.
 
 137
-00:08:47,006 --> 00:08:52,060
+00:08:50,996 --> 00:08:56,050
 It fixes shadowing, and lets one object
 compare itself with another. And remember,
 
 138
-00:08:52,060 --> 00:08:54,217
+00:08:56,050 --> 00:08:58,207
 there's no this in a static method.
 
 139
-00:08:55,367 --> 00:09:00,290
+00:08:59,357 --> 00:09:04,280
 Your turn. Inside hasMore, could we write
 other dot balance, even though balance is
 
 140
-00:09:00,290 --> 00:09:00,764
+00:09:04,280 --> 00:09:04,754
 private?
 
 141
-00:09:01,214 --> 00:09:02,409
+00:09:05,204 --> 00:09:06,399
 Pause the video now.
 
 142
-00:09:02,859 --> 00:09:07,435
+00:09:06,849 --> 00:09:11,425
 Yes. private means private to the class,
 so any BankAccount method can see any
 
 143
-00:09:07,435 --> 00:09:08,726
+00:09:11,425 --> 00:09:12,716
 BankAccount's balance.
 
 144
-00:09:09,176 --> 00:09:12,589
+00:09:13,166 --> 00:09:16,579
 Next, let's put the whole unit together in
 a complete program.
 
 145
-00:09:13,739 --> 00:09:17,889
+00:09:17,729 --> 00:09:21,879
 You've learned references, static
 variables and methods, scope, and the this
 
 146
-00:09:17,889 --> 00:09:18,326
+00:09:21,879 --> 00:09:22,316
 keyword.
 
 147
-00:09:18,776 --> 00:09:24,076
+00:09:22,766 --> 00:09:28,066
 Now let's write a complete Java program
 for an animal shelter that compiles, runs,
 
 148
-00:09:24,076 --> 00:09:25,240
+00:09:28,066 --> 00:09:29,230
 and uses them all.
 
 149
-00:09:26,390 --> 00:09:28,352
+00:09:30,380 --> 00:09:32,342
 Here's the plan: a shelter program.
 
 150
-00:09:28,802 --> 00:09:33,538
+00:09:32,792 --> 00:09:37,528
 Each Pet gets an ID number automatically.
 We'll celebrate a birthday through a
 
 151
-00:09:33,538 --> 00:09:37,485
+00:09:37,528 --> 00:09:41,475
 method, compare pets, and see what a
 method can and can't change.
 
 152
-00:09:38,635 --> 00:09:43,965
+00:09:42,625 --> 00:09:47,955
 Part one: count is static and shared. Each
 constructor call adds one, and stores it
 
 153
-00:09:43,965 --> 00:09:45,056
+00:09:47,955 --> 00:09:49,046
 as that pet's id.
 
 154
-00:09:45,506 --> 00:09:50,482
+00:09:49,496 --> 00:09:54,472
 this dot name equals name fixes the
 shadowing. isOlderThan compares this pet's
 
 155
-00:09:50,482 --> 00:09:52,077
+00:09:54,472 --> 00:09:56,067
 age with the other pet's.
 
 156
-00:09:53,227 --> 00:09:58,134
+00:09:57,217 --> 00:10:02,124
 Part two: celebrate receives a copy of the
 reference, so it changes the caller's pet.
 
 157
-00:09:58,584 --> 00:10:03,789
+00:10:02,574 --> 00:10:07,779
 addYear receives a copy of an int. Its
 years is local, and the change disappears.
 
 158
-00:10:04,939 --> 00:10:09,760
+00:10:08,929 --> 00:10:13,750
 Part three: make three pets, celebrate
 Rex's birthday, and try addYear on an int.
 
 159
-00:10:10,210 --> 00:10:15,127
+00:10:14,200 --> 00:10:19,117
 Pet dot getCount is called on the class.
 Then we compare Luna with the oldest so
 
 160
-00:10:15,127 --> 00:10:15,373
+00:10:19,117 --> 00:10:19,363
 far.
 
 161
-00:10:16,523 --> 00:10:21,173
+00:10:20,513 --> 00:10:25,163
 Let's compile and run it. Rex had a
 birthday through the method, so he's four
 
 162
-00:10:21,173 --> 00:10:24,736
+00:10:25,163 --> 00:10:28,726
 now. The IDs are one, two, three, and
 there are three pets.
 
 163
-00:10:25,186 --> 00:10:30,310
+00:10:29,176 --> 00:10:34,300
 years is still five. And Luna isn't older
 than Rex, they're both four, so Rex stays
 
 164
-00:10:30,310 --> 00:10:30,989
+00:10:34,300 --> 00:10:34,979
 the oldest.
 
 165
-00:10:32,139 --> 00:10:36,866
+00:10:36,129 --> 00:10:40,856
 Your turn. Add celebrate of Luna before
 printing. What are Luna's line and the
 
 166
-00:10:36,866 --> 00:10:37,472
+00:10:40,856 --> 00:10:41,462
 last line?
 
 167
-00:10:37,922 --> 00:10:39,117
+00:10:41,912 --> 00:10:43,107
 Pause the video now.
 
 168
-00:10:39,567 --> 00:10:43,919
+00:10:43,557 --> 00:10:47,909
 Luna is five now. And five is older than
 four, so the oldest is Luna.
 
 169
-00:10:44,369 --> 00:10:49,809
+00:10:48,359 --> 00:10:53,799
 That's the end of Unit 3. Next, Unit 4:
 arrays, ArrayLists, and 2D arrays.
 
 170
-00:10:50,959 --> 00:10:55,388
+00:10:54,949 --> 00:10:59,378
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 171
-00:10:55,388 --> 00:10:55,780
+00:10:59,378 --> 00:10:59,770
 lesson.
 
 172
-00:10:56,230 --> 00:10:57,062
+00:11:00,220 --> 00:11:01,052
 See you there.
 
