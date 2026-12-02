@@ -1,759 +1,759 @@
 1
-00:00:00,000 --> 00:00:04,428
-Welcome to School Computer Science,
-Explained. This is CS1, Unit 9, the final
+00:00:00,000 --> 00:00:04,379
+How does a map app find the route with the
+fewest stops? By the end of this video,
 
 2
-00:00:04,428 --> 00:00:09,029
-unit. We'll meet linked lists, binary
-search trees, and graphs, and then look at
+00:00:04,379 --> 00:00:07,744
+you'll code it yourself, with a graph and
+breadth first search.
 
 3
-00:00:09,029 --> 00:00:13,859
-where to go after CS1. After every lesson,
-we'll work through a full example step by
+00:00:08,894 --> 00:00:14,263
+This is School Computer Science,
+Explained. Intro College Computer Science,
 
 4
-00:00:13,859 --> 00:00:17,195
-step, and we'll finish by putting the
-whole unit together.
+00:00:14,263 --> 00:00:19,561
+Unit 9, Beyond CS1. Every lesson comes
+with a worked example. Let's start.
 
 5
-00:00:18,368 --> 00:00:21,376
+00:00:20,736 --> 00:00:23,744
 Python lists store items side by side in
 memory.
 
 6
-00:00:21,826 --> 00:00:23,362
+00:00:24,194 --> 00:00:25,730
 A linked list does it differently.
 
 7
-00:00:24,512 --> 00:00:29,660
+00:00:26,880 --> 00:00:32,028
 A linked list is a chain of nodes. Each
 node holds a value, and a reference to the
 
 8
-00:00:29,660 --> 00:00:32,171
+00:00:32,028 --> 00:00:34,539
 next node. The last node points to None.
 
 9
-00:00:33,321 --> 00:00:37,980
+00:00:35,689 --> 00:00:40,348
 Here's a Node class: init stores the
 value, and sets next to None. To build a
 
 10
-00:00:37,980 --> 00:00:39,977
+00:00:40,348 --> 00:00:42,345
 list, link each node to the next.
 
 11
-00:00:41,127 --> 00:00:45,095
+00:00:43,495 --> 00:00:47,463
 To walk the list, start at the head, and
 follow next until you reach None.
 
 12
-00:00:46,245 --> 00:00:51,366
+00:00:48,613 --> 00:00:53,734
 Inserting at the front is O of one: make a
 new node point to the old head. But
 
 13
-00:00:51,366 --> 00:00:54,714
+00:00:53,734 --> 00:00:57,082
 reaching the item at position k takes O of
 k steps.
 
 14
-00:00:55,864 --> 00:01:01,530
+00:00:58,232 --> 00:01:03,898
 Your turn. A linked list holds 3, then 7,
 then 9. You insert 1 at the front. What
 
 15
-00:01:01,530 --> 00:01:03,139
+00:01:03,898 --> 00:01:05,507
 does the list hold now?
 
 16
-00:01:03,589 --> 00:01:04,783
+00:01:05,957 --> 00:01:07,151
 Pause the video now.
 
 17
-00:01:05,233 --> 00:01:08,327
+00:01:07,601 --> 00:01:10,695
 1, 3, 7, 9. The new node becomes the head.
 
 18
-00:01:08,777 --> 00:01:11,763
+00:01:11,145 --> 00:01:14,131
 Next, let's work through a full example,
 step by step.
 
 19
-00:01:12,913 --> 00:01:17,673
+00:01:15,281 --> 00:01:20,041
 Let's build a linked list by hand, walk it
 to add up the values, and insert a node in
 
 20
-00:01:17,673 --> 00:01:18,289
+00:01:20,041 --> 00:01:20,657
 the middle.
 
 21
-00:01:19,439 --> 00:01:24,318
+00:01:21,807 --> 00:01:26,686
 The problem: a linked list holds three,
 seven, nine. Add up its values. Then
 
 22
-00:01:24,318 --> 00:01:26,436
+00:01:26,686 --> 00:01:28,804
 insert five right after the head.
 
 23
-00:01:27,586 --> 00:01:31,725
+00:01:29,954 --> 00:01:34,093
 To walk the list, cur starts at the head,
 and follows next until it's None.
 
 24
-00:01:32,175 --> 00:01:36,700
+00:01:34,543 --> 00:01:39,068
 To insert, the new node first points at
 the old second node. Then the head points
 
 25
-00:01:36,700 --> 00:01:37,594
+00:01:39,068 --> 00:01:39,962
 at the new node.
 
 26
-00:01:38,744 --> 00:01:43,138
+00:01:41,112 --> 00:01:45,506
 cur is at three: the sum is three. Then
 seven: ten. Then nine: nineteen.
 
 27
-00:01:43,588 --> 00:01:45,530
+00:01:45,956 --> 00:01:47,898
 cur becomes None, and the loop stops.
 
 28
-00:01:45,980 --> 00:01:50,908
+00:01:48,348 --> 00:01:53,276
 After the insert, the list is three, five,
 seven, nine, and the sum is twenty four.
 
 29
-00:01:52,058 --> 00:01:55,172
+00:01:54,426 --> 00:01:57,540
 The sum is nineteen, then twenty four
 after the insert.
 
 30
-00:01:55,622 --> 00:02:00,731
+00:01:57,990 --> 00:02:03,099
 The insert changed two links, and moved
 nothing. In a Python list, inserting near
 
 31
-00:02:00,731 --> 00:02:02,876
+00:02:03,099 --> 00:02:05,244
 the front shifts every later item.
 
 32
-00:02:04,026 --> 00:02:08,484
+00:02:06,394 --> 00:02:10,852
 Your turn. What happens if we do the two
 insert lines in the opposite order?
 
 33
-00:02:08,934 --> 00:02:10,129
+00:02:11,302 --> 00:02:12,497
 Pause the video now.
 
 34
-00:02:10,579 --> 00:02:15,727
+00:02:12,947 --> 00:02:18,095
 The list breaks. head dot next is already
 n, so n points to itself, and seven and
 
 35
-00:02:15,727 --> 00:02:16,616
+00:02:18,095 --> 00:02:18,984
 nine are lost.
 
 36
-00:02:17,066 --> 00:02:19,093
+00:02:19,434 --> 00:02:21,461
 Next, trees and binary search trees.
 
 37
-00:02:20,243 --> 00:02:24,062
+00:02:22,611 --> 00:02:26,430
 Folders inside folders. A family tree. A
 tournament bracket.
 
 38
-00:02:24,512 --> 00:02:25,642
+00:02:26,880 --> 00:02:28,010
 Trees are everywhere.
 
 39
-00:02:26,792 --> 00:02:31,983
+00:02:29,160 --> 00:02:34,351
 A tree has a root at the top. Each node
 can have children. A node with no children
 
 40
-00:02:31,983 --> 00:02:32,616
+00:02:34,351 --> 00:02:34,984
 is a leaf.
 
 41
-00:02:33,766 --> 00:02:37,905
+00:02:36,134 --> 00:02:40,273
 In a binary tree, each node has at most
 two children: left and right.
 
 42
-00:02:39,055 --> 00:02:43,793
+00:02:41,423 --> 00:02:46,161
 A binary search tree keeps an order:
 everything in the left subtree is smaller
 
 43
-00:02:43,793 --> 00:02:47,012
+00:02:46,161 --> 00:02:49,380
 than the node, and everything on the right
 is larger.
 
 44
-00:02:48,162 --> 00:02:53,217
+00:02:50,530 --> 00:02:55,585
 To search, start at the root. Go left if
 the target is smaller, right if larger. In
 
 45
-00:02:53,217 --> 00:02:55,714
+00:02:55,585 --> 00:02:58,082
 a balanced tree, that's O of log n steps.
 
 46
-00:02:56,864 --> 00:03:02,070
+00:02:59,232 --> 00:03:04,438
 Your turn. A binary search tree has root
 50. Where does 30 go: left or right?
 
 47
-00:03:02,520 --> 00:03:03,714
+00:03:04,888 --> 00:03:06,082
 Pause the video now.
 
 48
-00:03:04,164 --> 00:03:06,319
+00:03:06,532 --> 00:03:08,687
 Left, because 30 is smaller than 50.
 
 49
-00:03:06,769 --> 00:03:09,756
+00:03:09,137 --> 00:03:12,124
 Next, let's work through a full example,
 step by step.
 
 50
-00:03:10,906 --> 00:03:15,654
+00:03:13,274 --> 00:03:18,022
 Let's insert six numbers into a binary
 search tree, then search it, and read it
 
 51
-00:03:15,654 --> 00:03:16,495
+00:03:18,022 --> 00:03:18,863
 back in order.
 
 52
-00:03:17,645 --> 00:03:22,624
+00:03:20,013 --> 00:03:24,992
 The problem: insert fifty, thirty,
 seventy, twenty, forty, sixty, in that
 
 53
-00:03:22,624 --> 00:03:26,307
+00:03:24,992 --> 00:03:28,675
 order. Then search for forty. Which nodes
 do we visit?
 
 54
-00:03:27,457 --> 00:03:30,977
+00:03:29,825 --> 00:03:33,345
 insert is recursive. An empty spot becomes
 the new node.
 
 55
-00:03:31,427 --> 00:03:35,203
+00:03:33,795 --> 00:03:37,571
 Otherwise go left for smaller values,
 right for larger ones.
 
 56
-00:03:36,353 --> 00:03:40,043
+00:03:38,721 --> 00:03:42,411
 Fifty becomes the root. Thirty goes left.
 Seventy goes right.
 
 57
-00:03:40,493 --> 00:03:45,577
+00:03:42,861 --> 00:03:47,945
 Twenty: left of fifty, left of thirty.
 Forty: left of fifty, right of thirty.
 
 58
-00:03:45,577 --> 00:03:48,152
+00:03:47,945 --> 00:03:50,520
 Sixty: right of fifty, left of seventy.
 
 59
-00:03:48,602 --> 00:03:53,103
+00:03:50,970 --> 00:03:55,471
 Searching for forty visits fifty, thirty,
 forty. Three nodes out of six.
 
 60
-00:03:54,253 --> 00:03:56,664
+00:03:56,621 --> 00:03:59,032
 Search for forty: fifty, thirty, forty.
 
 61
-00:03:57,114 --> 00:04:02,425
+00:03:59,482 --> 00:04:04,793
 And reading left subtree, node, right
 subtree gives twenty, thirty, forty,
 
 62
-00:04:02,425 --> 00:04:07,162
+00:04:04,793 --> 00:04:09,530
 fifty, sixty, seventy. An in-order walk of
 a BST is always sorted.
 
 63
-00:04:08,312 --> 00:04:13,311
+00:04:10,680 --> 00:04:15,679
 Your turn. Search the same tree for sixty
 five. Which nodes do you visit, and what's
 
 64
-00:04:13,311 --> 00:04:13,965
+00:04:15,679 --> 00:04:16,333
 the result?
 
 65
-00:04:14,415 --> 00:04:15,610
+00:04:16,783 --> 00:04:17,978
 Pause the video now.
 
 66
-00:04:16,060 --> 00:04:21,762
+00:04:18,428 --> 00:04:24,130
 Fifty, seventy, sixty. Then sixty has no
 right child, so sixty five isn't in the
 
 67
-00:04:21,762 --> 00:04:22,119
+00:04:24,130 --> 00:04:24,487
 tree.
 
 68
-00:04:22,569 --> 00:04:23,529
+00:04:24,937 --> 00:04:25,897
 Next, graphs.
 
 69
-00:04:24,679 --> 00:04:26,855
+00:04:27,047 --> 00:04:29,223
 Road maps, social networks, the internet.
 
 70
-00:04:27,305 --> 00:04:28,436
+00:04:29,673 --> 00:04:30,804
 These are all graphs.
 
 71
-00:04:29,586 --> 00:04:34,245
+00:04:31,954 --> 00:04:36,613
 A graph is a set of nodes, called
 vertices, connected by edges. Unlike
 
 72
-00:04:34,245 --> 00:04:36,242
+00:04:36,613 --> 00:04:38,610
 trees, graphs can have cycles.
 
 73
-00:04:37,392 --> 00:04:42,320
+00:04:39,760 --> 00:04:44,688
 In Python, store a graph as a dictionary:
 each vertex maps to a list of its
 
 74
-00:04:42,320 --> 00:04:44,752
+00:04:44,688 --> 00:04:47,120
 neighbors. This is an adjacency list.
 
 75
-00:04:45,902 --> 00:04:50,891
+00:04:48,270 --> 00:04:53,259
 Breadth-first search explores in layers:
 first the neighbors, then their neighbors.
 
 76
-00:04:50,891 --> 00:04:54,136
+00:04:53,259 --> 00:04:56,504
 It uses a queue, and finds the shortest
 path in steps.
 
 77
-00:04:55,286 --> 00:05:00,672
+00:04:57,654 --> 00:05:03,040
 Depth-first search goes as deep as it can
 along one path, then backs up. It uses a
 
 78
-00:05:00,672 --> 00:05:01,985
+00:05:03,040 --> 00:05:04,353
 stack, or recursion.
 
 79
-00:05:03,135 --> 00:05:07,914
+00:05:05,503 --> 00:05:10,282
 Both keep a set of visited vertices, so
 they never explore the same one twice.
 
 80
-00:05:09,064 --> 00:05:14,417
+00:05:11,432 --> 00:05:16,785
 Your turn. You want the fewest number of
 hops between two people in a social
 
 81
-00:05:14,417 --> 00:05:15,826
+00:05:16,785 --> 00:05:18,194
 network. BFS or DFS?
 
 82
-00:05:16,276 --> 00:05:17,471
+00:05:18,644 --> 00:05:19,839
 Pause the video now.
 
 83
-00:05:17,921 --> 00:05:21,974
+00:05:20,289 --> 00:05:24,342
 BFS. It explores in layers, so it finds
 the shortest path first.
 
 84
-00:05:22,424 --> 00:05:25,411
+00:05:24,792 --> 00:05:27,779
 Next, let's work through a full example,
 step by step.
 
 85
-00:05:26,561 --> 00:05:31,448
+00:05:28,929 --> 00:05:33,816
 Let's trace breadth first search with its
 queue, and find how many hops away every
 
 86
-00:05:31,448 --> 00:05:32,044
+00:05:33,816 --> 00:05:34,412
 vertex is.
 
 87
-00:05:33,194 --> 00:05:38,389
+00:05:35,562 --> 00:05:40,757
 The problem: six vertices, A to F.
 Starting from A, in what order does BFS
 
 88
-00:05:38,389 --> 00:05:40,916
+00:05:40,757 --> 00:05:43,284
 visit them, and how far is each one?
 
 89
-00:05:42,066 --> 00:05:47,506
+00:05:44,434 --> 00:05:49,874
 dist records the distance of every vertex
 we've seen. It doubles as the visited set.
 
 90
-00:05:47,956 --> 00:05:52,357
+00:05:50,324 --> 00:05:54,725
 We take a vertex from the front of the
 queue, and add its unseen neighbors to the
 
 91
-00:05:52,357 --> 00:05:52,628
+00:05:54,725 --> 00:05:54,996
 back.
 
 92
-00:05:53,778 --> 00:05:56,872
+00:05:56,146 --> 00:05:59,240
 Take A. Its neighbors B and C are new:
 distance one.
 
 93
-00:05:57,322 --> 00:06:02,729
+00:05:59,690 --> 00:06:05,097
 Take B: D is new, distance two. Take C: D
 is already seen, but E is new, distance
 
 94
-00:06:02,729 --> 00:06:02,996
+00:06:05,097 --> 00:06:05,364
 two.
 
 95
-00:06:03,446 --> 00:06:08,524
+00:06:05,814 --> 00:06:10,892
 Take D: F is new, distance three. E and F
 add nothing, and the queue runs empty.
 
 96
-00:06:09,674 --> 00:06:15,135
+00:06:12,042 --> 00:06:17,503
 BFS visits A, B, C, D, E, F: layer by
 layer. F is three hops from A.
 
 97
-00:06:15,585 --> 00:06:21,205
+00:06:17,953 --> 00:06:23,573
 Depth first search on the same graph goes
 A, B, D, C, E, F. It reaches everything
 
 98
-00:06:21,205 --> 00:06:23,564
+00:06:23,573 --> 00:06:25,932
 too, but not in order of distance.
 
 99
-00:06:24,714 --> 00:06:28,916
+00:06:27,082 --> 00:06:31,284
 Your turn. If we add an edge between A and
 F, what is F's distance from A?
 
 100
-00:06:29,366 --> 00:06:30,561
+00:06:31,734 --> 00:06:32,929
 Pause the video now.
 
 101
-00:06:31,011 --> 00:06:35,150
+00:06:33,379 --> 00:06:37,518
 One. F becomes a direct neighbor of A, so
 it's found in the first layer.
 
 102
-00:06:35,600 --> 00:06:37,520
+00:06:37,968 --> 00:06:39,888
 Next, where to go after CS1.
 
 103
-00:06:38,669 --> 00:06:41,400
+00:06:41,037 --> 00:06:43,768
 You've finished a full first course in
 computer science.
 
 104
-00:06:41,850 --> 00:06:43,087
+00:06:44,218 --> 00:06:45,455
 So what comes next?
 
 105
-00:06:44,237 --> 00:06:49,354
+00:06:46,605 --> 00:06:51,722
 Look back at what you've learned: Python,
 control flow, functions, data structures,
 
 106
-00:06:49,354 --> 00:06:52,066
+00:06:51,722 --> 00:06:54,434
 recursion, testing, objects, and
 algorithms.
 
 107
-00:06:53,216 --> 00:06:58,663
+00:06:55,584 --> 00:07:01,031
 The next course is usually data structures
 and algorithms: more about trees, graphs,
 
 108
-00:06:58,663 --> 00:07:01,451
+00:07:01,031 --> 00:07:03,819
 heaps, and proving how fast algorithms
 run.
 
 109
-00:07:02,601 --> 00:07:07,546
+00:07:04,969 --> 00:07:09,914
 Other paths: computer systems and how
 hardware runs code; discrete math for
 
 110
-00:07:07,546 --> 00:07:11,305
+00:07:09,914 --> 00:07:13,673
 proofs and logic; web, data science, or
 machine learning.
 
 111
-00:07:12,455 --> 00:07:16,966
+00:07:14,823 --> 00:07:19,334
 The best way to grow is to build things.
 Pick a small project you care about,
 
 112
-00:07:16,966 --> 00:07:19,602
+00:07:19,334 --> 00:07:21,970
 finish it, and then make the next one
 bigger.
 
 113
-00:07:20,752 --> 00:07:25,274
+00:07:23,120 --> 00:07:27,642
 One last question. What's the single most
 important habit for a programmer?
 
 114
-00:07:25,724 --> 00:07:26,919
+00:07:28,092 --> 00:07:29,287
 Pause the video now.
 
 115
-00:07:27,369 --> 00:07:30,356
+00:07:29,737 --> 00:07:32,724
 Practice. Write code often, test it, and
 keep learning.
 
 116
-00:07:30,806 --> 00:07:33,792
+00:07:33,174 --> 00:07:36,160
 Next, let's work through a full example,
 step by step.
 
 117
-00:07:34,943 --> 00:07:39,485
+00:07:37,311 --> 00:07:41,853
 Before the final program, let's practice
 the skill the next course is all about:
 
 118
-00:07:39,485 --> 00:07:41,812
+00:07:41,853 --> 00:07:44,180
 choosing the right structure for the job.
 
 119
-00:07:42,962 --> 00:07:48,168
+00:07:45,330 --> 00:07:50,536
 The problem: four tasks. An undo button. A
 print queue. Looking up a phone number by
 
 120
-00:07:48,168 --> 00:07:51,453
+00:07:50,536 --> 00:07:53,821
 name. And the fewest connections between
 two friends.
 
 121
-00:07:51,903 --> 00:07:53,226
+00:07:54,271 --> 00:07:55,594
 Which structure fits each?
 
 122
-00:07:54,376 --> 00:07:58,578
+00:07:56,744 --> 00:08:00,946
 Ask what the task does most often, and
 which structure makes that step cheap.
 
 123
-00:07:59,028 --> 00:08:01,204
+00:08:01,396 --> 00:08:03,572
 Here is each choice in one line of Python.
 
 124
-00:08:02,354 --> 00:08:04,936
+00:08:04,722 --> 00:08:07,304
 Undo needs the most recent action: a
 stack.
 
 125
-00:08:05,386 --> 00:08:10,072
+00:08:07,754 --> 00:08:12,440
 Printing is first come, first served: a
 queue. A phone lookup by name is a
 
 126
-00:08:10,072 --> 00:08:11,402
+00:08:12,440 --> 00:08:13,770
 dictionary, O of one.
 
 127
-00:08:11,852 --> 00:08:16,320
+00:08:14,220 --> 00:08:18,688
 Fewest connections is a shortest path
 question: a graph, with breadth first
 
 128
-00:08:16,320 --> 00:08:16,737
+00:08:18,688 --> 00:08:19,105
 search.
 
 129
-00:08:17,887 --> 00:08:19,594
+00:08:20,255 --> 00:08:21,962
 Stack, queue, dictionary, graph.
 
 130
-00:08:20,044 --> 00:08:24,809
+00:08:22,412 --> 00:08:27,177
 The data is the same either way. The
 structure decides which operations are
 
 131
-00:08:24,809 --> 00:08:28,876
+00:08:27,177 --> 00:08:31,244
 cheap, and that often decides whether a
 program is fast or slow.
 
 132
-00:08:30,026 --> 00:08:34,016
+00:08:32,394 --> 00:08:36,384
 Your turn. You need to keep names in
 sorted order while new names keep
 
 133
-00:08:34,016 --> 00:08:36,639
+00:08:36,384 --> 00:08:39,007
 arriving. Which structure from this unit
 fits?
 
 134
-00:08:37,089 --> 00:08:38,284
+00:08:39,457 --> 00:08:40,652
 Pause the video now.
 
 135
-00:08:38,734 --> 00:08:43,818
+00:08:41,102 --> 00:08:46,186
 A binary search tree. Inserts take about
 log n steps, and an in-order walk gives
 
 136
-00:08:43,818 --> 00:08:44,835
+00:08:46,186 --> 00:08:47,203
 the sorted list.
 
 137
-00:08:45,285 --> 00:08:47,269
+00:08:47,653 --> 00:08:49,637
 Next, let's put the whole unit together.
 
 138
-00:08:48,419 --> 00:08:52,856
+00:08:50,787 --> 00:08:55,224
 You've learned linked lists, binary search
 trees, graphs, and breadth first search.
 
 139
-00:08:53,306 --> 00:08:58,177
+00:08:55,674 --> 00:09:00,545
 For the last program of the course, let's
 build a campus map that finds the shortest
 
 140
-00:08:58,177 --> 00:09:00,496
+00:09:00,545 --> 00:09:02,864
 walk, and lists every place from A to Z.
 
 141
-00:09:01,646 --> 00:09:06,089
+00:09:04,014 --> 00:09:08,457
 Here's the plan. The map is a graph.
 Breadth first search finds the route with
 
 142
-00:09:06,089 --> 00:09:07,450
+00:09:08,457 --> 00:09:09,368
 the fewest hops.
 
 143
-00:09:07,450 --> 00:09:11,525
+00:09:09,818 --> 00:09:13,893
 Then a binary search tree gives us the
 places in alphabetical order.
 
 144
-00:09:12,675 --> 00:09:17,603
+00:09:15,043 --> 00:09:19,971
 Part one: six places. Each maps to the
 list of places you can walk to directly.
 
 145
-00:09:18,053 --> 00:09:20,848
+00:09:20,421 --> 00:09:23,216
 From the gate, you can reach the library
 or the gym.
 
 146
-00:09:21,998 --> 00:09:27,075
+00:09:24,366 --> 00:09:29,443
 Part two: BFS, with one change. came from
 remembers how we reached each place.
 
 147
-00:09:27,525 --> 00:09:32,218
+00:09:29,893 --> 00:09:34,586
 At the end, we follow those links backward
 from the goal, exactly like walking a
 
 148
-00:09:32,218 --> 00:09:34,330
+00:09:34,586 --> 00:09:36,698
 linked list, and reverse the result.
 
 149
-00:09:35,480 --> 00:09:40,191
+00:09:37,848 --> 00:09:42,559
 Part three: the tree from our worked
 example. Strings compare alphabetically,
 
 150
-00:09:40,191 --> 00:09:41,966
+00:09:42,559 --> 00:09:44,334
 so the same code sorts names.
 
 151
-00:09:42,416 --> 00:09:45,445
+00:09:44,784 --> 00:09:47,813
 in order returns left subtree, node, right
 subtree.
 
 152
-00:09:46,595 --> 00:09:51,609
+00:09:48,963 --> 00:09:53,977
 Part four: find the route from the gate to
 the dorm. Then insert every place into the
 
 153
-00:09:51,609 --> 00:09:53,379
+00:09:53,977 --> 00:09:55,747
 tree, and print them in order.
 
 154
-00:09:54,529 --> 00:09:59,201
+00:09:56,897 --> 00:10:01,569
 Let's run it. Gate, library, lab, dorm:
 three hops, and no route is shorter.
 
 155
-00:09:59,651 --> 00:10:04,682
+00:10:02,019 --> 00:10:07,050
 Gate was inserted first, so it's the root.
 And the in-order walk prints the places
 
 156
-00:10:04,682 --> 00:10:07,075
+00:10:07,050 --> 00:10:09,443
 from A to Z, without ever calling sort.
 
 157
-00:10:08,225 --> 00:10:12,236
+00:10:10,593 --> 00:10:14,604
 Your turn. How many hops is the shortest
 path from the gym to the lab?
 
 158
-00:10:12,686 --> 00:10:13,880
+00:10:15,054 --> 00:10:16,248
 Pause the video now.
 
 159
-00:10:14,330 --> 00:10:19,775
+00:10:16,698 --> 00:10:22,143
 Three. Gym, gate, library, lab. Going
 through the cafe is also three, and BFS
 
 160
-00:10:19,775 --> 00:10:21,968
+00:10:22,143 --> 00:10:24,336
 returns the first one it finds.
 
 161
-00:10:22,418 --> 00:10:26,983
+00:10:24,786 --> 00:10:29,351
 That's the end of CS1, and the end of this
 course. Well done! Keep building.
 
 162
-00:10:28,133 --> 00:10:32,562
+00:10:30,501 --> 00:10:34,930
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 163
-00:10:32,562 --> 00:10:32,954
+00:10:34,930 --> 00:10:35,322
 lesson.
 
 164
-00:10:33,404 --> 00:10:34,236
+00:10:35,772 --> 00:10:36,604
 See you there.
 
