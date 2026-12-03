@@ -23,12 +23,12 @@ Every lesson comes with a worked example.
 Let's start.
 
 6
-00:00:21,013 --> 00:00:24,234
+00:00:21,013 --> 00:00:24,512
 What if you want to look things up by
 name, not by position?
 
 7
-00:00:24,684 --> 00:00:25,772
+00:00:24,962 --> 00:00:26,050
 Use a dictionary.
 
 8
@@ -91,26 +91,26 @@ Pause the video now.
 a maps to five, and b maps to two.
 
 21
-00:01:21,702 --> 00:01:24,689
+00:01:21,702 --> 00:01:24,902
 Next, let's work through a full example,
 step by step.
 
 22
-00:01:25,839 --> 00:01:30,451
+00:01:25,839 --> 00:01:30,573
 Let's count every word in a sentence with
 a dictionary, and find the most common
 
 23
-00:01:30,451 --> 00:01:30,682
+00:01:30,573 --> 00:01:30,810
 one.
 
 24
-00:01:31,832 --> 00:01:36,204
+00:01:31,832 --> 00:01:36,350
 The problem: count each word in, the cat
 and the hat and the bat. Which word
 
 25
-00:01:36,204 --> 00:01:36,952
+00:01:36,350 --> 00:01:37,122
 appears most?
 
 26
@@ -138,7 +138,7 @@ the again: one plus one, two. hat: one.
 and: two.
 
 31
-00:01:58,799 --> 00:01:59,994
+00:01:58,799 --> 00:02:00,058
 the: three. bat: one.
 
 32
@@ -220,11 +220,11 @@ three, four. What is a ampersand b?
 Pause the video now.
 
 49
-00:03:00,430 --> 00:03:01,923
+00:03:00,430 --> 00:03:02,115
 The intersection: two, three.
 
 50
-00:03:02,373 --> 00:03:05,360
+00:03:02,565 --> 00:03:05,765
 Next, let's work through a full example,
 step by step.
 
@@ -243,7 +243,7 @@ Cy and Dee. The robotics club is Cy, Dee
 and Eli.
 
 54
-00:03:19,330 --> 00:03:22,061
+00:03:19,330 --> 00:03:22,381
 Who's in both? Who's in either? Who's only
 in chess?
 
@@ -284,24 +284,24 @@ Sets print in no particular order. If you
 need sorted output, use sorted of the set.
 
 63
-00:03:52,480 --> 00:03:54,912
+00:03:52,480 --> 00:03:55,062
 Your turn. What is len of set of
 mississippi?
 
 64
-00:03:55,362 --> 00:03:56,557
+00:03:55,512 --> 00:03:56,706
 Pause the video now.
 
 65
-00:03:57,007 --> 00:03:58,628
+00:03:57,156 --> 00:03:58,778
 Four: m, i, s and p.
 
 66
-00:03:59,078 --> 00:04:00,764
+00:03:59,228 --> 00:04:01,126
 Next, choosing the right structure.
 
 67
-00:04:01,914 --> 00:04:04,815
+00:04:01,914 --> 00:04:05,029
 You now know four collections. Which one
 should you use?
 
@@ -338,25 +338,25 @@ membership fast, like the set of usernames
 already taken.
 
 75
-00:04:34,907 --> 00:04:38,861
+00:04:34,907 --> 00:04:39,124
 Your turn. You need to store each
 student's grade and look it up by name.
 
 76
-00:04:38,861 --> 00:04:39,728
+00:04:39,124 --> 00:04:40,048
 Which structure?
 
 77
-00:04:40,178 --> 00:04:41,373
+00:04:40,480 --> 00:04:41,674
 Pause the video now.
 
 78
-00:04:41,823 --> 00:04:45,129
+00:04:42,106 --> 00:04:45,413
 A dictionary, with names as keys and
 grades as values.
 
 79
-00:04:45,579 --> 00:04:48,566
+00:04:45,844 --> 00:04:49,044
 Next, let's work through a full example,
 step by step.
 
@@ -398,31 +398,31 @@ Book info is a fixed group of values that
 belong together: a tuple.
 
 88
-00:05:20,880 --> 00:05:23,675
+00:05:20,880 --> 00:05:23,824
 Fines are looked up by card number: a
 dictionary.
 
 89
-00:05:24,125 --> 00:05:29,960
+00:05:24,274 --> 00:05:30,109
 The waiting list is ordered, and changes
 as people join and leave: a list. ISBNs on
 
 90
-00:05:29,960 --> 00:05:33,405
+00:05:30,109 --> 00:05:33,554
 the shelf are only checked for membership:
 a set.
 
 91
-00:05:34,555 --> 00:05:36,517
+00:05:34,555 --> 00:05:36,603
 Four needs, four different structures.
 
 92
-00:05:36,967 --> 00:05:42,647
+00:05:37,053 --> 00:05:42,732
 The wrong choice still works, but it's
 slower or harder to read. Checking in on a
 
 93
-00:05:42,647 --> 00:05:47,485
+00:05:42,732 --> 00:05:47,570
 list of a million ISBNs checks item by
 item. A set answers instantly.
 
@@ -440,21 +440,21 @@ longitude?
 Pause the video now.
 
 97
-00:05:56,212 --> 00:05:59,583
+00:05:56,212 --> 00:05:59,647
 A tuple. Two values that belong together,
 and don't change.
 
 98
-00:06:00,033 --> 00:06:01,718
+00:06:00,097 --> 00:06:01,910
 Next, let's put Part 2 together.
 
 99
-00:06:02,868 --> 00:06:05,983
+00:06:02,868 --> 00:06:06,153
 You've learned dictionaries, sets, and how
 to choose a structure.
 
 100
-00:06:06,433 --> 00:06:11,553
+00:06:06,603 --> 00:06:11,723
 Now let's write a word statistics program
 that uses every structure from Unit 4.
 
@@ -519,34 +519,34 @@ because ties are sorted alphabetically.
 Nine words are used only once.
 
 114
-00:07:03,854 --> 00:07:08,078
+00:07:03,854 --> 00:07:08,270
 Your turn. If dog were added to the stop
 words, what would the top three be?
 
 115
-00:07:08,528 --> 00:07:09,723
+00:07:08,720 --> 00:07:09,915
 Pause the video now.
 
 116
-00:07:10,173 --> 00:07:14,759
+00:07:10,365 --> 00:07:14,951
 Fox with two, then brown and jumps with
 one each, in alphabetical order.
 
 117
-00:07:15,209 --> 00:07:18,665
+00:07:15,401 --> 00:07:18,857
 That's the end of Unit 4. Next, Unit 5:
 recursion.
 
 118
-00:07:19,815 --> 00:07:24,244
+00:07:19,815 --> 00:07:24,558
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 119
-00:07:24,244 --> 00:07:24,637
+00:07:24,558 --> 00:07:24,978
 lesson.
 
 120
-00:07:25,087 --> 00:07:25,919
+00:07:25,428 --> 00:07:26,260
 See you there.
 
