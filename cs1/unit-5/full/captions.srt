@@ -29,22 +29,22 @@ Recursion solves them by solving the
 smaller copy first.
 
 7
-00:00:29,184 --> 00:00:33,408
+00:00:29,184 --> 00:00:33,697
 Think of a line of people. You want to
 know your position. Ask the person in
 
 8
-00:00:33,408 --> 00:00:37,909
+00:00:33,697 --> 00:00:38,507
 front of you for theirs, and add one. They
 do the same, all the way to the front.
 
 9
-00:00:39,059 --> 00:00:43,245
+00:00:39,059 --> 00:00:43,547
 The person at the front doesn't ask
 anyone. They just know they're number one.
 
 10
-00:00:43,245 --> 00:00:44,371
+00:00:43,547 --> 00:00:44,755
 That's the base case.
 
 11
@@ -86,17 +86,17 @@ The sum from one to n minus one. Then add
 n to it.
 
 19
-00:01:15,582 --> 00:01:18,569
+00:01:15,582 --> 00:01:18,782
 Next, let's work through a full example,
 step by step.
 
 20
-00:01:19,719 --> 00:01:24,422
+00:01:19,719 --> 00:01:24,625
 Let's write our first recursive function,
 and use the leap of faith to get it right
 
 21
-00:01:24,422 --> 00:01:25,159
+00:01:24,625 --> 00:01:25,394
 in two lines.
 
 22
@@ -174,7 +174,7 @@ and one.
 Next, base cases and recursive cases.
 
 38
-00:02:22,995 --> 00:02:27,112
+00:02:22,995 --> 00:02:27,390
 Let's write recursive functions in Python,
 and make sure they always stop.
 
@@ -215,21 +215,21 @@ call waits for the one it made, then
 finishes, from the top back down.
 
 47
-00:03:01,108 --> 00:03:04,862
+00:03:01,108 --> 00:03:05,076
 Your turn. power of two and three. How
 many calls are made in total?
 
 48
-00:03:05,312 --> 00:03:06,507
+00:03:05,526 --> 00:03:06,720
 Pause the video now.
 
 49
-00:03:06,957 --> 00:03:11,138
+00:03:07,170 --> 00:03:11,352
 Four calls: n equals three, two, one, and
 zero. The answer is eight.
 
 50
-00:03:11,588 --> 00:03:14,575
+00:03:11,802 --> 00:03:15,002
 Next, let's work through a full example,
 step by step.
 
@@ -313,7 +313,7 @@ One. Seven is already below ten, so the
 base case answers right away.
 
 68
-00:04:18,897 --> 00:04:20,838
+00:04:18,897 --> 00:04:21,030
 Next, recursion on lists and strings.
 
 69
@@ -351,21 +351,21 @@ each item: if it's a list, flatten it
 recursively.
 
 76
-00:04:58,205 --> 00:05:01,554
+00:04:58,205 --> 00:05:01,832
 Your turn. is palindrome of level. Which
 strings get checked?
 
 77
-00:05:02,004 --> 00:05:03,199
+00:05:02,273 --> 00:05:03,467
 Pause the video now.
 
 78
-00:05:03,649 --> 00:05:08,044
+00:05:03,908 --> 00:05:08,303
 level, then e v e, then v. Each time the
 ends match, so it's True.
 
 79
-00:05:08,494 --> 00:05:11,480
+00:05:08,744 --> 00:05:11,944
 Next, let's work through a full example,
 step by step.
 
@@ -388,17 +388,17 @@ nested, five, into one flat list: one,
 two, three, four, five.
 
 84
-00:05:26,855 --> 00:05:30,418
+00:05:26,855 --> 00:05:30,567
 Look at each item. A plain number goes
 straight into the output.
 
 85
-00:05:30,868 --> 00:05:35,754
+00:05:31,017 --> 00:05:35,903
 A list is a smaller version of the same
 problem, so flatten it recursively, and
 
 86
-00:05:35,754 --> 00:05:36,991
+00:05:35,903 --> 00:05:37,140
 add what comes back.
 
 87
@@ -411,12 +411,12 @@ list, so it calls flatten on two,
 three-four.
 
 89
-00:05:43,668 --> 00:05:48,404
+00:05:43,668 --> 00:05:48,831
 That call appends two, then calls flatten
 on three, four, which returns three, four.
 
 90
-00:05:48,854 --> 00:05:52,779
+00:05:49,281 --> 00:05:53,206
 Back up: two, three, four. Then five is
 appended at the top level.
 
@@ -513,7 +513,7 @@ Pause the video now.
 Three times.
 
 111
-00:07:11,563 --> 00:07:14,550
+00:07:11,563 --> 00:07:14,763
 Next, let's work through a full example,
 step by step.
 
@@ -551,12 +551,12 @@ value is computed once, and the second
 time it's a lookup.
 
 119
-00:07:46,055 --> 00:07:50,544
+00:07:46,055 --> 00:07:50,820
 For fib of twenty: twenty one thousand
 eight hundred ninety one calls without a
 
 120
-00:07:50,544 --> 00:07:52,306
+00:07:50,820 --> 00:07:52,690
 memo, and thirty nine with one.
 
 121
@@ -578,30 +578,30 @@ linear time, by trading a little memory
 for a lot of speed.
 
 125
-00:08:07,088 --> 00:08:11,227
+00:08:07,088 --> 00:08:11,376
 Your turn. With the memo, roughly how many
 calls would fib of forty make?
 
 126
-00:08:11,677 --> 00:08:12,871
+00:08:11,826 --> 00:08:13,021
 Pause the video now.
 
 127
-00:08:13,321 --> 00:08:16,159
+00:08:13,471 --> 00:08:16,308
 About seventy nine: roughly two per value
 of n.
 
 128
-00:08:16,609 --> 00:08:18,571
+00:08:16,758 --> 00:08:18,721
 Next, recursion versus iteration.
 
 129
-00:08:19,721 --> 00:08:23,262
+00:08:19,721 --> 00:08:23,540
 Anything you can do with recursion, you
 can also do with a loop.
 
 130
-00:08:23,712 --> 00:08:24,907
+00:08:23,990 --> 00:08:25,270
 So which should you use?
 
 131
@@ -661,17 +661,17 @@ A loop. A million recursive calls would
 hit Python's recursion limit.
 
 143
-00:09:15,740 --> 00:09:18,727
+00:09:15,740 --> 00:09:18,940
 Next, let's work through a full example,
 step by step.
 
 144
-00:09:19,877 --> 00:09:24,414
+00:09:19,877 --> 00:09:24,528
 Let's reverse a string with recursion and
 with a loop, then find the input that
 
 145
-00:09:24,414 --> 00:09:25,850
+00:09:24,528 --> 00:09:26,000
 breaks the recursive one.
 
 146
@@ -685,30 +685,30 @@ Recursive: the reverse of s is the reverse
 of the rest, plus the first character.
 
 148
-00:09:37,688 --> 00:09:40,718
+00:09:37,688 --> 00:09:40,974
 Loop: put each character in front of what
 we have so far.
 
 149
-00:09:41,868 --> 00:09:43,617
+00:09:41,868 --> 00:09:43,809
 Both turn stressed into desserts.
 
 150
-00:09:44,067 --> 00:09:48,988
+00:09:44,259 --> 00:09:49,180
 rev of the five thousand character string
 needs about five thousand frames on the
 
 151
-00:09:48,988 --> 00:09:49,656
+00:09:49,180 --> 00:09:49,848
 call stack.
 
 152
-00:09:50,106 --> 00:09:55,140
+00:09:50,298 --> 00:09:55,332
 Python's limit is about a thousand, so it
 raises RecursionError. The loop version
 
 153
-00:09:55,140 --> 00:09:55,824
+00:09:55,332 --> 00:09:56,016
 just works.
 
 154
@@ -847,15 +847,15 @@ That's the end of Unit 5. Next, Unit 6:
 testing, debugging, exceptions and files.
 
 183
-00:11:52,393 --> 00:11:56,822
+00:11:52,393 --> 00:11:57,136
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 184
-00:11:56,822 --> 00:11:57,215
+00:11:57,136 --> 00:11:57,556
 lesson.
 
 185
-00:11:57,665 --> 00:11:58,497
+00:11:58,006 --> 00:11:58,838
 See you there.
 
