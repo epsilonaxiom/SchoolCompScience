@@ -23,12 +23,12 @@ lesson comes with a worked example. Let's
 start.
 
 6
-00:00:21,440 --> 00:00:24,512
+00:00:21,440 --> 00:00:24,683
 Welcome to a first college course in
 computer science.
 
 7
-00:00:24,962 --> 00:00:28,119
+00:00:25,133 --> 00:00:28,482
 We start with a big question: what does it
 mean to compute?
 
@@ -109,7 +109,7 @@ Imperative. It tells you how, step by
 step.
 
 24
-00:01:36,745 --> 00:01:39,731
+00:01:36,745 --> 00:01:39,945
 Next, let's work through a full example,
 step by step.
 
@@ -180,34 +180,34 @@ a computer can follow, step by step, with
 no understanding at all.
 
 39
-00:02:46,308 --> 00:02:50,793
+00:02:46,308 --> 00:02:50,950
 Your turn. If we start with a guess of
 four for the square root of sixteen, how
 
 40
-00:02:50,793 --> 00:02:53,007
+00:02:50,950 --> 00:02:53,242
 many replacements does the recipe make?
 
 41
-00:02:53,457 --> 00:02:54,652
+00:02:53,692 --> 00:02:54,886
 Pause the video now.
 
 42
-00:02:55,102 --> 00:02:59,283
+00:02:55,336 --> 00:02:59,518
 Zero. Four times four is already sixteen,
 so it stops right away.
 
 43
-00:02:59,733 --> 00:03:01,354
+00:02:59,968 --> 00:03:01,589
 Next, expressions and types.
 
 44
-00:03:02,505 --> 00:03:05,897
+00:03:02,505 --> 00:03:06,046
 Python runs your code with a program
 called the interpreter.
 
 45
-00:03:06,347 --> 00:03:08,886
+00:03:06,496 --> 00:03:09,206
 You type an expression, and it gives you a
 value.
 
@@ -283,7 +283,7 @@ seventeen percent five is two. So the
 answer is five.
 
 61
-00:04:15,098 --> 00:04:18,085
+00:04:15,098 --> 00:04:18,298
 Next, let's work through a full example,
 step by step.
 
@@ -298,7 +298,7 @@ including one that surprises almost
 everyone.
 
 64
-00:04:28,364 --> 00:04:31,820
+00:04:28,364 --> 00:04:31,969
 The problem: what value and type does each
 expression produce?
 
@@ -372,11 +372,11 @@ toward minus infinity, not toward zero.
 Next, variables and state.
 
 80
-00:05:30,447 --> 00:05:32,367
+00:05:30,447 --> 00:05:32,559
 To remember a value, give it a name.
 
 81
-00:05:32,817 --> 00:05:33,884
+00:05:33,009 --> 00:05:34,076
 That's a variable.
 
 82
@@ -441,7 +441,7 @@ x is four, and y is still three. y was
 bound to the value three, not to x.
 
 95
-00:06:31,883 --> 00:06:34,870
+00:06:31,883 --> 00:06:35,083
 Next, let's work through a full example,
 step by step.
 
@@ -451,7 +451,7 @@ Let's trace the state of a program after
 every line, including a one line swap.
 
 97
-00:06:42,098 --> 00:06:44,530
+00:06:42,098 --> 00:06:44,765
 The problem: what are a and b after each
 line?
 
@@ -506,12 +506,12 @@ three. x equals x plus x. What is x?
 Pause the video now.
 
 109
-00:07:26,433 --> 00:07:29,761
+00:07:26,433 --> 00:07:29,953
 Six. One times three is three, and three
 plus three is six.
 
 110
-00:07:30,211 --> 00:07:31,235
+00:07:30,403 --> 00:07:31,427
 Next, strings.
 
 111
@@ -581,7 +581,7 @@ s from one to four is y, t, h. And s at
 minus one is n.
 
 125
-00:08:32,646 --> 00:08:35,632
+00:08:32,646 --> 00:08:35,846
 Next, let's work through a full example,
 step by step.
 
@@ -678,7 +678,7 @@ a.
 Next, input and output.
 
 146
-00:09:49,765 --> 00:09:52,560
+00:09:49,765 --> 00:09:52,666
 Programs talk to people through input and
 output.
 
@@ -730,7 +730,7 @@ Pause the video now.
 It prints total: nine point zero zero.
 
 157
-00:10:36,780 --> 00:10:39,766
+00:10:36,780 --> 00:10:39,980
 Next, let's work through a full example,
 step by step.
 
@@ -768,22 +768,22 @@ In the f-string, colon point two f shows
 exactly two decimals.
 
 165
-00:11:10,566 --> 00:11:14,172
+00:11:10,566 --> 00:11:14,470
 input gives the string three. int turns it
 into the number three.
 
 166
-00:11:14,622 --> 00:11:18,590
+00:11:14,843 --> 00:11:19,238
 input gives the string two point four
 nine, and float makes it a number.
 
 167
-00:11:19,040 --> 00:11:24,401
+00:11:19,610 --> 00:11:24,971
 Three times two point four nine is seven
 point four seven. The f-string fills in
 
 168
-00:11:24,401 --> 00:11:25,205
+00:11:24,971 --> 00:11:25,775
 both values.
 
 169
@@ -801,49 +801,49 @@ three, and qty times two would be the
 string three three, not six.
 
 172
-00:11:37,576 --> 00:11:41,352
+00:11:37,576 --> 00:11:41,587
 Your turn. What does print of the string
 three plus the string four show?
 
 173
-00:11:41,802 --> 00:11:42,997
+00:11:42,028 --> 00:11:43,223
 Pause the video now.
 
 174
-00:11:43,447 --> 00:11:46,348
+00:11:43,664 --> 00:11:46,693
 Three four. Plus joins strings, it doesn't
 add them.
 
 175
-00:11:46,798 --> 00:11:48,526
+00:11:47,134 --> 00:11:48,990
 Next, let's put Unit 1 together.
 
 176
-00:11:49,676 --> 00:11:53,932
+00:11:49,676 --> 00:11:54,064
 You've learned expressions and types,
 variables, strings and their methods,
 
 177
-00:11:53,932 --> 00:11:55,180
+00:11:54,064 --> 00:11:55,351
 input, and formatting.
 
 178
-00:11:55,630 --> 00:12:01,091
+00:11:55,801 --> 00:12:01,262
 Now let's write one complete program that
 uses all of them: a username generator.
 
 179
-00:12:02,241 --> 00:12:05,953
+00:12:02,241 --> 00:12:06,167
 Here's the plan. The program asks for a
 full name and a birth year.
 
 180
-00:12:06,403 --> 00:12:11,105
+00:12:06,576 --> 00:12:11,516
 It builds a username from the first three
 letters of the first name, the last name,
 
 181
-00:12:11,105 --> 00:12:13,145
+00:12:11,516 --> 00:12:13,658
 and the last two digits of the year.
 
 182
@@ -852,37 +852,37 @@ Part one: read the name, and strip any
 extra spaces.
 
 183
-00:12:17,859 --> 00:12:20,590
+00:12:17,859 --> 00:12:20,761
 The year comes in as a string, so int
 converts it.
 
 184
-00:12:21,740 --> 00:12:24,727
+00:12:21,740 --> 00:12:25,004
 Part two: find the space, and slice the
 name around it.
 
 185
-00:12:25,177 --> 00:12:30,857
+00:12:25,454 --> 00:12:31,134
 year percent one hundred gives the last
 two digits. Colon zero two d pads it to
 
 186
-00:12:30,857 --> 00:12:34,883
+00:12:31,134 --> 00:12:35,161
 two digits, so two thousand one gives zero
 one, not one.
 
 187
-00:12:36,033 --> 00:12:40,577
+00:12:36,033 --> 00:12:40,833
 Part three: the results. The letter count
 is the length minus one, for the space.
 
 188
-00:12:41,027 --> 00:12:46,700
+00:12:41,283 --> 00:12:46,956
 The last line uses colon comma point zero
 f: commas between thousands, and no
 
 189
-00:12:46,700 --> 00:12:47,363
+00:12:46,956 --> 00:12:47,619
 decimals.
 
 190
@@ -923,15 +923,15 @@ That's the end of Unit 1. Next, Unit 2:
 branching, loops, and search.
 
 198
-00:13:20,987 --> 00:13:25,416
+00:13:20,987 --> 00:13:25,729
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 199
-00:13:25,416 --> 00:13:25,808
+00:13:25,729 --> 00:13:26,149
 lesson.
 
 200
-00:13:26,258 --> 00:13:27,090
+00:13:26,599 --> 00:13:27,431
 See you there.
 
