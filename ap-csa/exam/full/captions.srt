@@ -41,12 +41,12 @@ Question one is about methods and control
 structures.
 
 10
-00:00:35,541 --> 00:00:40,034
+00:00:35,541 --> 00:00:40,341
 You get a class that's already written,
 and you write one or two of its methods.
 
 11
-00:00:40,034 --> 00:00:42,730
+00:00:40,341 --> 00:00:43,221
 They use ifs, loops, and calls to other
 methods.
 
@@ -98,21 +98,21 @@ equals equals to compare Strings instead
 of dot equals.
 
 22
-00:01:27,540 --> 00:01:32,126
+00:01:27,540 --> 00:01:32,361
 Your turn. In the count loop, what should
 the bounds be to include both one and n?
 
 23
-00:01:32,576 --> 00:01:33,771
+00:01:32,811 --> 00:01:34,006
 Pause the video now.
 
 24
-00:01:34,221 --> 00:01:37,826
+00:01:34,456 --> 00:01:38,061
 int i equals one, while i is less than or
 equal to n.
 
 25
-00:01:38,276 --> 00:01:41,263
+00:01:38,511 --> 00:01:41,711
 Next, let's work through a full example,
 step by step.
 
@@ -182,12 +182,12 @@ prompt. On the exam, always test your code
 against the given examples.
 
 40
-00:02:40,418 --> 00:02:44,766
+00:02:40,369 --> 00:02:45,175
 Points come from the parts: loop over the
 letters, the vowel check, the bonus, and
 
 41
-00:02:44,766 --> 00:02:45,880
+00:02:45,175 --> 00:02:46,406
 returning the result.
 
 42
@@ -276,25 +276,25 @@ sets count to zero. click adds one only if
 count is less than limit.
 
 60
-00:04:00,322 --> 00:04:02,839
+00:04:00,322 --> 00:04:03,052
 Your turn. Why should count and limit be
 private?
 
 61
-00:04:03,289 --> 00:04:04,484
+00:04:03,502 --> 00:04:04,697
 Pause the video now.
 
 62
-00:04:04,934 --> 00:04:09,738
+00:04:05,147 --> 00:04:09,951
 Encapsulation. Other classes can only
 change them through the methods, so count
 
 63
-00:04:09,738 --> 00:04:11,440
+00:04:09,951 --> 00:04:11,654
 can never go past the limit.
 
 64
-00:04:11,890 --> 00:04:14,877
+00:04:12,104 --> 00:04:15,304
 Next, let's work through a full example,
 step by step.
 
@@ -331,7 +331,7 @@ calls? The price, and the money inserted.
 Both private.
 
 72
-00:04:42,265 --> 00:04:45,806
+00:04:42,265 --> 00:04:45,892
 The constructor sets the price and starts
 the balance at zero.
 
@@ -446,21 +446,21 @@ each book, then divide by size, as a
 double.
 
 97
-00:06:16,955 --> 00:06:20,838
+00:06:16,955 --> 00:06:21,158
 Your turn. To find the longest book, what
 should you start the maximum at?
 
 98
-00:06:21,288 --> 00:06:22,483
+00:06:21,557 --> 00:06:22,752
 Pause the video now.
 
 99
-00:06:22,933 --> 00:06:26,943
+00:06:23,151 --> 00:06:27,311
 The first book, or its page count. Then
 compare every other book to it.
 
 100
-00:06:27,393 --> 00:06:30,380
+00:06:27,709 --> 00:06:30,909
 Next, let's work through a full example,
 step by step.
 
@@ -497,7 +497,7 @@ its data. Use get and size, not brackets
 and length.
 
 108
-00:07:00,309 --> 00:07:01,845
+00:07:00,309 --> 00:07:01,930
 Removing, so loop backward.
 
 109
@@ -552,12 +552,12 @@ Free-response question four is about a 2D
 array.
 
 120
-00:07:42,295 --> 00:07:46,883
+00:07:42,295 --> 00:07:47,103
 You'll get a grid, like a seating chart or
 a game board, and write a method that
 
 121
-00:07:46,883 --> 00:07:47,628
+00:07:47,103 --> 00:07:47,884
 traverses it.
 
 122
@@ -597,21 +597,21 @@ are empty. Loop r over the rows, and check
 whether grid at r, c is null.
 
 130
-00:08:21,325 --> 00:08:25,208
+00:08:21,325 --> 00:08:25,421
 Your turn. Which index changes in that
 loop, and which stays the same?
 
 131
-00:08:25,658 --> 00:08:26,852
+00:08:25,871 --> 00:08:27,066
 Pause the video now.
 
 132
-00:08:27,302 --> 00:08:30,524
+00:08:27,516 --> 00:08:30,737
 The row r changes. The column c stays the
 same.
 
 133
-00:08:30,974 --> 00:08:33,960
+00:08:31,187 --> 00:08:34,387
 Next, let's work through a full example,
 step by step.
 
@@ -674,24 +674,24 @@ negative. Columns use g at zero dot
 length, rows use g dot length.
 
 146
-00:09:30,939 --> 00:09:35,620
+00:09:30,939 --> 00:09:36,109
 Your turn. If the bottom left value were
 twelve instead of five, which column would
 
 147
-00:09:35,620 --> 00:09:35,846
+00:09:36,109 --> 00:09:36,358
 win?
 
 148
-00:09:36,296 --> 00:09:37,491
+00:09:36,794 --> 00:09:37,989
 Pause the video now.
 
 149
-00:09:37,941 --> 00:09:39,541
+00:09:38,425 --> 00:09:40,025
 Column zero, with nineteen.
 
 150
-00:09:39,991 --> 00:09:41,804
+00:09:40,462 --> 00:09:42,275
 Next, multiple choice strategy.
 
 151
@@ -700,7 +700,7 @@ The multiple choice section is half of
 your AP CSA score.
 
 152
-00:09:47,201 --> 00:09:49,676
+00:09:47,201 --> 00:09:49,889
 Let's plan for it, then review the whole
 course.
 
@@ -773,7 +773,7 @@ Seven divided by two is three, because of
 integer division. Three times two is six.
 
 167
-00:10:52,539 --> 00:10:55,526
+00:10:52,539 --> 00:10:55,739
 Next, let's work through a full example,
 step by step.
 
@@ -866,15 +866,15 @@ That's the end of AP Computer Science A.
 Good luck on your exam!
 
 187
-00:12:09,873 --> 00:12:14,302
+00:12:09,873 --> 00:12:14,615
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 188
-00:12:14,302 --> 00:12:14,694
+00:12:14,615 --> 00:12:15,035
 lesson.
 
 189
-00:12:15,144 --> 00:12:15,976
+00:12:15,485 --> 00:12:16,317
 See you there.
 
