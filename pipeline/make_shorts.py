@@ -9,8 +9,8 @@ G = ast.literal_eval(s[a:s.index("\nif __name__")].strip())
 Q = dict(l.split() for l in open(f"{P}/pipeline/queue.txt"))
 PICK = {  # group: (worked example, hook lines, Short title, YouTube id of the full video)
  "introcs_u1_what_is_a_computer": ("icu1_l03b", "CAN YOU TRACE|THIS CPU?", "Can You Trace This CPU Program?", "g-KXuadYrio"),
- "introcs_u2_data_and_binary": ("ep01b", "WHAT IS 45|IN BINARY?", "What Is 45 in Binary?", "60m2MJuccjE"),
- "introcs_u3_algorithms": ("icu3_l04b", "FIND 73 IN|4 GUESSES", "Binary Search: Find 73 in 4 Guesses", "gjl0Bo_j98c"),
+ "introcs_u2_data_and_binary": ("ep01b", "WHAT IS 45|IN BINARY?", "What Is 45 in Binary?", "1ZDuF1Dpy-U"),
+ "introcs_u3_algorithms": ("icu3_l04b", "FIND 73 IN|4 GUESSES", "Binary Search: Find 73 in 4 Guesses", "eZ_Fql8tYXA"),
  "introcs_u4_part1": ("icu4_l05b", "PYTHON TIP|CALCULATOR", "A Python Tip Calculator in 50 Seconds", "2rm4nXuNMbo"),
  "introcs_u4_part2": ("icu4_l08b", "HOW MANY WEEKS|TO SAVE $100?", "A Python while Loop Saves $100", "hmqqF04CNg4"),
  "introcs_u5_networks": ("icu5_l02b", "ONE MESSAGE.|HOW MANY PACKETS?", "How Many Packets Does One Message Need?", "xboOi0kYbvw"),
