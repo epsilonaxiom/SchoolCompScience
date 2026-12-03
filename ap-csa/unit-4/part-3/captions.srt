@@ -67,17 +67,17 @@ Pause the video now.
 The sum of column two.
 
 15
-00:01:08,007 --> 00:01:10,994
+00:01:08,007 --> 00:01:11,207
 Next, let's work through a full example,
 step by step.
 
 16
-00:01:12,143 --> 00:01:16,694
+00:01:12,143 --> 00:01:17,002
 Let's count the neighbors of a cell in a
 grid, like a mine counting game, without
 
 17
-00:01:16,694 --> 00:01:17,818
+00:01:17,002 --> 00:01:18,202
 going out of bounds.
 
 18
@@ -145,24 +145,24 @@ cc. Thanks to short circuit and, the grid
 is never read out of bounds.
 
 32
-00:02:14,498 --> 00:02:18,061
+00:02:14,498 --> 00:02:18,232
 Your turn. How many mines touch the bottom
 right cell, two two?
 
 33
-00:02:18,511 --> 00:02:19,706
+00:02:18,682 --> 00:02:19,876
 Pause the video now.
 
 34
-00:02:20,156 --> 00:02:21,585
+00:02:20,326 --> 00:02:21,905
 Two: one two, and two one.
 
 35
-00:02:22,035 --> 00:02:23,102
+00:02:22,355 --> 00:02:23,422
 Next, searching.
 
 36
-00:02:24,252 --> 00:02:27,580
+00:02:24,252 --> 00:02:27,751
 How do you find a value in a list? There
 are two classic ways.
 
@@ -219,12 +219,12 @@ are checked?
 Pause the video now.
 
 48
-00:03:13,313 --> 00:03:16,939
+00:03:13,313 --> 00:03:17,174
 The middle is twelve, at index three.
 Found it on the first check.
 
 49
-00:03:17,389 --> 00:03:20,376
+00:03:17,624 --> 00:03:20,824
 Next, let's work through a full example,
 step by step.
 
@@ -377,7 +377,7 @@ The smallest is one, so it swaps with
 seven: one, three, nine, seven.
 
 82
-00:05:28,863 --> 00:05:31,850
+00:05:28,863 --> 00:05:32,063
 Next, let's work through a full example,
 step by step.
 
@@ -469,11 +469,11 @@ one, swaps with seven.
 Next, recursion.
 
 102
-00:06:43,529 --> 00:06:45,214
+00:06:43,529 --> 00:06:45,364
 What if a method could call itself?
 
 103
-00:06:45,664 --> 00:06:46,731
+00:06:45,814 --> 00:06:46,880
 That's recursion.
 
 104
@@ -537,12 +537,12 @@ Three plus two plus one plus zero, which
 is six.
 
 117
-00:07:40,615 --> 00:07:43,602
+00:07:40,615 --> 00:07:43,815
 Next, let's work through a full example,
 step by step.
 
 118
-00:07:44,752 --> 00:07:49,168
+00:07:44,752 --> 00:07:49,317
 Let's trace a recursive method all the way
 down to the base case, and back up.
 
@@ -612,7 +612,7 @@ Pause the video now.
 Fourteen: five plus zero plus nine.
 
 133
-00:08:42,143 --> 00:08:44,084
+00:08:42,143 --> 00:08:44,255
 Next, recursive searching and sorting.
 
 134
@@ -668,20 +668,20 @@ or insertion sort on large data, but it
 needs extra memory for the merging.
 
 145
-00:09:34,566 --> 00:09:39,025
+00:09:34,566 --> 00:09:39,473
 Your turn. Merge the sorted halves two,
 seven, and three, five. What's the result?
 
 146
-00:09:39,475 --> 00:09:40,669
+00:09:39,876 --> 00:09:41,071
 Pause the video now.
 
 147
-00:09:41,119 --> 00:09:42,549
+00:09:41,474 --> 00:09:42,904
 Two, three, five, seven.
 
 148
-00:09:42,999 --> 00:09:45,985
+00:09:43,307 --> 00:09:46,507
 Next, let's work through a full example,
 step by step.
 
@@ -701,16 +701,16 @@ right half, five, six, twenty. Merge them
 into one sorted array.
 
 152
-00:10:02,384 --> 00:10:07,194
+00:10:02,384 --> 00:10:07,509
 Keep one finger at the front of each half.
 Copy the smaller of the two, and move that
 
 153
-00:10:07,194 --> 00:10:07,590
+00:10:07,509 --> 00:10:07,931
 finger.
 
 154
-00:10:08,040 --> 00:10:11,005
+00:10:08,340 --> 00:10:11,519
 When one half runs out, copy the rest of
 the other half.
 
@@ -762,7 +762,7 @@ One is taken first. The result is one,
 two, seven, eight.
 
 165
-00:10:50,862 --> 00:10:54,275
+00:10:50,862 --> 00:10:54,446
 Next, let's put the whole unit together in
 a complete program.
 
@@ -781,17 +781,17 @@ leaderboard in Java that compiles and
 runs, using all of them.
 
 169
-00:11:07,116 --> 00:11:09,398
+00:11:07,116 --> 00:11:09,633
 Here's the plan: a weekly game
 leaderboard.
 
 170
-00:11:09,848 --> 00:11:15,393
+00:11:10,083 --> 00:11:15,627
 A 2D array holds three days of scores for
 five players. We find each player's best,
 
 171
-00:11:15,393 --> 00:11:17,998
+00:11:15,627 --> 00:11:18,232
 sort them, search them, and total them.
 
 172
@@ -841,12 +841,12 @@ of the array, otherwise this element plus
 the total of the rest.
 
 182
-00:12:00,044 --> 00:12:03,734
+00:12:00,044 --> 00:12:03,926
 Part four: main builds the week, then
 calls each method in order.
 
 183
-00:12:04,184 --> 00:12:07,470
+00:12:04,369 --> 00:12:07,931
 Rank counts from the top, so it's the
 length minus the index.
 
@@ -870,38 +870,38 @@ three. Forty five isn't there. And the
 best scores total three hundred sixteen.
 
 188
-00:12:26,902 --> 00:12:30,977
+00:12:26,902 --> 00:12:31,404
 Your turn. If we search for ninety
 instead, what are the index and the rank?
 
 189
-00:12:31,427 --> 00:12:32,622
+00:12:31,835 --> 00:12:33,030
 Pause the video now.
 
 190
-00:12:33,072 --> 00:12:36,890
+00:12:33,462 --> 00:12:37,387
 Index four, the last one, and rank one,
 the top of the leaderboard.
 
 191
-00:12:37,340 --> 00:12:42,627
+00:12:37,819 --> 00:12:43,105
 That's the end of Unit 4. Next, exam prep:
 the four free response questions and
 
 192
-00:12:42,627 --> 00:12:43,698
+00:12:43,105 --> 00:12:44,176
 multiple choice.
 
 193
-00:12:44,848 --> 00:12:49,277
+00:12:44,848 --> 00:12:49,590
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 194
-00:12:49,277 --> 00:12:49,669
+00:12:49,590 --> 00:12:50,010
 lesson.
 
 195
-00:12:50,119 --> 00:12:50,951
+00:12:50,460 --> 00:12:51,292
 See you there.
 
