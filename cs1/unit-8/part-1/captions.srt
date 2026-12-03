@@ -23,12 +23,12 @@ Every lesson comes with a worked example.
 Let's start.
 
 6
-00:00:22,165 --> 00:00:25,258
+00:00:22,165 --> 00:00:25,514
 Two programs give the same answer. Which
 one is faster?
 
 7
-00:00:25,708 --> 00:00:27,074
+00:00:25,964 --> 00:00:27,415
 Timing them isn't enough.
 
 8
@@ -87,17 +87,17 @@ About n squared. Double n, and the work
 goes up four times.
 
 20
-00:01:14,771 --> 00:01:17,758
+00:01:14,771 --> 00:01:17,971
 Next, let's work through a full example,
 step by step.
 
 21
-00:01:18,908 --> 00:01:23,602
+00:01:18,908 --> 00:01:23,855
 Let's count the steps of a real function,
 and see how the count grows when the input
 
 22
-00:01:23,602 --> 00:01:24,049
+00:01:23,855 --> 00:01:24,327
 doubles.
 
 23
@@ -111,12 +111,12 @@ How many comparisons for four items? For
 eight? For sixteen?
 
 25
-00:01:35,459 --> 00:01:40,109
+00:01:35,459 --> 00:01:40,280
 The outer loop picks an item. The inner
 loop compares it with every item after it.
 
 26
-00:01:40,559 --> 00:01:43,418
+00:01:40,730 --> 00:01:43,589
 The step we count is the comparison on
 line four.
 
@@ -126,17 +126,17 @@ With four items and no duplicates: three,
 plus two, plus one. Six comparisons.
 
 28
-00:01:50,394 --> 00:01:53,274
+00:01:50,394 --> 00:01:53,509
 With eight: seven plus six, down to one.
 Twenty eight.
 
 29
-00:01:53,724 --> 00:01:58,577
+00:01:53,959 --> 00:01:58,812
 With sixteen: one hundred twenty. Each
 time n doubles, the work goes up about
 
 30
-00:01:58,577 --> 00:01:59,271
+00:01:58,812 --> 00:01:59,505
 four times.
 
 31
@@ -226,7 +226,7 @@ Pause the video now.
 O of n. Drop the constants.
 
 50
-00:03:11,013 --> 00:03:13,999
+00:03:11,013 --> 00:03:14,213
 Next, let's work through a full example,
 step by step.
 
@@ -381,7 +381,7 @@ Pause the video now.
 O of n squared.
 
 84
-00:05:13,332 --> 00:05:16,318
+00:05:13,332 --> 00:05:16,532
 Next, let's work through a full example,
 step by step.
 
@@ -433,17 +433,17 @@ All pairs: about a million. Same list, a
 million times more work than indexing.
 
 95
-00:05:55,632 --> 00:05:58,235
+00:05:55,632 --> 00:05:58,342
 One, ten, a thousand, ten thousand, a
 million.
 
 96
-00:05:58,685 --> 00:06:04,064
+00:05:58,792 --> 00:06:04,171
 Now double n to two thousand. Binary
 search goes from ten to eleven. All pairs
 
 97
-00:06:04,064 --> 00:06:06,685
+00:06:04,171 --> 00:06:06,792
 goes from one million to four million.
 
 98
@@ -473,11 +473,11 @@ sort.
 Next, linear versus binary search.
 
 104
-00:06:24,031 --> 00:06:25,972
+00:06:24,031 --> 00:06:26,058
 How do you find one item in a list?
 
 105
-00:06:26,422 --> 00:06:28,470
+00:06:26,508 --> 00:06:28,705
 It depends on whether the list is sorted.
 
 106
@@ -531,7 +531,7 @@ Pause the video now.
 About ten, since two to the tenth is 1024.
 
 117
-00:07:13,245 --> 00:07:16,232
+00:07:13,245 --> 00:07:16,445
 Next, let's work through a full example,
 step by step.
 
@@ -586,7 +586,7 @@ The value is thirty four. Found, at index
 six.
 
 129
-00:07:57,722 --> 00:07:59,984
+00:07:57,722 --> 00:08:00,176
 Two checks. Linear search would need
 seven.
 
@@ -615,7 +615,7 @@ Twenty one, then eight, then twelve. Then
 lo passes hi, and it returns minus one.
 
 135
-00:08:23,262 --> 00:08:24,969
+00:08:23,262 --> 00:08:25,118
 Next, let's put Part 1 together.
 
 136
@@ -628,22 +628,22 @@ Big-O, to recognize the common classes,
 and to search two ways.
 
 138
-00:08:32,564 --> 00:08:36,873
+00:08:32,564 --> 00:08:36,980
 Now let's race the two searches, and let
 the program count the steps for us.
 
 139
-00:08:38,023 --> 00:08:41,884
+00:08:38,023 --> 00:08:42,162
 Here's the plan. Both searches return the
 index and the number of steps.
 
 140
-00:08:42,334 --> 00:08:47,203
+00:08:42,612 --> 00:08:47,480
 Then we run them on lists of a thousand,
 ten thousand, a hundred thousand and a
 
 141
-00:08:47,203 --> 00:08:50,100
+00:08:47,480 --> 00:08:50,377
 million items, always looking for the last
 one.
 
@@ -653,7 +653,7 @@ Part one: linear search, with a counter.
 One step for each item we look at.
 
 143
-00:08:56,158 --> 00:08:58,654
+00:08:56,158 --> 00:08:58,846
 It returns a tuple: the index, and the
 steps.
 
@@ -663,7 +663,7 @@ Part two: binary search, the same one we
 traced, plus a counter.
 
 145
-00:09:04,052 --> 00:09:06,270
+00:09:04,052 --> 00:09:06,356
 One step for each middle item we check.
 
 146
@@ -672,7 +672,7 @@ Part three: for each size, build a sorted
 list, and search for the last item.
 
 147
-00:09:12,308 --> 00:09:16,169
+00:09:12,308 --> 00:09:16,361
 The assert checks that both searches
 agree, before we print the counts.
 
@@ -723,15 +723,15 @@ That's Part 1. Next, Part 2: sorting,
 hashing, stacks and queues.
 
 158
-00:09:56,192 --> 00:10:00,621
+00:09:56,192 --> 00:10:00,935
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 159
-00:10:00,621 --> 00:10:01,014
+00:10:00,935 --> 00:10:01,355
 lesson.
 
 160
-00:10:01,464 --> 00:10:02,296
+00:10:01,805 --> 00:10:02,637
 See you there.
 
