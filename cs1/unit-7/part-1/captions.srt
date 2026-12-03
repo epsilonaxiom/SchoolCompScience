@@ -23,12 +23,12 @@ Unit 7, Object-Oriented Programming, Part
 example. Let's start.
 
 6
-00:00:21,653 --> 00:00:24,469
+00:00:21,653 --> 00:00:24,661
 Python has built-in types like int, list,
 and dict.
 
 7
-00:00:24,919 --> 00:00:26,839
+00:00:25,111 --> 00:00:27,116
 With classes, you can create your own.
 
 8
@@ -84,7 +84,7 @@ No. Each call creates a new instance, so a
 is b is False.
 
 19
-00:01:13,064 --> 00:01:16,051
+00:01:13,064 --> 00:01:16,264
 Next, let's work through a full example,
 step by step.
 
@@ -171,11 +171,11 @@ Two. spot is just another name for rex's
 object.
 
 38
-00:02:22,636 --> 00:02:23,938
+00:02:22,636 --> 00:02:24,066
 Next, methods and init.
 
 39
-00:02:25,088 --> 00:02:28,224
+00:02:25,088 --> 00:02:28,437
 Objects should start life with their data
 already set up.
 
@@ -234,7 +234,7 @@ Two: the name and the age. Python fills in
 self.
 
 52
-00:03:15,153 --> 00:03:18,140
+00:03:15,153 --> 00:03:18,353
 Next, let's work through a full example,
 step by step.
 
@@ -248,21 +248,21 @@ methods, and trace how self connects each
 call to its object.
 
 55
-00:03:26,243 --> 00:03:30,746
+00:03:26,243 --> 00:03:30,973
 The problem: write a Rectangle with a
 width and a height, an area, a perimeter,
 
 56
-00:03:30,746 --> 00:03:33,027
+00:03:30,973 --> 00:03:33,368
 and a scale method that makes it bigger.
 
 57
-00:03:34,177 --> 00:03:37,270
+00:03:34,177 --> 00:03:37,505
 init stores the width and height in the
 object, through self.
 
 58
-00:03:37,720 --> 00:03:40,792
+00:03:37,955 --> 00:03:41,027
 area and perimeter read them. scale
 changes them.
 
@@ -286,12 +286,12 @@ by eight. Now the area is forty eight, and
 the perimeter is twenty eight.
 
 63
-00:04:00,483 --> 00:04:03,427
+00:04:00,483 --> 00:04:03,597
 Twelve, then forty eight and twenty eight
 after scaling.
 
 64
-00:04:03,877 --> 00:04:09,039
+00:04:04,047 --> 00:04:09,210
 We write r dot area with no arguments.
 Python passes r as self for us.
 
@@ -313,12 +313,12 @@ Twenty. Two times five plus five.
 Next, special methods.
 
 69
-00:04:20,583 --> 00:04:23,954
+00:04:20,583 --> 00:04:24,295
 Why can you add two numbers with plus, or
 print a list nicely?
 
 70
-00:04:24,404 --> 00:04:25,470
+00:04:24,745 --> 00:04:25,812
 Special methods.
 
 71
@@ -359,20 +359,20 @@ defines less than, which lets sorted put
 your objects in order.
 
 79
-00:05:00,767 --> 00:05:04,671
+00:05:00,767 --> 00:05:04,778
 Your turn. Which special method runs when
 you write len of my object?
 
 80
-00:05:05,121 --> 00:05:06,316
+00:05:05,228 --> 00:05:06,422
 Pause the video now.
 
 81
-00:05:06,766 --> 00:05:07,576
+00:05:06,872 --> 00:05:07,683
 Dunder len.
 
 82
-00:05:08,026 --> 00:05:11,013
+00:05:08,133 --> 00:05:11,333
 Next, let's work through a full example,
 step by step.
 
@@ -428,17 +428,17 @@ lt, and gives zero fifty, one fifteen, two
 o'clock.
 
 94
-00:05:59,585 --> 00:06:02,124
+00:05:59,585 --> 00:06:02,252
 Our own type now behaves like a built in
 one.
 
 95
-00:06:02,574 --> 00:06:08,119
+00:06:02,702 --> 00:06:08,247
 Without str, print would show something
 like Time object at zero x seven f.
 
 96
-00:06:08,119 --> 00:06:11,299
+00:06:08,247 --> 00:06:11,427
 Without lt, sorted would raise a
 TypeError.
 
@@ -521,7 +521,7 @@ So the class can enforce its rules, like
 never going below zero.
 
 114
-00:07:13,697 --> 00:07:16,684
+00:07:13,697 --> 00:07:16,897
 Next, let's work through a full example,
 step by step.
 
@@ -550,7 +550,7 @@ The balance is stored as underscore
 balance: internal, hands off.
 
 120
-00:07:38,162 --> 00:07:41,447
+00:07:38,162 --> 00:07:41,618
 withdraw checks the rule first, and
 returns True or False.
 
@@ -577,43 +577,43 @@ returns False, and the balance doesn't
 change.
 
 126
-00:07:57,682 --> 00:07:59,538
+00:07:57,682 --> 00:07:59,815
 True, False, and a balance of twenty.
 
 127
-00:07:59,988 --> 00:08:05,376
+00:08:00,265 --> 00:08:05,653
 If outside code wrote acct dot underscore
 balance minus equals one hundred, the rule
 
 128
-00:08:05,376 --> 00:08:09,609
+00:08:05,653 --> 00:08:09,886
 would be skipped. That's why the
 underscore says: use the methods.
 
 129
-00:08:10,759 --> 00:08:15,120
+00:08:10,759 --> 00:08:15,315
 Your turn. Starting from that balance of
 twenty, what does withdraw of twenty
 
 130
-00:08:15,120 --> 00:08:15,516
+00:08:15,315 --> 00:08:15,730
 return?
 
 131
-00:08:15,966 --> 00:08:17,161
+00:08:16,161 --> 00:08:17,356
 Pause the video now.
 
 132
-00:08:17,611 --> 00:08:21,958
+00:08:17,788 --> 00:08:22,295
 True. Twenty isn't more than twenty, so
 it's allowed, and the balance becomes
 
 133
-00:08:21,958 --> 00:08:22,240
+00:08:22,295 --> 00:08:22,588
 zero.
 
 134
-00:08:22,690 --> 00:08:24,397
+00:08:23,019 --> 00:08:24,875
 Next, let's put Part 1 together.
 
 135
@@ -682,7 +682,7 @@ Part three: eq works because both sides
 are in lowest terms. lt cross multiplies.
 
 149
-00:09:20,866 --> 00:09:22,402
+00:09:20,866 --> 00:09:22,530
 Then we use it like any number.
 
 150
@@ -705,42 +705,42 @@ zero point three zero zero zero zero four.
 Our fractions give exactly three tenths.
 
 154
-00:09:43,947 --> 00:09:48,132
+00:09:43,947 --> 00:09:48,249
 Your turn. What is a quarter plus a
 quarter? And three quarters times two
 
 155
-00:09:48,132 --> 00:09:48,534
+00:09:48,249 --> 00:09:48,662
 thirds?
 
 156
-00:09:48,984 --> 00:09:50,178
+00:09:49,112 --> 00:09:50,306
 Pause the video now.
 
 157
-00:09:50,628 --> 00:09:55,838
+00:09:50,756 --> 00:09:55,966
 Both print one half. Two quarters reduces
 to one half, and six twelfths reduces to
 
 158
-00:09:55,838 --> 00:09:56,410
+00:09:55,966 --> 00:09:56,538
 one half.
 
 159
-00:09:56,860 --> 00:10:00,870
+00:09:56,988 --> 00:10:00,998
 That's Part 1. Next, Part 2: inheritance
 and polymorphism.
 
 160
-00:10:02,020 --> 00:10:06,449
+00:10:02,020 --> 00:10:06,763
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 161
-00:10:06,449 --> 00:10:06,842
+00:10:06,763 --> 00:10:07,183
 lesson.
 
 162
-00:10:07,292 --> 00:10:08,124
+00:10:07,633 --> 00:10:08,465
 See you there.
 
