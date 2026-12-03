@@ -12,6 +12,9 @@ for i, seg in enumerate(S["segments"]):
     parts, t = [], 0.0
     for sent in seg:
         a, sr = k.create(sent, voice=S.get("voice", "am_puck"), speed=S.get("speed", 1.0), lang="en-us")
+        rate = len(sent) / (len(a) / sr)   # Kokoro rushes short sentences: slow any above 16.5 chars/s (floor 0.9, lower smears)
+        if rate > 16.5:
+            a, sr = k.create(sent, voice=S.get("voice", "am_puck"), speed=max(0.9, S.get("speed", 1.0) * 16.5 / rate), lang="en-us")
         cues.append((t0 + t, t0 + t + len(a) / sr, sent)); rel.append([i, t, t + len(a) / sr, sent])
         parts += [a, np.zeros(int(GAP * sr), dtype=a.dtype)]
         t += len(a) / sr + GAP

@@ -1,26 +1,127 @@
 {
-"apcsp_exam": ["Three AP exam questions.\nFive minutes. Ready?", "Could you answer three AP exam questions in five minutes? By the end of this review, you will. We'll plan the Create task, practice the written response, and drill the multiple choice."],
-"apcsa_u1_part1": ["How many pizzas\nshould we order?", "How many pizzas should you order for a class party, and what will it cost? By the end of this video, you'll write a complete Java program that works it out."],
-"apcsa_u1_part2": ["Steps in.\nMiles and calories out.", "Can a few lines of Java turn three days of steps into miles, calories, and a daily average? By the end of this video, you'll write that program yourself."],
-"apcsa_u1_part3": ["Messy name in.\nClean username out.", "How do you turn a name typed with messy capitals into a neat name tag and a username? By the end of this video, you'll build it in Java, with String methods."],
-"apcsa_u2_part1": ["What should this\nmovie ticket cost?", "A ticket price depends on your age, the day, and whether you're a student. By the end of this video, you'll write the Java if statements that get it right every time."],
-"apcsa_u2_part2": ["One number in.\nA full report out.", "Give this program any number, and it reports the factors, whether it's prime, its binary value, and a star pattern. By the end of this video, you'll write every loop in it."],
-"apcsa_u3_part1": ["Design your own\nJava class", "What if Java had a Student type that tracked its own quiz scores? By the end of this video, you'll write that class yourself, with instance variables, constructors, and methods."],
-"apcsa_u3_part2": ["Why did my object\nchange?", "Why does one method change your object, and another change nothing at all? By the end of this video, you'll know exactly why, and you'll build a pet shelter program that proves it."],
-"apcsa_u4_part1": ["Seven temperatures.\nOne Java array.", "Seven temperatures in a file. Can you find the average, the high, the low, and the hot days? By the end of this video, you'll do it all with one Java array."],
-"apcsa_u4_part2": ["Empty seats.\nA waitlist. Fill them.", "A theater has empty seats and a waitlist. By the end of this video, you'll write the Java program that fills the seats, using an ArrayList and a 2D array."],
-"apcsa_u4_part3": ["Sort it. Search it.\nTotal it.", "Five players, three days of scores. By the end of this video, you'll sort them, search them, and total them, with binary search, insertion sort, and recursion."],
-"apcsa_exam": ["4 FRQs.\n5 classic traps.", "Four free response questions, and five classic traps. By the end of this review, you'll know how to solve every FRQ type, and how to avoid the mistakes that cost points."],
-"cs1_u1": ["Name in.\nUsername out.", "Can you turn a full name and a birth year into a username, with a few lines of Python? By the end of this video, you'll write the whole program."],
-"cs1_u2": ["What payment clears\nthe loan in a year?", "What monthly payment clears a loan in exactly one year? By the end of this video, you'll make Python find it to the cent, with loops and bisection search."],
-"cs1_u3": ["Curve a gradebook\nin one line", "How do you curve a whole gradebook in one line of Python? By the end of this video, you'll do it, with functions, lambda, map, and filter."],
-"cs1_u4_part1": ["Change one list.\nAnother changes too?", "Here's a bug that catches almost everyone. You change one list, and another list changes too. By the end of this video, you'll know why, and you'll build a playlist tool that avoids it."],
-"cs1_u4_part2": ["What are the top\nthree words?", "What are the three most common words in a text? By the end of this video, you'll find them with a Python dictionary and a set."],
-"cs1_u5": ["Folders inside folders\ninside folders", "How do you add up every file in a folder, when folders hold more folders? By the end of this video, you'll solve it with a few lines of recursion."],
-"cs1_u6": ["Broken data.\nNo crash.", "Half the lines in this file are broken, and your program still has to finish. By the end of this video, you'll write Python that never crashes, with tests, try, except, and assert."],
-"cs1_u7_part1": ["1/2 + 1/4\nin Python?", "What if one half plus one quarter just worked in Python? By the end of this video, you'll build a Fraction class that makes it happen."],
-"cs1_u7_part2": ["Build a small bank\nwithout repeating code", "Savings and checking accounts share most of their code. By the end of this video, you'll build a small bank with inheritance and polymorphism, without repeating yourself."],
-"cs1_u8_part1": ["1,000,000 steps\nor 20?", "One search needs a million steps. The other needs twenty. By the end of this video, you'll know why, and you'll measure it yourself with Big O."],
-"cs1_u8_part2": ["Queue, stack, dict,\nmerge sort: one program", "A queue, a stack, a dictionary, and merge sort, all in one program. By the end of this video, you'll build a help desk that uses each one where it fits."],
-"cs1_u9": ["How does a map find\nthe shortest route?", "How does a map app find the route with the fewest stops? By the end of this video, you'll code it yourself, with a graph and breadth first search."]
+ "apcsp_exam": [
+  "Three AP exam questions.\nFive minutes. Ready?",
+  "Could you answer three AP exam questions in five minutes? By the end of this review, you will. We'll plan the Create task, practice the written response, and drill the multiple choice."
+ ],
+ "apcsa_u1_part1": [
+  "How many pizzas\nshould we order?",
+  "How many pizzas should you order for a class party, and what will it cost? By the end of this video, you'll write a complete Java program that works it out."
+ ],
+ "apcsa_u1_part2": [
+  "Steps in.\nMiles and calories out.",
+  "Can a few lines of Java turn three days of steps into miles, calories, and a daily average? By the end of this video, you'll write that program yourself."
+ ],
+ "apcsa_u1_part3": [
+  "Messy name in.\nClean username out.",
+  "How do you turn a name typed with messy capitals into a neat name tag and a username? By the end of this video, you'll build it in Java, with String methods."
+ ],
+ "apcsa_u2_part1": [
+  "What should this\nmovie ticket cost?",
+  "A ticket price depends on your age, the day, and whether you're a student. By the end of this video, you'll write the Java if statements that get it right every time."
+ ],
+ "apcsa_u2_part2": [
+  "One number in.\nA full report out.",
+  "Give this program any number, and it reports the factors, whether it's prime, its binary value, and a star pattern. By the end of this video, you'll write every loop in it."
+ ],
+ "apcsa_u3_part1": [
+  "Design your own\nJava class",
+  "What if Java had a Student type that tracked its own quiz scores? By the end of this video, you'll write that class yourself, with instance variables, constructors, and methods."
+ ],
+ "apcsa_u3_part2": [
+  "Why did my object\nchange?",
+  "Why does one method change your object, and another change nothing at all? By the end of this video, you'll know exactly why, and you'll build a pet shelter program that proves it."
+ ],
+ "apcsa_u4_part1": [
+  "Seven temperatures.\nOne Java array.",
+  "Seven temperatures in a file. Can you find the average, the high, the low, and the hot days? By the end of this video, you'll do it all with one Java array."
+ ],
+ "apcsa_u4_part2": [
+  "Empty seats.\nA waitlist. Fill them.",
+  "A theater has empty seats and a waitlist. By the end of this video, you'll write the Java program that fills the seats, using an ArrayList and a 2D array."
+ ],
+ "apcsa_u4_part3": [
+  "Sort it. Search it.\nTotal it.",
+  "Five players, three days of scores. By the end of this video, you'll sort them, search them, and total them, with binary search, insertion sort, and recursion."
+ ],
+ "apcsa_exam": [
+  "4 FRQs.\n5 classic traps.",
+  "Four free response questions, and five classic traps. By the end of this review, you'll know how to solve every FRQ type, and how to avoid the mistakes that cost points."
+ ],
+ "cs1_u1": [
+  "Name in.\nUsername out.",
+  "Can you turn a full name and a birth year into a username, with a few lines of Python? By the end of this video, you'll write the whole program."
+ ],
+ "cs1_u2": [
+  "What payment clears\nthe loan in a year?",
+  "What monthly payment clears a loan in exactly one year? By the end of this video, you'll make Python find it to the cent, with loops and bisection search."
+ ],
+ "cs1_u3": [
+  "Curve a gradebook\nin one line",
+  "How do you curve a whole gradebook in one line of Python? By the end of this video, you'll do it, with functions, lambda, map, and filter."
+ ],
+ "cs1_u4_part1": [
+  "Change one list.\nAnother changes too?",
+  "Here's a bug that catches almost everyone. You change one list, and another list changes too. By the end of this video, you'll know why, and you'll build a playlist tool that avoids it."
+ ],
+ "cs1_u4_part2": [
+  "What are the top\nthree words?",
+  "What are the three most common words in a text? By the end of this video, you'll find them with a Python dictionary and a set."
+ ],
+ "cs1_u5": [
+  "Folders inside folders\ninside folders",
+  "How do you add up every file in a folder, when folders hold more folders? By the end of this video, you'll solve it with a few lines of recursion."
+ ],
+ "cs1_u6": [
+  "Broken data.\nNo crash.",
+  "Half the lines in this file are broken, and your program still has to finish. By the end of this video, you'll write Python that never crashes, with tests, try, except, and assert."
+ ],
+ "cs1_u7_part1": [
+  "1/2 + 1/4\nin Python?",
+  "What if one half plus one quarter just worked in Python? By the end of this video, you'll build a Fraction class that makes it happen."
+ ],
+ "cs1_u7_part2": [
+  "Build a small bank\nwithout repeating code",
+  "Savings and checking accounts share most of their code. By the end of this video, you'll build a small bank with inheritance and polymorphism, without repeating yourself."
+ ],
+ "cs1_u8_part1": [
+  "1,000,000 steps\nor 20?",
+  "One search needs a million steps. The other needs twenty. By the end of this video, you'll know why, and you'll measure it yourself with Big O."
+ ],
+ "cs1_u8_part2": [
+  "Queue, stack, dict,\nmerge sort: one program",
+  "A queue, a stack, a dictionary, and merge sort, all in one program. By the end of this video, you'll build a help desk that uses each one where it fits."
+ ],
+ "cs1_u9": [
+  "How does a map find\nthe shortest route?",
+  "How does a map app find the route with the fewest stops? By the end of this video, you'll code it yourself, with a graph and breadth first search."
+ ],
+ "introcs_u2_data_and_binary": [
+  "How does a photo become\nones and zeros?",
+  "How does a photo, a song, or a text message become nothing but ones and zeros? By the end of this video, you'll convert numbers to binary yourself, and send a photo message, bit by bit.",
+  "By the end, you'll work this out yourself"
+ ],
+ "introcs_u3_algorithms": [
+  "1,000,000 names.\nFound in 20 steps.",
+  "How can a computer find one name in a million, in only twenty steps? By the end of this video, you'll trace binary search yourself, and build a library lookup that uses it.",
+  "By the end, you'll work this out yourself"
+ ],
+ "introcs_u4_part2": [
+  "Teach Python to\nmake decisions",
+  "How does a program decide, repeat, and remember a whole list of scores? By the end of this video, you'll write a complete grade book in Python, with if statements, loops, and functions."
+ ],
+ "introcs_u5_networks": [
+  "What happens when\nyou open a web page?",
+  "What really happens in the second after you press enter on a web address? By the end of this video, you'll follow one page request across the internet, step by step.",
+  "By the end, you'll work this out yourself"
+ ],
+ "introcs_u6_security": [
+  "How fast can your\npassword be cracked?",
+  "How long would it take a computer to crack your password? By the end of this video, you'll work it out yourself, and set up a new account that's hard to break into.",
+  "By the end, you'll work this out yourself"
+ ],
+ "apcsp_bi4": [
+  "How does a video get\nacross the internet?",
+  "How does one video travel across the world in pieces, and arrive in the right order? By the end of this video, you'll trace an upload through the internet, the way the AP exam asks.",
+  "By the end, you'll work this out yourself"
+ ]
 }

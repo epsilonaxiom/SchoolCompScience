@@ -54,14 +54,14 @@ PICK.update({  # videos not yet published when cut (12-02): id "" until posted; 
 OLD = [l.split()[0] for l in open(f"{P}/pipeline/queue.txt")][:16]  # published with the old intro
 TXT = "--txt" in sys.argv; ARGS = [x for x in sys.argv[1:] if x != "--txt"]
 def dur(f): return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]).decode())
+S.REPO = f"{P}/videos"   # cut from the lesson clip itself (its audio is fixed first), not from the combined video
 for g in (ARGS or PICK):
     d, hook, title, vid = PICK[g]
-    iv = f"{P}/intros/{g}/v1_intro.mp4"; t0 = dur(iv if (g in OLD and os.path.exists(iv)) else f"{P}/intros/{g}/intro.mp4")
-    for x in G[g]:
-        T = json.load(open(f"/tmp/audio_{x}/timings.json"))
-        if x == d: break
-        t0 += sum(k["duration"] for k in T[:-1])
-    a = t0 + T[0]["duration"]; b = a + sum(k["duration"] for k in T[1:5]) - 0.3
-    if not TXT: S.main(Q[g], a, b, hook, g)
+    if not TXT:
+        if not os.path.exists(f"/tmp/audio_{d}/fixed.flag"):  # slow rushed sentences in this lesson first
+            subprocess.check_call(["/tmp/venv/bin/python", f"{P}/pipeline/fix_audio.py", d], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL)
+        T = json.load(open(f"/tmp/audio_{d}/timings.json"))
+        a = T[0]["duration"]; b = a + sum(k["duration"] for k in T[1:5]) - 0.3
+        S.main(d, a, b, hook, g)
     m = json.load(open(f"{P}/final/{g}/metadata.json"))
     open(f"{P}/shorts/{g}.txt", "w").write(f"Title: {title} #shorts\nRelated video: {("https://youtu.be/" + vid) if vid else "(full lesson not published yet; post this Short only after it is)"}\nFull lesson: {m['title']}\n\nDescription:\nOne worked example from the full lesson: {m['title']}\nWatch the full lesson: {("https://youtu.be/" + vid) if vid else "on our channel"}\n\nSchool STEM, Explained\n#shorts #computerscience #coding\n")

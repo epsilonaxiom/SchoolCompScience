@@ -15,6 +15,7 @@ t = sum(x["duration"] for x in T[:k + 1]) - 0.9
 subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.2f}", "-i", f"{P}/videos/{c}/video.mp4", "-frames:v", "1", f"{L}/payoff.png"])
 it = json.load(open(f"{L}/intro.json")); it["hook_q"] = H[0]; it["frame"] = f"{L}/payoff.png"
 if "exam" in g: it["hook_tag"] = "By the end, you'll solve these"
+if len(H) > 2: it["hook_tag"] = H[2]
 json.dump(it, open(f"{L}/intro.json", "w"), indent=1, ensure_ascii=False)
 unit = it["unit"].replace(":", ","); part = re.match(r"Part \d+", it["part"]); course = it["course"].replace("Intro College CS (CS1)", "Intro College Computer Science")
 say2 = f"This is School Computer Science, Explained. {course}, {unit}" + (f", {part.group(0)}" if part else "") + ". Every lesson comes with a worked example. Let's start."
