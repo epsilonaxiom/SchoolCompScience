@@ -87,17 +87,17 @@ data than needed adds privacy risk without
 any benefit.
 
 20
-00:01:18,396 --> 00:01:21,382
+00:01:18,396 --> 00:01:21,596
 Next, let's work through a full example,
 step by step.
 
 21
-00:01:22,533 --> 00:01:26,795
+00:01:22,533 --> 00:01:26,894
 Let's review what a real app wants to
 collect, and decide what it actually
 
 22
-00:01:26,795 --> 00:01:27,141
+00:01:26,894 --> 00:01:27,248
 needs.
 
 23
@@ -111,17 +111,17 @@ level, homework scores, exact home
 location, and contacts list.
 
 25
-00:01:37,424 --> 00:01:40,176
+00:01:37,424 --> 00:01:40,346
 Which data does it really need, and what
 are the risks?
 
 26
-00:01:41,326 --> 00:01:45,966
+00:01:41,326 --> 00:01:46,147
 Ask three questions for each item. Does
 the app need it to do its job? What could
 
 27
-00:01:45,966 --> 00:01:48,430
+00:01:46,147 --> 00:01:48,707
 go wrong if it leaked? Can we collect
 less?
 
@@ -135,30 +135,30 @@ right homework. Low risk. Keep, and
 protect.
 
 30
-00:01:55,150 --> 00:01:57,816
+00:01:55,150 --> 00:01:58,030
 Scores: needed. Private, so store them
 securely.
 
 31
-00:01:58,266 --> 00:02:03,132
+00:01:58,480 --> 00:02:03,345
 Exact home location and contacts: not
 needed for homework at all, and risky if
 
 32
-00:02:03,132 --> 00:02:04,816
+00:02:03,345 --> 00:02:05,029
 leaked. Don't collect them.
 
 33
-00:02:05,966 --> 00:02:07,971
+00:02:05,966 --> 00:02:08,078
 The app needs three of the five items.
 
 34
-00:02:08,421 --> 00:02:13,744
+00:02:08,528 --> 00:02:13,850
 Collecting less is the simplest privacy
 protection. Data you never collect can't
 
 35
-00:02:13,744 --> 00:02:15,141
+00:02:13,850 --> 00:02:15,248
 be stolen or misused.
 
 36
@@ -239,7 +239,7 @@ what was the average temperature, or how
 many days were above thirty degrees.
 
 53
-00:03:18,351 --> 00:03:21,338
+00:03:18,351 --> 00:03:21,551
 Next, let's work through a full example,
 step by step.
 
@@ -267,7 +267,7 @@ hundred, seven thousand, twelve thousand,
 and four thousand.
 
 59
-00:03:39,661 --> 00:03:41,325
+00:03:39,661 --> 00:03:41,453
 Answer four questions about it.
 
 60
@@ -276,7 +276,7 @@ All seven values are ints, so one array
 and one loop can process them.
 
 61
-00:03:47,192 --> 00:03:49,645
+00:03:47,192 --> 00:03:49,752
 Each question matches a standard
 algorithm.
 
@@ -295,16 +295,16 @@ The maximum is twelve thousand, on day
 six.
 
 65
-00:04:00,655 --> 00:04:05,193
+00:04:00,655 --> 00:04:05,419
 Days with eight thousand or more: eight
 thousand two hundred, ninety one hundred,
 
 66
-00:04:05,193 --> 00:04:07,098
+00:04:05,419 --> 00:04:07,418
 and twelve thousand. That's three.
 
 67
-00:04:07,548 --> 00:04:09,361
+00:04:07,868 --> 00:04:09,681
 Any under three thousand? None.
 
 68
@@ -313,34 +313,34 @@ Four questions, four standard algorithms,
 all on the same array.
 
 69
-00:04:14,716 --> 00:04:18,065
+00:04:14,716 --> 00:04:18,172
 You'll write each of these algorithms in
 Java in this unit.
 
 70
-00:04:19,215 --> 00:04:23,649
+00:04:19,215 --> 00:04:23,787
 Your turn. Which algorithm answers: did
 every day have at least four thousand
 
 71
-00:04:23,649 --> 00:04:23,994
+00:04:23,787 --> 00:04:24,143
 steps?
 
 72
-00:04:24,444 --> 00:04:25,639
+00:04:24,593 --> 00:04:25,788
 Pause the video now.
 
 73
-00:04:26,089 --> 00:04:30,967
+00:04:26,238 --> 00:04:31,116
 An all check. Look for any day under four
 thousand. If there is none, the answer is
 
 74
-00:04:30,967 --> 00:04:32,083
+00:04:31,116 --> 00:04:32,233
 yes. Here it's yes.
 
 75
-00:04:32,533 --> 00:04:34,475
+00:04:32,683 --> 00:04:34,731
 Next, creating and accessing arrays.
 
 76
@@ -358,7 +358,7 @@ brackets, and the name. Then new int, with
 the size in brackets.
 
 79
-00:04:47,678 --> 00:04:50,430
+00:04:47,678 --> 00:04:50,558
 The size can't change after the array is
 created.
 
@@ -413,7 +413,7 @@ nums dot length is four, so the index is
 two, and nums at two is thirty.
 
 91
-00:05:37,040 --> 00:05:40,026
+00:05:37,040 --> 00:05:40,240
 Next, let's work through a full example,
 step by step.
 
@@ -504,7 +504,7 @@ Two, and six.
 Next, traversing arrays.
 
 111
-00:06:49,402 --> 00:06:52,965
+00:06:49,402 --> 00:06:53,242
 To process every element in an array, you
 traverse it with a loop.
 
@@ -564,17 +564,17 @@ Nothing. x is a copy of each element, so
 the array doesn't change.
 
 124
-00:07:39,873 --> 00:07:42,859
+00:07:39,873 --> 00:07:43,073
 Next, let's work through a full example,
 step by step.
 
 125
-00:07:44,009 --> 00:07:48,082
+00:07:44,009 --> 00:07:48,319
 Let's try to double every element with
 both kinds of loop, and see which one
 
 126
-00:07:48,082 --> 00:07:48,404
+00:07:48,319 --> 00:07:48,660
 works.
 
 127
@@ -723,16 +723,16 @@ at zero, and each larger element replaces
 it.
 
 158
-00:09:51,956 --> 00:09:53,151
+00:09:51,938 --> 00:09:53,133
 Pause the video now.
 
 159
-00:09:53,601 --> 00:09:57,164
+00:09:53,564 --> 00:09:57,447
 Eight. It starts at three, then eight
 replaces it, and two doesn't.
 
 160
-00:09:57,614 --> 00:10:00,600
+00:09:57,879 --> 00:10:01,079
 Next, let's work through a full example,
 step by step.
 
@@ -742,12 +742,12 @@ Let's reverse an array by swapping pairs,
 and trace every swap.
 
 162
-00:10:06,613 --> 00:10:11,044
+00:10:06,613 --> 00:10:11,255
 The problem: reverse three, eight, one,
 nine, four, in the same array, without
 
 163
-00:10:11,044 --> 00:10:12,010
+00:10:11,255 --> 00:10:12,266
 making a new one.
 
 164
@@ -784,34 +784,34 @@ Eight and nine trade places. The middle
 one stays put.
 
 171
-00:10:40,853 --> 00:10:43,712
+00:10:40,853 --> 00:10:43,904
 The array is reversed: four, nine, one,
 eight, three.
 
 172
-00:10:44,162 --> 00:10:49,048
+00:10:44,354 --> 00:10:49,240
 Common mistake: looping all the way to
 length. Then every pair swaps twice, and
 
 173
-00:10:49,048 --> 00:10:51,522
+00:10:49,240 --> 00:10:51,714
 the array ends up back where it started.
 
 174
-00:10:52,672 --> 00:10:56,768
+00:10:52,672 --> 00:10:56,981
 Your turn. How many swaps does it take to
 reverse an array of length six?
 
 175
-00:10:57,218 --> 00:10:58,412
+00:10:57,431 --> 00:10:58,626
 Pause the video now.
 
 176
-00:10:58,862 --> 00:11:00,206
+00:10:59,076 --> 00:11:00,420
 Three: six over two.
 
 177
-00:11:00,656 --> 00:11:02,171
+00:11:00,870 --> 00:11:02,384
 Next, reading text files.
 
 178
@@ -880,7 +880,7 @@ Twenty. The loop reads four, seven, and
 nine, then hasNext is false.
 
 192
-00:11:57,290 --> 00:12:00,277
+00:11:57,290 --> 00:12:00,490
 Next, let's work through a full example,
 step by step.
 
@@ -942,20 +942,20 @@ exist. And starting hi at negative one
 makes sure the first score always wins.
 
 205
-00:12:55,697 --> 00:12:59,814
+00:12:55,697 --> 00:13:00,049
 Your turn. If the file also had a line,
 Dee ninety five, what would print?
 
 206
-00:13:00,264 --> 00:13:01,459
+00:13:00,499 --> 00:13:01,694
 Pause the video now.
 
 207
-00:13:01,909 --> 00:13:02,976
+00:13:02,144 --> 00:13:03,210
 Dee ninety five.
 
 208
-00:13:03,426 --> 00:13:06,583
+00:13:03,660 --> 00:13:06,818
 Next, let's put Part 1 together in a
 complete program.
 
@@ -978,16 +978,16 @@ that reads a week of temperatures from a
 file and analyzes them.
 
 213
-00:13:20,810 --> 00:13:22,368
+00:13:20,810 --> 00:13:22,453
 Here's the plan: weather stats.
 
 214
-00:13:22,818 --> 00:13:28,506
+00:13:22,903 --> 00:13:28,592
 The file temps dot t x t holds seven daily
 highs. We'll find the average, the high
 
 215
-00:13:28,506 --> 00:13:32,183
+00:13:28,592 --> 00:13:32,268
 and low, count hot days, and print them
 newest first.
 
@@ -1019,7 +1019,7 @@ sum, the max, and the min, starting max
 and min at the first element.
 
 222
-00:13:54,946 --> 00:13:58,658
+00:13:54,946 --> 00:13:58,786
 Then an indexed loop counts the hot days,
 eighty degrees or more.
 
@@ -1038,57 +1038,57 @@ prints the reversed temperatures on one
 line.
 
 226
-00:14:10,346 --> 00:14:12,501
+00:14:10,346 --> 00:14:12,757
 Here's the file, then let's compile and
 run.
 
 227
-00:14:12,951 --> 00:14:18,176
+00:14:13,207 --> 00:14:18,432
 The average is about seventy eight point
 six. High ninety, low sixty eight, three
 
 228
-00:14:18,176 --> 00:14:21,015
+00:14:18,432 --> 00:14:21,271
 hot days, and the week printed newest
 first.
 
 229
-00:14:22,165 --> 00:14:26,403
+00:14:22,165 --> 00:14:26,642
 Your turn. If every day in the file is
 eighty, what are the average and the
 
 230
-00:14:26,403 --> 00:14:27,477
+00:14:26,642 --> 00:14:27,776
 number of hot days?
 
 231
-00:14:27,927 --> 00:14:29,122
+00:14:28,226 --> 00:14:29,420
 Pause the video now.
 
 232
-00:14:29,572 --> 00:14:34,637
+00:14:29,870 --> 00:14:34,936
 Average eighty point zero, and all seven
 are hot days, because the test is greater
 
 233
-00:14:34,637 --> 00:14:35,502
+00:14:34,936 --> 00:14:35,801
 than or equal.
 
 234
-00:14:35,952 --> 00:14:40,752
+00:14:36,251 --> 00:14:41,051
 That's Part 1. Next, Part 2: wrapper
 classes, ArrayList, and 2D arrays.
 
 235
-00:14:41,902 --> 00:14:46,331
+00:14:41,902 --> 00:14:46,645
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 236
-00:14:46,331 --> 00:14:46,724
+00:14:46,645 --> 00:14:47,065
 lesson.
 
 237
-00:14:47,174 --> 00:14:48,006
+00:14:47,515 --> 00:14:48,347
 See you there.
 
