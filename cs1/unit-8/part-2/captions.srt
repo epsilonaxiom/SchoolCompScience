@@ -82,7 +82,7 @@ Pause the video now.
 at the front.
 
 19
-00:01:10,312 --> 00:01:13,299
+00:01:10,312 --> 00:01:13,512
 Next, let's work through a full example,
 step by step.
 
@@ -129,51 +129,51 @@ Pass four: one slides past everything.
 Four shifts.
 
 29
-00:01:51,503 --> 00:01:53,466
+00:01:51,503 --> 00:01:53,551
 Sorted, with seven shifts in total.
 
 30
-00:01:53,916 --> 00:01:59,516
+00:01:54,001 --> 00:01:59,601
 The left part is always sorted. On a list
 that's already sorted, every pass has zero
 
 31
-00:01:59,516 --> 00:02:02,449
+00:01:59,601 --> 00:02:02,534
 shifts, so insertion sort takes just O of
 n.
 
 32
-00:02:03,599 --> 00:02:07,899
+00:02:03,599 --> 00:02:08,019
 Your turn. Selection sort on the same
 list. What's the list after the first
 
 33
-00:02:07,899 --> 00:02:08,186
+00:02:08,019 --> 00:02:08,314
 pass?
 
 34
-00:02:08,636 --> 00:02:09,830
+00:02:08,764 --> 00:02:09,958
 Pause the video now.
 
 35
-00:02:10,280 --> 00:02:14,775
+00:02:10,408 --> 00:02:14,903
 One, three, nine, four, seven. The
 smallest, one, swaps with seven at the
 
 36
-00:02:14,775 --> 00:02:15,144
+00:02:14,903 --> 00:02:15,272
 front.
 
 37
-00:02:15,594 --> 00:02:16,704
+00:02:15,722 --> 00:02:16,832
 Next, merge sort.
 
 38
-00:02:17,854 --> 00:02:19,646
+00:02:17,854 --> 00:02:19,817
 Can we sort faster than n squared?
 
 39
-00:02:20,096 --> 00:02:21,675
+00:02:20,267 --> 00:02:22,037
 Yes, with divide and conquer.
 
 40
@@ -226,7 +226,7 @@ Pause the video now.
 1, 2, 3, 4, 7, 9.
 
 51
-00:03:02,887 --> 00:03:05,873
+00:03:02,887 --> 00:03:06,087
 Next, let's work through a full example,
 step by step.
 
@@ -250,7 +250,7 @@ The base case: a list of one item is
 already sorted.
 
 56
-00:03:24,642 --> 00:03:27,906
+00:03:24,642 --> 00:03:28,141
 Otherwise split in the middle, sort both
 halves, and merge them.
 
@@ -312,12 +312,12 @@ That number picks a slot, called a bucket,
 in an array.
 
 69
-00:04:17,891 --> 00:04:22,503
+00:04:17,891 --> 00:04:22,803
 To look up a key, hash it, and go straight
 to its bucket. No searching through the
 
 70
-00:04:22,503 --> 00:04:23,459
+00:04:22,803 --> 00:04:23,821
 whole collection.
 
 71
@@ -355,7 +355,7 @@ The set. O of one on average, versus O of
 n for a list.
 
 78
-00:04:53,816 --> 00:04:56,803
+00:04:53,816 --> 00:04:57,016
 Next, let's work through a full example,
 step by step.
 
@@ -384,7 +384,7 @@ remainder by five is always zero to four:
 a bucket number.
 
 84
-00:05:19,860 --> 00:05:23,743
+00:05:19,860 --> 00:05:24,063
 To look up a key later, we hash it again,
 and go straight to that bucket.
 
@@ -426,25 +426,25 @@ better, and the table grows as it fills.
 That keeps lookups O of one on average.
 
 93
-00:05:56,596 --> 00:06:00,607
+00:05:56,596 --> 00:06:00,735
 Your turn. The codes of fox add up to
 three thirty three. Which bucket?
 
 94
-00:06:01,057 --> 00:06:02,252
+00:06:01,185 --> 00:06:02,380
 Pause the video now.
 
 95
-00:06:02,702 --> 00:06:06,264
+00:06:02,830 --> 00:06:06,392
 Bucket three. Three thirty three divided
 by five leaves three.
 
 96
-00:06:06,714 --> 00:06:08,101
+00:06:06,842 --> 00:06:08,229
 Next, stacks and queues.
 
 97
-00:06:09,251 --> 00:06:12,280
+00:06:09,251 --> 00:06:12,515
 Two simple structures show up everywhere
 in computing.
 
@@ -494,21 +494,21 @@ pop. What comes out?
 Pause the video now.
 
 108
-00:06:49,800 --> 00:06:52,061
+00:06:49,800 --> 00:06:52,210
 3. The last one in is the first one out.
 
 109
-00:06:52,511 --> 00:06:55,498
+00:06:52,660 --> 00:06:55,860
 Next, let's work through a full example,
 step by step.
 
 110
-00:06:56,647 --> 00:07:00,692
+00:06:56,647 --> 00:07:00,958
 Let's solve a classic problem with a
 stack: are the brackets in this text
 
 111
-00:07:00,692 --> 00:07:01,191
+00:07:00,958 --> 00:07:01,490
 balanced?
 
 112
@@ -527,24 +527,24 @@ Push each opening bracket. On a closing
 bracket, pop, and check that it matches.
 
 115
-00:07:16,741 --> 00:07:18,640
+00:07:16,741 --> 00:07:18,746
 At the end, the stack must be empty.
 
 116
-00:07:19,790 --> 00:07:21,816
+00:07:19,790 --> 00:07:22,030
 Three opening brackets: three pushes.
 
 117
-00:07:22,266 --> 00:07:27,212
+00:07:22,480 --> 00:07:27,426
 Then a round close: pop gives the round
 open. Match. Square close: match. Curly
 
 118
-00:07:27,212 --> 00:07:28,026
+00:07:27,426 --> 00:07:28,240
 close: match.
 
 119
-00:07:28,476 --> 00:07:30,418
+00:07:28,690 --> 00:07:30,695
 The stack is empty, so it's balanced.
 
 120
@@ -579,21 +579,21 @@ closing?
 Pause the video now.
 
 127
-00:07:52,073 --> 00:07:55,401
+00:07:52,073 --> 00:07:55,572
 False. One opening bracket is left on the
 stack at the end.
 
 128
-00:07:55,851 --> 00:07:57,536
+00:07:56,022 --> 00:07:57,835
 Next, let's put Part 2 together.
 
 129
-00:07:58,687 --> 00:08:01,076
+00:07:58,687 --> 00:08:01,268
 You've learned sorting, hashing, stacks
 and queues.
 
 130
-00:08:01,526 --> 00:08:06,433
+00:08:01,718 --> 00:08:06,625
 Now let's use all four in one small
 program: a help desk that handles tickets.
 
@@ -635,7 +635,7 @@ Part two: seven tickets join the queue.
 popleft serves them in arrival order.
 
 139
-00:08:38,689 --> 00:08:43,233
+00:08:38,689 --> 00:08:43,532
 Each one is counted in the dictionary in O
 of one, and pushed on the closed stack.
 
@@ -649,56 +649,56 @@ closed ticket. We take it off the count,
 and put it back in line.
 
 142
-00:08:50,977 --> 00:08:52,684
+00:08:50,977 --> 00:08:52,833
 Then merge sort ranks everyone.
 
 143
-00:08:53,834 --> 00:08:58,274
+00:08:53,834 --> 00:08:58,535
 Let's run it. The last ticket closed was
 Dee's, so that's the one the stack gives
 
 144
-00:08:58,274 --> 00:08:58,548
+00:08:58,535 --> 00:08:58,826
 back.
 
 145
-00:08:58,998 --> 00:09:04,145
+00:08:59,276 --> 00:09:04,422
 Then the ranking: Ana three, Ben two, Cy
 one, and Dee zero, because her ticket is
 
 146
-00:09:04,145 --> 00:09:04,844
+00:09:04,422 --> 00:09:05,121
 open again.
 
 147
-00:09:05,994 --> 00:09:10,367
+00:09:05,994 --> 00:09:10,559
 Your turn. If we pop the closed stack one
 more time, whose ticket comes back?
 
 148
-00:09:10,817 --> 00:09:12,012
+00:09:11,009 --> 00:09:12,204
 Pause the video now.
 
 149
-00:09:12,462 --> 00:09:15,960
+00:09:12,654 --> 00:09:16,152
 Ana's. Her third ticket was the one closed
 just before Dee's.
 
 150
-00:09:16,410 --> 00:09:20,912
+00:09:16,602 --> 00:09:21,104
 That's the end of Unit 8. Next, Unit 9:
 linked lists, trees and graphs.
 
 151
-00:09:22,062 --> 00:09:26,491
+00:09:22,062 --> 00:09:26,804
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 152
-00:09:26,491 --> 00:09:26,883
+00:09:26,804 --> 00:09:27,224
 lesson.
 
 153
-00:09:27,333 --> 00:09:28,165
+00:09:27,674 --> 00:09:28,506
 See you there.
 
