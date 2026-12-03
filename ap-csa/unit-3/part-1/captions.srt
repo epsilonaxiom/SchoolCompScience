@@ -23,12 +23,12 @@ Class Creation, Part 1. Every lesson comes
 with a worked example. Let's start.
 
 6
-00:00:22,976 --> 00:00:26,837
+00:00:22,976 --> 00:00:26,944
 So far you've used classes other people
 wrote, like String and Math.
 
 7
-00:00:27,287 --> 00:00:28,951
+00:00:27,394 --> 00:00:29,207
 In Unit 3, you write your own.
 
 8
@@ -37,7 +37,7 @@ Abstraction means hiding details so you
 can focus on what matters.
 
 9
-00:00:34,541 --> 00:00:38,509
+00:00:34,541 --> 00:00:38,679
 You call a method like length without
 knowing how it counts the characters.
 
@@ -74,7 +74,7 @@ questions: what does each object know, and
 what can it do?
 
 17
-00:01:06,345 --> 00:01:10,313
+00:01:06,345 --> 00:01:10,611
 What it knows becomes instance variables.
 What it does becomes methods.
 
@@ -107,7 +107,7 @@ instance variables, and bark becomes a
 method.
 
 24
-00:01:34,080 --> 00:01:37,067
+00:01:34,080 --> 00:01:37,280
 Next, let's work through a full example,
 step by step.
 
@@ -131,7 +131,7 @@ in seconds, and how many times it's been
 played.
 
 29
-00:01:53,150 --> 00:01:56,798
+00:01:53,150 --> 00:01:56,990
 You can play a song, and ask for its
 length as minutes and seconds.
 
@@ -145,7 +145,7 @@ know? Those nouns become instance
 variables.
 
 32
-00:02:03,177 --> 00:02:05,929
+00:02:03,177 --> 00:02:06,142
 What can each song do? Those verbs become
 methods.
 
@@ -255,12 +255,12 @@ videos can also expose personal
 information if it isn't protected.
 
 55
-00:03:46,192 --> 00:03:50,793
+00:03:46,192 --> 00:03:51,169
 Good programmers think about who will use
 their program, how it could fail, and how
 
 56
-00:03:50,793 --> 00:03:53,232
+00:03:51,169 --> 00:03:53,808
 it could be misused, before they release
 it.
 
@@ -287,7 +287,7 @@ Reduce it by storing only what's needed
 and protecting the data.
 
 62
-00:04:08,702 --> 00:04:11,689
+00:04:08,702 --> 00:04:11,902
 Next, let's work through a full example,
 step by step.
 
@@ -307,16 +307,16 @@ inputs, including one where the student
 has no quizzes yet.
 
 66
-00:04:28,430 --> 00:04:30,584
+00:04:28,430 --> 00:04:30,798
 Here's the method. It looks fine at first.
 
 67
-00:04:31,034 --> 00:04:36,507
+00:04:31,248 --> 00:04:36,721
 A reliable program works for every input,
 so we must try the edge case count equals
 
 68
-00:04:36,507 --> 00:04:36,837
+00:04:36,721 --> 00:04:37,050
 zero.
 
 69
@@ -367,11 +367,11 @@ total. For example, average of negative
 ten and two.
 
 79
-00:05:17,206 --> 00:05:18,784
+00:05:17,206 --> 00:05:18,912
 Next, the anatomy of a class.
 
 80
-00:05:19,934 --> 00:05:22,515
+00:05:19,934 --> 00:05:22,686
 Let's build a class from scratch, piece by
 piece.
 
@@ -444,7 +444,7 @@ A compile error. balance is private, so
 only code inside BankAccount can use it.
 
 96
-00:06:19,023 --> 00:06:22,010
+00:06:19,023 --> 00:06:22,223
 Next, let's work through a full example,
 step by step.
 
@@ -468,17 +468,17 @@ thousand degrees.
 Find and fix the problems.
 
 101
-00:06:40,417 --> 00:06:42,977
+00:06:40,417 --> 00:06:43,190
 Here's the class. Look at the access
 modifiers.
 
 102
-00:06:43,427 --> 00:06:47,923
+00:06:43,640 --> 00:06:48,264
 Instance variables should be private.
 Changes should go through public methods
 
 103
-00:06:47,923 --> 00:06:49,421
+00:06:48,264 --> 00:06:49,805
 that can check the values.
 
 104
@@ -542,7 +542,7 @@ When you write new BankAccount, Java runs
 a special method to set up the object.
 
 117
-00:07:39,070 --> 00:07:40,308
+00:07:39,070 --> 00:07:40,414
 That's the constructor.
 
 118
@@ -586,39 +586,39 @@ Instance variables then get default
 values: zero, false, or null.
 
 126
-00:08:21,407 --> 00:08:25,736
+00:08:21,407 --> 00:08:25,915
 Your turn. What's wrong with this
 constructor? public void BankAccount, with
 
 127
-00:08:25,736 --> 00:08:26,591
+00:08:25,915 --> 00:08:26,804
 two parameters.
 
 128
-00:08:27,041 --> 00:08:28,236
+00:08:27,254 --> 00:08:28,449
 Pause the video now.
 
 129
-00:08:28,686 --> 00:08:33,824
+00:08:28,899 --> 00:08:34,038
 Constructors have no return type. With
 void, it's just an ordinary method, not a
 
 130
-00:08:33,824 --> 00:08:34,595
+00:08:34,038 --> 00:08:34,808
 constructor.
 
 131
-00:08:35,045 --> 00:08:38,032
+00:08:35,258 --> 00:08:38,458
 Next, let's work through a full example,
 step by step.
 
 132
-00:08:39,181 --> 00:08:43,338
+00:08:39,181 --> 00:08:43,549
 Let's write three constructors for one
 class, and trace which one each new
 
 133
-00:08:43,338 --> 00:08:44,237
+00:08:43,549 --> 00:08:44,493
 statement calls.
 
 134
@@ -660,17 +660,17 @@ new BankAccount of Leo and fifty: owner
 Leo, balance fifty.
 
 142
-00:09:17,707 --> 00:09:21,291
+00:09:17,707 --> 00:09:21,526
 Three ways to build the same kind of
 object, each fully set up.
 
 143
-00:09:21,741 --> 00:09:26,854
+00:09:21,976 --> 00:09:27,089
 Notice fifty is an int, but it's allowed
 into the double parameter. Java widens int
 
 144
-00:09:26,854 --> 00:09:28,333
+00:09:27,089 --> 00:09:28,568
 to double automatically.
 
 145
@@ -736,53 +736,53 @@ describing the object. When you print an
 object, Java calls toString for you.
 
 158
-00:10:24,283 --> 00:10:28,675
+00:10:24,283 --> 00:10:29,107
 Your turn. Write the header for a method
 that returns whether the balance is more
 
 159
-00:10:28,675 --> 00:10:29,488
+00:10:29,107 --> 00:10:29,000
 than an amount.
 
 160
-00:10:29,938 --> 00:10:31,133
+00:10:30,390 --> 00:10:31,585
 Pause the video now.
 
 161
-00:10:31,583 --> 00:10:36,046
+00:10:31,974 --> 00:10:36,437
 public boolean hasMoreThan, open
 parenthesis, double amount, close
 
 162
-00:10:36,046 --> 00:10:38,346
+00:10:36,437 --> 00:10:38,737
 parenthesis. It returns a boolean.
 
 163
-00:10:38,796 --> 00:10:41,782
+00:10:39,126 --> 00:10:42,326
 Next, let's work through a full example,
 step by step.
 
 164
-00:10:42,932 --> 00:10:47,344
+00:10:42,932 --> 00:10:47,497
 Let's write a mutator that returns a
 boolean, and trace it through a sequence
 
 165
-00:10:47,344 --> 00:10:47,860
+00:10:47,497 --> 00:10:48,031
 of calls.
 
 166
-00:10:49,010 --> 00:10:53,121
+00:10:49,010 --> 00:10:53,321
 The problem: write withdraw for
 BankAccount. It should refuse to take out
 
 167
-00:10:53,121 --> 00:10:56,050
+00:10:53,321 --> 00:10:56,391
 more than the balance, and return whether
 it worked.
 
 168
-00:10:56,500 --> 00:10:58,847
+00:10:56,817 --> 00:10:59,334
 Then trace three withdrawals and a
 deposit.
 
@@ -816,35 +816,35 @@ deposit fifteen: forty five. Now withdraw
 forty works: true, balance five.
 
 175
-00:11:28,180 --> 00:11:32,319
+00:11:28,180 --> 00:11:32,511
 The balance never goes negative, and the
 caller always knows if it worked.
 
 176
-00:11:32,769 --> 00:11:37,999
+00:11:32,961 --> 00:11:38,191
 deposit is void, because it has nothing to
 report. withdraw returns boolean, because
 
 177
-00:11:37,999 --> 00:11:39,681
+00:11:38,191 --> 00:11:39,873
 the caller needs an answer.
 
 178
-00:11:40,831 --> 00:11:44,841
+00:11:40,831 --> 00:11:45,183
 Your turn. Write the header of an accessor
 that returns the owner's name.
 
 179
-00:11:45,291 --> 00:11:46,486
+00:11:45,633 --> 00:11:46,827
 Pause the video now.
 
 180
-00:11:46,936 --> 00:11:49,453
+00:11:47,277 --> 00:11:49,795
 public String getOwner, with no
 parameters.
 
 181
-00:11:49,903 --> 00:11:53,061
+00:11:50,245 --> 00:11:53,402
 Next, let's put Part 1 together in a
 complete program.
 
@@ -867,16 +867,16 @@ program that uses it, that compiles and
 runs.
 
 186
-00:12:05,304 --> 00:12:07,075
+00:12:05,304 --> 00:12:07,267
 Here's the plan: a grade tracker.
 
 187
-00:12:07,525 --> 00:12:12,767
+00:12:07,717 --> 00:12:12,959
 A Student class keeps each student's quiz
 total and count. The main program creates
 
 188
-00:12:12,767 --> 00:12:15,546
+00:12:12,959 --> 00:12:15,738
 students, records scores, and compares
 them.
 
@@ -923,21 +923,21 @@ records scores, and prints the objects.
 Printing an object calls its toString.
 
 198
-00:12:51,813 --> 00:12:54,373
+00:12:51,813 --> 00:12:54,608
 Then it compares the averages with an if
 statement.
 
 199
-00:12:55,523 --> 00:12:56,846
+00:12:55,523 --> 00:12:57,016
 Let's compile and run it.
 
 200
-00:12:57,296 --> 00:13:02,829
+00:12:57,466 --> 00:13:02,000
 Ana averages eighty seven point five, Ben
 eighty two point five, and Cy has no
 
 201
-00:13:02,829 --> 00:13:06,448
+00:13:02,000 --> 00:13:06,618
 quizzes, so the safe average is zero. Ana
 is ahead.
 
@@ -965,15 +965,15 @@ That's Part 1. Next, Part 2: references,
 static, scope, and this.
 
 207
-00:13:26,503 --> 00:13:30,932
+00:13:26,503 --> 00:13:31,245
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 208
-00:13:30,932 --> 00:13:31,324
+00:13:31,245 --> 00:13:31,666
 lesson.
 
 209
-00:13:31,774 --> 00:13:32,606
+00:13:32,116 --> 00:13:32,948
 See you there.
 
