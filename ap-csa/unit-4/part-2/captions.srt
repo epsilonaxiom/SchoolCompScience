@@ -24,7 +24,7 @@ An ArrayList can only hold objects, not
 primitives like int.
 
 6
-00:00:27,010 --> 00:00:28,866
+00:00:27,010 --> 00:00:29,015
 So how do we store numbers in one?
 
 7
@@ -83,7 +83,7 @@ Integer, the wrapper class. ArrayList of
 int won't compile.
 
 19
-00:01:17,139 --> 00:01:20,126
+00:01:17,139 --> 00:01:20,339
 Next, let's work through a full example,
 step by step.
 
@@ -140,17 +140,17 @@ int q equals z: z is null, so unboxing
 throws a NullPointerException.
 
 31
-00:02:12,028 --> 00:02:14,353
+00:02:12,028 --> 00:02:14,588
 Three lines work, and the last one
 crashes.
 
 32
-00:02:14,803 --> 00:02:19,849
+00:02:15,038 --> 00:02:20,084
 You need wrappers because ArrayList can
 only hold objects. ArrayList of int
 
 33
-00:02:19,849 --> 00:02:22,675
+00:02:20,084 --> 00:02:22,910
 doesn't compile. Use ArrayList of Integer.
 
 34
@@ -163,16 +163,16 @@ angle brackets, compile?
 Pause the video now.
 
 36
-00:02:29,717 --> 00:02:32,597
+00:02:29,717 --> 00:02:32,768
 No. Use the wrapper class, Double, with a
 capital D.
 
 37
-00:02:33,047 --> 00:02:34,477
+00:02:33,218 --> 00:02:34,647
 Next, ArrayList methods.
 
 38
-00:02:35,627 --> 00:02:38,699
+00:02:35,627 --> 00:02:38,976
 An ArrayList is like an array that can
 grow and shrink.
 
@@ -228,7 +228,7 @@ Adding X at index one gives A, X, B, C.
 Removing index zero leaves X, B, C.
 
 50
-00:03:30,386 --> 00:03:33,372
+00:03:30,386 --> 00:03:33,586
 Next, let's work through a full example,
 step by step.
 
@@ -242,7 +242,7 @@ set and remove, including what each one
 returns.
 
 53
-00:03:40,984 --> 00:03:44,867
+00:03:40,984 --> 00:03:44,952
 The problem: show the list, and any
 returned value, after each line.
 
@@ -284,16 +284,16 @@ returns it. The list is pink, blue. Size
 two, and get of one is blue.
 
 62
-00:04:16,312 --> 00:04:17,955
+00:04:16,312 --> 00:04:18,040
 The program prints two, blue.
 
 63
-00:04:18,405 --> 00:04:23,862
+00:04:18,490 --> 00:04:23,947
 Watch the indexes shift. After an insert
 or a remove, every element after it has a
 
 64
-00:04:23,862 --> 00:04:24,527
+00:04:23,947 --> 00:04:24,613
 new index.
 
 65
@@ -329,7 +329,7 @@ Use size instead of length, and get of i
 instead of square brackets.
 
 72
-00:04:53,069 --> 00:04:56,866
+00:04:53,069 --> 00:04:57,037
 The enhanced for loop works too, and gives
 you each element in order.
 
@@ -375,12 +375,12 @@ into index i, and i plus plus skips over
 it.
 
 82
-00:05:32,685 --> 00:05:35,672
+00:05:32,685 --> 00:05:35,885
 Next, let's work through a full example,
 step by step.
 
 83
-00:05:36,822 --> 00:05:41,409
+00:05:36,822 --> 00:05:41,707
 Let's remove short words from a list, find
 the bug in the obvious loop, and fix it.
 
@@ -432,43 +432,43 @@ Backward: of, removed. sun, kept. an, a,
 hi, all removed. Result: sun.
 
 94
-00:06:24,244 --> 00:06:28,539
+00:06:24,244 --> 00:06:28,830
 Going backward works, because removing
 shifts only the elements you've already
 
 95
-00:06:28,539 --> 00:06:28,980
+00:06:28,830 --> 00:06:29,300
 checked.
 
 96
-00:06:29,430 --> 00:06:33,927
+00:06:29,750 --> 00:06:34,247
 And never add or remove inside an enhanced
 for loop. That throws a
 
 97
-00:06:33,927 --> 00:06:36,107
+00:06:34,247 --> 00:06:36,427
 ConcurrentModificationException.
 
 98
-00:06:37,257 --> 00:06:40,884
+00:06:37,257 --> 00:06:41,183
 Your turn. Another fix keeps the forward
 loop. What could you change?
 
 99
-00:06:41,334 --> 00:06:42,529
+00:06:41,633 --> 00:06:42,827
 Pause the video now.
 
 100
-00:06:42,979 --> 00:06:47,990
+00:06:43,277 --> 00:06:48,289
 Only add one to i when you don't remove.
 After a removal, check the same index
 
 101
-00:06:47,990 --> 00:06:48,376
+00:06:48,289 --> 00:06:48,675
 again.
 
 102
-00:06:48,826 --> 00:06:50,469
+00:06:49,125 --> 00:06:50,767
 Next, ArrayList algorithms.
 
 103
@@ -537,7 +537,7 @@ cat and dog. The short words to and a are
 removed.
 
 117
-00:07:44,799 --> 00:07:47,786
+00:07:44,799 --> 00:07:47,999
 Next, let's work through a full example,
 step by step.
 
@@ -603,21 +603,21 @@ size puts it at the end. That's why the
 size check comes first.
 
 131
-00:08:39,920 --> 00:08:42,352
+00:08:39,920 --> 00:08:42,544
 Your turn. Where does ninety go, and what
 is i?
 
 132
-00:08:42,802 --> 00:08:43,996
+00:08:42,994 --> 00:08:44,188
 Pause the video now.
 
 133
-00:08:44,446 --> 00:08:47,561
+00:08:44,638 --> 00:08:47,753
 i reaches five, the size, so ninety goes
 at the end.
 
 134
-00:08:48,011 --> 00:08:49,312
+00:08:48,203 --> 00:08:49,504
 Next, 2D arrays.
 
 135
@@ -676,7 +676,7 @@ Row one is four, five, six. Column zero is
 four.
 
 147
-00:09:37,992 --> 00:09:40,978
+00:09:37,992 --> 00:09:41,192
 Next, let's work through a full example,
 step by step.
 
@@ -720,16 +720,16 @@ t dot length is three rows. t at zero dot
 length is four columns.
 
 156
-00:10:20,334 --> 00:10:22,275
+00:10:20,334 --> 00:10:22,361
 The program prints three, four, eight.
 
 157
-00:10:22,725 --> 00:10:28,763
+00:10:22,811 --> 00:10:28,849
 A 2D array is an array of rows. That's why
 t dot length counts rows, and t at zero
 
 158
-00:10:28,763 --> 00:10:31,856
+00:10:28,849 --> 00:10:31,941
 dot length counts the columns in row zero.
 
 159
@@ -812,7 +812,7 @@ One, four, two, five, three, six. Down
 each column before moving to the next.
 
 176
-00:11:39,032 --> 00:11:42,019
+00:11:39,032 --> 00:11:42,232
 Next, let's work through a full example,
 step by step.
 
@@ -895,7 +895,7 @@ One. Two, four, six fill row zero, then
 one starts row one.
 
 194
-00:12:50,712 --> 00:12:53,784
+00:12:50,712 --> 00:12:53,848
 Next, let's put Part 2 together in a
 complete program.
 
@@ -914,17 +914,17 @@ that seats people in a theater, using all
 of them.
 
 198
-00:13:06,924 --> 00:13:09,250
+00:13:06,924 --> 00:13:09,399
 Here's the plan: a theater seating
 program.
 
 199
-00:13:09,700 --> 00:13:15,468
+00:13:09,849 --> 00:13:15,617
 Seats are a 2D array of zeros and ones. A
 waitlist is an ArrayList. We'll fill empty
 
 200
-00:13:15,468 --> 00:13:19,108
+00:13:15,617 --> 00:13:19,257
 seats from the front of the list, in
 row-major order.
 
@@ -1009,15 +1009,15 @@ That's Part 2. Next, Part 3: searching,
 sorting, and recursion.
 
 218
-00:14:27,184 --> 00:14:31,613
+00:14:27,184 --> 00:14:31,927
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 219
-00:14:31,613 --> 00:14:32,006
+00:14:31,927 --> 00:14:32,347
 lesson.
 
 220
-00:14:32,456 --> 00:14:33,288
+00:14:32,797 --> 00:14:33,629
 See you there.
 
