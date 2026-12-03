@@ -36,7 +36,7 @@ to build a program of your own, and it
 counts for a big part of your AP score.
 
 9
-00:00:32,365 --> 00:00:33,986
+00:00:32,365 --> 00:00:34,178
 Let's go through it step by step.
 
 10
@@ -70,21 +70,21 @@ manage complexity, so the program is
 simpler because of it.
 
 16
-00:01:05,167 --> 00:01:09,739
+00:01:05,167 --> 00:01:09,922
 It must include a procedure you wrote
 yourself, with at least one parameter that
 
 17
-00:01:09,739 --> 00:01:11,567
+00:01:09,922 --> 00:01:11,823
 changes what the procedure does.
 
 18
-00:01:12,017 --> 00:01:16,937
+00:01:12,273 --> 00:01:17,193
 Inside it, an algorithm must use
 sequencing, selection, and iteration. And
 
 19
-00:01:16,937 --> 00:01:19,463
+00:01:17,193 --> 00:01:19,719
 your program must call that procedure.
 
 20
@@ -145,12 +145,12 @@ What requirement is missing?
 Pause the video now.
 
 32
-00:02:10,705 --> 00:02:13,863
+00:02:10,705 --> 00:02:14,033
 The procedure needs a parameter that
 changes what it does.
 
 33
-00:02:14,313 --> 00:02:17,299
+00:02:14,483 --> 00:02:17,683
 Next, let's work through a full example,
 step by step.
 
@@ -169,17 +169,17 @@ Create task. Does it meet every
 requirement?
 
 37
-00:02:30,904 --> 00:02:34,850
+00:02:30,904 --> 00:02:35,149
 Go through the checklist, and point to the
 exact line that meets each one.
 
 38
-00:02:35,300 --> 00:02:40,096
+00:02:35,599 --> 00:02:40,395
 A list. A procedure with a parameter.
 Selection. Iteration. And a call to the
 
 39
-00:02:40,096 --> 00:02:40,719
+00:02:40,395 --> 00:02:41,018
 procedure.
 
 40
@@ -206,17 +206,17 @@ with REPEAT. And the last line calls
 grade.
 
 45
-00:02:59,535 --> 00:03:02,436
+00:02:59,535 --> 00:03:02,714
 Every requirement is met, and you can
 point to each one.
 
 46
-00:03:02,886 --> 00:03:07,604
+00:03:03,164 --> 00:03:07,881
 For the Personalized Project Reference,
 you'd screenshot the procedure, the call,
 
 47
-00:03:07,604 --> 00:03:10,865
+00:03:07,881 --> 00:03:11,142
 and where the list is stored and used,
 with no comments.
 
@@ -230,20 +230,20 @@ Selection. The algorithm needs sequencing,
 selection, and iteration.
 
 50
-00:03:23,669 --> 00:03:25,589
+00:03:23,669 --> 00:03:25,674
 Next, the written response questions.
 
 51
-00:03:26,739 --> 00:03:30,871
+00:03:26,739 --> 00:03:31,240
 On exam day, you'll answer written
 questions about the program you made for
 
 52
-00:03:30,871 --> 00:03:31,752
+00:03:31,240 --> 00:03:32,200
 the Create task.
 
 53
-00:03:32,202 --> 00:03:33,568
+00:03:32,593 --> 00:03:34,107
 Here's how to answer them well.
 
 54
@@ -333,71 +333,71 @@ block of code to ask each one. With it,
 one loop asks them all.
 
 72
-00:04:52,530 --> 00:04:54,215
+00:04:52,530 --> 00:04:54,386
 Your turn. Which answer is better?
 
 73
-00:04:54,665 --> 00:04:56,670
+00:04:54,833 --> 00:04:56,923
 A: the list makes my program easier.
 
 74
-00:04:57,120 --> 00:05:01,878
+00:04:57,370 --> 00:05:02,128
 B: the list questions stores all twenty
 questions, so one loop asks them all;
 
 75
-00:05:01,878 --> 00:05:06,080
+00:05:02,128 --> 00:05:06,330
 without it, I'd need twenty variables and
 twenty copies of the code.
 
 76
-00:05:06,530 --> 00:05:07,725
+00:05:06,777 --> 00:05:07,972
 Pause the video now.
 
 77
-00:05:08,175 --> 00:05:12,876
+00:05:08,419 --> 00:05:13,120
 B, because it's specific: it names the
 list and explains what the program would
 
 78
-00:05:12,876 --> 00:05:13,828
+00:05:13,120 --> 00:05:14,073
 need without it.
 
 79
-00:05:14,278 --> 00:05:17,265
+00:05:14,520 --> 00:05:17,720
 Next, let's work through a full example,
 step by step.
 
 80
-00:05:18,415 --> 00:05:23,030
+00:05:18,415 --> 00:05:23,152
 Let's write a full answer to a common
 written response question: two calls, with
 
 81
-00:05:23,030 --> 00:05:24,068
+00:05:23,152 --> 00:05:24,218
 different results.
 
 82
-00:05:25,218 --> 00:05:29,659
+00:05:25,218 --> 00:05:29,973
 The question: describe two calls to your
 procedure with different arguments, and
 
 83
-00:05:29,659 --> 00:05:30,658
+00:05:29,973 --> 00:05:31,042
 what each returns.
 
 84
-00:05:31,108 --> 00:05:34,159
+00:05:31,492 --> 00:05:34,543
 We'll use the grade procedure, with the
 key B, C, A.
 
 85
-00:05:35,309 --> 00:05:38,488
+00:05:35,309 --> 00:05:38,722
 Pick two arguments that send the code down
 different paths.
 
 86
-00:05:38,938 --> 00:05:41,967
+00:05:39,172 --> 00:05:42,415
 One that matches every answer, and one
 that misses some.
 
@@ -452,11 +452,11 @@ return?
 Pause the video now.
 
 98
-00:06:22,033 --> 00:06:23,932
+00:06:22,033 --> 00:06:24,081
 One. Only the first answer matches.
 
 99
-00:06:24,382 --> 00:06:26,195
+00:06:24,531 --> 00:06:26,344
 Next, multiple choice strategy.
 
 100
@@ -465,7 +465,7 @@ The multiple choice section is most of
 your AP score.
 
 101
-00:06:31,080 --> 00:06:33,918
+00:06:31,080 --> 00:06:34,110
 Let's plan for it, then review the whole
 course fast.
 
@@ -489,7 +489,7 @@ one is taking too long, mark it, move on,
 and come back.
 
 106
-00:06:50,684 --> 00:06:53,969
+00:06:50,684 --> 00:06:54,097
 There's no penalty for guessing, so answer
 every question.
 
@@ -546,20 +546,20 @@ crowdsourcing, copyright, PII, encryption,
 and phishing.
 
 118
-00:07:45,564 --> 00:07:47,655
+00:07:45,564 --> 00:07:47,783
 Your turn. What does this code display?
 
 119
-00:07:48,105 --> 00:07:49,300
+00:07:48,233 --> 00:07:49,428
 Pause the video now.
 
 120
-00:07:49,750 --> 00:07:55,254
+00:07:49,878 --> 00:07:55,382
 y is seven MOD three, which is one. So it
 displays one plus seven, which is eight.
 
 121
-00:07:55,704 --> 00:07:58,690
+00:07:55,832 --> 00:07:59,032
 Next, let's work through a full example,
 step by step.
 
@@ -573,22 +573,22 @@ choice questions, at exam speed, using the
 strategies we just covered.
 
 124
-00:08:08,010 --> 00:08:11,338
+00:08:08,010 --> 00:08:11,594
 The problem: three quick questions from
 different big ideas.
 
 125
-00:08:11,788 --> 00:08:17,357
+00:08:12,044 --> 00:08:17,613
 One: what is seventeen MOD five? Two: list
 is three, eight, one. What is list at two?
 
 126
-00:08:17,357 --> 00:08:22,271
+00:08:17,613 --> 00:08:22,527
 Three: a job takes ninety seconds alone,
 and thirty in parallel. What's the
 
 127
-00:08:22,271 --> 00:08:22,796
+00:08:22,527 --> 00:08:23,052
 speedup?
 
 128
@@ -624,17 +624,17 @@ Ninety divided by thirty is three. Answer:
 three.
 
 135
-00:08:49,656 --> 00:08:52,835
+00:08:49,656 --> 00:08:53,240
 Three answers, each in under a minute,
 with time left to check.
 
 136
-00:08:53,285 --> 00:08:57,417
+00:08:53,566 --> 00:08:57,997
 Write down the rule you're using, and
 watch for the trap answers built from
 
 137
-00:08:57,417 --> 00:08:58,298
+00:08:57,997 --> 00:08:58,942
 common mistakes.
 
 138
@@ -657,15 +657,15 @@ And that's the whole AP Computer Science
 Principles course. Good luck on the exam!
 
 142
-00:09:15,666 --> 00:09:20,095
+00:09:15,666 --> 00:09:20,408
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 143
-00:09:20,095 --> 00:09:20,487
+00:09:20,408 --> 00:09:20,828
 lesson.
 
 144
-00:09:20,937 --> 00:09:21,769
+00:09:21,278 --> 00:09:22,110
 See you there.
 
