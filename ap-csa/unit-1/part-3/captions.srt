@@ -28,16 +28,16 @@ Java's Math class is a toolbox of ready
 made calculations.
 
 7
-00:00:27,394 --> 00:00:31,895
+00:00:27,394 --> 00:00:32,177
 All its methods are static, so you call
 them with the class name: Math dot, then
 
 8
-00:00:31,895 --> 00:00:32,514
+00:00:32,177 --> 00:00:32,834
 the method.
 
 9
-00:00:32,964 --> 00:00:35,418
+00:00:33,284 --> 00:00:35,844
 Here are the ones you need for the AP
 exam.
 
@@ -84,22 +84,22 @@ zero point three seven, or zero point nine
 one.
 
 19
-00:01:15,460 --> 00:01:18,682
+00:01:15,460 --> 00:01:18,874
 To get a random int in a range, stretch,
 shift, and cast.
 
 20
-00:01:19,132 --> 00:01:24,145
+00:01:19,324 --> 00:01:24,337
 Multiply by how many values you want, cast
 to int, then add the smallest value.
 
 21
-00:01:24,595 --> 00:01:30,375
+00:01:24,787 --> 00:01:30,567
 For a die roll from one to six: Math dot
 random times six gives zero up to six.
 
 22
-00:01:30,375 --> 00:01:34,472
+00:01:30,567 --> 00:01:34,664
 Casting gives zero to five. Adding one
 gives one to six.
 
@@ -137,7 +137,7 @@ There are eleven values, so it's int cast
 of Math dot random times eleven, plus ten.
 
 30
-00:02:04,836 --> 00:02:07,822
+00:02:04,836 --> 00:02:08,036
 Next, let's work through a full example,
 step by step.
 
@@ -247,7 +247,7 @@ Almost everything you build is made of
 objects.
 
 54
-00:03:35,462 --> 00:03:39,835
+00:03:35,462 --> 00:03:40,048
 In this lesson, you'll learn what objects
 are, and how they relate to classes.
 
@@ -275,34 +275,34 @@ One class can be used to build as many
 objects as you need.
 
 60
-00:03:58,182 --> 00:03:59,995
+00:03:58,182 --> 00:04:00,144
 Let's imagine a class called Lamp.
 
 61
-00:04:00,445 --> 00:04:03,986
+00:04:00,594 --> 00:04:04,221
 Every Lamp has attributes, like its color,
 and whether it's on.
 
 62
-00:04:04,436 --> 00:04:08,895
+00:04:04,671 --> 00:04:09,343
 And every Lamp has behaviors, which are
 its methods, like turn on and turn off.
 
 63
-00:04:10,045 --> 00:04:11,645
+00:04:10,045 --> 00:04:11,794
 Now build three Lamp objects.
 
 64
-00:04:12,095 --> 00:04:16,987
+00:04:12,244 --> 00:04:17,137
 Each one has its own copy of the
 attributes. One is red and on. One is blue
 
 65
-00:04:16,987 --> 00:04:18,879
+00:04:17,137 --> 00:04:19,028
 and off. One is green and on.
 
 66
-00:04:19,329 --> 00:04:23,766
+00:04:19,478 --> 00:04:23,916
 Turning off the red lamp changes only that
 lamp. The others aren't affected.
 
@@ -344,7 +344,7 @@ The text hello is the object. It's an
 instance of the String class.
 
 75
-00:04:54,002 --> 00:04:56,988
+00:04:54,002 --> 00:04:57,202
 Next, let's work through a full example,
 step by step.
 
@@ -367,7 +367,7 @@ an on or off state. We build three lamps,
 then turn some on and off.
 
 80
-00:05:11,642 --> 00:05:13,327
+00:05:11,642 --> 00:05:13,541
 What is each lamp's state at the end?
 
 81
@@ -385,30 +385,30 @@ Calling a method on one object changes
 only that object.
 
 84
-00:05:25,293 --> 00:05:26,701
+00:05:25,293 --> 00:05:26,787
 All three lamps start off.
 
 85
-00:05:27,151 --> 00:05:29,135
+00:05:27,237 --> 00:05:29,349
 desk turns on, then night turns on.
 
 86
-00:05:29,585 --> 00:05:33,233
+00:05:29,799 --> 00:05:33,447
 Then desk turns off. porch was never
 touched, so it stays off.
 
 87
-00:05:34,383 --> 00:05:36,773
+00:05:34,383 --> 00:05:36,965
 At the end, only the green night lamp is
 on.
 
 88
-00:05:37,223 --> 00:05:42,484
+00:05:37,415 --> 00:05:42,676
 One class, three objects, three separate
 sets of data. Each object is an instance
 
 89
-00:05:42,484 --> 00:05:43,004
+00:05:42,676 --> 00:05:43,196
 of Lamp.
 
 90
@@ -438,12 +438,12 @@ classes. But how do you actually build one
 in Java?
 
 96
-00:06:00,416 --> 00:06:04,520
+00:06:00,416 --> 00:06:04,893
 In this lesson, you'll create objects with
 the keyword new, and see where they're
 
 97
-00:06:04,520 --> 00:06:04,875
+00:06:04,893 --> 00:06:05,280
 stored.
 
 98
@@ -503,21 +503,21 @@ any object at all.
 Pointer Exception.
 
 110
-00:06:54,436 --> 00:06:56,825
+00:06:54,436 --> 00:06:56,996
 Here's something that surprises many
 students.
 
 111
-00:06:57,275 --> 00:07:02,697
+00:06:57,446 --> 00:07:02,867
 If you write Lamp other equals desk, no
 new lamp is made. Both variables now refer
 
 112
-00:07:02,697 --> 00:07:03,953
+00:07:02,867 --> 00:07:04,123
 to the same object.
 
 113
-00:07:04,403 --> 00:07:09,224
+00:07:04,573 --> 00:07:09,395
 So calling other dot turn off also turns
 off desk. There's only one lamp.
 
@@ -541,7 +541,7 @@ Two. Each new creates one object. Lamp b
 equals a just copies the reference.
 
 118
-00:07:26,935 --> 00:07:29,921
+00:07:26,935 --> 00:07:30,135
 Next, let's work through a full example,
 step by step.
 
@@ -564,22 +564,22 @@ constructors. One takes nothing and makes
 a white lamp. One takes a color.
 
 123
-00:07:43,743 --> 00:07:47,114
+00:07:43,743 --> 00:07:47,263
 For each line, which constructor runs, and
 does the line work?
 
 124
-00:07:48,264 --> 00:07:51,826
+00:07:48,264 --> 00:07:51,976
 new calls the constructor whose parameters
 match the arguments.
 
 125
-00:07:52,276 --> 00:07:57,789
+00:07:52,426 --> 00:07:57,938
 A reference can also be null, which means
 no object at all. Calling a method on null
 
 126
-00:07:57,789 --> 00:07:58,314
+00:07:57,938 --> 00:07:58,463
 crashes.
 
 127
@@ -630,12 +630,12 @@ quote big?
 Pause the video now.
 
 137
-00:08:37,722 --> 00:08:40,709
+00:08:37,722 --> 00:08:40,901
 No. There's no constructor with two String
 parameters.
 
 138
-00:08:41,159 --> 00:08:42,823
+00:08:41,351 --> 00:08:43,186
 Next, calling instance methods.
 
 139
@@ -644,12 +644,12 @@ Objects can do things. Their behaviors are
 instance methods.
 
 140
-00:08:47,943 --> 00:08:52,015
+00:08:47,935 --> 00:08:52,402
 In this lesson, you'll call instance
 methods, and see how they differ from
 
 141
-00:08:52,015 --> 00:08:52,786
+00:08:52,402 --> 00:08:53,247
 class methods.
 
 142
@@ -748,7 +748,7 @@ Java has four characters, so w dot length
 is four, plus one is five.
 
 163
-00:10:09,510 --> 00:10:12,497
+00:10:09,510 --> 00:10:12,710
 Next, let's work through a full example,
 step by step.
 
@@ -771,17 +771,17 @@ code. It calls toUpperCase, but does s
 change?
 
 168
-00:10:26,358 --> 00:10:29,216
+00:10:26,358 --> 00:10:29,494
 Instance methods are called on an object,
 with a dot.
 
 169
-00:10:29,666 --> 00:10:34,455
+00:10:29,944 --> 00:10:34,732
 Strings are immutable. Methods like
 toUpperCase don't change the String. They
 
 170
-00:10:34,455 --> 00:10:35,512
+00:10:34,732 --> 00:10:35,789
 return a new one.
 
 171
@@ -794,16 +794,16 @@ SIGMA. But nobody stores it, so it's
 thrown away.
 
 173
-00:10:42,488 --> 00:10:44,749
+00:10:42,488 --> 00:10:45,026
 Line three prints s, which is still Sigma.
 
 174
-00:10:45,199 --> 00:10:50,632
+00:10:45,476 --> 00:10:50,909
 Line four stores the result in t. Line
 five prints SIGMA, and the length of s,
 
 175
-00:10:50,632 --> 00:10:50,980
+00:10:50,909 --> 00:10:51,258
 five.
 
 176
@@ -820,24 +820,24 @@ equals s dot toUpperCase. That makes s
 refer to the new String.
 
 179
-00:11:02,882 --> 00:11:04,504
+00:11:02,882 --> 00:11:04,610
 Your turn. What does this print?
 
 180
-00:11:04,954 --> 00:11:06,148
+00:11:05,060 --> 00:11:06,255
 Pause the video now.
 
 181
-00:11:06,598 --> 00:11:11,341
+00:11:06,705 --> 00:11:11,447
 java with an exclamation mark, in
 lowercase. The toUpperCase result was
 
 182
-00:11:11,341 --> 00:11:12,209
+00:11:11,447 --> 00:11:12,316
 never stored.
 
 183
-00:11:12,659 --> 00:11:13,896
+00:11:12,766 --> 00:11:14,003
 Next, String methods.
 
 184
@@ -882,22 +882,22 @@ characters. So the last index is always
 length minus one.
 
 193
-00:11:47,454 --> 00:11:50,569
+00:11:47,454 --> 00:11:50,697
 substring with two arguments returns part
 of the String.
 
 194
-00:11:51,019 --> 00:11:54,987
+00:11:51,147 --> 00:11:55,115
 It starts at the first index, and stops
 just before the second index.
 
 195
-00:11:55,437 --> 00:12:01,385
+00:11:55,565 --> 00:12:01,513
 So computer dot substring of three and six
 is p u t, the characters at indexes three,
 
 196
-00:12:01,385 --> 00:12:02,434
+00:12:01,513 --> 00:12:02,562
 four, and five.
 
 197
@@ -998,7 +998,7 @@ substring is s h i. And shine starts at
 index three.
 
 218
-00:13:23,662 --> 00:13:26,649
+00:13:23,662 --> 00:13:26,862
 Next, let's work through a full example,
 step by step.
 
@@ -1018,16 +1018,16 @@ before the at sign, and the domain after
 it.
 
 222
-00:13:42,686 --> 00:13:44,606
+00:13:42,686 --> 00:13:44,755
 indexOf finds where the at sign is.
 
 223
-00:13:45,056 --> 00:13:50,147
+00:13:45,205 --> 00:13:50,297
 substring from zero to that index gives
 everything before it. substring from the
 
 224
-00:13:50,147 --> 00:13:52,757
+00:13:50,297 --> 00:13:52,906
 index plus one gives everything after it.
 
 225
@@ -1077,21 +1077,21 @@ Pause the video now.
 Two, and i g.
 
 235
-00:14:30,075 --> 00:14:33,488
+00:14:30,075 --> 00:14:33,659
 Next, let's put the whole unit together in
 a complete program.
 
 236
-00:14:34,638 --> 00:14:39,104
+00:14:34,638 --> 00:14:39,492
 You've learned the Math class, objects,
 constructors, instance methods and String
 
 237
-00:14:39,104 --> 00:14:39,545
+00:14:39,492 --> 00:14:39,971
 methods.
 
 238
-00:14:39,995 --> 00:14:45,179
+00:14:40,421 --> 00:14:45,605
 Now let's write a complete Java program
 that compiles and runs, using all of them.
 
@@ -1157,17 +1157,17 @@ characters. Never use double equals for
 Strings.
 
 252
-00:15:38,233 --> 00:15:40,921
+00:15:38,233 --> 00:15:41,070
 Let's run it, typing the name with messy
 capitals.
 
 253
-00:15:41,371 --> 00:15:47,377
+00:15:41,520 --> 00:15:47,527
 The name tag is neat, Maya Rodriguez. The
 username ends with a random ID, here four
 
 254
-00:15:47,377 --> 00:15:50,779
+00:15:47,527 --> 00:15:50,928
 ninety seven. Run it again, and the ID
 changes.
 
@@ -1199,15 +1199,15 @@ That's the end of Unit 1. Next, Unit 2: if
 statements and loops.
 
 261
-00:16:14,503 --> 00:16:18,932
+00:16:14,503 --> 00:16:19,246
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 262
-00:16:18,932 --> 00:16:19,325
+00:16:19,246 --> 00:16:19,666
 lesson.
 
 263
-00:16:19,775 --> 00:16:20,607
+00:16:20,116 --> 00:16:20,948
 See you there.
 
