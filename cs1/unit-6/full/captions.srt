@@ -27,11 +27,11 @@ Every lesson comes with a worked example.
 Let's start.
 
 7
-00:00:24,555 --> 00:00:26,283
+00:00:24,555 --> 00:00:26,390
 Your code runs. But does it work?
 
 8
-00:00:26,733 --> 00:00:29,634
+00:00:26,840 --> 00:00:29,954
 Testing is how you find out before someone
 else does.
 
@@ -93,7 +93,7 @@ A positive number, a negative number, and
 zero.
 
 21
-00:01:24,158 --> 00:01:27,145
+00:01:24,158 --> 00:01:27,358
 Next, let's work through a full example,
 step by step.
 
@@ -126,7 +126,7 @@ non-leap year, a century that isn't a leap
 year, and a century that is.
 
 28
-00:01:54,066 --> 00:01:57,884
+00:01:54,066 --> 00:01:58,076
 Write down the expected answer from the
 spec before running anything.
 
@@ -159,30 +159,30 @@ fix: or y percent four hundred equals
 zero.
 
 35
-00:02:22,548 --> 00:02:26,883
+00:02:22,498 --> 00:02:27,246
 The first two tests are the ones everyone
 writes, and they passed. The bug was
 
 36
-00:02:26,883 --> 00:02:28,606
+00:02:27,246 --> 00:02:29,133
 hiding at the edge of the spec.
 
 37
-00:02:29,756 --> 00:02:32,167
+00:02:29,756 --> 00:02:32,402
 Your turn. Is twenty one hundred a leap
 year?
 
 38
-00:02:32,617 --> 00:02:33,812
+00:02:32,852 --> 00:02:34,046
 Pause the video now.
 
 39
-00:02:34,262 --> 00:02:37,632
+00:02:34,496 --> 00:02:37,867
 No. It's a century, and not divisible by
 four hundred.
 
 40
-00:02:38,082 --> 00:02:39,149
+00:02:38,317 --> 00:02:39,384
 Next, debugging.
 
 41
@@ -190,7 +190,7 @@ Next, debugging.
 A test failed. Now what?
 
 42
-00:02:42,157 --> 00:02:44,546
+00:02:42,157 --> 00:02:44,610
 Debugging is detective work, not guessing.
 
 43
@@ -251,7 +251,7 @@ TypeError. You can't add a string and an
 int. Use str of 15.
 
 55
-00:03:33,417 --> 00:03:36,404
+00:03:33,417 --> 00:03:36,617
 Next, let's work through a full example,
 step by step.
 
@@ -394,7 +394,7 @@ ValueError. The type is right, a string,
 but its value can't be converted.
 
 86
-00:05:34,989 --> 00:05:37,976
+00:05:34,989 --> 00:05:38,189
 Next, let's work through a full example,
 step by step.
 
@@ -422,7 +422,7 @@ Put the risky lines in try. Each except
 catches one kind of error.
 
 92
-00:05:58,857 --> 00:06:00,799
+00:05:58,857 --> 00:06:00,969
 else runs only if nothing went wrong.
 
 93
@@ -449,39 +449,39 @@ ValueError right away. The division never
 runs.
 
 98
-00:06:19,593 --> 00:06:22,175
+00:06:19,593 --> 00:06:22,409
 Three inputs, three clear results, and no
 crash.
 
 99
-00:06:22,625 --> 00:06:28,069
+00:06:22,859 --> 00:06:28,304
 Catch specific exceptions. A bare except
 would also hide real bugs, like a typo in
 
 100
-00:06:28,069 --> 00:06:28,534
+00:06:28,304 --> 00:06:28,769
 a name.
 
 101
-00:06:29,684 --> 00:06:32,948
+00:06:29,684 --> 00:06:33,119
 Your turn. What does int of the string
 three point five raise?
 
 102
-00:06:33,398 --> 00:06:34,593
+00:06:33,569 --> 00:06:34,763
 Pause the video now.
 
 103
-00:06:35,043 --> 00:06:37,880
+00:06:35,213 --> 00:06:38,221
 ValueError. int can't read a decimal from
 a string.
 
 104
-00:06:38,330 --> 00:06:39,503
+00:06:38,671 --> 00:06:39,845
 Next, assertions.
 
 105
-00:06:40,653 --> 00:06:44,258
+00:06:40,653 --> 00:06:44,450
 Good programmers expect things to go
 wrong, and catch them early.
 
@@ -535,22 +535,22 @@ is empty?
 Pause the video now.
 
 117
-00:07:25,106 --> 00:07:27,431
+00:07:25,106 --> 00:07:27,666
 AssertionError, with the message empty
 list.
 
 118
-00:07:27,881 --> 00:07:30,868
+00:07:28,116 --> 00:07:31,316
 Next, let's work through a full example,
 step by step.
 
 119
-00:07:32,018 --> 00:07:36,469
+00:07:32,018 --> 00:07:36,916
 Let's guard a function with asserts, so a
 mistake stops the program right where it
 
 120
-00:07:36,469 --> 00:07:36,903
+00:07:36,916 --> 00:07:37,394
 happens.
 
 121
@@ -563,12 +563,12 @@ non-empty list of scores from zero to one
 hundred.
 
 123
-00:07:44,114 --> 00:07:48,103
+00:07:44,114 --> 00:07:48,402
 What happens with a good list, an empty
 list, and a score of one ninety?
 
 124
-00:07:49,253 --> 00:07:53,392
+00:07:49,253 --> 00:07:53,627
 Each assert checks one assumption, with a
 message that says what went wrong.
 
@@ -602,12 +602,12 @@ The bad calls stop immediately, with a
 message that names the problem.
 
 131
-00:08:18,994 --> 00:08:23,228
+00:08:18,994 --> 00:08:23,549
 A wrong answer that travels through the
 program is much harder to find than a
 
 132
-00:08:23,228 --> 00:08:24,327
+00:08:23,549 --> 00:08:24,733
 crash at the source.
 
 133
@@ -620,20 +620,20 @@ plus two equals five, comma, math?
 Pause the video now.
 
 135
-00:08:31,988 --> 00:08:33,908
+00:08:31,988 --> 00:08:34,079
 AssertionError, with the message math.
 
 136
-00:08:34,358 --> 00:08:35,339
+00:08:34,529 --> 00:08:35,510
 Next, files.
 
 137
-00:08:36,489 --> 00:08:38,921
+00:08:36,489 --> 00:08:39,006
 Variables disappear when your program
 ends.
 
 138
-00:08:39,371 --> 00:08:40,651
+00:08:39,456 --> 00:08:40,736
 Files let data last.
 
 139
@@ -691,12 +691,12 @@ They're gone. Mode w erases the file
 first.
 
 151
-00:09:26,044 --> 00:09:29,031
+00:09:26,044 --> 00:09:29,244
 Next, let's work through a full example,
 step by step.
 
 152
-00:09:30,181 --> 00:09:34,106
+00:09:30,181 --> 00:09:34,490
 Let's write a file, add to it, read it
 back, and compute an average from it.
 
@@ -715,7 +715,7 @@ Mode w creates the file, or erases it.
 Mode a adds to the end. Mode r reads.
 
 156
-00:09:48,568 --> 00:09:50,830
+00:09:48,568 --> 00:09:51,000
 with closes the file for us, every time.
 
 157
@@ -738,16 +738,16 @@ strip removes it. split on the comma gives
 the score.
 
 161
-00:10:05,635 --> 00:10:07,726
+00:10:05,635 --> 00:10:07,896
 The average is eighty five point zero.
 
 162
-00:10:08,176 --> 00:10:13,137
+00:10:08,346 --> 00:10:13,308
 Remember the difference: if we had opened
 with w the second time, Ana and Ben would
 
 163
-00:10:13,137 --> 00:10:13,616
+00:10:13,308 --> 00:10:13,786
 be gone.
 
 164
@@ -769,17 +769,17 @@ the first two lines.
 Next, let's put Unit 6 together.
 
 168
-00:10:29,511 --> 00:10:33,223
+00:10:29,511 --> 00:10:33,436
 You've learned testing, debugging,
 exceptions, assertions and files.
 
 169
-00:10:33,673 --> 00:10:38,449
+00:10:33,886 --> 00:10:38,663
 Now let's read a grades file full of
 mistakes, skip the bad lines with clear
 
 170
-00:10:38,449 --> 00:10:40,649
+00:10:38,663 --> 00:10:40,862
 messages, and write a clean report.
 
 171
@@ -834,21 +834,21 @@ good line, so we never divide by zero.
 Then write the report with mode w.
 
 182
-00:11:28,963 --> 00:11:33,196
+00:11:28,963 --> 00:11:33,422
 Let's run it. Three lines are skipped,
 each with the reason: not a number, a
 
 183
-00:11:33,196 --> 00:11:34,979
+00:11:33,422 --> 00:11:35,299
 missing score, and out of range.
 
 184
-00:11:35,429 --> 00:11:40,277
+00:11:35,749 --> 00:11:40,597
 The report has the three good students,
 with an average of eighty five. No crash,
 
 185
-00:11:40,277 --> 00:11:41,893
+00:11:40,597 --> 00:11:42,213
 and nothing silently wrong.
 
 186
@@ -875,15 +875,15 @@ That's the end of Unit 6. Next, Unit 7:
 classes and objects.
 
 191
-00:12:02,247 --> 00:12:06,676
+00:12:02,247 --> 00:12:06,989
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 192
-00:12:06,676 --> 00:12:07,068
+00:12:06,989 --> 00:12:07,410
 lesson.
 
 193
-00:12:07,518 --> 00:12:08,350
+00:12:07,860 --> 00:12:08,692
 See you there.
 
