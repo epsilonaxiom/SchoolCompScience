@@ -37,17 +37,17 @@ Real programs make choices, and repeat
 work. That's what Unit two is about.
 
 9
-00:00:33,963 --> 00:00:36,779
+00:00:33,963 --> 00:00:36,907
 Every algorithm is built from three
 building blocks.
 
 10
-00:00:37,229 --> 00:00:42,527
+00:00:37,357 --> 00:00:42,655
 Sequencing means doing steps in order.
 Selection means choosing a path based on a
 
 11
-00:00:42,527 --> 00:00:46,189
+00:00:42,655 --> 00:00:46,317
 condition. Repetition means doing steps
 again and again.
 
@@ -61,21 +61,21 @@ If it's raining, take an umbrella.
 Otherwise, wear sunglasses.
 
 14
-00:00:54,148 --> 00:00:55,919
+00:00:54,148 --> 00:00:55,983
 Only one of the two paths runs.
 
 15
-00:00:57,069 --> 00:00:59,864
+00:00:57,069 --> 00:00:59,970
 Repetition keeps going while a condition
 is true.
 
 16
-00:01:00,314 --> 00:01:02,831
+00:01:00,397 --> 00:01:03,170
 While the dishes aren't done, wash one
 more dish.
 
 17
-00:01:03,281 --> 00:01:05,414
+00:01:03,597 --> 00:01:05,901
 Each time through is called an iteration.
 
 18
@@ -93,7 +93,7 @@ each other number, if it's bigger than
 max, set max to it.
 
 21
-00:01:18,302 --> 00:01:21,267
+00:01:18,302 --> 00:01:21,459
 Sequence, repetition, and selection,
 working together.
 
@@ -125,12 +125,12 @@ repetition?
 Pause the video now.
 
 28
-00:01:40,341 --> 00:01:43,968
+00:01:40,341 --> 00:01:44,074
 It's repetition. The asking repeats while
 the password is wrong.
 
 29
-00:01:44,418 --> 00:01:47,404
+00:01:44,524 --> 00:01:47,724
 Next, let's work through a full example,
 step by step.
 
@@ -159,16 +159,16 @@ Write the algorithm, and point out
 sequencing, selection and repetition.
 
 35
-00:02:09,523 --> 00:02:11,507
+00:02:09,523 --> 00:02:11,592
 Here's the algorithm in pseudocode.
 
 36
-00:02:11,957 --> 00:02:16,760
+00:02:12,042 --> 00:02:16,845
 The while is repetition. The if is
 selection. And the steps inside, in order,
 
 37
-00:02:16,760 --> 00:02:17,695
+00:02:16,845 --> 00:02:17,781
 are sequencing.
 
 38
@@ -195,16 +195,16 @@ stops after two tries, and the home screen
 shows.
 
 43
-00:02:36,213 --> 00:02:38,154
+00:02:36,213 --> 00:02:38,282
 The phone unlocks on the second try.
 
 44
-00:02:38,604 --> 00:02:43,463
+00:02:38,732 --> 00:02:43,591
 Notice the loop has two ways to stop:
 running out of tries, or getting it right.
 
 45
-00:02:43,463 --> 00:02:45,345
+00:02:43,591 --> 00:02:45,473
 Both are part of the condition.
 
 46
@@ -221,16 +221,16 @@ three. What happens?
 Pause the video now.
 
 49
-00:02:54,947 --> 00:02:59,170
+00:02:54,947 --> 00:02:59,269
 All three are wrong, so tries reaches
 three, the loop stops, and the phone
 
 50
-00:02:59,170 --> 00:02:59,513
+00:02:59,269 --> 00:02:59,619
 locks.
 
 51
-00:02:59,963 --> 00:03:01,499
+00:03:00,069 --> 00:03:01,605
 Next, Boolean expressions.
 
 52
@@ -294,31 +294,31 @@ x percent two equals equals one is true,
 because seven is odd.
 
 65
-00:03:53,256 --> 00:03:55,069
+00:03:53,256 --> 00:03:55,218
 That last one is a common pattern.
 
 66
-00:03:55,519 --> 00:04:00,020
+00:03:55,668 --> 00:04:00,170
 A number percent two equals equals zero is
 true when the number is even.
 
 67
-00:04:00,470 --> 00:04:05,654
+00:04:00,620 --> 00:04:05,804
 And n percent k equals equals zero tells
 you whether n is a multiple of k.
 
 68
-00:04:06,804 --> 00:04:09,194
+00:04:06,804 --> 00:04:09,386
 You can store a Boolean result in a
 variable.
 
 69
-00:04:09,644 --> 00:04:13,292
+00:04:09,836 --> 00:04:13,484
 boolean passed equals score greater than
 or equal to sixty.
 
 70
-00:04:13,742 --> 00:04:15,896
+00:04:13,934 --> 00:04:16,195
 If score is seventy two, passed is true.
 
 71
@@ -340,7 +340,7 @@ Nine percent four is one. One equals one,
 so the answer is true.
 
 75
-00:04:29,234 --> 00:04:32,220
+00:04:29,234 --> 00:04:32,434
 Next, let's work through a full example,
 step by step.
 
@@ -388,17 +388,17 @@ minus three is four, and four is at least
 four: true.
 
 85
-00:05:13,027 --> 00:05:15,523
+00:05:13,027 --> 00:05:15,715
 The output is true, true, false, false,
 true.
 
 86
-00:05:15,973 --> 00:05:21,849
+00:05:16,165 --> 00:05:22,041
 Tip: x mod two equals zero is the standard
 test for even numbers. Arithmetic always
 
 87
-00:05:21,849 --> 00:05:23,973
+00:05:22,041 --> 00:05:24,165
 happens before the comparison.
 
 88
@@ -425,7 +425,7 @@ A Boolean expression asks a question. An
 if statement acts on the answer.
 
 93
-00:05:41,748 --> 00:05:43,540
+00:05:41,748 --> 00:05:43,646
 This is how Java makes a choice.
 
 94
@@ -443,34 +443,34 @@ If the condition is true, the block runs.
 If it's false, Java skips it.
 
 97
-00:05:55,740 --> 00:05:57,596
+00:05:55,740 --> 00:05:57,810
 An if else statement gives two paths.
 
 98
-00:05:58,046 --> 00:06:01,289
+00:05:58,260 --> 00:06:01,502
 If temp is above thirty, print hot. Else,
 print not hot.
 
 99
-00:06:01,739 --> 00:06:04,448
+00:06:01,952 --> 00:06:04,662
 Exactly one of the two blocks runs, never
 both.
 
 100
-00:06:05,598 --> 00:06:07,710
+00:06:05,598 --> 00:06:07,902
 For more than two choices, chain else if.
 
 101
-00:06:08,160 --> 00:06:13,008
+00:06:08,352 --> 00:06:13,200
 Java checks each condition from the top,
 and runs the first block whose condition
 
 102
-00:06:13,008 --> 00:06:14,923
+00:06:13,200 --> 00:06:15,115
 is true. Then it skips the rest.
 
 103
-00:06:15,373 --> 00:06:17,421
+00:06:15,565 --> 00:06:17,677
 So the order of the conditions matters.
 
 104
@@ -530,17 +530,17 @@ Twelve isn't greater than twenty, but it
 is greater than ten. So it prints B.
 
 116
-00:07:03,443 --> 00:07:06,430
+00:07:03,443 --> 00:07:06,643
 Next, let's work through a full example,
 step by step.
 
 117
-00:07:07,579 --> 00:07:11,550
+00:07:07,579 --> 00:07:11,737
 Let's use if and else to decide the
 shipping cost, and test the boundary
 
 118
-00:07:11,550 --> 00:07:12,102
+00:07:11,737 --> 00:07:12,315
 carefully.
 
 119
@@ -568,7 +568,7 @@ the first block runs. Otherwise, the else
 block runs. Exactly one of them.
 
 124
-00:07:35,483 --> 00:07:37,936
+00:07:35,483 --> 00:07:38,086
 Then the final cost adds shipping to the
 total.
 
@@ -587,7 +587,7 @@ Exactly fifty: greater than or equal is
 true. Free shipping, so fifty.
 
 128
-00:07:51,336 --> 00:07:53,917
+00:07:51,336 --> 00:07:54,152
 Seventy five: true. Free shipping, seventy
 five.
 
@@ -607,21 +607,21 @@ of greater than or equal, fifty would
 wrongly pay shipping.
 
 132
-00:08:09,275 --> 00:08:11,664
+00:08:09,275 --> 00:08:11,856
 Your turn. What does this print when n is
 four?
 
 133
-00:08:12,114 --> 00:08:13,309
+00:08:12,306 --> 00:08:13,501
 Pause the video now.
 
 134
-00:08:13,759 --> 00:08:18,986
+00:08:13,951 --> 00:08:19,178
 Just B. Without braces, only the first
 line belongs to the if. B always prints.
 
 135
-00:08:19,436 --> 00:08:20,950
+00:08:19,628 --> 00:08:21,270
 Next, nested if statements.
 
 136
@@ -630,7 +630,7 @@ Sometimes a decision depends on an earlier
 decision.
 
 137
-00:08:25,538 --> 00:08:29,506
+00:08:25,538 --> 00:08:29,826
 That's when you put one if statement
 inside another. It's called nesting.
 
@@ -644,44 +644,44 @@ in, then check: if they're an admin, show
 the admin page. Else, show the home page.
 
 140
-00:08:38,743 --> 00:08:41,047
+00:08:38,738 --> 00:08:41,298
 If they aren't logged in, show the login
 page.
 
 141
-00:08:41,497 --> 00:08:44,569
+00:08:41,742 --> 00:08:45,027
 The inner if only runs when the outer
 condition is true.
 
 142
-00:08:45,719 --> 00:08:47,362
+00:08:45,719 --> 00:08:47,575
 Let's trace it with three users.
 
 143
-00:08:47,812 --> 00:08:53,501
+00:08:48,025 --> 00:08:53,714
 Logged in and admin: admin page. Logged
 in, not admin: home page. Not logged in:
 
 144
-00:08:53,501 --> 00:08:56,772
+00:08:53,714 --> 00:08:56,985
 login page, and the inner if is never
 checked.
 
 145
-00:08:57,922 --> 00:08:59,522
+00:08:57,922 --> 00:08:59,692
 Watch out for the dangling else.
 
 146
-00:08:59,972 --> 00:09:04,562
+00:09:00,142 --> 00:09:04,733
 Without braces, an else matches the
 closest if above it, no matter how it's
 
 147
-00:09:04,562 --> 00:09:05,113
+00:09:04,733 --> 00:09:05,284
 indented.
 
 148
-00:09:05,563 --> 00:09:09,510
+00:09:05,734 --> 00:09:09,680
 Indentation is for people. Java only
 follows the braces.
 
@@ -691,12 +691,12 @@ Nested ifs can often be flattened into an
 else if chain, which is easier to read.
 
 150
-00:09:15,952 --> 00:09:20,181
+00:09:15,952 --> 00:09:20,467
 Use nesting when the inner question only
 makes sense after the outer one is
 
 151
-00:09:20,181 --> 00:09:20,688
+00:09:20,467 --> 00:09:21,008
 answered.
 
 152
@@ -733,7 +733,7 @@ y isn't greater than three, so it prints
 B.
 
 159
-00:09:49,300 --> 00:09:52,287
+00:09:49,300 --> 00:09:52,500
 Next, let's work through a full example,
 step by step.
 
@@ -752,7 +752,7 @@ thirteen or older can watch. Younger
 viewers can watch only with a parent.
 
 163
-00:10:07,261 --> 00:10:09,885
+00:10:07,261 --> 00:10:10,098
 Write it with a nested if, and trace three
 viewers.
 
@@ -766,7 +766,7 @@ viewer is younger do we ask the second
 question.
 
 166
-00:10:16,968 --> 00:10:19,506
+00:10:16,968 --> 00:10:19,677
 The inner if and else live inside the
 outer else.
 
@@ -776,54 +776,54 @@ Age fifteen: the outer condition is true.
 Enjoy the movie. The inner if never runs.
 
 168
-00:10:26,290 --> 00:10:30,450
+00:10:26,290 --> 00:10:30,514
 Age ten, with a parent: outer false, inner
 true. Enjoy, with your parent.
 
 169
-00:10:30,900 --> 00:10:34,698
+00:10:30,964 --> 00:10:34,762
 Age ten, alone: outer false, inner false.
 Sorry, not today.
 
 170
-00:10:35,848 --> 00:10:37,640
+00:10:35,848 --> 00:10:37,725
 Three viewers, three different paths.
 
 171
-00:10:38,090 --> 00:10:42,875
+00:10:38,175 --> 00:10:42,960
 Tip: always use braces with nested ifs.
 Without them, an else belongs to the
 
 172
-00:10:42,875 --> 00:10:45,834
+00:10:42,960 --> 00:10:45,919
 nearest if, which may not be the one you
 meant.
 
 173
-00:10:46,984 --> 00:10:50,056
+00:10:46,984 --> 00:10:50,312
 Your turn. Age fifteen and withParent
 true. What prints?
 
 174
-00:10:50,506 --> 00:10:51,700
+00:10:50,729 --> 00:10:51,924
 Pause the video now.
 
 175
-00:10:52,150 --> 00:10:56,140
+00:10:52,342 --> 00:10:56,672
 Enjoy the movie. The outer condition is
 true, so the inner if is skipped.
 
 176
-00:10:56,590 --> 00:10:58,616
+00:10:57,090 --> 00:10:59,117
 Next, compound Boolean expressions.
 
 177
-00:10:59,766 --> 00:11:04,161
+00:10:59,766 --> 00:11:04,673
 A movie ticket is cheaper if you're under
 twelve, or if you're sixty five and over.
 
 178
-00:11:04,611 --> 00:11:09,859
+00:11:05,098 --> 00:11:10,346
 That's two conditions in one decision.
 Java joins them with logical operators.
 
@@ -908,7 +908,7 @@ When an expression mixes operators, not
 goes first, then and, then or.
 
 196
-00:12:22,144 --> 00:12:25,280
+00:12:22,144 --> 00:12:25,515
 When in doubt, add parentheses. They make
 your meaning clear.
 
@@ -926,7 +926,7 @@ Pause the video now.
 Not a is false. False or false is false.
 
 200
-00:12:34,927 --> 00:12:37,913
+00:12:34,927 --> 00:12:38,127
 Next, let's work through a full example,
 step by step.
 
@@ -1011,21 +1011,21 @@ false, Java skips the right. With or, if
 the left is true, it skips the right.
 
 218
-00:13:51,616 --> 00:13:54,026
+00:13:51,616 --> 00:13:54,261
 Your turn. Is twenty one hundred a leap
 year?
 
 219
-00:13:54,476 --> 00:13:55,671
+00:13:54,711 --> 00:13:55,906
 Pause the video now.
 
 220
-00:13:56,121 --> 00:13:59,705
+00:13:56,356 --> 00:13:59,940
 No. It's divisible by one hundred, and not
 by four hundred.
 
 221
-00:14:00,155 --> 00:14:03,035
+00:14:00,390 --> 00:14:03,270
 Next, equivalent expressions and De
 Morgan's laws.
 
@@ -1053,7 +1053,7 @@ every combination of inputs, and compare
 the results.
 
 227
-00:14:21,552 --> 00:14:24,795
+00:14:21,552 --> 00:14:25,051
 If any row is different, the expressions
 are not equivalent.
 
@@ -1139,7 +1139,7 @@ Option two. Not, a or b, equals not a and
 not b.
 
 245
-00:15:32,432 --> 00:15:35,418
+00:15:32,432 --> 00:15:35,632
 Next, let's work through a full example,
 step by step.
 
@@ -1204,17 +1204,17 @@ twenty two is greater than nineteen: true.
 Every row matches.
 
 259
-00:16:28,174 --> 00:16:30,628
+00:16:28,174 --> 00:16:30,820
 The two expressions are equivalent: not a
 teen.
 
 260
-00:16:31,078 --> 00:16:36,152
+00:16:31,270 --> 00:16:36,344
 Common mistake: flipping greater than or
 equal to greater than. The opposite of at
 
 261
-00:16:36,152 --> 00:16:39,803
+00:16:36,344 --> 00:16:39,995
 least thirteen is less than thirteen, not
 at most thirteen.
 
@@ -1251,17 +1251,17 @@ Now let's build a complete Java program
 that compiles and runs, using all of them.
 
 269
-00:17:09,628 --> 00:17:12,167
+00:17:09,628 --> 00:17:12,466
 Here's the plan: a movie theater ticket
 pricer.
 
 270
-00:17:12,617 --> 00:17:17,082
+00:17:12,758 --> 00:17:17,622
 It reads the viewer's age, the day, and
 whether they're a student, then prints the
 
 271
-00:17:17,082 --> 00:17:18,825
+00:17:17,622 --> 00:17:19,521
 ticket price and a club message.
 
 272
@@ -1283,7 +1283,7 @@ free. Children or seniors pay eight, using
 or. Everyone else pays twelve.
 
 276
-00:17:36,231 --> 00:17:38,172
+00:17:36,231 --> 00:17:38,236
 Only one branch of the chain runs.
 
 277
@@ -1297,7 +1297,7 @@ off, but only on weekdays: student and not
 weekend.
 
 279
-00:17:48,647 --> 00:17:50,482
+00:17:48,647 --> 00:17:50,610
 Then a nested if picks the message.
 
 280
@@ -1353,15 +1353,15 @@ That's Part 1. Next, Part 2: while loops,
 for loops, and loop algorithms.
 
 291
-00:18:36,498 --> 00:18:40,927
+00:18:36,498 --> 00:18:41,240
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 292
-00:18:40,927 --> 00:18:41,319
+00:18:41,240 --> 00:18:41,660
 lesson.
 
 293
-00:18:41,769 --> 00:18:42,601
+00:18:42,110 --> 00:18:42,942
 See you there.
 
