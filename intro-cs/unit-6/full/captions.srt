@@ -1,963 +1,963 @@
 1
-00:00:00,000 --> 00:00:04,111
-Welcome to School Computer Science,
-Explained. This is Intro to Computer
+00:00:00,000 --> 00:00:04,856
+How long would it take a computer to crack
+your password? By the end of this video,
 
 2
-00:00:04,111 --> 00:00:08,622
-Science, Unit 6: Security and Society.
-Let's learn how to stay safe online, and
+00:00:04,856 --> 00:00:09,536
+you'll work it out yourself, and set up a
+new account that's hard to break into.
 
 3
-00:00:08,622 --> 00:00:13,076
-how computing affects all of us. After
-every lesson, we'll work through a full
+00:00:10,686 --> 00:00:15,798
+This is School Computer Science,
+Explained. Intro to Computer Science, Unit
 
 4
-00:00:13,076 --> 00:00:17,301
-example step by step, and we'll finish by
-putting the whole unit together.
+00:00:15,798 --> 00:00:21,182
+6, Security and Society. Every lesson
+comes with a worked example. Let's start.
 
 5
-00:00:18,475 --> 00:00:23,275
+00:00:22,357 --> 00:00:27,157
 Every time you log in, a computer has to
 answer one question: are you really you?
 
 6
-00:00:23,725 --> 00:00:25,218
+00:00:27,607 --> 00:00:29,250
 That's called authentication.
 
 7
-00:00:26,368 --> 00:00:30,908
+00:00:30,250 --> 00:00:35,133
 There are three kinds of proof. Something
 you know, like a password. Something you
 
 8
-00:00:30,908 --> 00:00:35,115
+00:00:35,133 --> 00:00:39,658
 have, like your phone. And something you
 are, like your fingerprint or face.
 
 9
-00:00:36,265 --> 00:00:40,788
+00:00:40,147 --> 00:00:44,670
 Attackers guess passwords with programs
 that try millions of guesses a second.
 
 10
-00:00:41,238 --> 00:00:45,991
+00:00:45,120 --> 00:00:49,873
 A short password with only lowercase
 letters can be cracked in seconds. Each
 
 11
-00:00:45,991 --> 00:00:49,494
+00:00:49,873 --> 00:00:53,376
 extra character multiplies the number of
 guesses needed.
 
 12
-00:00:50,644 --> 00:00:55,846
+00:00:54,526 --> 00:00:59,728
 So make passwords long. A passphrase of
 four random words is long, and easy to
 
 13
-00:00:55,846 --> 00:00:56,446
+00:00:59,728 --> 00:01:00,328
 remember.
 
 14
-00:00:56,896 --> 00:01:01,843
+00:01:00,778 --> 00:01:05,725
 And never reuse a password. If one site
 leaks it, attackers will try it everywhere
 
 15
-00:01:01,843 --> 00:01:02,144
+00:01:05,725 --> 00:01:06,026
 else.
 
 16
-00:01:03,294 --> 00:01:08,084
+00:01:07,176 --> 00:01:11,966
 Two-factor authentication adds a second
 kind of proof, usually a code on your
 
 17
-00:01:08,084 --> 00:01:08,457
+00:01:11,966 --> 00:01:12,339
 phone.
 
 18
-00:01:08,907 --> 00:01:13,110
+00:01:12,789 --> 00:01:17,248
 Even if someone steals your password, they
 still can't get in without your phone.
 
 19
-00:01:14,260 --> 00:01:18,856
+00:01:18,142 --> 00:01:22,738
 Good websites never store your actual
 password. They store a hash, a scrambled
 
 20
-00:01:18,856 --> 00:01:21,449
+00:01:22,738 --> 00:01:25,331
 fingerprint of it that can't be turned
 back.
 
 21
-00:01:21,899 --> 00:01:26,902
+00:01:25,781 --> 00:01:30,784
 A password manager can create and remember
 a strong, different password for every
 
 22
-00:01:26,902 --> 00:01:27,211
+00:01:30,784 --> 00:01:31,093
 site.
 
 23
-00:01:28,361 --> 00:01:33,289
+00:01:32,243 --> 00:01:37,171
 Your turn. Which is stronger: P at sign ss
 one, or purple tiger river lamp?
 
 24
-00:01:33,739 --> 00:01:34,934
+00:01:37,621 --> 00:01:38,816
 Pause the video now.
 
 25
-00:01:35,384 --> 00:01:40,051
+00:01:39,266 --> 00:01:44,152
 purple tiger river lamp. It's much longer,
 so there are far more possibilities to
 
 26
-00:01:40,051 --> 00:01:40,397
+00:01:44,152 --> 00:01:44,514
 guess.
 
 27
-00:01:40,847 --> 00:01:43,834
+00:01:44,964 --> 00:01:48,164
 Next, let's work through a full example,
 step by step.
 
 28
-00:01:44,983 --> 00:01:48,823
+00:01:48,866 --> 00:01:52,941
 Let's do the math an attacker does, and
 see why length beats everything.
 
 29
-00:01:49,973 --> 00:01:54,154
+00:01:53,856 --> 00:01:58,037
 The problem: an attacker's program tries
 ten billion guesses per second.
 
 30
-00:01:54,604 --> 00:01:58,871
+00:01:58,487 --> 00:02:02,754
 How long does it take to try every
 possible password, for four different
 
 31
-00:01:58,871 --> 00:01:59,938
+00:02:02,754 --> 00:02:03,821
 kinds of password?
 
 32
-00:02:01,088 --> 00:02:05,420
+00:02:04,971 --> 00:02:09,659
 Count the possible passwords: the number
 of characters to choose from, raised to
 
 33
-00:02:05,420 --> 00:02:06,016
+00:02:09,659 --> 00:02:10,304
 the length.
 
 34
-00:02:06,466 --> 00:02:11,728
+00:02:10,731 --> 00:02:15,993
 Lowercase has twenty six choices. Mixed,
 with upper, lower and digits, has sixty
 
 35
-00:02:11,728 --> 00:02:11,991
+00:02:15,993 --> 00:02:16,256
 two.
 
 36
-00:02:12,441 --> 00:02:15,065
+00:02:16,682 --> 00:02:19,434
 Then divide by ten billion guesses per
 second.
 
 37
-00:02:16,215 --> 00:02:21,229
+00:02:20,098 --> 00:02:25,112
 Eight lowercase letters: about two hundred
 billion options. Cracked in about twenty
 
 38
-00:02:21,229 --> 00:02:21,954
+00:02:25,112 --> 00:02:25,837
 one seconds.
 
 39
-00:02:22,404 --> 00:02:24,644
+00:02:26,287 --> 00:02:28,676
 Eight mixed characters: about six hours.
 
 40
-00:02:25,094 --> 00:02:27,824
+00:02:29,126 --> 00:02:32,070
 Twelve mixed characters: about ten
 thousand years.
 
 41
-00:02:28,274 --> 00:02:33,253
+00:02:32,520 --> 00:02:37,499
 Sixteen lowercase letters: about one
 hundred forty thousand years. Longer beats
 
 42
-00:02:33,253 --> 00:02:33,757
+00:02:37,499 --> 00:02:38,003
 fancier.
 
 43
-00:02:34,907 --> 00:02:40,480
+00:02:38,790 --> 00:02:44,363
 Each extra character multiplies the work.
 A long passphrase is both strong and easy
 
 44
-00:02:40,480 --> 00:02:41,286
+00:02:44,363 --> 00:02:45,169
 to remember.
 
 45
-00:02:41,736 --> 00:02:47,146
+00:02:45,619 --> 00:02:51,029
 But no password is safe if it's reused and
 leaked. Use a different one for each site,
 
 46
-00:02:47,146 --> 00:02:49,565
+00:02:51,029 --> 00:02:53,448
 and turn on two factor authentication.
 
 47
-00:02:50,715 --> 00:02:55,824
+00:02:54,598 --> 00:02:59,707
 Your turn. A four digit PIN has ten
 choices per digit. How many PINs are
 
 48
-00:02:55,824 --> 00:03:00,294
+00:02:59,707 --> 00:03:04,177
 possible, and how long would ten billion
 guesses a second take?
 
 49
-00:03:00,744 --> 00:03:01,938
+00:03:04,627 --> 00:03:05,821
 Pause the video now.
 
 50
-00:03:02,388 --> 00:03:07,279
+00:03:06,271 --> 00:03:11,162
 Ten thousand PINs. That's less than a
 millionth of a second. That's why phones
 
 51
-00:03:07,279 --> 00:03:09,599
+00:03:11,162 --> 00:03:13,482
 lock you out after a few wrong tries.
 
 52
-00:03:10,049 --> 00:03:11,137
+00:03:13,932 --> 00:03:15,020
 Next, encryption.
 
 53
-00:03:12,287 --> 00:03:16,679
+00:03:16,170 --> 00:03:20,839
 When you send a message across the
 internet, it passes through many computers
 
 54
-00:03:16,679 --> 00:03:17,706
+00:03:20,839 --> 00:03:21,930
 you don't control.
 
 55
-00:03:18,156 --> 00:03:20,374
+00:03:22,356 --> 00:03:24,745
 Encryption keeps it secret along the way.
 
 56
-00:03:21,524 --> 00:03:26,410
+00:03:25,407 --> 00:03:30,293
 Encryption turns readable plaintext into
 scrambled ciphertext, using a key.
 
 57
-00:03:26,860 --> 00:03:30,700
+00:03:30,743 --> 00:03:34,583
 Only someone with the right key can
 decrypt it back into plaintext.
 
 58
-00:03:31,850 --> 00:03:36,587
+00:03:35,733 --> 00:03:40,470
 One of the oldest examples is the Caesar
 cipher. Shift every letter by a fixed
 
 59
-00:03:36,587 --> 00:03:37,012
+00:03:40,470 --> 00:03:40,895
 number.
 
 60
-00:03:37,462 --> 00:03:43,286
+00:03:41,345 --> 00:03:47,169
 With a shift of three, A becomes D, B
 becomes E, and CAT becomes F D W.
 
 61
-00:03:44,436 --> 00:03:49,588
+00:03:48,319 --> 00:03:53,471
 The Caesar cipher is easy to break. There
 are only twenty five possible shifts, so a
 
 62
-00:03:49,588 --> 00:03:51,796
+00:03:53,471 --> 00:03:55,679
 computer can try them all instantly.
 
 63
-00:03:52,246 --> 00:03:57,216
+00:03:56,129 --> 00:04:01,099
 Modern encryption uses keys so large that
 trying every one would take longer than
 
 64
-00:03:57,216 --> 00:03:58,689
+00:04:01,099 --> 00:04:02,572
 the age of the universe.
 
 65
-00:03:59,839 --> 00:04:04,655
+00:04:03,722 --> 00:04:08,538
 In symmetric encryption, the same key
 locks and unlocks. It's fast, but both
 
 66
-00:04:04,655 --> 00:04:06,303
+00:04:08,538 --> 00:04:10,186
 people need the key first.
 
 67
-00:04:06,753 --> 00:04:12,061
+00:04:10,636 --> 00:04:15,944
 In public key encryption, each person has
 two keys: a public key anyone can use to
 
 68
-00:04:12,061 --> 00:04:16,268
+00:04:15,944 --> 00:04:20,151
 lock a message, and a private key only
 they can use to unlock it.
 
 69
-00:04:17,418 --> 00:04:23,405
+00:04:21,301 --> 00:04:27,288
 Public key encryption is what makes HTTPS
 work. Your browser and the server use it
 
 70
-00:04:23,405 --> 00:04:27,786
+00:04:27,288 --> 00:04:31,669
 to agree on a secret key, safely, even
 over an open network.
 
 71
-00:04:28,936 --> 00:04:32,840
+00:04:32,819 --> 00:04:36,723
 Your turn. Decrypt this Caesar cipher with
 a shift of three: K L.
 
 72
-00:04:33,290 --> 00:04:34,484
+00:04:37,173 --> 00:04:38,367
 Pause the video now.
 
 73
-00:04:34,934 --> 00:04:40,268
+00:04:38,817 --> 00:04:44,151
 Shift each letter back by three. K becomes
 H, and L becomes I. It says HI.
 
 74
-00:04:40,718 --> 00:04:43,704
+00:04:44,601 --> 00:04:47,801
 Next, let's work through a full example,
 step by step.
 
 75
-00:04:44,855 --> 00:04:49,553
+00:04:48,737 --> 00:04:53,671
 Let's encrypt and decrypt a word with a
 Caesar cipher, including letters that wrap
 
 76
-00:04:49,553 --> 00:04:49,954
+00:04:53,671 --> 00:04:54,092
 around.
 
 77
-00:04:51,104 --> 00:04:56,800
+00:04:54,986 --> 00:05:00,682
 The problem: encrypt the word PIZZA with a
 shift of three. Then decrypt K H O O R.
 
 78
-00:04:57,950 --> 00:05:01,598
+00:05:01,832 --> 00:05:05,714
 To encrypt, move each letter three places
 forward in the alphabet.
 
 79
-00:05:02,048 --> 00:05:07,466
+00:05:06,164 --> 00:05:11,583
 After Z, wrap around to A. So X becomes A,
 Y becomes B, and Z becomes C.
 
 80
-00:05:07,916 --> 00:05:09,730
+00:05:12,033 --> 00:05:14,060
 To decrypt, move three places back.
 
 81
-00:05:10,880 --> 00:05:12,821
+00:05:14,762 --> 00:05:16,703
 P moves to S. I moves to L.
 
 82
-00:05:13,271 --> 00:05:18,391
+00:05:17,153 --> 00:05:22,273
 Z wraps around: Z, A, B, C. So both Zs
 become C. A moves to D.
 
 83
-00:05:18,841 --> 00:05:25,028
+00:05:22,723 --> 00:05:28,910
 PIZZA becomes S L C C D. Decrypting K H O
 O R, three back each, gives HELLO.
 
 84
-00:05:26,178 --> 00:05:31,490
+00:05:30,060 --> 00:05:35,372
 PIZZA encrypts to S L C C D, and K H O O R
 decrypts to HELLO.
 
 85
-00:05:31,940 --> 00:05:37,217
+00:05:35,822 --> 00:05:41,099
 The weakness: there are only twenty five
 possible shifts. A computer tries them all
 
 86
-00:05:37,217 --> 00:05:41,732
+00:05:41,099 --> 00:05:45,614
 instantly. Modern keys have more options
 than there are atoms on Earth.
 
 87
-00:05:42,882 --> 00:05:45,826
+00:05:46,764 --> 00:05:49,708
 Your turn. Decrypt M B Q, with a shift of
 one.
 
 88
-00:05:46,276 --> 00:05:47,470
+00:05:50,158 --> 00:05:51,352
 Pause the video now.
 
 89
-00:05:47,920 --> 00:05:51,056
+00:05:51,802 --> 00:05:54,938
 Move each letter back one: L A P. The word
 is LAP.
 
 90
-00:05:51,506 --> 00:05:53,426
+00:05:55,388 --> 00:05:57,522
 Next, threats like phishing and malware.
 
 91
-00:05:54,576 --> 00:05:58,117
+00:05:58,459 --> 00:06:02,150
 Most attacks don't break encryption. They
 trick people instead.
 
 92
-00:05:58,567 --> 00:05:59,954
+00:06:02,600 --> 00:06:04,114
 Let's learn how to spot them.
 
 93
-00:06:01,104 --> 00:06:05,803
+00:06:04,987 --> 00:06:09,909
 Phishing is a fake message that pretends
 to come from someone you trust, like your
 
 94
-00:06:05,803 --> 00:06:06,949
+00:06:09,909 --> 00:06:11,110
 bank or your school.
 
 95
-00:06:07,399 --> 00:06:11,645
+00:06:11,552 --> 00:06:15,989
 It tries to get you to click a link, or
 type your password into a fake page.
 
 96
-00:06:12,795 --> 00:06:17,507
+00:06:16,678 --> 00:06:21,390
 Look for warning signs. A sender address
 that's slightly wrong. Urgent pressure,
 
 97
-00:06:17,507 --> 00:06:22,160
+00:06:21,390 --> 00:06:26,043
 like your account will be closed today.
 And links that go somewhere unexpected.
 
 98
-00:06:22,610 --> 00:06:26,023
+00:06:26,493 --> 00:06:30,290
 Before you click, hover over a link to see
 where it really goes.
 
 99
-00:06:27,173 --> 00:06:29,264
+00:06:31,056 --> 00:06:33,296
 Malware is software made to cause harm.
 
 100
-00:06:29,714 --> 00:06:34,693
+00:06:33,746 --> 00:06:38,725
 A virus attaches to other files.
 Ransomware locks your files and demands
 
 101
-00:06:34,693 --> 00:06:37,735
+00:06:38,725 --> 00:06:41,768
 money. Spyware secretly watches what you
 do.
 
 102
-00:06:38,885 --> 00:06:43,855
+00:06:42,768 --> 00:06:47,738
 Malware usually gets in through downloads,
 attachments, or old software with known
 
 103
-00:06:43,855 --> 00:06:44,219
+00:06:47,738 --> 00:06:48,102
 holes.
 
 104
-00:06:44,669 --> 00:06:49,447
+00:06:48,552 --> 00:06:53,330
 So only download from trusted sources, and
 keep your system and apps updated.
 
 105
-00:06:50,597 --> 00:06:55,148
+00:06:54,480 --> 00:06:59,031
 Protect yourself with a few habits:
 updates on, strong unique passwords,
 
 106
-00:06:55,148 --> 00:06:59,131
+00:06:59,031 --> 00:07:03,014
 two-factor authentication, and backups of
 your important files.
 
 107
-00:06:59,581 --> 00:07:04,018
+00:07:03,464 --> 00:07:08,072
 If a message feels off, contact the
 company directly, not through the message.
 
 108
-00:07:05,168 --> 00:07:10,289
+00:07:09,051 --> 00:07:14,172
 Your turn. An email says: your account
 will be deleted in one hour, click here to
 
 109
-00:07:10,289 --> 00:07:15,536
+00:07:14,172 --> 00:07:19,419
 log in. The link goes to secure dash login
 dot example dot net. What should you do?
 
 110
-00:07:15,986 --> 00:07:17,181
+00:07:19,869 --> 00:07:21,064
 Pause the video now.
 
 111
-00:07:17,631 --> 00:07:22,178
+00:07:21,514 --> 00:07:26,061
 Don't click it. The urgency and the
 strange link are signs of phishing. Go to
 
 112
-00:07:22,178 --> 00:07:24,009
+00:07:26,061 --> 00:07:27,892
 the real site yourself instead.
 
 113
-00:07:24,459 --> 00:07:27,446
+00:07:28,342 --> 00:07:31,542
 Next, let's work through a full example,
 step by step.
 
 114
-00:07:28,596 --> 00:07:32,905
+00:07:32,479 --> 00:07:36,788
 Let's inspect a suspicious email, clue by
 clue, and decide what to do.
 
 115
-00:07:34,055 --> 00:07:37,469
+00:07:37,938 --> 00:07:41,352
 The problem: you get this email. Is it
 real, or phishing?
 
 116
-00:07:37,919 --> 00:07:43,448
+00:07:41,802 --> 00:07:47,331
 From: support at schoo1 portal dot com.
 Subject: Your account closes today! Click
 
 117
-00:07:43,448 --> 00:07:45,428
+00:07:47,331 --> 00:07:49,311
 here to verify your password.
 
 118
-00:07:46,578 --> 00:07:50,333
+00:07:50,461 --> 00:07:54,450
 Check four things: the sender, the
 pressure, the link, and what it asks for.
 
 119
-00:07:50,783 --> 00:07:54,175
+00:07:54,859 --> 00:07:58,571
 If even one of them looks wrong, stop, and
 don't click anything.
 
 120
-00:07:55,325 --> 00:07:59,826
+00:07:59,208 --> 00:08:03,709
 The sender: school is spelled with the
 number one instead of an L. Red flag.
 
 121
-00:08:00,276 --> 00:08:02,452
+00:08:04,159 --> 00:08:06,335
 The pressure: closes today. Red flag.
 
 122
-00:08:02,902 --> 00:08:07,318
+00:08:06,785 --> 00:08:11,201
 The link: hovering shows a strange web
 address, not your school's. Red flag.
 
 123
-00:08:07,768 --> 00:08:12,717
+00:08:11,651 --> 00:08:16,600
 The request: your password. Real schools
 never ask for it by email. Red flag.
 
 124
-00:08:13,867 --> 00:08:18,284
+00:08:17,750 --> 00:08:22,414
 Four red flags. It's phishing. Don't
 click, don't reply. Report it, and delete
 
 125
-00:08:18,284 --> 00:08:18,454
+00:08:22,414 --> 00:08:23,414
 it.
 
 126
-00:08:18,904 --> 00:08:23,288
+00:08:23,043 --> 00:08:27,427
 If you're unsure, go to the real site
 yourself by typing its address, never
 
 127
-00:08:23,288 --> 00:08:24,749
+00:08:27,427 --> 00:08:28,888
 through the email's link.
 
 128
-00:08:25,899 --> 00:08:30,894
+00:08:29,782 --> 00:08:34,777
 Your turn. A text says you won a free
 phone, and asks you to pay two dollars for
 
 129
-00:08:30,894 --> 00:08:32,705
+00:08:34,777 --> 00:08:36,588
 shipping. Name two red flags.
 
 130
-00:08:33,155 --> 00:08:34,349
+00:08:37,038 --> 00:08:38,232
 Pause the video now.
 
 131
-00:08:34,799 --> 00:08:38,895
+00:08:38,682 --> 00:08:42,778
 It's too good to be true, and it asks for
 payment details. It's a scam.
 
 132
-00:08:39,345 --> 00:08:41,308
+00:08:43,228 --> 00:08:45,191
 Next, privacy, AI and ethics.
 
 133
-00:08:42,458 --> 00:08:47,828
+00:08:46,341 --> 00:08:51,711
 Computers can do amazing things. But they
 also raise big questions about fairness
 
 134
-00:08:47,828 --> 00:08:48,623
+00:08:51,711 --> 00:08:52,506
 and privacy.
 
 135
-00:08:49,073 --> 00:08:50,225
+00:08:52,956 --> 00:08:54,108
 Let's look at a few.
 
 136
-00:08:51,375 --> 00:08:56,236
+00:08:55,258 --> 00:09:00,119
 Apps and websites collect data about you:
 what you click, where you go, who you talk
 
 137
-00:08:56,236 --> 00:08:56,410
+00:09:00,119 --> 00:09:01,119
 to.
 
 138
-00:08:56,860 --> 00:09:00,999
+00:09:00,743 --> 00:09:04,882
 Even small pieces, put together, can
 reveal a lot about a person.
 
 139
-00:09:02,149 --> 00:09:07,818
+00:09:06,032 --> 00:09:11,701
 Personally identifiable information, or
 PII, is data that can identify you, like
 
 140
-00:09:07,818 --> 00:09:10,511
+00:09:11,701 --> 00:09:14,394
 your name, address, birthday, or face.
 
 141
-00:09:10,961 --> 00:09:15,431
+00:09:14,844 --> 00:09:19,639
 Share as little of it as you can, and
 check the privacy settings of the apps you
 
 142
-00:09:15,431 --> 00:09:15,655
+00:09:19,639 --> 00:09:19,879
 use.
 
 143
-00:09:16,805 --> 00:09:21,605
+00:09:20,688 --> 00:09:25,488
 Many A I systems learn from examples
 instead of following rules a person wrote.
 
 144
-00:09:22,055 --> 00:09:27,045
+00:09:25,938 --> 00:09:30,928
 A spam filter, for example, studies
 thousands of emails labeled spam or not
 
 145
-00:09:27,045 --> 00:09:28,775
+00:09:30,928 --> 00:09:32,658
 spam, and learns patterns.
 
 146
-00:09:29,925 --> 00:09:33,978
+00:09:33,808 --> 00:09:37,861
 That's powerful, but it means the A I
 learns whatever is in its data.
 
 147
-00:09:34,428 --> 00:09:39,447
+00:09:38,311 --> 00:09:43,330
 If the training data is unfair or
 incomplete, the A I can be unfair too.
 
 148
-00:09:39,447 --> 00:09:44,954
+00:09:43,330 --> 00:09:48,837
 This is called bias. A face recognition
 system trained mostly on some faces may
 
 149
-00:09:44,954 --> 00:09:46,417
+00:09:48,837 --> 00:09:50,300
 work worse on others.
 
 150
-00:09:47,567 --> 00:09:52,700
+00:09:51,450 --> 00:09:56,583
 People who build these systems can reduce
 bias by using diverse data, testing on
 
 151
-00:09:52,700 --> 00:09:56,485
+00:09:56,583 --> 00:10:00,368
 many groups, and letting humans review
 important decisions.
 
 152
-00:09:56,935 --> 00:10:00,625
+00:10:00,818 --> 00:10:04,508
 As a computer scientist, you get to help
 make technology fair.
 
 153
-00:10:01,775 --> 00:10:06,517
+00:10:05,658 --> 00:10:10,400
 Your turn. An A I that screens job
 applications was trained only on past
 
 154
-00:10:06,517 --> 00:10:10,863
+00:10:10,400 --> 00:10:14,746
 hires, who were mostly from one group.
 What problem might it have?
 
 155
-00:10:11,313 --> 00:10:12,508
+00:10:15,196 --> 00:10:16,391
 Pause the video now.
 
 156
-00:10:12,958 --> 00:10:17,699
+00:10:16,841 --> 00:10:21,582
 Bias. It may learn to favor people like
 the past hires, and unfairly reject
 
 157
-00:10:17,699 --> 00:10:18,142
+00:10:21,582 --> 00:10:22,025
 others.
 
 158
-00:10:18,592 --> 00:10:21,579
+00:10:22,475 --> 00:10:25,675
 Next, let's work through a full example,
 step by step.
 
 159
-00:10:22,729 --> 00:10:26,932
+00:10:26,611 --> 00:10:30,814
 Let's sort real pieces of information, and
 decide what's safe to post.
 
 160
-00:10:28,082 --> 00:10:33,186
+00:10:31,964 --> 00:10:37,068
 The problem: you're making a public gaming
 profile. For each item, is it PII, and
 
 161
-00:10:33,186 --> 00:10:34,951
+00:10:37,068 --> 00:10:38,833
 should it go on the profile?
 
 162
-00:10:35,401 --> 00:10:39,445
+00:10:39,283 --> 00:10:43,651
 Your favorite game, your full name, your
 school's name, your birthday, and a
 
 163
-00:10:39,445 --> 00:10:39,924
+00:10:43,651 --> 00:10:44,168
 nickname.
 
 164
-00:10:41,074 --> 00:10:45,362
+00:10:44,956 --> 00:10:49,244
 Ask one question: could this help a
 stranger find or identify me?
 
 165
-00:10:45,812 --> 00:10:51,036
+00:10:49,694 --> 00:10:54,918
 Also remember that small pieces add up. A
 school plus a birthday narrows things a
 
 166
-00:10:51,036 --> 00:10:51,294
+00:10:54,918 --> 00:10:55,176
 lot.
 
 167
-00:10:52,444 --> 00:10:54,834
+00:10:56,326 --> 00:10:58,716
 Favorite game: not PII. Fine to share.
 
 168
-00:10:55,284 --> 00:10:57,950
+00:10:59,166 --> 00:11:01,832
 Full name: PII. Keep it off a public
 profile.
 
 169
-00:10:58,400 --> 00:11:01,771
+00:11:02,282 --> 00:11:05,802
 School: it reveals where you are every
 day. Keep it private.
 
 170
-00:11:02,221 --> 00:11:07,611
+00:11:06,252 --> 00:11:11,642
 Birthday: PII, and often used in security
 questions. Keep it private. A made up
 
 171
-00:11:07,611 --> 00:11:08,770
+00:11:11,642 --> 00:11:12,802
 nickname is fine.
 
 172
-00:11:09,920 --> 00:11:13,867
+00:11:13,802 --> 00:11:17,749
 The safe profile shows only your nickname
 and your favorite game.
 
 173
-00:11:14,317 --> 00:11:19,637
+00:11:18,199 --> 00:11:23,519
 Tip: check the app's privacy settings too.
 Set your profile to friends only, and turn
 
 174
-00:11:19,637 --> 00:11:20,952
+00:11:23,519 --> 00:11:24,834
 off location sharing.
 
 175
-00:11:22,102 --> 00:11:26,722
+00:11:25,984 --> 00:11:30,891
 Your turn. Is a photo of you in front of
 your house, with the house number showing,
 
 176
-00:11:26,722 --> 00:11:27,947
+00:11:30,891 --> 00:11:32,192
 safe to post publicly?
 
 177
-00:11:28,397 --> 00:11:29,592
+00:11:32,530 --> 00:11:33,724
 Pause the video now.
 
 178
-00:11:30,042 --> 00:11:34,122
+00:11:34,062 --> 00:11:38,502
 No. Your face and your house number
 together show who you are and where you
 
 179
-00:11:34,122 --> 00:11:34,394
+00:11:38,502 --> 00:11:38,798
 live.
 
 180
-00:11:34,844 --> 00:11:36,828
+00:11:39,136 --> 00:11:41,334
 Next, let's put the whole unit together.
 
 181
-00:11:37,977 --> 00:11:42,116
+00:11:41,860 --> 00:11:46,169
 You've learned about passwords,
 encryption, phishing, malware and privacy.
 
 182
-00:11:42,566 --> 00:11:46,982
+00:11:46,619 --> 00:11:51,035
 Now let's set up one new account from
 start to finish, using all of them.
 
 183
-00:11:48,132 --> 00:11:50,542
+00:11:52,015 --> 00:11:54,703
 Here's the plan. You're joining a new
 homework app.
 
 184
-00:11:50,992 --> 00:11:53,403
+00:11:55,153 --> 00:11:57,734
 We'll make sure the account is safe at
 every step.
 
 185
-00:11:54,553 --> 00:12:00,209
+00:11:58,436 --> 00:12:04,092
 Step one: type the address yourself. Check
 for https, so your data is encrypted on
 
 186
-00:12:00,209 --> 00:12:00,761
+00:12:04,092 --> 00:12:04,644
 the way.
 
 187
-00:12:01,211 --> 00:12:04,987
+00:12:05,094 --> 00:12:09,083
 And check the spelling. A fake site might
 use a one instead of an L.
 
 188
-00:12:06,137 --> 00:12:09,892
+00:12:10,020 --> 00:12:13,967
 Step two: the password. Maya twenty eleven
 is short and guessable.
 
 189
-00:12:10,342 --> 00:12:15,429
+00:12:14,417 --> 00:12:19,504
 Four random words is long, so it takes
 ages to crack, and it's easy to remember.
 
 190
-00:12:15,429 --> 00:12:16,955
+00:12:19,504 --> 00:12:21,030
 And it's used only here.
 
 191
-00:12:18,105 --> 00:12:20,793
+00:12:21,988 --> 00:12:24,676
 Step three: turn on two factor
 authentication.
 
 192
-00:12:21,243 --> 00:12:25,744
+00:12:25,126 --> 00:12:29,627
 Now a stolen password isn't enough. An
 attacker would also need your phone.
 
 193
-00:12:26,894 --> 00:12:31,972
+00:12:30,777 --> 00:12:35,855
 Step four: a week later, an email asks you
 to verify your password within an hour.
 
 194
-00:12:32,422 --> 00:12:37,369
+00:12:36,305 --> 00:12:41,252
 Wrong sender, urgency, and a password
 request: three red flags. Report it and
 
 195
-00:12:37,369 --> 00:12:38,011
+00:12:41,252 --> 00:12:41,894
 delete it.
 
 196
-00:12:39,161 --> 00:12:44,263
+00:12:43,044 --> 00:12:48,146
 Step five: privacy. Use a nickname, turn
 off location sharing, and limit who can
 
 197
-00:12:44,263 --> 00:12:45,348
+00:12:48,146 --> 00:12:49,231
 see your profile.
 
 198
-00:12:45,798 --> 00:12:47,867
+00:12:49,681 --> 00:12:51,963
 Your account is now safe at every step.
 
 199
-00:12:49,017 --> 00:12:53,538
+00:12:52,900 --> 00:12:57,421
 Your turn. Your password leaks in a data
 breach, but two factor is on. Can an
 
 200
-00:12:53,538 --> 00:12:55,652
+00:12:57,421 --> 00:12:59,535
 attacker log in? What should you do?
 
 201
-00:12:56,102 --> 00:12:57,296
+00:12:59,985 --> 00:13:01,179
 Pause the video now.
 
 202
-00:12:57,746 --> 00:13:01,949
+00:13:01,629 --> 00:13:05,832
 Not without your phone's code. But change
 the password right away anyway.
 
 203
-00:13:02,399 --> 00:13:07,549
+00:13:06,282 --> 00:13:11,432
 That's the end of Intro to Computer
 Science. Well done! Next, try AP Computer
 
 204
-00:13:07,549 --> 00:13:08,820
+00:13:11,432 --> 00:13:12,703
 Science Principles.
 
 205
-00:13:09,970 --> 00:13:14,399
+00:13:13,853 --> 00:13:18,596
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 206
-00:13:14,399 --> 00:13:14,792
+00:13:18,596 --> 00:13:19,016
 lesson.
 
 207
-00:13:15,242 --> 00:13:16,074
+00:13:19,466 --> 00:13:20,298
 See you there.
 

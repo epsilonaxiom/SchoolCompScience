@@ -1,1578 +1,1582 @@
 1
-00:00:00,000 --> 00:00:04,063
-Welcome to School Computer Science,
-Explained. This is Intro to Computer
+00:00:00,000 --> 00:00:04,965
+How does a photo, a song, or a text
+message become nothing but ones and zeros?
 
 2
-00:00:04,063 --> 00:00:08,465
-Science, Unit 2: Data and Binary. We'll
-see how computers store numbers, text,
+00:00:04,965 --> 00:00:09,993
+By the end of this video, you'll convert
+numbers to binary yourself, and send a
 
 3
-00:00:08,465 --> 00:00:13,035
-images and sound, all as ones and zeros.
-After every lesson, we'll work through a
+00:00:09,993 --> 00:00:11,648
+photo message, bit by bit.
 
 4
-00:00:13,035 --> 00:00:17,493
-full example step by step, and we'll
-finish by putting the whole unit together.
+00:00:12,798 --> 00:00:17,813
+This is School Computer Science,
+Explained. Intro to Computer Science, Unit
 
 5
-00:00:18,667 --> 00:00:21,227
+00:00:17,813 --> 00:00:22,761
+2, Data and Binary. Every lesson comes
+with a worked example. Let's start.
+
+6
+00:00:23,936 --> 00:00:26,581
 You count with ten digits, zero through
 nine.
 
-6
-00:00:21,677 --> 00:00:24,173
+7
+00:00:27,031 --> 00:00:29,527
 A computer only has two. Zero and one.
 
-7
-00:00:24,623 --> 00:00:27,759
+8
+00:00:29,977 --> 00:00:33,113
 So how does a computer count past one?
 Let's find out.
 
-8
-00:00:28,909 --> 00:00:31,725
+9
+00:00:34,178 --> 00:00:36,994
 Inside a computer are billions of tiny
 switches.
 
-9
-00:00:32,175 --> 00:00:36,292
+10
+00:00:37,444 --> 00:00:41,561
 Each switch is either off or on. We write
 off as zero, and on as one.
 
-10
-00:00:36,742 --> 00:00:40,796
+11
+00:00:42,011 --> 00:00:46,065
 A single zero or one is called a bit,
 short for binary digit.
 
-11
-00:00:41,946 --> 00:00:44,420
+12
+00:00:47,215 --> 00:00:49,967
 First, let's look at how our normal
 numbers work.
 
-12
-00:00:44,870 --> 00:00:47,110
+13
+00:00:50,412 --> 00:00:52,844
 Take the number three hundred forty five.
 
-13
-00:00:47,560 --> 00:00:52,638
+14
+00:00:53,290 --> 00:00:58,367
 The five means five ones. The four means
 four tens. The three means three hundreds.
 
-14
-00:00:53,088 --> 00:00:57,994
+15
+00:00:58,813 --> 00:01:03,720
 Each place is worth ten times the place to
 its right. That's why we call it base ten.
 
-15
-00:00:59,144 --> 00:01:01,683
+16
+00:01:04,413 --> 00:01:07,080
 Binary works the same way, but with base
 two.
 
-16
-00:01:02,133 --> 00:01:05,077
+17
+00:01:07,530 --> 00:01:10,645
 Each place is worth two times the place to
 its right.
 
-17
-00:01:05,527 --> 00:01:10,929
+18
+00:01:11,095 --> 00:01:16,496
 So instead of ones, tens and hundreds, the
 places are one, two, four, eight, sixteen,
 
-18
-00:01:10,929 --> 00:01:11,564
+19
+00:01:16,496 --> 00:01:17,132
 and so on.
 
-19
-00:01:12,714 --> 00:01:13,696
+20
+00:01:17,983 --> 00:01:18,965
 Now let's count.
 
-20
-00:01:14,146 --> 00:01:19,010
+21
+00:01:19,415 --> 00:01:24,279
 Zero. One. Now we're out of digits, so we
 carry, just like going from nine to ten.
 
-21
-00:01:19,460 --> 00:01:24,132
+22
+00:01:24,729 --> 00:01:29,401
 One zero is two. One one is three. Carry
 again: one zero zero is four.
 
-22
-00:01:24,582 --> 00:01:29,126
+23
+00:01:29,851 --> 00:01:34,395
 Five, six, seven. And carrying once more,
 one zero zero zero is eight.
 
-23
-00:01:30,276 --> 00:01:33,710
+24
+00:01:35,545 --> 00:01:38,979
 To read a binary number, add up the places
 that hold a one.
 
-24
-00:01:34,160 --> 00:01:35,696
+25
+00:01:39,429 --> 00:01:40,965
 Take one zero one one.
 
-25
-00:01:36,146 --> 00:01:39,581
+26
+00:01:41,415 --> 00:01:45,085
 There's a one in the eights place, the
 twos place, and the ones place.
 
-26
-00:01:40,031 --> 00:01:45,492
+27
+00:01:45,535 --> 00:01:50,996
 Eight plus two plus one is eleven. So one
 zero one one in binary is eleven.
 
-27
-00:01:46,642 --> 00:01:49,586
+28
+00:01:51,911 --> 00:01:55,154
 Going the other way, start with the
 biggest place that fits.
 
-28
-00:01:50,036 --> 00:01:52,980
+29
+00:01:55,604 --> 00:01:58,548
 Let's convert thirteen. Eight fits,
 leaving five.
 
-29
-00:01:53,430 --> 00:01:58,444
+30
+00:01:58,998 --> 00:02:04,011
 Four fits, leaving one. Two doesn't fit,
 so that place gets a zero. And one fits.
 
-30
-00:01:58,894 --> 00:02:01,134
+31
+00:02:04,461 --> 00:02:06,701
 So thirteen is one one zero one.
 
-31
-00:02:02,284 --> 00:02:06,252
+32
+00:02:07,553 --> 00:02:11,521
 Computers usually group bits in eights.
 Eight bits make one byte.
 
-32
-00:02:06,702 --> 00:02:11,310
+33
+00:02:11,971 --> 00:02:16,707
 With eight bits, the biggest number is all
 ones, which is two hundred fifty five.
 
-33
-00:02:11,760 --> 00:02:15,237
+34
+00:02:17,157 --> 00:02:20,677
 Counting zero, that's two hundred fifty
 six different values.
 
-34
-00:02:16,387 --> 00:02:20,184
+35
+00:02:21,656 --> 00:02:25,453
 Now you try. What is one zero zero one
 zero in decimal?
 
-35
-00:02:20,634 --> 00:02:21,829
+36
+00:02:25,903 --> 00:02:27,098
 Pause the video now.
 
-36
-00:02:22,279 --> 00:02:24,647
+37
+00:02:27,548 --> 00:02:29,916
 The answer is eighteen: sixteen plus two.
 
-37
-00:02:25,097 --> 00:02:28,084
+38
+00:02:30,366 --> 00:02:33,566
 Next, let's work through a full example,
 step by step.
 
-38
-00:02:29,233 --> 00:02:33,478
+39
+00:02:34,503 --> 00:02:38,748
 Let's convert a number to binary, step by
 step, and then check our answer.
 
-39
-00:02:34,628 --> 00:02:38,170
+40
+00:02:39,898 --> 00:02:43,440
 The problem: write forty five in binary,
 using six bits.
 
-40
-00:02:38,620 --> 00:02:40,817
+41
+00:02:43,890 --> 00:02:46,215
 Then convert it back to make sure it's
 right.
 
-41
-00:02:41,967 --> 00:02:46,559
+42
+00:02:47,237 --> 00:02:52,052
 Here's the method. List the place values:
 thirty two, sixteen, eight, four, two,
 
-42
-00:02:46,559 --> 00:02:46,788
+43
+00:02:52,052 --> 00:02:52,293
 one.
 
-43
-00:02:47,238 --> 00:02:51,718
+44
+00:02:52,648 --> 00:02:57,405
 Start at the biggest place. If it fits in
 what's left, write a one and subtract it.
 
-44
-00:02:52,168 --> 00:02:55,475
+45
+00:02:57,759 --> 00:03:01,343
 If it doesn't fit, write a zero. Then move
 to the next place.
 
-45
-00:02:56,625 --> 00:03:00,380
+46
+00:03:01,895 --> 00:03:05,650
 Thirty two fits in forty five. Write one,
 and thirteen is left.
 
-46
-00:03:00,830 --> 00:03:03,454
+47
+00:03:06,100 --> 00:03:08,724
 Sixteen doesn't fit in thirteen. Write
 zero.
 
-47
-00:03:03,904 --> 00:03:05,760
+48
+00:03:09,174 --> 00:03:11,094
 Eight fits. Write one, five left.
 
-48
-00:03:06,210 --> 00:03:07,874
+49
+00:03:11,544 --> 00:03:13,378
 Four fits. Write one, one left.
 
-49
-00:03:08,324 --> 00:03:09,860
+50
+00:03:13,828 --> 00:03:15,364
 Two doesn't fit. Zero.
 
-50
-00:03:10,310 --> 00:03:12,464
+51
+00:03:15,814 --> 00:03:18,140
 One fits. Write one, and nothing is left.
 
-51
-00:03:13,614 --> 00:03:16,857
+52
+00:03:18,884 --> 00:03:22,127
 So forty five is one zero one one zero
 one.
 
-52
-00:03:17,307 --> 00:03:21,638
+53
+00:03:22,577 --> 00:03:26,908
 Check it: thirty two plus eight plus four
 plus one is forty five. It works.
 
-53
-00:03:22,088 --> 00:03:26,842
+54
+00:03:27,358 --> 00:03:32,112
 Common mistake: skipping the zeros. Every
 place gets a bit, even when it doesn't
 
-54
-00:03:26,842 --> 00:03:27,080
+55
+00:03:32,112 --> 00:03:32,350
 fit.
 
-55
-00:03:28,230 --> 00:03:31,686
+56
+00:03:33,500 --> 00:03:36,956
 Your turn. Write twenty six in binary,
 using five bits.
 
-56
-00:03:32,136 --> 00:03:33,330
+57
+00:03:37,406 --> 00:03:38,600
 Pause the video now.
 
-57
-00:03:33,780 --> 00:03:38,452
+58
+00:03:39,050 --> 00:03:43,722
 One one zero one zero. Sixteen plus eight
 plus two is twenty six.
 
-58
-00:03:38,902 --> 00:03:41,953
+59
+00:03:44,172 --> 00:03:47,223
 Next, hexadecimal, a shorter way to write
 binary.
 
-59
-00:03:43,103 --> 00:03:47,498
+60
+00:03:48,373 --> 00:03:52,768
 Here's a byte in binary: one one zero one,
 zero one one zero.
 
-60
-00:03:47,948 --> 00:03:50,337
+61
+00:03:53,218 --> 00:03:55,799
 Eight digits, and it's easy to lose your
 place.
 
-61
-00:03:50,787 --> 00:03:55,438
+62
+00:03:56,249 --> 00:04:00,900
 Programmers use a shorter way to write the
 same thing. It's called hexadecimal.
 
-62
-00:03:56,588 --> 00:04:00,193
+63
+00:04:01,858 --> 00:04:05,463
 Hexadecimal is base sixteen, so it needs
 sixteen digits.
 
-63
-00:04:00,643 --> 00:04:02,627
+64
+00:04:05,913 --> 00:04:08,089
 Zero through nine give us ten of them.
 
-64
-00:04:03,077 --> 00:04:08,319
+65
+00:04:08,539 --> 00:04:13,781
 For the other six, we borrow letters. A is
 ten, B is eleven, C is twelve, D is
 
-65
-00:04:08,319 --> 00:04:11,141
+66
+00:04:13,781 --> 00:04:16,603
 thirteen, E is fourteen, and F is fifteen.
 
-66
-00:04:12,291 --> 00:04:13,891
+67
+00:04:17,561 --> 00:04:19,161
 Here's why hex is so useful.
 
-67
-00:04:14,341 --> 00:04:19,721
+68
+00:04:19,611 --> 00:04:24,991
 Four bits can make exactly sixteen
 patterns, from zero zero zero zero up to
 
-68
-00:04:19,721 --> 00:04:20,869
+69
+00:04:24,991 --> 00:04:26,139
 one one one one.
 
-69
-00:04:21,319 --> 00:04:26,780
+70
+00:04:26,589 --> 00:04:32,050
 That's the same as one hex digit. So every
 group of four bits becomes one hex digit.
 
-70
-00:04:27,930 --> 00:04:31,216
+71
+00:04:33,200 --> 00:04:36,486
 Let's convert our byte. Split it into two
 groups of four.
 
-71
-00:04:31,666 --> 00:04:37,063
+72
+00:04:36,936 --> 00:04:42,333
 One one zero one is eight plus four plus
 one, which is thirteen. In hex, that's D.
 
-72
-00:04:37,513 --> 00:04:40,713
+73
+00:04:42,783 --> 00:04:45,983
 Zero one one zero is four plus two, which
 is six.
 
-73
-00:04:41,163 --> 00:04:44,896
+74
+00:04:46,433 --> 00:04:50,166
 So the byte is D six in hex. Two
 characters instead of eight.
 
-74
-00:04:46,046 --> 00:04:50,840
+75
+00:04:51,316 --> 00:04:56,110
 Hex has place values too, but each place
 is worth sixteen times the one to its
 
-75
-00:04:50,840 --> 00:04:51,209
+76
+00:04:56,110 --> 00:04:56,479
 right.
 
-76
-00:04:51,659 --> 00:04:56,246
+77
+00:04:56,929 --> 00:05:01,516
 In D six, the D is in the sixteens place,
 and the six is in the ones place.
 
-77
-00:04:56,696 --> 00:05:01,509
+78
+00:05:01,966 --> 00:05:06,779
 Thirteen times sixteen is two hundred
 eight. Add six, and you get two hundred
 
-78
-00:05:01,509 --> 00:05:02,072
+79
+00:05:06,779 --> 00:05:07,342
 fourteen.
 
-79
-00:05:03,222 --> 00:05:05,120
+80
+00:05:08,492 --> 00:05:10,390
 You've probably seen hex already.
 
-80
-00:05:05,570 --> 00:05:11,887
+81
+00:05:10,840 --> 00:05:17,157
 Web colors are written in hex. Pound F F
 eight eight zero zero means red F F, green
 
-81
-00:05:11,887 --> 00:05:14,018
+82
+00:05:17,157 --> 00:05:19,288
 eight eight, blue zero zero.
 
-82
-00:05:14,468 --> 00:05:19,674
+83
+00:05:19,738 --> 00:05:24,944
 F F is two hundred fifty five, the most
 red possible. So this color is orange.
 
-83
-00:05:20,124 --> 00:05:25,624
+84
+00:05:25,394 --> 00:05:30,894
 Hex also shows up in memory addresses and
 error codes, anywhere people need to read
 
-84
-00:05:25,624 --> 00:05:26,353
+85
+00:05:30,894 --> 00:05:31,623
 raw binary.
 
-85
-00:05:27,503 --> 00:05:32,196
+86
+00:05:32,773 --> 00:05:37,466
 Your turn. Convert one zero one zero, zero
 zero one one to hex.
 
-86
-00:05:32,646 --> 00:05:33,841
+87
+00:05:37,916 --> 00:05:39,111
 Pause the video now.
 
-87
-00:05:34,291 --> 00:05:39,240
+88
+00:05:39,561 --> 00:05:44,510
 One zero one zero is ten, which is A. Zero
 zero one one is three.
 
-88
-00:05:39,690 --> 00:05:42,677
+89
+00:05:44,960 --> 00:05:48,160
 Next, let's work through a full example,
 step by step.
 
-89
-00:05:43,827 --> 00:05:47,838
+90
+00:05:49,097 --> 00:05:53,108
 Let's decode a real web color from hex
 into red, green and blue.
 
-90
-00:05:48,988 --> 00:05:53,724
+91
+00:05:54,258 --> 00:05:58,994
 The problem: a web page uses the color
 pound three C, nine F, D two.
 
-91
-00:05:54,174 --> 00:05:58,227
+92
+00:05:59,444 --> 00:06:03,497
 How much red, green and blue is in it,
 from zero to two fifty five?
 
-92
-00:05:59,377 --> 00:06:03,964
+93
+00:06:04,647 --> 00:06:09,234
 Here's the method. Split the six digits
 into three pairs: red, green, blue.
 
-93
-00:06:04,414 --> 00:06:08,744
+94
+00:06:09,684 --> 00:06:14,014
 For each pair, multiply the first digit by
 sixteen, and add the second.
 
-94
-00:06:09,194 --> 00:06:11,712
+95
+00:06:14,464 --> 00:06:17,195
 Remember, A is ten, up to F, which is
 fifteen.
 
-95
-00:06:12,862 --> 00:06:17,427
+96
+00:06:18,132 --> 00:06:22,697
 Red is three C. Three times sixteen is
 forty eight, plus twelve is sixty.
 
-96
-00:06:17,877 --> 00:06:23,640
+97
+00:06:23,147 --> 00:06:28,910
 Green is nine F. Nine times sixteen is one
 forty four, plus fifteen is one fifty
 
-97
-00:06:23,640 --> 00:06:24,000
+98
+00:06:28,910 --> 00:06:29,270
 nine.
 
-98
-00:06:24,450 --> 00:06:29,649
+99
+00:06:29,720 --> 00:06:34,919
 Blue is D two. D is thirteen. Thirteen
 times sixteen is two hundred eight, plus
 
-99
-00:06:29,649 --> 00:06:30,636
+100
+00:06:34,919 --> 00:06:35,906
 two is two ten.
 
-100
-00:06:31,786 --> 00:06:36,800
+101
+00:06:37,056 --> 00:06:42,070
 So the color is red sixty, green one fifty
 nine, blue two ten: a sky blue.
 
-101
-00:06:37,250 --> 00:06:42,856
+102
+00:06:42,520 --> 00:06:48,126
 Common mistake: adding the digits instead
 of multiplying the first by sixteen. Three
 
-102
-00:06:42,856 --> 00:06:43,991
+103
+00:06:48,126 --> 00:06:49,261
 C is not fifteen.
 
-103
-00:06:45,141 --> 00:06:50,538
+104
+00:06:50,411 --> 00:06:55,808
 Your turn. What is the red value in the
 color pound eight zero, zero zero, zero
 
-104
-00:06:50,538 --> 00:06:50,880
+105
+00:06:55,808 --> 00:06:56,150
 zero?
 
-105
-00:06:51,330 --> 00:06:52,524
+106
+00:06:56,600 --> 00:06:57,794
 Pause the video now.
 
-106
-00:06:52,974 --> 00:06:57,604
+107
+00:06:58,244 --> 00:07:02,874
 Eight times sixteen plus zero, which is
 one twenty eight. It's a dark red.
 
-107
-00:06:58,054 --> 00:06:59,846
+108
+00:07:03,324 --> 00:07:05,116
 Next, how computers store text.
 
-108
-00:07:00,996 --> 00:07:04,324
+109
+00:07:06,265 --> 00:07:09,593
 A computer can only store numbers. Ones
 and zeros.
 
-109
-00:07:04,774 --> 00:07:07,803
+110
+00:07:10,038 --> 00:07:13,302
 So when you type the letter A, what
 actually gets saved?
 
-110
-00:07:08,253 --> 00:07:10,365
+111
+00:07:13,746 --> 00:07:16,093
 Let's find out how text becomes numbers.
 
-111
-00:07:11,515 --> 00:07:15,099
+112
+00:07:16,784 --> 00:07:20,432
 The trick is an agreement. Every character
 gets its own number.
 
-112
-00:07:15,549 --> 00:07:20,899
+113
+00:07:20,882 --> 00:07:26,232
 Capital A is sixty five. B is sixty six, C
 is sixty seven, and so on through the
 
-113
-00:07:20,899 --> 00:07:21,501
+114
+00:07:26,232 --> 00:07:26,834
 alphabet.
 
-114
-00:07:21,951 --> 00:07:26,794
+115
+00:07:27,284 --> 00:07:32,127
 Lowercase letters start at ninety seven.
 Even a space has a number: thirty two.
 
-115
-00:07:27,944 --> 00:07:30,931
+116
+00:07:33,213 --> 00:07:36,200
 Let's encode the word Hi, with an
 exclamation mark.
 
-116
-00:07:31,381 --> 00:07:36,625
+117
+00:07:36,650 --> 00:07:41,894
 H is seventy two. Lowercase i is one
 hundred five. The exclamation mark is
 
-117
-00:07:36,625 --> 00:07:37,546
+118
+00:07:41,894 --> 00:07:42,815
 thirty three.
 
-118
-00:07:37,996 --> 00:07:40,748
+119
+00:07:43,265 --> 00:07:46,017
 In memory, those are just three bytes of
 binary.
 
-119
-00:07:41,898 --> 00:07:45,951
+120
+00:07:47,167 --> 00:07:51,220
 This table is called ASCII. It was created
 in the nineteen sixties.
 
-120
-00:07:46,401 --> 00:07:51,346
+121
+00:07:51,670 --> 00:07:56,615
 ASCII uses seven bits, so it has room for
 one hundred twenty eight characters:
 
-121
-00:07:51,346 --> 00:07:55,276
+122
+00:07:56,615 --> 00:08:00,545
 English letters, digits, punctuation, and
 a few control codes.
 
-122
-00:07:55,726 --> 00:08:00,966
+123
+00:08:00,995 --> 00:08:06,235
 Here's a surprise. The character seven is
 stored as fifty five, not as the number
 
-123
-00:08:00,966 --> 00:08:03,683
+124
+00:08:06,235 --> 00:08:08,952
 seven. A digit you type is text, not math.
 
-124
-00:08:04,833 --> 00:08:08,097
+125
+00:08:10,102 --> 00:08:13,729
 But one hundred twenty eight characters
 isn't enough for the world.
 
-125
-00:08:08,547 --> 00:08:13,198
+126
+00:08:14,179 --> 00:08:18,830
 What about accented letters, Greek,
 Russian, Japanese, Chinese, or emoji?
 
-126
-00:08:13,648 --> 00:08:18,449
+127
+00:08:19,280 --> 00:08:24,080
 Unicode solves this. It gives a number,
 called a code point, to over one hundred
 
-127
-00:08:18,449 --> 00:08:21,989
+128
+00:08:24,080 --> 00:08:27,621
 fifty thousand characters from nearly
 every writing system.
 
-128
-00:08:22,439 --> 00:08:26,258
+129
+00:08:28,071 --> 00:08:31,890
 A is still sixty five, so ASCII fits right
 inside Unicode.
 
-129
-00:08:27,408 --> 00:08:30,757
+130
+00:08:32,677 --> 00:08:36,026
 To store Unicode, most of the web uses UTF
 eight.
 
-130
-00:08:31,207 --> 00:08:34,322
+131
+00:08:36,476 --> 00:08:39,591
 In UTF eight, a character takes one to
 four bytes.
 
-131
-00:08:34,772 --> 00:08:40,263
+132
+00:08:40,041 --> 00:08:45,532
 Plain English letters still use one byte,
 exactly like ASCII. Other characters use
 
-132
-00:08:40,263 --> 00:08:42,004
+133
+00:08:45,532 --> 00:08:47,273
 more. An emoji takes four.
 
-133
-00:08:43,154 --> 00:08:47,485
+134
+00:08:48,423 --> 00:08:52,754
 Your turn. Decode these numbers: sixty
 seven, sixty five, eighty four.
 
-134
-00:08:47,935 --> 00:08:49,129
+135
+00:08:53,204 --> 00:08:54,398
 Pause the video now.
 
-135
-00:08:49,579 --> 00:08:54,529
+136
+00:08:54,848 --> 00:08:59,798
 Sixty seven is C, sixty five is A, and
 eighty four is T. The word is cat.
 
-136
-00:08:54,979 --> 00:08:57,965
+137
+00:09:00,248 --> 00:09:03,448
 Next, let's work through a full example,
 step by step.
 
-137
-00:08:59,115 --> 00:09:02,315
+138
+00:09:04,385 --> 00:09:07,585
 Let's turn a word into the exact bits a
 computer stores.
 
-138
-00:09:03,465 --> 00:09:07,220
+139
+00:09:08,735 --> 00:09:12,490
 The problem: encode the word Go, with a
 capital G, in ASCII.
 
-139
-00:09:07,670 --> 00:09:11,062
+140
+00:09:12,940 --> 00:09:16,332
 Give each letter's number, its binary, and
 the total size.
 
-140
-00:09:12,212 --> 00:09:15,604
+141
+00:09:17,482 --> 00:09:21,130
 Here's the method. Find each letter's
 position in the alphabet.
 
-141
-00:09:16,054 --> 00:09:19,894
+142
+00:09:21,580 --> 00:09:25,420
 Capital letters start at sixty five,
 lowercase at ninety seven.
 
-142
-00:09:20,344 --> 00:09:22,114
+143
+00:09:25,870 --> 00:09:27,811
 Then write each number as eight bits.
 
-143
-00:09:23,264 --> 00:09:27,360
+144
+00:09:28,534 --> 00:09:32,630
 G is the seventh letter. Sixty five plus
 six is seventy one.
 
-144
-00:09:27,810 --> 00:09:34,407
+145
+00:09:33,080 --> 00:09:39,677
 Seventy one is sixty four plus four plus
 two plus one: zero one zero zero, zero one
 
-145
-00:09:34,407 --> 00:09:35,042
+146
+00:09:39,677 --> 00:09:40,312
 one one.
 
-146
-00:09:35,492 --> 00:09:40,356
+147
+00:09:40,762 --> 00:09:45,626
 o is the fifteenth letter. Ninety seven
 plus fourteen is one hundred eleven.
 
-147
-00:09:40,806 --> 00:09:46,654
+148
+00:09:46,076 --> 00:09:51,924
 One eleven is sixty four plus thirty two
 plus eight plus four plus two plus one:
 
-148
-00:09:46,654 --> 00:09:49,212
+149
+00:09:51,924 --> 00:09:54,482
 zero one one zero, one one one one.
 
-149
-00:09:50,362 --> 00:09:54,010
+150
+00:09:55,632 --> 00:09:59,280
 The word Go is stored as two bytes,
 sixteen bits in total.
 
-150
-00:09:54,460 --> 00:09:59,564
+151
+00:09:59,730 --> 00:10:04,834
 Common mistake: using sixty five for
 lowercase letters. Lowercase starts at
 
-151
-00:09:59,564 --> 00:10:02,694
+152
+00:10:04,834 --> 00:10:07,964
 ninety seven, so G and g have different
 codes.
 
-152
-00:10:03,844 --> 00:10:06,639
+153
+00:10:09,114 --> 00:10:12,122
 Your turn. What is the ASCII number of a
 capital E?
 
-153
-00:10:07,089 --> 00:10:08,284
+154
+00:10:12,572 --> 00:10:13,767
 Pause the video now.
 
-154
-00:10:08,734 --> 00:10:12,531
+155
+00:10:14,217 --> 00:10:18,014
 Sixty nine. E is the fifth letter, so
 sixty five plus four.
 
-155
-00:10:12,981 --> 00:10:14,816
+156
+00:10:18,464 --> 00:10:20,299
 Next, how images become numbers.
 
-156
-00:10:15,966 --> 00:10:18,675
+157
+00:10:21,235 --> 00:10:23,944
 Every photo on your phone is stored as
 numbers.
 
-157
-00:10:19,125 --> 00:10:23,520
+158
+00:10:24,394 --> 00:10:28,960
 But a picture isn't text, and it isn't a
 single number. So how does that work?
 
-158
-00:10:23,970 --> 00:10:24,909
+159
+00:10:29,410 --> 00:10:30,348
 Let's zoom in.
 
-159
-00:10:26,059 --> 00:10:30,773
+160
+00:10:31,328 --> 00:10:36,042
 Zoom in far enough on any digital image,
 and you'll see a grid of tiny squares.
 
-160
-00:10:31,223 --> 00:10:34,445
+161
+00:10:36,492 --> 00:10:39,884
 Each square is called a pixel, short for
 picture element.
 
-161
-00:10:34,895 --> 00:10:40,164
+162
+00:10:40,334 --> 00:10:45,604
 A pixel shows exactly one color. The whole
 image is just a grid of colored pixels.
 
-162
-00:10:41,314 --> 00:10:43,639
+163
+00:10:46,583 --> 00:10:49,186
 Let's start simple, with only black and
 white.
 
-163
-00:10:44,089 --> 00:10:47,865
+164
+00:10:49,636 --> 00:10:53,412
 One bit per pixel is enough. Zero for
 black, one for white.
 
-164
-00:10:48,315 --> 00:10:53,377
+165
+00:10:53,862 --> 00:10:58,924
 So this little eight by eight smiley face
 is just sixty four bits, written row by
 
-165
-00:10:53,377 --> 00:10:53,627
+166
+00:10:58,924 --> 00:10:59,174
 row.
 
-166
-00:10:54,777 --> 00:10:58,084
+167
+00:11:00,046 --> 00:11:03,438
 For color, screens mix three lights: red,
 green, and blue.
 
-167
-00:10:58,534 --> 00:11:03,437
+168
+00:11:03,888 --> 00:11:08,791
 Each one gets a brightness from zero to
 two hundred fifty five, which fits in one
 
-168
-00:11:03,437 --> 00:11:03,739
+169
+00:11:08,791 --> 00:11:09,094
 byte.
 
-169
-00:11:04,189 --> 00:11:09,261
+170
+00:11:09,544 --> 00:11:14,615
 Full red with no green or blue is pure
 red. Red and green together make yellow.
 
-170
-00:11:09,261 --> 00:11:11,123
+171
+00:11:14,615 --> 00:11:16,477
 All three at full make white.
 
-171
-00:11:12,273 --> 00:11:16,262
+172
+00:11:17,542 --> 00:11:21,531
 Three bytes per pixel gives over sixteen
 million possible colors.
 
-172
-00:11:16,712 --> 00:11:21,736
+173
+00:11:21,981 --> 00:11:27,005
 That's two hundred fifty six, times two
 hundred fifty six, times two hundred fifty
 
-173
-00:11:21,736 --> 00:11:21,981
+174
+00:11:27,005 --> 00:11:27,250
 six.
 
-174
-00:11:23,131 --> 00:11:24,475
+175
+00:11:28,400 --> 00:11:29,915
 Now let's count the cost.
 
-175
-00:11:24,925 --> 00:11:29,853
+176
+00:11:30,365 --> 00:11:35,293
 A typical phone photo is about four
 thousand by three thousand pixels. That's
 
-176
-00:11:29,853 --> 00:11:31,261
+177
+00:11:35,293 --> 00:11:36,701
 twelve million pixels.
 
-177
-00:11:31,711 --> 00:11:36,550
+178
+00:11:37,151 --> 00:11:41,989
 At three bytes each, that's thirty six
 million bytes, about thirty six megabytes,
 
-178
-00:11:36,550 --> 00:11:37,386
+179
+00:11:41,989 --> 00:11:42,826
 for one photo.
 
-179
-00:11:37,836 --> 00:11:41,697
+180
+00:11:43,276 --> 00:11:47,137
 That's why images are usually compressed,
 which is coming up soon.
 
-180
-00:11:42,847 --> 00:11:47,327
+181
+00:11:48,116 --> 00:11:52,596
 Resolution is the number of pixels. More
 pixels means finer detail.
 
-181
-00:11:47,777 --> 00:11:52,416
+182
+00:11:53,046 --> 00:11:57,685
 Color depth is the number of bits per
 pixel. More bits means more possible
 
-182
-00:11:52,416 --> 00:11:52,855
+183
+00:11:57,685 --> 00:11:58,124
 colors.
 
-183
-00:11:53,305 --> 00:11:56,718
+184
+00:11:58,574 --> 00:12:01,987
 Both make images look better, and both
 make files bigger.
 
-184
-00:11:57,868 --> 00:12:03,403
+185
+00:12:03,137 --> 00:12:08,672
 Your turn. A tiny image is ten pixels wide
 and ten pixels tall, with three bytes per
 
-185
-00:12:03,403 --> 00:12:03,799
+186
+00:12:08,672 --> 00:12:09,068
 pixel.
 
-186
-00:12:04,249 --> 00:12:06,681
+187
+00:12:09,518 --> 00:12:11,950
 How many bytes is it? Pause the video now.
 
-187
-00:12:07,131 --> 00:12:12,229
+188
+00:12:12,400 --> 00:12:17,498
 Ten times ten is one hundred pixels. Times
 three bytes is three hundred bytes.
 
-188
-00:12:12,679 --> 00:12:15,666
+189
+00:12:17,948 --> 00:12:21,148
 Next, let's work through a full example,
 step by step.
 
-189
-00:12:16,816 --> 00:12:21,424
+190
+00:12:22,085 --> 00:12:26,693
 Let's work out exactly how much space a
 photo takes, before any compression.
 
-190
-00:12:22,574 --> 00:12:27,737
+191
+00:12:27,843 --> 00:12:33,006
 The problem: a webcam image is six forty
 by four eighty pixels, in full color.
 
-191
-00:12:28,187 --> 00:12:30,597
+192
+00:12:33,456 --> 00:12:36,037
 How many bytes, and about how many
 megabytes?
 
-192
-00:12:31,747 --> 00:12:35,737
+193
+00:12:37,016 --> 00:12:41,219
 Here's the method. Multiply width by
 height to get the number of pixels.
 
-193
-00:12:36,187 --> 00:12:39,749
+194
+00:12:41,669 --> 00:12:45,360
 Full color is twenty four bits, which is
 three bytes per pixel.
 
-194
-00:12:40,199 --> 00:12:43,591
+195
+00:12:45,810 --> 00:12:49,202
 Multiply, then divide by about a million
 for megabytes.
 
-195
-00:12:44,741 --> 00:12:49,648
+196
+00:12:50,010 --> 00:12:54,917
 Six forty times four eighty is three
 hundred seven thousand two hundred pixels.
 
-196
-00:12:50,098 --> 00:12:54,404
+197
+00:12:55,367 --> 00:12:59,889
 Each pixel takes three bytes, so that's
 nine hundred twenty one thousand six
 
-197
-00:12:54,404 --> 00:12:55,197
+198
+00:12:59,889 --> 00:13:00,722
 hundred bytes.
 
-198
-00:12:55,647 --> 00:12:59,316
+199
+00:13:01,172 --> 00:13:04,841
 Divide by a million: about zero point nine
 two megabytes.
 
-199
-00:13:00,466 --> 00:13:05,734
+200
+00:13:05,735 --> 00:13:11,003
 One webcam frame is almost a megabyte. A
 video at thirty frames a second would be
 
-200
-00:13:05,734 --> 00:13:08,530
+201
+00:13:11,003 --> 00:13:13,799
 nearly twenty eight megabytes every
 second!
 
-201
-00:13:08,980 --> 00:13:12,479
+202
+00:13:14,249 --> 00:13:17,748
 That's why images and video are almost
 always compressed.
 
-202
-00:13:13,629 --> 00:13:18,723
+203
+00:13:18,898 --> 00:13:23,992
 Your turn. A black and white icon is
 thirty two by thirty two pixels, with one
 
-203
-00:13:18,723 --> 00:13:21,074
+204
+00:13:23,992 --> 00:13:26,343
 bit per pixel. How many bytes is it?
 
-204
-00:13:21,524 --> 00:13:22,719
+205
+00:13:26,793 --> 00:13:27,988
 Pause the video now.
 
-205
-00:13:23,169 --> 00:13:27,490
+206
+00:13:28,438 --> 00:13:32,759
 Thirty two times thirty two is one
 thousand twenty four bits. Divide by
 
-206
-00:13:27,490 --> 00:13:29,803
+207
+00:13:32,759 --> 00:13:35,072
 eight: one hundred twenty eight bytes.
 
-207
-00:13:30,253 --> 00:13:32,003
+208
+00:13:35,522 --> 00:13:37,506
 Next, how sound becomes numbers.
 
-208
-00:13:33,153 --> 00:13:37,612
+209
+00:13:38,422 --> 00:13:42,881
 Music, voices, this narration. A computer
 stores all of it as numbers.
 
-209
-00:13:38,062 --> 00:13:42,499
+210
+00:13:43,331 --> 00:13:47,768
 But sound is a smooth wave in the air. How
 do you turn a wave into numbers?
 
-210
-00:13:42,949 --> 00:13:44,229
+211
+00:13:48,218 --> 00:13:49,583
 The answer is sampling.
 
-211
-00:13:45,379 --> 00:13:51,194
+212
+00:13:50,648 --> 00:13:56,463
 Sound is a vibration. A microphone turns
 it into a signal that rises and falls over
 
-212
-00:13:51,194 --> 00:13:51,544
+213
+00:13:56,463 --> 00:13:56,813
 time.
 
-213
-00:13:51,994 --> 00:13:56,730
+214
+00:13:57,263 --> 00:14:01,999
 This curve is smooth and continuous. It
 has a value at every single instant.
 
-214
-00:13:57,180 --> 00:14:02,133
+215
+00:14:02,449 --> 00:14:07,402
 A computer can't store infinitely many
 values, so it measures the wave at regular
 
-215
-00:14:02,133 --> 00:14:03,111
+216
+00:14:07,402 --> 00:14:08,380
 moments instead.
 
-216
-00:14:04,261 --> 00:14:08,595
+217
+00:14:09,530 --> 00:14:14,232
 Each measurement is called a sample. It
 records the height of the wave at that
 
-217
-00:14:08,595 --> 00:14:09,040
+218
+00:14:14,232 --> 00:14:14,714
 instant.
 
-218
-00:14:09,490 --> 00:14:13,436
+219
+00:14:15,003 --> 00:14:19,227
 Store the samples in order, and you have
 the sound as a list of numbers.
 
-219
-00:14:13,886 --> 00:14:17,513
+220
+00:14:19,515 --> 00:14:23,483
 To play it back, the computer rebuilds the
 wave from those samples.
 
-220
-00:14:18,663 --> 00:14:21,202
+221
+00:14:23,932 --> 00:14:26,620
 How often you sample is called the sample
 rate.
 
-221
-00:14:21,652 --> 00:14:26,644
+222
+00:14:27,070 --> 00:14:32,062
 Sample too slowly, and you miss the fast
 wiggles. The wave you rebuild looks wrong.
 
-222
-00:14:27,094 --> 00:14:30,507
+223
+00:14:32,512 --> 00:14:35,925
 Sample faster, and the copy gets closer to
 the original.
 
-223
-00:14:31,657 --> 00:14:36,670
+224
+00:14:36,926 --> 00:14:41,939
 Music on a CD uses forty four thousand one
 hundred samples every second.
 
-224
-00:14:37,120 --> 00:14:40,640
+225
+00:14:42,389 --> 00:14:46,101
 That's fast enough to capture every pitch
 most humans can hear.
 
-225
-00:14:41,790 --> 00:14:45,353
+226
+00:14:47,059 --> 00:14:50,857
 The second setting is bit depth: how many
 bits store each sample.
 
-226
-00:14:45,803 --> 00:14:50,427
+227
+00:14:51,307 --> 00:14:55,931
 With only a few bits, each sample has to
 snap to a few allowed levels, and the
 
-227
-00:14:50,427 --> 00:14:51,435
+228
+00:14:55,931 --> 00:14:56,939
 sound gets rough.
 
-228
-00:14:51,885 --> 00:14:57,380
+229
+00:14:57,389 --> 00:15:02,884
 CD audio uses sixteen bits, which allows
 sixty five thousand five hundred thirty
 
-229
-00:14:57,380 --> 00:14:58,136
+230
+00:15:02,884 --> 00:15:03,639
 six levels.
 
-230
-00:14:59,286 --> 00:15:01,846
+231
+00:15:04,555 --> 00:15:07,115
 So how big is one minute of CD audio?
 
-231
-00:15:02,296 --> 00:15:07,416
+232
+00:15:07,565 --> 00:15:12,685
 Forty four thousand one hundred samples,
 times two bytes, times two channels for
 
-232
-00:15:07,416 --> 00:15:09,208
+233
+00:15:12,685 --> 00:15:14,477
 stereo, times sixty seconds.
 
-233
-00:15:09,658 --> 00:15:13,754
+234
+00:15:14,927 --> 00:15:19,279
 That's about ten and a half million bytes,
 roughly ten megabytes per minute.
 
-234
-00:15:14,904 --> 00:15:20,002
+235
+00:15:20,173 --> 00:15:25,271
 Your turn. A recording uses ten thousand
 samples per second, with one byte per
 
-235
-00:15:20,002 --> 00:15:21,048
+236
+00:15:25,271 --> 00:15:26,317
 sample, in mono.
 
-236
-00:15:21,498 --> 00:15:24,570
+237
+00:15:26,767 --> 00:15:29,839
 How many bytes for ten seconds? Pause the
 video now.
 
-237
-00:15:25,020 --> 00:15:28,966
+238
+00:15:30,289 --> 00:15:34,235
 Ten thousand times one times ten is one
 hundred thousand bytes.
 
-238
-00:15:29,416 --> 00:15:32,403
+239
+00:15:34,685 --> 00:15:37,885
 Next, let's work through a full example,
 step by step.
 
-239
-00:15:33,553 --> 00:15:37,863
+240
+00:15:38,822 --> 00:15:43,399
 Let's calculate the size of a voice
 message, and see how the settings change
 
-240
-00:15:37,863 --> 00:15:38,033
+241
+00:15:43,399 --> 00:15:44,399
 it.
 
-241
-00:15:39,183 --> 00:15:42,020
+242
+00:15:44,452 --> 00:15:47,439
 The problem: a voice message lasts thirty
 seconds.
 
-242
-00:15:42,470 --> 00:15:48,011
+243
+00:15:47,889 --> 00:15:53,429
 It's recorded at sixteen thousand samples
 per second, two bytes per sample, in mono.
 
-243
-00:15:48,011 --> 00:15:48,934
+244
+00:15:53,429 --> 00:15:54,353
 How big is it?
 
-244
-00:15:50,084 --> 00:15:55,433
+245
+00:15:55,353 --> 00:16:00,702
 Here's the formula. Size equals samples
 per second, times bytes per sample, times
 
-245
-00:15:55,433 --> 00:15:57,018
+246
+00:16:00,702 --> 00:16:02,287
 channels, times seconds.
 
-246
-00:15:58,168 --> 00:16:02,413
+247
+00:16:03,437 --> 00:16:07,682
 Sixteen thousand times two is thirty two
 thousand bytes each second.
 
-247
-00:16:02,863 --> 00:16:06,106
+248
+00:16:08,132 --> 00:16:11,375
 Mono means one channel, so still thirty
 two thousand.
 
-248
-00:16:06,556 --> 00:16:11,228
+249
+00:16:11,825 --> 00:16:16,497
 Times thirty seconds: nine hundred sixty
 thousand bytes, just under a megabyte.
 
-249
-00:16:11,678 --> 00:16:16,812
+250
+00:16:16,947 --> 00:16:22,081
 If it were CD quality stereo, forty four
 thousand one hundred samples, two bytes,
 
-250
-00:16:16,812 --> 00:16:20,552
+251
+00:16:22,081 --> 00:16:25,821
 two channels, it would be about five point
 three megabytes.
 
-251
-00:16:21,702 --> 00:16:27,505
+252
+00:16:26,971 --> 00:16:32,774
 The voice message is about zero point nine
 six megabytes. The same thirty seconds at
 
-252
-00:16:27,505 --> 00:16:30,406
+253
+00:16:32,774 --> 00:16:35,675
 CD quality is more than five times bigger.
 
-253
-00:16:30,856 --> 00:16:34,611
+254
+00:16:36,125 --> 00:16:39,880
 Voice doesn't need CD quality, so apps
 choose smaller settings.
 
-254
-00:16:35,761 --> 00:16:39,217
+255
+00:16:41,030 --> 00:16:44,486
 Your turn. The same message, but in
 stereo. How many bytes?
 
-255
-00:16:39,667 --> 00:16:40,862
+256
+00:16:44,936 --> 00:16:46,131
 Pause the video now.
 
-256
-00:16:41,312 --> 00:16:44,320
+257
+00:16:46,581 --> 00:16:49,738
 Double: one million nine hundred twenty
 thousand bytes.
 
-257
-00:16:44,770 --> 00:16:46,903
+258
+00:16:50,188 --> 00:16:52,556
 Next, how compression makes files smaller.
 
-258
-00:16:48,053 --> 00:16:52,938
+259
+00:16:53,322 --> 00:16:58,207
 A single phone photo can take thirty six
 megabytes. A minute of music, ten.
 
-259
-00:16:53,388 --> 00:16:56,738
+260
+00:16:58,657 --> 00:17:02,284
 Yet the files on your phone are usually
 much smaller than that.
 
-260
-00:16:57,188 --> 00:17:01,284
+261
+00:17:02,734 --> 00:17:06,830
 The trick is compression: storing the same
 information in fewer bits.
 
-261
-00:17:02,434 --> 00:17:05,015
+262
+00:17:07,703 --> 00:17:10,284
 Compression works because data often
 repeats.
 
-262
-00:17:05,465 --> 00:17:09,604
+263
+00:17:10,734 --> 00:17:15,214
 Look at this row of pixels: four white,
 three black, two white, one black.
 
-263
-00:17:10,054 --> 00:17:14,640
+264
+00:17:15,664 --> 00:17:20,251
 Instead of storing every pixel, we can
 store how many in a row, and what color.
 
-264
-00:17:15,090 --> 00:17:20,274
+265
+00:17:20,701 --> 00:17:25,885
 Four W, three B, two W, one B. That's
 called run length encoding.
 
-265
-00:17:21,424 --> 00:17:25,094
+266
+00:17:26,693 --> 00:17:30,619
 The original took ten symbols. The
 compressed version takes eight.
 
-266
-00:17:25,544 --> 00:17:30,258
+267
+00:17:31,051 --> 00:17:35,766
 With long runs, like a clear blue sky in a
 photo, the savings get much bigger.
 
-267
-00:17:30,708 --> 00:17:34,963
+268
+00:17:36,198 --> 00:17:40,684
 And nothing is lost. We can rebuild the
 exact original from the compressed
 
-268
-00:17:34,963 --> 00:17:35,423
+269
+00:17:40,684 --> 00:17:41,169
 version.
 
-269
-00:17:36,573 --> 00:17:39,325
+270
+00:17:41,842 --> 00:17:44,935
 Compression where nothing is lost is
 called lossless.
 
-270
-00:17:39,775 --> 00:17:42,591
+271
+00:17:45,385 --> 00:17:48,201
 Zip files and P N G images are lossless.
 
-271
-00:17:43,041 --> 00:17:47,930
+272
+00:17:48,651 --> 00:17:53,540
 Text, code, and spreadsheets must use
 lossless compression. Change a single bit,
 
-272
-00:17:47,930 --> 00:17:50,252
+273
+00:17:53,540 --> 00:17:55,862
 and a number or a word could be wrong.
 
-273
-00:17:51,402 --> 00:17:56,506
+274
+00:17:56,671 --> 00:18:01,775
 The other kind is lossy compression. It
 throws away detail you probably won't
 
-274
-00:17:56,506 --> 00:17:56,970
+275
+00:18:01,775 --> 00:18:02,239
 notice.
 
-275
-00:17:57,420 --> 00:18:03,214
+276
+00:18:02,689 --> 00:18:08,483
 A J P E G photo blends tiny color
 differences together. An M P three removes
 
-276
-00:18:03,214 --> 00:18:05,654
+277
+00:18:08,483 --> 00:18:10,923
 sounds your ear can barely hear.
 
-277
-00:18:06,104 --> 00:18:10,819
+278
+00:18:11,373 --> 00:18:16,088
 Lossy files can be ten times smaller, but
 the lost detail is gone for good.
 
-278
-00:18:11,969 --> 00:18:13,164
+279
+00:18:17,238 --> 00:18:18,518
 So which should you use?
 
-279
-00:18:13,614 --> 00:18:16,430
+280
+00:18:18,968 --> 00:18:22,083
 If you need the exact original back,
 choose lossless.
 
-280
-00:18:16,880 --> 00:18:22,146
+281
+00:18:22,533 --> 00:18:27,799
 If you need the smallest file, and small
 changes are fine, choose lossy. That's why
 
-281
-00:18:22,146 --> 00:18:24,240
+282
+00:18:27,799 --> 00:18:29,893
 streaming video and music use it.
 
-282
-00:18:25,390 --> 00:18:31,363
+283
+00:18:30,659 --> 00:18:36,632
 Your turn. Compress this row with run
 length encoding: six W, then three B, then
 
-283
-00:18:31,363 --> 00:18:31,811
+284
+00:18:36,632 --> 00:18:37,080
 one W.
 
-284
-00:18:32,261 --> 00:18:33,456
+285
+00:18:37,530 --> 00:18:38,725
 Pause the video now.
 
-285
-00:18:33,906 --> 00:18:36,978
+286
+00:18:39,175 --> 00:18:42,247
 The answer is six W, three B, one W.
 
-286
-00:18:37,428 --> 00:18:40,414
+287
+00:18:42,697 --> 00:18:45,897
 Next, let's work through a full example,
 step by step.
 
-287
-00:18:41,564 --> 00:18:46,215
+288
+00:18:46,833 --> 00:18:51,484
 Let's compress a small image with run
 length encoding, and measure how much we
 
-288
-00:18:46,215 --> 00:18:46,513
+289
+00:18:51,484 --> 00:18:51,782
 save.
 
-289
-00:18:47,663 --> 00:18:53,637
+290
+00:18:52,932 --> 00:18:58,906
 The problem: an icon has three rows, each
 ten pixels. W is white, and B is black.
 
-290
-00:18:54,087 --> 00:18:57,991
+291
+00:18:59,356 --> 00:19:03,260
 Compress each row with run length
 encoding, and compare the sizes.
 
-291
-00:18:59,141 --> 00:19:01,722
+292
+00:19:04,410 --> 00:19:07,204
 Here's the method. Read the row from left
 to right.
 
-292
-00:19:02,172 --> 00:19:04,839
+293
+00:19:07,613 --> 00:19:10,493
 Count how many of the same color appear in
 a row.
 
-293
-00:19:05,289 --> 00:19:08,041
+294
+00:19:10,901 --> 00:19:13,824
 Write the count, then the color. Then
 start a new run.
 
-294
-00:19:09,191 --> 00:19:13,052
+295
+00:19:14,460 --> 00:19:18,321
 Row one is ten whites: ten W. Two symbols
 instead of ten.
 
-295
-00:19:13,502 --> 00:19:18,323
+296
+00:19:18,771 --> 00:19:23,592
 Row two: three W, four B, three W. Six
 symbols instead of ten.
 
-296
-00:19:18,773 --> 00:19:24,102
+297
+00:19:24,042 --> 00:19:29,371
 Row three switches color every pixel: ten
 runs of one. That's twenty symbols, worse
 
-297
-00:19:24,102 --> 00:19:25,515
+298
+00:19:29,371 --> 00:19:30,784
 than the original ten!
 
-298
-00:19:26,665 --> 00:19:31,912
+299
+00:19:31,934 --> 00:19:37,181
 In total: twenty eight symbols compressed,
 versus thirty original. Rows one and two
 
-299
-00:19:31,912 --> 00:19:33,619
+300
+00:19:37,181 --> 00:19:38,888
 shrank, but row three grew.
 
-300
-00:19:34,069 --> 00:19:39,544
+301
+00:19:39,338 --> 00:19:44,813
 Run length encoding only helps when the
 data has long runs. And it's lossless: we
 
-301
-00:19:39,544 --> 00:19:41,707
+302
+00:19:44,813 --> 00:19:46,976
 can rebuild every pixel exactly.
 
-302
-00:19:42,857 --> 00:19:46,974
+303
+00:19:48,126 --> 00:19:52,243
 Your turn. Encode this row: B B B B B W W
 B B B.
 
-303
-00:19:47,424 --> 00:19:48,619
+304
+00:19:52,693 --> 00:19:53,888
 Pause the video now.
 
-304
-00:19:49,069 --> 00:19:51,031
+305
+00:19:54,338 --> 00:19:56,300
 Five B, two W, three B.
 
-305
-00:19:51,481 --> 00:19:53,465
+306
+00:19:56,750 --> 00:19:58,948
 Next, let's put the whole unit together.
 
-306
-00:19:54,615 --> 00:19:58,412
+307
+00:19:59,885 --> 00:20:03,810
 You've learned how computers store
 numbers, text, images and sound.
 
-307
-00:19:58,862 --> 00:20:03,826
+308
+00:20:04,260 --> 00:20:09,224
 Now let's use all of it on one real
 message: a photo, a caption, and a voice
 
-308
-00:20:03,826 --> 00:20:04,153
+309
+00:20:09,224 --> 00:20:09,551
 note.
 
-309
-00:20:05,303 --> 00:20:10,338
+310
+00:20:10,573 --> 00:20:15,608
 Here's the plan. The caption uses ASCII
 and binary. Hex shows the bytes compactly.
 
-310
-00:20:10,788 --> 00:20:15,334
+311
+00:20:16,058 --> 00:20:20,604
 The photo is pixels, the voice note is
 samples, and compression makes it all
 
-311
-00:20:15,334 --> 00:20:16,590
+312
+00:20:20,604 --> 00:20:21,860
 small enough to send.
 
-312
-00:20:17,740 --> 00:20:23,106
+313
+00:20:23,010 --> 00:20:28,376
 Step one: the caption. H is seventy two,
 lowercase i is one hundred five, and the
 
-313
-00:20:23,106 --> 00:20:25,292
+314
+00:20:28,376 --> 00:20:30,562
 exclamation mark is thirty three.
 
-314
-00:20:25,742 --> 00:20:29,561
+315
+00:20:31,012 --> 00:20:34,831
 Each becomes one byte of binary. Three
 characters, three bytes.
 
-315
-00:20:30,711 --> 00:20:36,012
+316
+00:20:35,981 --> 00:20:41,282
 Step two: programmers read bytes in hex.
 Split each byte into two groups of four
 
-316
-00:20:36,012 --> 00:20:36,343
+317
+00:20:41,282 --> 00:20:41,613
 bits.
 
-317
-00:20:36,793 --> 00:20:39,438
+318
+00:20:42,063 --> 00:20:44,922
 So the caption is four eight, six nine,
 two one.
 
-318
-00:20:40,588 --> 00:20:45,867
+319
+00:20:45,858 --> 00:20:51,137
 Step three: the photo is one thousand by
 one thousand pixels, each with three bytes
 
-319
-00:20:45,867 --> 00:20:47,330
+320
+00:20:51,137 --> 00:20:52,600
 of red, green and blue.
 
-320
-00:20:47,780 --> 00:20:50,233
+321
+00:20:53,050 --> 00:20:55,802
 That's three million bytes, about three
 megabytes.
 
-321
-00:20:51,383 --> 00:20:56,393
+322
+00:20:56,653 --> 00:21:01,663
 Step four: a ten second voice note at
 sixteen thousand samples per second, two
 
-322
-00:20:56,393 --> 00:20:57,484
+323
+00:21:01,663 --> 00:21:02,754
 bytes each, mono.
 
-323
-00:20:57,934 --> 00:21:00,025
+324
+00:21:03,204 --> 00:21:05,423
 That's three hundred twenty thousand
 bytes.
 
-324
-00:21:01,175 --> 00:21:05,804
+325
+00:21:06,445 --> 00:21:11,074
 Step five: compression. Text must be
 lossless, so the caption stays exact.
 
-325
-00:21:06,254 --> 00:21:10,840
+326
+00:21:11,524 --> 00:21:16,110
 The photo and the voice can use lossy
 compression, about ten times smaller, and
 
-326
-00:21:10,840 --> 00:21:12,697
+327
+00:21:16,110 --> 00:21:17,967
 you won't notice the difference.
 
-327
-00:21:13,147 --> 00:21:17,793
+328
+00:21:18,417 --> 00:21:23,402
 The whole message drops from about three
 point three megabytes to about a third of
 
-328
-00:21:17,793 --> 00:21:18,416
+329
+00:21:23,402 --> 00:21:24,070
 a megabyte.
 
-329
-00:21:19,566 --> 00:21:22,532
+330
+00:21:24,836 --> 00:21:27,972
 Your turn. Why can't the caption use lossy
 compression?
 
-330
-00:21:22,982 --> 00:21:24,176
+331
+00:21:28,422 --> 00:21:29,617
 Pause the video now.
 
-331
-00:21:24,626 --> 00:21:29,654
+332
+00:21:30,067 --> 00:21:35,095
 Because changing even one bit would change
 a letter. Text has to come back exactly,
 
-332
-00:21:29,654 --> 00:21:31,048
+333
+00:21:35,095 --> 00:21:36,488
 so it must be lossless.
 
-333
-00:21:31,498 --> 00:21:34,996
+334
+00:21:36,938 --> 00:21:40,437
 That's the end of Unit 2. Next, Unit 3:
 algorithms.
 
-334
-00:21:36,146 --> 00:21:40,575
+335
+00:21:41,416 --> 00:21:46,159
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
-335
-00:21:40,575 --> 00:21:40,968
+336
+00:21:46,159 --> 00:21:46,579
 lesson.
 
-336
-00:21:41,418 --> 00:21:42,250
+337
+00:21:47,029 --> 00:21:47,861
 See you there.
 
