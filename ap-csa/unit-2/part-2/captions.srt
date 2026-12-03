@@ -36,7 +36,7 @@ five print lines. One to a thousand would
 take a thousand.
 
 9
-00:00:29,591 --> 00:00:30,892
+00:00:29,591 --> 00:00:31,106
 A loop does it in three.
 
 10
@@ -54,16 +54,16 @@ true, the body runs, then Java checks
 again. When it's false, the loop ends.
 
 13
-00:00:44,693 --> 00:00:46,506
+00:00:44,693 --> 00:00:46,677
 Here's a loop that prints one to five.
 
 14
-00:00:46,956 --> 00:00:52,695
+00:00:47,127 --> 00:00:52,866
 int i equals one. While i is less than or
 equal to five, print i, then add one to i.
 
 15
-00:00:53,145 --> 00:00:57,582
+00:00:53,316 --> 00:00:57,753
 Every working loop has three parts: start
 a variable, test it, and change it.
 
@@ -141,12 +141,12 @@ negative two. Negative two isn't greater
 than zero, so n is negative two.
 
 32
-00:01:57,452 --> 00:02:00,438
+00:01:57,452 --> 00:02:00,652
 Next, let's work through a full example,
 step by step.
 
 33
-00:02:01,589 --> 00:02:05,664
+00:02:01,589 --> 00:02:05,984
 Now let's work through a complete while
 loop example, one step at a time.
 
@@ -160,26 +160,26 @@ number. For 4072, the answer is 4 plus 0
 plus 7 plus 2, which is 13.
 
 36
-00:02:16,522 --> 00:02:20,917
+00:02:16,522 --> 00:02:21,301
 We don't know in advance how many digits
 there are, so a while loop is a good fit.
 
 37
-00:02:22,067 --> 00:02:23,966
+00:02:22,067 --> 00:02:24,115
 Here's the code. Start sum at zero.
 
 38
-00:02:24,416 --> 00:02:29,578
+00:02:24,565 --> 00:02:29,728
 While n is greater than zero, n mod ten
 gives the last digit. Add it to sum.
 
 39
-00:02:30,028 --> 00:02:35,020
+00:02:30,178 --> 00:02:35,170
 Then n divided by ten, using integer
 division, chops off that last digit.
 
 40
-00:02:35,470 --> 00:02:38,414
+00:02:35,620 --> 00:02:38,564
 When n reaches zero, every digit has been
 added.
 
@@ -252,12 +252,12 @@ The digits are 0, 0, and 5, so sum is 5.
 Next, 2.8, for loops.
 
 56
-00:03:45,217 --> 00:03:48,268
+00:03:45,217 --> 00:03:48,460
 Most loops count: start here, stop there,
 step by one.
 
 57
-00:03:48,718 --> 00:03:51,832
+00:03:48,910 --> 00:03:52,024
 Java has a loop built exactly for that:
 the for loop.
 
@@ -280,30 +280,30 @@ plus plus.
 Initialize, test, update.
 
 62
-00:04:06,446 --> 00:04:08,131
+00:04:06,446 --> 00:04:08,259
 Here's the order Java follows.
 
 63
-00:04:08,581 --> 00:04:13,616
+00:04:08,709 --> 00:04:13,744
 Initialize once. Then test. If true, run
 the body, then update, then test again.
 
 64
-00:04:14,066 --> 00:04:16,476
+00:04:14,194 --> 00:04:16,604
 The update always happens after the body.
 
 65
-00:04:17,626 --> 00:04:21,296
+00:04:17,626 --> 00:04:21,445
 Any for loop can be written as a while
 loop, and the other way around.
 
 66
-00:04:21,746 --> 00:04:26,402
+00:04:21,895 --> 00:04:26,551
 Use for when you know how many times to
 repeat. Use while when you repeat until
 
 67
-00:04:26,402 --> 00:04:27,463
+00:04:26,551 --> 00:04:27,612
 something happens.
 
 68
@@ -332,7 +332,7 @@ The variable i only exists inside the for
 loop.
 
 73
-00:04:51,510 --> 00:04:54,944
+00:04:51,510 --> 00:04:55,179
 Try to use it after the loop ends, and
 you'll get a compile error.
 
@@ -355,7 +355,7 @@ k takes the values three, five, seven, and
 nine. That's four times.
 
 78
-00:05:09,370 --> 00:05:12,356
+00:05:09,370 --> 00:05:12,570
 Next, let's work through a full example,
 step by step.
 
@@ -476,12 +476,12 @@ The first is the accumulator. It builds up
 a total.
 
 105
-00:06:46,064 --> 00:06:49,862
+00:06:46,064 --> 00:06:50,182
 Start sum at zero. Loop through the
 values, adding each one to sum.
 
 106
-00:06:50,312 --> 00:06:52,957
+00:06:50,632 --> 00:06:53,405
 Divide sum by the count, and you have the
 average.
 
@@ -500,16 +500,16 @@ For example, count how many numbers from
 one to twenty are multiples of three.
 
 110
-00:07:06,118 --> 00:07:08,464
+00:07:06,118 --> 00:07:08,614
 The third is finding a minimum or maximum.
 
 111
-00:07:08,914 --> 00:07:13,843
+00:07:09,064 --> 00:07:13,992
 Start with the first value as your best so
 far. For each value after that, if it
 
 112
-00:07:13,843 --> 00:07:15,506
+00:07:13,992 --> 00:07:15,656
 beats the best, replace it.
 
 113
@@ -533,40 +533,40 @@ The fifth asks whether at least one value,
 or every value, meets a condition.
 
 117
-00:07:36,180 --> 00:07:40,212
+00:07:36,180 --> 00:07:40,490
 For at least one, start with false, and
 set it to true when you find a match.
 
 118
-00:07:40,662 --> 00:07:45,462
+00:07:40,940 --> 00:07:45,740
 For every value, start with true, and set
 it to false when you find one that fails.
 
 119
-00:07:46,612 --> 00:07:51,133
+00:07:46,612 --> 00:07:51,292
 Your turn. Using the digit trick, what is
 the sum of the digits of four hundred
 
 120
-00:07:51,133 --> 00:07:51,476
+00:07:51,292 --> 00:07:51,647
 seven?
 
 121
-00:07:51,926 --> 00:07:53,121
+00:07:52,097 --> 00:07:53,292
 Pause the video now.
 
 122
-00:07:53,571 --> 00:07:56,515
+00:07:53,742 --> 00:07:56,686
 Seven, then zero, then four. The sum is
 eleven.
 
 123
-00:07:56,965 --> 00:07:59,952
+00:07:57,136 --> 00:08:00,336
 Next, let's work through a full example,
 step by step.
 
 124
-00:08:01,101 --> 00:08:05,325
+00:08:01,101 --> 00:08:05,538
 Here's a standard algorithm you can build
 with one loop and one condition.
 
@@ -580,21 +580,21 @@ number greater than one. For 91, that's 7,
 because 7 times 13 is 91.
 
 127
-00:08:15,416 --> 00:08:18,978
+00:08:15,416 --> 00:08:19,256
 If the smallest factor is the number
 itself, the number is prime.
 
 128
-00:08:20,128 --> 00:08:21,920
+00:08:20,128 --> 00:08:22,048
 Here's the code. Start f at two.
 
 129
-00:08:22,370 --> 00:08:27,149
+00:08:22,498 --> 00:08:27,277
 While num mod f is not zero, f doesn't
 divide num, so add one to f.
 
 130
-00:08:27,599 --> 00:08:30,266
+00:08:27,727 --> 00:08:30,394
 When the loop stops, f is the smallest
 factor.
 
@@ -670,57 +670,57 @@ Use substring of i comma i plus one to get
 the character at index i, as a String.
 
 146
-00:09:45,538 --> 00:09:47,671
+00:09:45,538 --> 00:09:47,884
 Counting is the same pattern as before.
 
 147
-00:09:48,121 --> 00:09:53,664
+00:09:48,334 --> 00:09:53,878
 To count the vowels in a word, loop over
 each letter, and add one when the letter
 
 148
-00:09:53,664 --> 00:09:55,033
+00:09:53,878 --> 00:09:55,246
 is a, e, i, o, or u.
 
 149
-00:09:55,483 --> 00:10:01,122
+00:09:55,696 --> 00:10:01,336
 A neat trick: aeiou dot index of letter is
 not negative one, exactly when letter is a
 
 150
-00:10:01,122 --> 00:10:01,520
+00:10:01,336 --> 00:10:01,734
 vowel.
 
 151
-00:10:02,670 --> 00:10:05,188
+00:10:02,670 --> 00:10:05,358
 To reverse a String, start with an empty
 String.
 
 152
-00:10:05,638 --> 00:10:09,840
+00:10:05,808 --> 00:10:10,203
 Loop through the characters, and put each
 one in front of what you've built so far.
 
 153
-00:10:10,290 --> 00:10:12,594
+00:10:10,653 --> 00:10:12,957
 Cat becomes c, then a c, then t a c.
 
 154
-00:10:13,744 --> 00:10:18,096
+00:10:13,744 --> 00:10:18,323
 To find a substring, loop over each
 starting position, and compare a piece of
 
 155
-00:10:18,096 --> 00:10:19,056
+00:10:18,323 --> 00:10:19,334
 the right length.
 
 156
-00:10:19,506 --> 00:10:24,618
+00:10:19,784 --> 00:10:24,896
 Be careful with the end. If the piece has
 length k, the last start index is length
 
 157
-00:10:24,618 --> 00:10:25,117
+00:10:24,896 --> 00:10:25,394
 minus k.
 
 158
@@ -738,24 +738,24 @@ Going further throws a String Index Out Of
 Bounds Exception.
 
 161
-00:10:37,723 --> 00:10:42,353
+00:10:37,723 --> 00:10:42,600
 Your turn. What does this return for the
 word banana? It counts how many times the
 
 162
-00:10:42,353 --> 00:10:43,312
+00:10:42,600 --> 00:10:43,611
 letter a appears.
 
 163
-00:10:43,762 --> 00:10:44,957
+00:10:44,047 --> 00:10:45,242
 Pause the video now.
 
 164
-00:10:45,407 --> 00:10:47,839
+00:10:45,678 --> 00:10:48,110
 banana has three a's, so it returns three.
 
 165
-00:10:48,289 --> 00:10:51,276
+00:10:48,547 --> 00:10:51,747
 Next, let's work through a full example,
 step by step.
 
@@ -885,16 +885,16 @@ to a a?
 Pause the video now.
 
 193
-00:12:37,803 --> 00:12:42,185
+00:12:37,803 --> 00:12:42,359
 Three. The matches start at index zero,
 one, and two, and they're allowed to
 
 194
-00:12:42,185 --> 00:12:42,646
+00:12:42,359 --> 00:12:42,838
 overlap.
 
 195
-00:12:43,096 --> 00:12:44,568
+00:12:43,288 --> 00:12:44,760
 Next, nested iteration.
 
 196
@@ -908,17 +908,17 @@ For those, we put one loop inside another.
 That's nested iteration.
 
 198
-00:12:55,681 --> 00:12:59,051
+00:12:55,681 --> 00:12:59,307
 For each pass of the outer loop, the inner
 loop runs completely.
 
 199
-00:12:59,501 --> 00:13:04,386
+00:12:59,757 --> 00:13:04,642
 If the outer loop runs three times, and
 the inner loop runs four times, the body
 
 200
-00:13:04,386 --> 00:13:06,584
+00:13:04,642 --> 00:13:06,840
 runs three times four, twelve times.
 
 201
@@ -936,21 +936,21 @@ loop prints the stars in that row. Then
 print line moves to the next row.
 
 204
-00:13:19,745 --> 00:13:21,942
+00:13:19,745 --> 00:13:22,027
 The inner loop can depend on the outer
 loop.
 
 205
-00:13:22,392 --> 00:13:27,587
+00:13:22,477 --> 00:13:27,672
 If the inner loop runs from zero up to the
 row number, each row gets one more star,
 
 206
-00:13:27,587 --> 00:13:29,027
+00:13:27,672 --> 00:13:29,112
 and you get a triangle.
 
 207
-00:13:29,477 --> 00:13:33,594
+00:13:29,562 --> 00:13:33,679
 Now the total is one plus two plus three,
 not a simple product.
 
@@ -959,25 +959,25 @@ not a simple product.
 Nested loops also compare every pair.
 
 209
-00:13:37,413 --> 00:13:41,759
+00:13:37,413 --> 00:13:42,078
 To check whether a String has a repeated
 letter, compare each letter with every
 
 210
-00:13:41,759 --> 00:13:42,639
+00:13:42,078 --> 00:13:43,023
 letter after it.
 
 211
-00:13:43,789 --> 00:13:46,029
+00:13:43,789 --> 00:13:46,157
 When tracing nested loops, make a table.
 
 212
-00:13:46,479 --> 00:13:51,098
+00:13:46,607 --> 00:13:51,418
 Write the outer variable, then the inner
 variable for each pass. It keeps you from
 
 213
-00:13:51,098 --> 00:13:52,111
+00:13:51,418 --> 00:13:52,474
 losing your place.
 
 214
@@ -1003,7 +1003,7 @@ twice. When i is two, three times. That's
 six.
 
 219
-00:14:09,481 --> 00:14:12,467
+00:14:09,481 --> 00:14:12,681
 Next, let's work through a full example,
 step by step.
 
@@ -1023,17 +1023,17 @@ The inner loop runs c from one up to r,
 and prints r times c.
 
 223
-00:14:28,333 --> 00:14:30,808
+00:14:28,333 --> 00:14:31,064
 Here's the code. The outer loop picks the
 row, r.
 
 224
-00:14:31,258 --> 00:14:35,460
+00:14:31,514 --> 00:14:35,716
 The inner loop runs c from one to r, so
 row r has r numbers.
 
 225
-00:14:35,910 --> 00:14:38,876
+00:14:36,166 --> 00:14:39,238
 After the inner loop ends, println moves
 to a new line.
 
@@ -1113,7 +1113,7 @@ On the AP exam, this means counting
 statement executions.
 
 242
-00:15:45,105 --> 00:15:48,475
+00:15:45,105 --> 00:15:48,689
 How many times does a line run, given the
 size of the input?
 
@@ -1123,7 +1123,7 @@ A single loop from zero to n runs its body
 n times.
 
 244
-00:15:53,489 --> 00:15:55,110
+00:15:53,489 --> 00:15:55,238
 Double n, and the work doubles.
 
 245
@@ -1141,21 +1141,21 @@ Double n, and the work becomes four times
 as much.
 
 248
-00:16:06,393 --> 00:16:08,719
+00:16:06,393 --> 00:16:08,847
 Loops that change their step change the
 count.
 
 249
-00:16:09,169 --> 00:16:14,161
+00:16:09,297 --> 00:16:14,289
 A loop where i doubles each time, one,
 two, four, eight, reaches n in very few
 
 250
-00:16:14,161 --> 00:16:14,545
+00:16:14,289 --> 00:16:14,673
 steps.
 
 251
-00:16:14,995 --> 00:16:18,429
+00:16:15,123 --> 00:16:18,557
 For n equal to a thousand, that's only
 about ten passes.
 
@@ -1189,7 +1189,7 @@ The loops are one after another, not
 nested. So it's n plus n, which is two n.
 
 258
-00:16:47,935 --> 00:16:50,922
+00:16:47,935 --> 00:16:51,135
 Next, let's work through a full example,
 step by step.
 
@@ -1480,20 +1480,20 @@ Report for 13. Factors: 1 and 13. 13 is
 prime. Binary: 1101.
 
 321
-00:21:07,566 --> 00:21:10,660
+00:21:07,566 --> 00:21:10,873
 Try it yourself. The full program is in
 the description.
 
 322
-00:21:11,810 --> 00:21:16,239
+00:21:11,810 --> 00:21:16,552
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 323
-00:21:16,239 --> 00:21:16,631
+00:21:16,552 --> 00:21:16,972
 lesson.
 
 324
-00:21:17,081 --> 00:21:17,913
+00:21:17,422 --> 00:21:18,254
 See you there.
 
