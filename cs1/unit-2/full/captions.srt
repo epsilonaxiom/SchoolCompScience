@@ -24,7 +24,7 @@ So far our programs run every line, top to
 bottom.
 
 6
-00:00:25,367 --> 00:00:27,116
+00:00:25,367 --> 00:00:27,308
 Branching lets a program choose.
 
 7
@@ -79,17 +79,17 @@ What prints?
 Pause the video now.
 
 18
-00:01:15,004 --> 00:01:18,502
+00:01:15,004 --> 00:01:18,737
 big. The first condition is True, so the
 elif is never checked.
 
 19
-00:01:18,952 --> 00:01:21,939
+00:01:19,187 --> 00:01:22,387
 Next, let's work through a full example,
 step by step.
 
 20
-00:01:23,089 --> 00:01:27,270
+00:01:23,089 --> 00:01:27,505
 Let's find a bug that comes only from the
 order of the branches, and fix it.
 
@@ -107,17 +107,17 @@ for seventy, D for sixty, otherwise F.
 But every passing student gets a D. Why?
 
 24
-00:01:39,876 --> 00:01:43,930
+00:01:39,876 --> 00:01:44,164
 Python checks the branches from the top,
 and stops at the first True one.
 
 25
-00:01:44,380 --> 00:01:49,372
+00:01:44,614 --> 00:01:49,606
 Ninety five is at least sixty, so the
 first branch wins. The fix: put the most
 
 26
-00:01:49,372 --> 00:01:50,972
+00:01:49,606 --> 00:01:51,206
 specific condition first.
 
 27
@@ -154,21 +154,21 @@ Test one value from every range. Fifty
 alone would have looked fine.
 
 34
-00:02:19,281 --> 00:02:22,929
+00:02:19,281 --> 00:02:23,164
 Your turn. With the fixed version, what
 does grade of eighty return?
 
 35
-00:02:23,379 --> 00:02:24,574
+00:02:23,614 --> 00:02:24,808
 Pause the video now.
 
 36
-00:02:25,024 --> 00:02:28,330
+00:02:25,258 --> 00:02:28,736
 B. Eighty isn't at least ninety, but it is
 at least eighty.
 
 37
-00:02:28,780 --> 00:02:29,847
+00:02:29,186 --> 00:02:30,252
 Next, while loops.
 
 38
@@ -228,31 +228,31 @@ two. How many times does the loop run?
 Pause the video now.
 
 50
-00:03:21,700 --> 00:03:24,431
+00:03:21,700 --> 00:03:24,666
 Three times: ten becomes five, then two,
 then one.
 
 51
-00:03:24,881 --> 00:03:27,868
+00:03:25,116 --> 00:03:28,316
 Next, let's work through a full example,
 step by step.
 
 52
-00:03:29,018 --> 00:03:33,658
+00:03:29,018 --> 00:03:33,898
 Let's add up the digits of a number with a
 while loop, and use an invariant to see
 
 53
-00:03:33,658 --> 00:03:34,394
+00:03:33,898 --> 00:03:34,671
 why it works.
 
 54
-00:03:35,544 --> 00:03:40,229
+00:03:35,544 --> 00:03:40,457
 The problem: find the sum of the digits of
 four thousand seven hundred twenty six,
 
 55
-00:03:40,229 --> 00:03:42,115
+00:03:40,457 --> 00:03:42,435
 without turning it into a string.
 
 56
@@ -316,7 +316,7 @@ Fourteen. Five, plus zero, plus nine.
 Next, for loops.
 
 69
-00:04:34,279 --> 00:04:36,690
+00:04:34,279 --> 00:04:36,946
 When you know what to loop over, use a for
 loop.
 
@@ -371,11 +371,11 @@ odd, add i.
 Pause the video now.
 
 81
-00:05:18,796 --> 00:05:21,078
+00:05:18,796 --> 00:05:21,206
 One plus three plus five, which is nine.
 
 82
-00:05:21,528 --> 00:05:24,515
+00:05:21,656 --> 00:05:24,856
 Next, let's work through a full example,
 step by step.
 
@@ -398,16 +398,16 @@ letter s, and find the index of the first
 p.
 
 87
-00:05:38,717 --> 00:05:40,744
+00:05:38,717 --> 00:05:40,872
 The counter loop checks every character.
 
 88
-00:05:41,194 --> 00:05:45,865
+00:05:41,322 --> 00:05:46,235
 The search loop stops with break as soon
 as it finds a p, so it doesn't waste time
 
 89
-00:05:45,865 --> 00:05:46,548
+00:05:46,235 --> 00:05:46,954
 on the rest.
 
 90
@@ -425,7 +425,7 @@ At eight it finds a p, sets first p, and
 breaks.
 
 93
-00:05:58,369 --> 00:06:00,396
+00:05:58,369 --> 00:06:00,502
 Index nine and ten are never checked.
 
 94
@@ -443,24 +443,24 @@ trick: if there's no p at all, minus one
 tells us it wasn't found.
 
 97
-00:06:12,703 --> 00:06:17,266
+00:06:12,703 --> 00:06:17,508
 Your turn. How many vowels are in banana?
 Walk through it letter by letter, just
 
 98
-00:06:17,266 --> 00:06:17,951
+00:06:17,508 --> 00:06:18,228
 like we did.
 
 99
-00:06:18,401 --> 00:06:19,596
+00:06:18,678 --> 00:06:19,873
 Pause the video now.
 
 100
-00:06:20,046 --> 00:06:21,176
+00:06:20,323 --> 00:06:21,539
 Three. The three a's.
 
 101
-00:06:21,626 --> 00:06:22,864
+00:06:21,989 --> 00:06:23,269
 Next, guess and check.
 
 102
@@ -469,7 +469,7 @@ Some problems are easy to check, but hard
 to solve directly.
 
 103
-00:06:28,026 --> 00:06:29,242
+00:06:28,026 --> 00:06:29,327
 So we guess, and check.
 
 104
@@ -534,7 +534,7 @@ Five guesses: zero, one, two, three, and
 four. Four cubed is sixty-four.
 
 117
-00:07:24,427 --> 00:07:27,414
+00:07:24,427 --> 00:07:27,627
 Next, let's work through a full example,
 step by step.
 
@@ -558,16 +558,16 @@ Try steps of zero point one, zero point
 zero one, and zero point zero zero one.
 
 122
-00:07:48,677 --> 00:07:53,041
+00:07:48,677 --> 00:07:53,316
 The loop keeps going while the guess isn't
 close enough, and the guess is still at
 
 123
-00:07:53,041 --> 00:07:53,413
+00:07:53,316 --> 00:07:53,712
 most x.
 
 124
-00:07:53,863 --> 00:07:55,357
+00:07:54,162 --> 00:07:55,783
 Count the guesses each time.
 
 125
@@ -614,7 +614,7 @@ ten times as many guesses for each extra
 digit.
 
 134
-00:08:35,785 --> 00:08:39,241
+00:08:35,785 --> 00:08:39,497
 Always check after the loop whether you
 actually found an answer.
 
@@ -641,12 +641,12 @@ again.
 Next, bisection search.
 
 140
-00:08:54,049 --> 00:08:58,038
+00:08:54,049 --> 00:08:58,252
 Can we find a square root much faster than
 stepping through every value?
 
 141
-00:08:58,488 --> 00:09:00,835
+00:08:58,702 --> 00:09:01,262
 Yes, by cutting the range in half each
 time.
 
@@ -712,17 +712,17 @@ square is too big, so high becomes twelve
 point five.
 
 155
-00:09:52,052 --> 00:09:55,039
+00:09:52,052 --> 00:09:55,252
 Next, let's work through a full example,
 step by step.
 
 156
-00:09:56,189 --> 00:10:00,791
+00:09:56,189 --> 00:10:01,038
 Let's find the cube root of twenty seven
 with bisection, and compare it with guess
 
 157
-00:10:00,791 --> 00:10:01,352
+00:10:01,038 --> 00:10:01,629
 and check.
 
 158
@@ -806,53 +806,53 @@ Fifty. Fifty squared is too big, so high
 becomes fifty.
 
 175
-00:11:13,055 --> 00:11:14,826
+00:11:13,055 --> 00:11:14,996
 Next, let's put Unit 2 together.
 
 176
-00:11:15,975 --> 00:11:20,341
+00:11:15,975 --> 00:11:20,556
 You've learned branching, while loops, for
 loops, approximation, and bisection
 
 177
-00:11:20,341 --> 00:11:20,732
+00:11:20,556 --> 00:11:20,967
 search.
 
 178
-00:11:21,182 --> 00:11:26,302
+00:11:21,417 --> 00:11:26,537
 Now let's combine all of them: a program
 that finds the smallest monthly payment
 
 179
-00:11:26,302 --> 00:11:28,734
+00:11:26,537 --> 00:11:28,969
 that pays off a credit card in a year.
 
 180
-00:11:29,884 --> 00:11:34,256
+00:11:29,884 --> 00:11:34,423
 Here's the plan. For any guessed payment,
 a for loop simulates twelve months of
 
 181
-00:11:34,256 --> 00:11:35,474
+00:11:34,423 --> 00:11:35,687
 interest and payments.
 
 182
-00:11:35,924 --> 00:11:40,425
+00:11:36,137 --> 00:11:40,638
 Bisection adjusts the guess until the
 balance ends within one cent of zero.
 
 183
-00:11:41,575 --> 00:11:45,479
+00:11:41,575 --> 00:11:45,778
 Part one: read the balance and the yearly
 rate, and get the monthly rate.
 
 184
-00:11:45,929 --> 00:11:50,677
+00:11:46,228 --> 00:11:50,975
 With no interest, you'd pay balance over
 twelve: that's too low. Paying a full
 
 185
-00:11:50,677 --> 00:11:54,633
+00:11:50,975 --> 00:11:54,932
 year's interest up front is too high. The
 answer is between them.
 
@@ -875,62 +875,62 @@ payment was too low, so low moves up.
 Overpaid? high moves down.
 
 190
-00:12:10,140 --> 00:12:14,556
+00:12:10,140 --> 00:12:14,855
 Part three: print the payment, the total,
 and how many guesses bisection needed.
 
 191
-00:12:15,706 --> 00:12:18,778
+00:12:15,706 --> 00:12:19,013
 Let's run it: twelve hundred dollars at
 eighteen percent.
 
 192
-00:12:19,228 --> 00:12:24,275
+00:12:19,463 --> 00:12:24,510
 One hundred ten dollars and two cents a
 month, about thirteen twenty in total.
 
 193
-00:12:24,275 --> 00:12:27,122
+00:12:24,510 --> 00:12:27,356
 Bisection found it in just fourteen
 guesses.
 
 194
-00:12:28,272 --> 00:12:32,320
+00:12:28,272 --> 00:12:32,752
 Your turn. Why does this loop use while
 True with break, instead of running a
 
 195
-00:12:32,320 --> 00:12:33,477
+00:12:32,752 --> 00:12:34,032
 fixed number of times?
 
 196
-00:12:33,927 --> 00:12:35,122
+00:12:34,459 --> 00:12:35,653
 Pause the video now.
 
 197
-00:12:35,572 --> 00:12:40,366
+00:12:36,080 --> 00:12:40,874
 Because we don't know in advance how many
 guesses it needs. It stops as soon as the
 
 198
-00:12:40,366 --> 00:12:41,694
+00:12:40,874 --> 00:12:42,203
 answer is close enough.
 
 199
-00:12:42,144 --> 00:12:47,627
+00:12:42,630 --> 00:12:48,113
 That's the end of Unit 2. Next, Unit 3:
 decomposition, abstraction and functions.
 
 200
-00:12:48,777 --> 00:12:53,206
+00:12:48,777 --> 00:12:53,519
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 201
-00:12:53,206 --> 00:12:53,598
+00:12:53,519 --> 00:12:53,940
 lesson.
 
 202
-00:12:54,048 --> 00:12:54,880
+00:12:54,390 --> 00:12:55,222
 See you there.
 
