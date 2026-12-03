@@ -78,7 +78,7 @@ Pause the video now.
 The tuple four, six.
 
 18
-00:01:13,234 --> 00:01:16,220
+00:01:13,234 --> 00:01:16,434
 Next, let's work through a full example,
 step by step.
 
@@ -107,26 +107,26 @@ Return both answers, separated by a comma.
 That builds a tuple.
 
 24
-00:01:37,699 --> 00:01:41,112
+00:01:37,699 --> 00:01:41,389
 The caller unpacks it: two names on the
 left, matched in order.
 
 25
-00:01:42,262 --> 00:01:45,739
+00:01:42,262 --> 00:01:45,889
 One thousand double slash three is three
 hundred thirty three.
 
 26
-00:01:46,189 --> 00:01:48,131
+00:01:46,339 --> 00:01:48,387
 One thousand percent three is one.
 
 27
-00:01:48,581 --> 00:01:53,359
+00:01:48,837 --> 00:01:53,615
 The function returns the tuple three
 thirty three, one. Unpacking puts three
 
 28
-00:01:53,359 --> 00:01:55,749
+00:01:53,615 --> 00:01:56,005
 thirty three in each, and one in left.
 
 29
@@ -145,29 +145,29 @@ immutable, nobody can change it by
 accident.
 
 32
-00:02:10,232 --> 00:02:14,320
+00:02:10,232 --> 00:02:14,502
 Your turn. What are the types of five
 comma in parentheses, and five in
 
 33
-00:02:14,320 --> 00:02:15,011
+00:02:14,502 --> 00:02:15,224
 parentheses?
 
 34
-00:02:15,461 --> 00:02:16,655
+00:02:15,674 --> 00:02:16,869
 Pause the video now.
 
 35
-00:02:17,105 --> 00:02:21,607
+00:02:17,319 --> 00:02:21,820
 The first is a tuple. The second is just
 an int. The comma makes the tuple.
 
 36
-00:02:22,057 --> 00:02:23,550
+00:02:22,270 --> 00:02:23,763
 Next, lists and mutation.
 
 37
-00:02:24,700 --> 00:02:28,689
+00:02:24,700 --> 00:02:28,945
 Lists look like tuples, but with one big
 difference: you can change them.
 
@@ -222,12 +222,12 @@ Pause the video now.
 L is one, two, three, and x is None.
 
 49
-00:03:12,184 --> 00:03:15,171
+00:03:12,184 --> 00:03:15,384
 Next, let's work through a full example,
 step by step.
 
 50
-00:03:16,321 --> 00:03:20,801
+00:03:16,321 --> 00:03:21,164
 Let's trace one list through five method
 calls, and track what each one returns.
 
@@ -273,16 +273,16 @@ front. remove three deletes the value
 three, not index three.
 
 60
-00:03:55,146 --> 00:03:57,066
+00:03:55,146 --> 00:03:57,236
 It prints nine, one, two, and four.
 
 61
-00:03:57,516 --> 00:04:02,703
+00:03:57,686 --> 00:04:02,873
 remove takes a value. pop and insert take
 an index. Mixing them up is one of the
 
 62
-00:04:02,703 --> 00:04:04,129
+00:04:02,873 --> 00:04:04,300
 most common list bugs.
 
 63
@@ -304,7 +304,7 @@ list: one, two, three.
 Next, aliasing.
 
 67
-00:04:18,744 --> 00:04:21,283
+00:04:18,744 --> 00:04:21,560
 Here's one of the most surprising things
 in Python.
 
@@ -355,11 +355,11 @@ b at zero equals nine. What is a?
 Pause the video now.
 
 78
-00:05:05,117 --> 00:05:07,122
+00:05:05,117 --> 00:05:07,357
 Nine, two. a and b are the same list.
 
 79
-00:05:07,572 --> 00:05:10,559
+00:05:07,807 --> 00:05:11,007
 Next, let's work through a full example,
 step by step.
 
@@ -412,17 +412,17 @@ mine stays eighty, ninety. new is eighty,
 ninety, one hundred.
 
 90
-00:05:58,086 --> 00:06:00,539
+00:05:58,086 --> 00:06:00,688
 Cloning fixed it. The caller's list is
 safe.
 
 91
-00:06:00,989 --> 00:06:05,404
+00:06:01,089 --> 00:06:05,875
 Rule of thumb: if a function shouldn't
 change its argument, copy the list before
 
 92
-00:06:05,404 --> 00:06:06,066
+00:06:05,875 --> 00:06:06,593
 changing it.
 
 93
@@ -439,16 +439,16 @@ What is a?
 Pause the video now.
 
 96
-00:06:15,220 --> 00:06:17,652
+00:06:15,220 --> 00:06:17,908
 One, two. b is a clone, so a doesn't
 change.
 
 97
-00:06:18,102 --> 00:06:19,681
+00:06:18,358 --> 00:06:19,937
 Next, list comprehensions.
 
 98
-00:06:20,831 --> 00:06:23,519
+00:06:20,831 --> 00:06:23,711
 Python has a short way to build a list
 from a loop.
 
@@ -499,7 +499,7 @@ Pause the video now.
 The list H I, Y O, in capitals.
 
 109
-00:07:06,843 --> 00:07:09,830
+00:07:06,843 --> 00:07:10,043
 Next, let's work through a full example,
 step by step.
 
@@ -523,12 +523,12 @@ lowercase. Then build the squares of the
 even numbers below ten.
 
 114
-00:07:26,890 --> 00:07:29,620
+00:07:26,890 --> 00:07:29,748
 The pattern is: expression, for clause, if
 clause.
 
 115
-00:07:30,070 --> 00:07:33,078
+00:07:30,198 --> 00:07:33,526
 The expression goes first, even though
 it's applied last.
 
@@ -574,20 +574,20 @@ Pause the video now.
 One, two, three.
 
 125
-00:08:12,592 --> 00:08:14,298
+00:08:12,592 --> 00:08:14,448
 Next, let's put Part 1 together.
 
 126
-00:08:15,449 --> 00:08:19,886
+00:08:15,449 --> 00:08:20,083
 You've learned tuples, lists and their
 methods, aliasing and cloning, and list
 
 127
-00:08:19,886 --> 00:08:20,740
+00:08:20,083 --> 00:08:20,974
 comprehensions.
 
 128
-00:08:21,190 --> 00:08:24,048
+00:08:21,424 --> 00:08:24,475
 Now let's build a playlist tool that uses
 all four.
 
@@ -597,12 +597,12 @@ Here's the plan. Each song is a tuple: a
 title and a length in seconds.
 
 130
-00:08:29,808 --> 00:08:34,667
+00:08:29,808 --> 00:08:34,896
 We'll total the time, find the long songs,
 and make a party mix, without touching the
 
 131
-00:08:34,667 --> 00:08:35,696
+00:08:34,896 --> 00:08:35,974
 original playlist.
 
 132
@@ -681,15 +681,15 @@ That's Part 1. Next, Part 2: dictionaries
 and sets.
 
 148
-00:09:36,304 --> 00:09:40,733
+00:09:36,304 --> 00:09:41,047
 If this helped, subscribe to School STEM,
 Explained, so you don't miss the next
 
 149
-00:09:40,733 --> 00:09:41,126
+00:09:41,047 --> 00:09:41,467
 lesson.
 
 150
-00:09:41,576 --> 00:09:42,408
+00:09:41,917 --> 00:09:42,749
 See you there.
 
