@@ -1,10 +1,10 @@
 Title: How Many Packets Does One Message Need? #shorts
-Related video: https://youtu.be/xboOi0kYbvw
+Related video: https://youtu.be/8HzCr1SNMho
 Full lesson: How the Internet Works, Explained: Packets, IP Addresses, DNS & HTTP | Intro to CS Unit 5
 
 Description:
 One worked example from the full lesson: How the Internet Works, Explained: Packets, IP Addresses, DNS & HTTP | Intro to CS Unit 5
-Watch the full lesson: https://youtu.be/xboOi0kYbvw
+Watch the full lesson: https://youtu.be/8HzCr1SNMho
 
 School STEM, Explained
 #shorts #computerscience #coding

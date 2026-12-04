@@ -1,10 +1,10 @@
 Title: A Python while Loop Saves $100 #shorts
-Related video: https://youtu.be/hmqqF04CNg4
+Related video: https://youtu.be/eg57Gw41w6A
 Full lesson: Python for Beginners: if/else, Loops, Functions & Lists Explained | Intro to CS Unit 4 Part 2
 
 Description:
 One worked example from the full lesson: Python for Beginners: if/else, Loops, Functions & Lists Explained | Intro to CS Unit 4 Part 2
-Watch the full lesson: https://youtu.be/hmqqF04CNg4
+Watch the full lesson: https://youtu.be/eg57Gw41w6A
 
 School STEM, Explained
 #shorts #computerscience #coding
