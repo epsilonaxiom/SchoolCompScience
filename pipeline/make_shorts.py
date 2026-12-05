@@ -14,7 +14,7 @@ PICK = {  # group: (worked example, hook lines, Short title, YouTube id of the f
  "introcs_u4_part1": ("icu4_l05b", "PYTHON TIP|CALCULATOR", "A Python Tip Calculator in 50 Seconds", "2rm4nXuNMbo"),
  "introcs_u4_part2": ("icu4_l08b", "HOW MANY WEEKS|TO SAVE $100?", "A Python while Loop Saves $100", "eg57Gw41w6A"),
  "introcs_u5_networks": ("icu5_l02b", "ONE MESSAGE.|HOW MANY PACKETS?", "How Many Packets Does One Message Need?", "8HzCr1SNMho"),
- "introcs_u6_security": ("icu6_l02b", "ENCRYPT THE|WORD PIZZA", "Encrypt PIZZA with a Caesar Cipher", "5FKhBxLzhz4"),
+ "introcs_u6_security": ("icu6_l02b", "ENCRYPT THE|WORD PIZZA", "Encrypt PIZZA with a Caesar Cipher", "BTcIVAC57Fo"),
  "apcsp_bi1": ("csp_b1_l04b", "NAME THE|BUG TYPE", "AP CSP: Can You Name the Bug Type?", "fFFVrrYLa2A"),
  "apcsp_bi2": ("csp_b2_l02b", "COMPRESS|AAAABBBCCD", "AP CSP: Run-Length Encoding by Hand", "RVv1A_Atg3o"),
  "apcsp_bi3_part1": ("csp_b3_l03b", "CLOCK MATH|WITH MOD", "AP CSP: Clock Math with MOD", "X3tXqQXgR0s"),
@@ -22,7 +22,7 @@ PICK = {  # group: (worked example, hook lines, Short title, YouTube id of the f
  "apcsp_bi3_part3": ("csp_b3_l12b", "BINARY SEARCH|AP EXAM STYLE", "AP CSP: Binary Search, Exam Style", "FIr3g9bdaZo"),
  "apcsp_bi3_part4": ("csp_b3_l18b", "SIMULATE A|BUS STOP", "AP CSP: Simulate a Bus Stop with RANDOM", "1fTSAG1cMNg"),
  "apcsp_bi3_part5": ("csp_b3_l21b", "DOES THIS LOOP|EVER STOP?", "AP CSP: Does This Loop Ever Stop?", "MbauMx4WuPk"),
- "apcsp_bi4": ("csp_b4_l03b", "FIND THE|WEAK LINK", "AP CSP: Find the Weak Link in a Network", "Vje3sMdxwVA"),
+ "apcsp_bi4": ("csp_b4_l03b", "FIND THE|WEAK LINK", "AP CSP: Find the Weak Link in a Network", "ZQE5sTUzU-M"),
  "apcsp_bi5": ("csp_b5_l06b", "HOW STRONG IS|YOUR PASSWORD?", "How Strong Is Your Password?", "tZDPVZn6TOM"),
 }
 PICK.update({  # videos not yet published when cut (12-02): id "" until posted; fill it in and rerun `make_shorts.py --txt <group>`

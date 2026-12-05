@@ -1,10 +1,10 @@
 Title: Encrypt PIZZA with a Caesar Cipher #shorts
-Related video: https://youtu.be/5FKhBxLzhz4
+Related video: https://youtu.be/BTcIVAC57Fo
 Full lesson: Cybersecurity for Beginners: Passwords, Encryption & Phishing Explained | Intro to CS Unit 6
 
 Description:
 One worked example from the full lesson: Cybersecurity for Beginners: Passwords, Encryption & Phishing Explained | Intro to CS Unit 6
-Watch the full lesson: https://youtu.be/5FKhBxLzhz4
+Watch the full lesson: https://youtu.be/BTcIVAC57Fo
 
 School STEM, Explained
 #shorts #computerscience #coding
